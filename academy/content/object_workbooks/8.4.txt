@@ -1,0 +1,30 @@
+Mahsulotning koʻrinadigan belgisi|str|s|str(obyekt) natijasi Kod: va boʻshliqdan keyin v matni boʻlsin.|return 'Kod: '+self.v
+Qutining raqamli yorligʻi|str|n|Raqamni # belgisiga tutashtirib bering.|return '#'+str(self.v)
+Manzil satrini ixcham qilish|str|s|Soʻzlarni bittadan boʻshliq bilan tutashtirgan satr qaytaring.|return ' '.join(self.v.split())
+Javon yozuvining uzunligi|str|a|Satr koʻrinishi N dona shaklida boʻlsin, N roʻyxat uzunligi.|return f'{len(self.v)} dona'
+Diagnostik kod koʻrinishi|repr|s|repr natijasi Model(v ning repr yozuvi) shaklida boʻlsin. Tirnoqlar va maxsus belgilar saqlansin.|return f'Model({self.v!r})'
+Diagnostik son belgisi|repr|n|repr natijasi Model(v=N) boʻlsin, N v ning oʻnlik yozuvi.|return f'Model(v={self.v})'
+Kodlar registrsiz tengligi|eq|s|Ikki Model matnini kichik harfga keltirib tengligini tekshiring.|return self.v.lower()==other.v.lower()
+Qoldiq turidagi tenglik|eq|n|Ikki Model butun qiymati 3 ga bir xil qoldiq bersa teng.|return self.v%3==other.v%3
+Matn uzunligi boʻyicha kichik|lt|s|Uzunligi kichik obyekt kichik hisoblanadi. Teng uzunlikda hech biri kichik emas.|return len(self.v)<len(other.v)
+Modul bo‘yicha kichik|lt|n|Moduli kichik qiymatli obyekt kichik hisoblanadi.|return abs(self.v)<abs(other.v)
+Xatboshili satr yorligʻi|str|s|Matnda nechta soʻz borligini N soʻz koʻrinishida yozing. split qoidasi ishlasin.|return f'{len(self.v.split())} soʻz'
+Jami va son koʻrinishi|str|a|Jami/son shaklida satr bering. Boʻshda 0/0.|return f'{sum(self.v)}/{len(self.v)}'
+Vaqtli tablo satri|str|n|Butun daqiqani sutka ichiga keltirib HH:MM koʻrinishida yozing.|m=self.v%1440~return f'{m//60:02}:{m%60:02}'
+Oʻqiladigan manfiy qoldiq|str|n|Nolga BALANS 0, musbatga + belgili son, manfiyga odatdagi minusli son bering.|return f'{self.v:+d}' if self.v else 'BALANS 0'
+Qatorning diagnostik korteji|repr|a|Model(values=...) shaklida yozing; ... oʻrnida v dan olingan kortejning repr yozuvi boʻlsin.|return f'Model(values={tuple(self.v)!r})'
+Chekka boʻshliqsiz tenglik|eq|s|Ikki Model matnining chetlarini tozalab aynan tengligini tekshiring. Ichki boʻshliq saqlansin.|return self.v.strip()==other.v.strip()
+Tartibsiz yozuvlar tengligi|eq|a|Ikki Model roʻyxatlari tartibsiz solishtiriladi; takrorlar soni ham teng boʻlsin.|return sorted(self.v)==sorted(other.v)
+Turli kodlar toʻplami tengligi|eq|a|Faqat turli raqamlar toʻplami tengligini tekshiring. Tartib va takrorlar ahamiyatsiz.|return set(self.v)==set(other.v)
+Jami boʻyicha buyurtma|lt|a|Roʻyxatdagi jami qiymati kichik boʻlgan obyekt kichik hisoblanadi.|return sum(self.v)<sum(other.v)
+Oxirgi raqamli katalog|lt|n|Avval modulning oxirgi raqami, tenglikda sonning oʻzi bo‘yicha solishtiring.|return (abs(self.v)%10,self.v)<(abs(other.v)%10,other.v)
+Matn uchun ikkita tartib kaliti|lt|s|Avval kichiklashtirilgan matn, tenglikda asl matn boʻyicha kichiklikni aniqlang.|return (self.v.lower(),self.v)<(other.v.lower(),other.v)
+Soʻzlar kartasining tengligi|eq|s|Matnni boʻshliqlarda soʻzlarga boʻling, kichik harfga keltiring. Soʻzlarning tartibi ham mos boʻlsa teng.|return self.v.lower().split()==other.v.lower().split()
+Statistika boʻyicha tenglik|eq|a|Roʻyxatlar uzunligi va yigʻindisi bir xil boʻlsa teng.|return (len(self.v),sum(self.v))==(len(other.v),sum(other.v))
+Statistikaga koʻra navbat|lt|a|Avval roʻyxat uzunligi, keyin yigʻindisi, soʻng roʻyxatning oʻzi boʻyicha solishtiring.|return (len(self.v),sum(self.v),self.v)<(len(other.v),sum(other.v),other.v)
+Ikki chegarali hisobot satri|str|a|Boʻshda BOSH, boshqa holatda minimum..maksimum (N) koʻrinishida yozing, N elementlar soni.|return f'{min(self.v)}..{max(self.v)} ({len(self.v)})' if self.v else 'BOSH'
+Iqtibosli diagnostika hisoboti|repr|s|Model(text=..., size=N) shaklida yozing. Matnning repr yozuvi va toʻliq uzunligi ishlasin.|return f'Model(text={self.v!r}, size={len(self.v)})'
+Musbatlar oldinda saralash|lt|n|Musbat qiymatlar birinchi guruh, 0 va manfiylar ikkinchi. Har guruh ichida sonlar oʻsish tartibida.|return (self.v<=0,self.v)<(other.v<=0,other.v)
+Oʻrtacha bilan taqqoslash|lt|a|Roʻyxat oʻrtachasi kichik obyekt kichik. Boʻsh roʻyxat har bir boʻsh boʻlmagan roʻyxatdan kichik; ikki boʻsh roʻyxat teng darajada.|if not self.v or not other.v: return not self.v and bool(other.v)~return sum(self.v)*len(other.v)<sum(other.v)*len(self.v)
+Aylana soat tengligi|eq|n|Daqiqalar ikki sutka ichida turlicha boʻlishi mumkin. Sutkadagi bir xil daqiqa boʻlsa teng.|return self.v%1440==other.v%1440
+Soʻnggi harf va uzunlik reytingi|lt|s|Avval soʻnggi belgini, soʻng uzunlikni, keyin asl matnni solishtiring. Boʻsh satrning soʻnggi belgisi boʻsh satr.|return (self.v[-1:],len(self.v),self.v)<(other.v[-1:],len(other.v),other.v)

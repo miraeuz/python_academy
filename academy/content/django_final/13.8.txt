@@ -1,0 +1,30 @@
+JSON ildizi|items ro‘yxatini items kalitiga joylab lug‘at qaytaring.|{'items':items}
+API yozuvlar soni|count kalitida yozuvlar sonini qaytaring.|{'count':len(items)}
+So‘rov usuli|method ni katta harflarga o‘tkazing.|method.upper()
+GET so‘rovi|method registrdan qat’i nazar GET ekanini aniqlang.|method.upper()=='GET'
+Birinchi JSON obyekt|Birinchi yozuvni qaytaring, bo‘sh ro‘yxatda None.|items[0] if items else None
+Maydonlar tanlovi|Har bir yozuvdan title ni oling, yo‘q bo‘lsa bo‘sh satr.|[r.get('title','') for r in items]
+Resurs identifikatorlari|Javobdagi barcha id larni kirish tartibida qaytaring.|[r['id'] for r in items]
+Tana mavjudligi|body lug‘atida kamida bitta maydon bormi?|bool(body)
+Yangi nom|body.title qiymatining ikki uchidagi bo‘sh joylarni tozalang. Maydon bo‘lmasa bo‘sh satr.|body.get('title','').strip()
+Resursni tanlash|id si n bo‘lgan birinchi yozuv yoki None qaytaring.|next((r for r in items if r['id']==n),None)
+Ommaviy maydonlar|Javobda har yozuvdan faqat id va mavjud bo‘lsa title ni qoldiring.|[{k:v for k,v in r.items() if k in ('id','title')} for r in items]
+Ro‘yxat metama’lumoti|count va results kalitli lug‘at qaytaring.|{'count':len(items),'results':items}
+API limiti|Birinchi n ta yozuvni results kalitiga joylang.|{'results':items[:n]}
+Usulga ruxsat|GET yoki POST uchun 200, boshqa usul uchun 405 qaytaring, registrni hisobga olmang.|200 if method.upper() in ('GET','POST') else 405
+Yaratish tekshiruvi|body.title tozalanganda bo‘sh bo‘lsa 400, aks holda 201 qaytaring.|201 if body.get('title','').strip() else 400
+Identifikator ajratish|Eng katta id dan keyingi butun sonni qaytaring. Bo‘sh to‘plamda 1.|max((r['id'] for r in items),default=0)+1
+API qidiruv|body.title ni registrsiz qism sifatida izlang. Mos yozuvlar ID sini qaytaring, yo‘q kalit bo‘sh qism.|[r['id'] for r in items if body.get('title','').lower() in r.get('title','').lower()]
+Detail xabari|n mavjud bo‘lsa yozuvni, aks holda detail kalitida topilmadi matnini qaytaring.|next((r for r in items if r['id']==n),{'detail':'topilmadi'})
+Ortiqcha maydonlar|body ichidagi title va id dan boshqa kalitlarni alifbo tartibida qaytaring.|sorted(set(body)-{'title','id'})
+Olib tashlangan resurs|n ID li barcha yozuvlarni tashlab qolgan yozuvlarni tartibda qaytaring.|[r for r in items if r['id']!=n]
+API sahifasi|n noldan boshlanuvchi siljish. Ikki yozuvli sahifa va yana yozuv qolganligini [sahifa,belgi] qilib qaytaring.|[items[n:n+2],n+2<len(items)]
+JSON matniga yozish|body ni tartiblangan kalitlar, oraliqsiz ajratkichlar va asl Unicode bilan JSON satriga aylantiring.|__import__('json').dumps(body,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+Yaratish natijasi|Tozalangan title bo‘sh bo‘lsa [400,None], aks holda [201,yangi yozuv] qaytaring. Yozuv id si maksimal id+1 yoki 1.|[201,{'id':max((r['id'] for r in items),default=0)+1,'title':body['title'].strip()}] if body.get('title','').strip() else [400,None]
+Yangilangan ro‘yxat|n ID li yozuvlarda faqat body.title berilgan bo‘lsa title ni almashtiring, boshqa maydonlarni saqlang.|[dict(r,title=body['title']) if r['id']==n and 'title' in body else r for r in items]
+API tartiblash|ID larni title bo‘yicha registrsiz tartiblang, yo‘q sarlavha bo‘sh, tenglikda kichik id oldinda.|[r['id'] for r in sorted(items,key=lambda r:(r.get('title','').lower(),r['id']))]
+Yaroqsiz yozuvlar|title yo‘q yoki tozalanganda bo‘sh bo‘lgan yozuvlarning id larini qaytaring.|[r['id'] for r in items if not r.get('title','').strip()]
+O‘chirish javobi|DELETE bo‘lmasa 405, n topilmasa 404, muvaffaqiyatli o‘chirishda 204 qaytaring.|405 if method.upper()!='DELETE' else 204 if any(r['id']==n for r in items) else 404
+Batch javob|Har yozuvni [id,title uzunligi] qilib, title yo‘q bo‘lsa 0 qilib qaytaring.|[[r['id'],len(r.get('title',''))] for r in items]
+Sarlavha to‘qnashuvi|Tozalangan yangi nom bo‘sh bo‘lsa 400, mavjud nom bilan registrsiz tozalangan moslikda 409, qolganida 201.|(lambda t:400 if not t else 409 if any(r.get('title','').strip().lower()==t for r in items) else 201)(body.get('title','').strip().lower())
+Detail endpoint|Faqat GET qabul qiling. [405,None], [404,None] yoki [200,yozuv] juftligini qaytaring.|[405,None] if method.upper()!='GET' else next(([200,r] for r in items if r['id']==n),[404,None])

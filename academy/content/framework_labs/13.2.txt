@@ -1,0 +1,30 @@
+View so‘rov metodi|request.method ni qaytaring.|r.method
+View yo‘l satri|request.path ni qaytaring.|r.path
+View qidiruv maydoni|GET lug‘atidan q kaliti qiymatini yoki bo‘sh satrni oling.|r.GET.get('q','')
+View ism maydoni|POST lug‘atidan name ni qirqib oling. Yo‘q bo‘lsa bo‘sh satr.|r.POST.get('name','').strip()
+View olish yoki yuborish|Metod POST bo‘lsa True qaytaring.|r.method=='POST'
+View sahifa sarlavhasi|GET da title bor bo‘lsa qiymatini, yo‘q bo‘lsa «Kurs» qaytaring.|r.GET.get('title','Kurs')
+View so‘rov kalitlari|GET maydon nomlarini saralang.|sorted(r.GET)
+View javob salomi|GET name qirqilgan qiymati bo‘sh bo‘lsa «Mehmon» ishlating. «Salom, ism!» matnini bering.|'Salom, '+(r.GET.get('name','').strip() or 'Mehmon')+'!'
+View yo‘l qismlari|Yo‘ldagi bo‘sh bo‘lmagan qismlarni ro‘yxatda bering.|[x for x in r.path.split('/') if x]
+View matn uzunligi|POST body maydoni matnining belgilar sonini, yo‘q bo‘lsa 0 bering.|len(r.POST.get('body',''))
+View metod cheklovi|GET yoki HEAD uchun (200,'OK'), boshqa metod uchun (405,'Method Not Allowed') qaytaring.|(200,'OK') if r.method in ('GET','HEAD') else (405,'Method Not Allowed')
+View sahifalash parametri|GET page ni musbat butun son sifatida o‘qing. Xato yoki musbat bo‘lmasa 1 bering.|try: return max(1,int(r.GET.get('page','1')))~except ValueError: return 1
+View forma javobi|POST emas bo‘lsa 405, POST name qirqilganda bo‘sh bo‘lsa 400, qolganida 201 bering.|405 if r.method!='POST' else 400 if not r.POST.get('name','').strip() else 201
+View bo‘sh kontekst|GET maydonlardan qirqilganda bo‘sh bo‘ladigan kalitlarni saralang.|sorted(k for k,v in r.GET.items() if not v.strip())
+View filtrini tayyorlash|GET q matnini qirqib kichik harfga o‘tkazing. Kurs nomlari ichidan shu matn qatnashganlarini asl tartibda bering.|[c for c in kurs if r.GET.get('q','').strip().lower() in c.lower()]
+View javob turini tanlash|GET format=json bo‘lsa application/json, aks holda text/html qaytaring.|'application/json' if r.GET.get('format')=='json' else 'text/html'
+View shablon konteksti|qirqilgan GET q va kurslar sonidan {'q':matn,'count':son} lug‘atini bering.|{'q':r.GET.get('q','').strip(),'count':len(kurs)}
+View juft kalitlar|GET va POST da birgalikda mavjud kalitlarni saralang.|sorted(set(r.GET).intersection(r.POST))
+View so‘rovni birlashtirish|GET nusxasini oling. Faqat metod POST bo‘lsa POST kalitlari ustun keladigan qilib birlashtiring.|dict(r.GET,**r.POST) if r.method=='POST' else dict(r.GET)
+View bitta kurs javobi|GET name aynan kurs ichida bo‘lsa (200,nom), aks holda (404,'Topilmadi') bering.|(200,r.GET['name']) if r.GET.get('name') in kurs else (404,'Topilmadi')
+View render qidiruv sahifasi|render(r,'kurs/list.html',context) chaqiring va natijasini bering. context da items — GET q bo‘yicha registrsiz qism qidiruv natijasi, q — qirqilgan so‘rov.|q=r.GET.get('q','').strip()~return render(r,'kurs/list.html',{'items':[x for x in kurs if q.lower() in x.lower()],'q':q})
+View render forma yoki tasdiq|GET da forma.html va bo‘sh kontekst bilan render qiling. POST da ok.html hamda qirqilgan name kaliti bilan render qiling. Qolgan metodlarda 405 qaytaring.|if r.method=='GET': return render(r,'forma.html',{})~if r.method=='POST': return render(r,'ok.html',{'name':r.POST.get('name','').strip()})~return 405
+View sahifa oynasi|Kurslar ro‘yxatini har sahifaga 2 tadan bo‘ling. GET page yaroqsiz bo‘lsa 1, chegaradan katta sahifada [].|try: p=max(1,int(r.GET.get('page','1')))~except ValueError: p=1~return kurs[(p-1)*2:p*2]
+View kontekstda xatolar|POST uchun name va body qirqilganda bo‘sh bo‘lganlar nomini shu tartibda errors ga yozing. render(r,'forma.html',{'errors':ro‘yxat}) qaytaring. POST bo‘lmasa errors bo‘sh.|errors=[k for k in ('name','body') if r.method=='POST' and not r.POST.get(k,'').strip()]~return render(r,'forma.html',{'errors':errors})
+View yo‘l bilan izlash|Oxirgi bo‘sh bo‘lmagan yo‘l qismini kurs nomi bilan registrsiz solishtiring. Birinchi mos nom va 200 ni (200,nom) qilib bering; mosliksiz (404,None).|parts=[p for p in r.path.split('/') if p]~return next(((200,c) for c in kurs if parts and c.lower()==parts[-1].lower()),(404,None))
+View GET va HEAD javobi|GET uchun (200,kurslar vergulda), HEAD uchun (200,bo‘sh satr), boshqa metod uchun (405,bo‘sh satr) bering.|(200,','.join(kurs)) if r.method=='GET' else (200,'') if r.method=='HEAD' else (405,'')
+View forma takror yozuvi|POST bo‘lmasa 405. Name qirqilganda bo‘sh bo‘lsa 400, kurslar ichida registrsiz moslik bo‘lsa 409, boshqa holatda 201 bering.|name=r.POST.get('name','').strip()~return 405 if r.method!='POST' else 400 if not name else 409 if name.lower() in [x.lower() for x in kurs] else 201
+View saralangan tanlov|GET q bo‘yicha registrsiz filtrlang, natijani kichik harfga ko‘ra saralang. GET order=desc bo‘lsa kamayish tartibi. Tenglikda asl tartib.|q=r.GET.get('q','').strip().lower()~return sorted((x for x in kurs if q in x.lower()),key=str.lower,reverse=r.GET.get('order')=='desc')
+View render yakka sahifa|GET name aynan kursda bo‘lsa render(r,'detail.html',{'name':nom}), bo‘lmasa render(r,'missing.html',{'name':nom},status=404) qaytaring. Name yo‘q bo‘lsa bo‘sh satr.|name=r.GET.get('name','')~return render(r,'detail.html',{'name':name}) if name in kurs else render(r,'missing.html',{'name':name},status=404)
+View ro‘yxat yoki forma yo‘naltirish|GET da render(r,'list.html',{'items':kurs}), POST da qirqilgan name bo‘sh bo‘lsa (400,None), nom ro‘yxatda bo‘lsa (409,nom), boshqa holatda (201,nom) qaytaring. Qolgan metodlar uchun (405,None).|if r.method=='GET': return render(r,'list.html',{'items':kurs})~if r.method!='POST': return 405,None~name=r.POST.get('name','').strip()~return (400,None) if not name else (409,name) if name in kurs else (201,name)

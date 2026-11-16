@@ -1,0 +1,30 @@
+Reysdagi qaytish yuklamasi|ab|Borishda a kg, qaytishda uning b foizi tashildi. Jami yukni ikki kasrli matnda qaytaring.|return f'{a*(100+b)/100:.2f}'
+Chizmada tomon uzunligi|ab|1:a masshtabda haqiqiy uzunlik b metr. Chizmadagi santimetrlarni ikki kasrli yozing.|return f'{100*b/a:.2f}'
+Rulonning qolgan metri|ab|a metrlik rulondan b metr soʻraldi. Kesib berish mumkin boʻlgan metrni qaytaring.|return min(a,b)
+Qutilarga ajratish hisobi|ab|a donani sigʻimi b boʻlgan qutilarga joylang. Oxirgi ishlatilgan qutidagi dona sonini qaytaring.|return (a-1)%b+1
+Yoʻlning ikkala qismi|ab|Masofaning a metri piyoda, qolgan b metri avtobusda bosildi. Piyoda qismi foizini butun songacha pastga yaxlitlang.|return 100*a//(a+b)
+Uch yoʻlak uzunligi|abc|a metrli yoʻlak, undan b metr uzun ikkinchi va ikkinchisidan c metr uzun uchinchi yoʻlak uzunliklarini jamlang.|return 3*a+2*b+c
+Dona va yarim dona|ab|a ta toʻliq va b ta yarim porsiya bor. Jami porsiyani bir kasrli matnda chiqaring.|return f'{a+b/2:.1f}'
+Kvadratlarning qoplamasi|ab|Tomoni a metr maydonga tomoni b metr kvadratlar qirqilmasdan butun qator qilib teriladi. Qoplangan yuzni qaytaring.|return (a//b*b)**2
+Boʻsh pol maydoni|abc|a×b metr polga c kvadrat metr gilam bor. Qoplanmay qolgan yuzni hisoblang.|return max(0,a*b-c)
+Ikkala bakka teng suv|ab|Ikki bakda a va b litr. Tenglashtirish uchun kattasidan kichigiga necha litr oʻtkaziladi? Bir kasrda yozing.|return f'{abs(a-b)/2:.1f}'
+Zaxira qoʻshilgan reja|ab|a donaga b foiz zaxira qoʻshing. Yetarli boʻladigan eng kichik butun donani qaytaring.|return (a*(100+b)+99)//100
+Soatdagi ikki qurilma sarfi|abc|Ikki qurilma soatiga a va b vatt-soat sarflaydi. c minut uchun jami vatt-soatni ikki kasrda yozing.|return f'{(a+b)*c/60:.2f}'
+Yon devorlar yuzasi|abc|a×b asosli, balandligi c boʻlgan qutining toʻrtta yon devori jami yuzini qaytaring.|return 2*(a+b)*c
+Ichki quti sigʻimi|abc|Quti tashqaridan a×b×c sm, har devori 1 sm. Ichki oʻlcham nol yoki manfiy boʻlsa sigʻim 0. Ichki hajmni qaytaring.|return max(0,a-2)*max(0,b-2)*max(0,c-2)
+Zinapoyadagi jami balandlik|ab|a pogʻonaning birinchisi b sm, keyingilari avvalgisidan 1 sm baland. Jami koʻtarilishni hisoblang.|return a*(2*b+a-1)//2
+Teng maoshli ikki davr|abc|Dastlab a kun b birlikdan, keyin a kun c birlikdan toʻlandi. Umumiy toʻlovni qaytaring.|return a*(b+c)
+Budjetdagi eng katta nusxa|ab|a budjetdan avval 1 birlik rasmiylashtirish haqi olinadi. Qolgani bilan b birlikli qancha nusxa olish mumkin?|return (a-1)//b
+Uzluksiz aylana kodi|ab|1..a raqamli joylarda 1 dan boshlab b qadam orqaga yuring. Yakuniy joyni qaytaring.|return (-b)%a+1
+Suvning aralash harorati|abc|a litr suv b daraja, yana a litr suv c daraja. a=0 boʻlsa None, aks holda aralashma haroratini qaytaring.|return (b+c)/2 if a else None
+Ikki sinf oʻrtasidagi tafovut|ab|a va b kishilik sinflarning oʻrtachasidan har birining ogʻishi bir xil. Shu ogʻishni ikki kasrli matnda yozing.|return f'{abs(a-b)/2:.2f}'
+Ikkita usul bilan nusxa olish|abc|a dona nusxa kerak. Bir yoʻl donasiga b, boshqa yoʻl 10 birlik xizmat va donasiga c. Arzon jami summani qaytaring.|return min(a*b,10+a*c)
+Hisoblagich qaytganidan keyin|abc|0..99 hisoblagich a mod 100 dan boshlanadi. b ta partiyaning har biri c birlik qoʻshadi. Necha marta 99 dan 0 ga oʻtadi?|return (a%100+b*c)//100
+Narx ustidagi ikki solishtirma|abc|a dona uchun b birlikdan yoki har 3 dona uchun c birlikdan olish mumkin. Ortiqcha olinmaydi. Eng kam narxni qaytaring.|return min(a*b,(a//3)*c+(a%3)*b)
+Yoʻlga qayta yoyilgan tasma|ab|a metr tasmani b teng qismga butun metrda boʻling. Qoldiqni dastlabki qismlarga bittadan tarqating. Qismlar roʻyxatini qaytaring.|q,r=divmod(a,b)~return [q+int(i<r) for i in range(b)]
+Qaytimning eng katta nominali|abc|a dona narxi b, berilgan pul c. Yetmasa None, yetsa qaytimni [10 birliklar, 1 birliklar] bilan qaytaring.|change=c-a*b~return list(divmod(change,10)) if change>=0 else None
+Harakatdagi oʻrtacha tezlik|ab|Bir xil ikki masofani a va b tezliklarda yuring. Oʻrtacha tezlikni ikki kasrli satrda chiqaring.|return f'{2*a*b/(a+b):.2f}'
+Yetishmovchilikni tenglash|abc|Uch ombordagi donalar a,b,c. Eng katta ombordagicha toʻldirish uchun kerak boʻlgan jami donani hisoblang.|return 3*max(a,b,c)-a-b-c
+Ortib boruvchi foiz farqi|abc|a narxga b foiz qoʻshing, keyin yangi narxdan c foiz ayiring. Yakuniy narx bilan a orasidagi ishorali farqni ikki kasrda yozing.|return f'{a*((100+b)*(100-c)-10000)/10000:.2f}'
+Uchta boʻlakli kesish|ab|a sm taxtadan b sm li boʻlak olinadi. Ikki boʻlak orasidagi arra kesimi 1 sm. Eng koʻp butun boʻlak sonini qaytaring.|return (a+1)//(b+1)
+Zaxira bilan joʻnatmalar soni|abc|Har joʻnatmada a dona uchun b foiz zaxira yuqoriga yaxlitlanib qoʻshiladi. c dona bilan nechta shunday joʻnatma tayyorlanadi? a=0 boʻlsa 0.|size=a+(a*b+99)//100~return c//size if size else 0

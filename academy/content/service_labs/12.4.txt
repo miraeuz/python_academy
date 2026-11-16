@@ -1,0 +1,30 @@
+SMS navbati uzunligi|Jurnaldagi yozuvlar sonini qaytaring.|len(a)
+SMS oluvchilar tartibi|Har yozuvning to raqamini tartibida bering.|[r['to'] for r in a]
+SMS oxirgi matni|Oxirgi yozuv body matnini yoki None qaytaring.|a[-1]['body'] if a else None
+Yetkazilgan SMS soni|Holati delivered bo‘lgan yozuvlar sonini qaytaring.|sum(r['status']=='delivered' for r in a)
+SMS xato identifikatorlari|Holati failed yozuvlarning sid qiymatlarini bering.|[r['sid'] for r in a if r['status']=='failed']
+Bo‘sh SMS belgisi|Mavjud xabarlardan birortasining body matni qirqilganda bo‘shmi?|any(not r['body'].strip() for r in a)
+SMS qabul qiluvchini qidirish|to qiymati q ga teng yozuvlarning body matnlarini bering.|[r['body'] for r in a if r['to']==q]
+SMS xizmat holatlari|Jurnaldagi status qiymatlarini takrorsiz, uchrash tartibida bering.|list(dict.fromkeys(r['status'] for r in a))
+SMS yozuvi haqida qisqa javob|sid q ga teng birinchi yozuv statusini yoki None qaytaring.|next((r['status'] for r in a if r['sid']==q),None)
+SMS raqamining so‘nggi qismi|Har yozuv uchun to satrining oxirgi to‘rtta belgisini bering. Qisqaroq bo‘lsa borini oling.|[r['to'][-4:] for r in a]
+Telefon formatini tekshirish|Yozuv raqamlarini tekshiring: +, so‘ng 1–15 ta ASCII raqam, birinchisi 0 emas. Har yozuv uchun bool qaytaring.|[valid(r['to']) for r in a]
+SMS mahalliy raqamini tayyorlash|q dan probel, chiziqcha va qavslarni olib tashlang. Natija 9 ta ASCII raqam bo‘lsa +998 qo‘shing. Aks holda xalqaro formatga mos bo‘lsa o‘zini, bo‘lmasa None bering.|s=''.join(c for c in q if c not in ' -()')~return '+998'+s if len(s)==9 and s.isascii() and s.isdecimal() else s if valid(s) else None
+SMS status chastotalari|Har status uchun yozuvlar sonini lug‘atda bering.|{k:sum(r['status']==k for r in a) for k in {r['status'] for r in a}}
+Yetkazilgan alohida telefonlar|delivered yozuvlardagi telefonlarni takrorsiz alifbo tartibida qaytaring.|sorted({r['to'] for r in a if r['status']=='delivered'})
+Qayta ishlangan SMS statusi|Har sid uchun jurnaldagi oxirgi statusni bering.|{r['sid']:r['status'] for r in a}
+SMS kutish navbati|Har sid ning oxirgi holati queued bo‘lsa, sid ni birinchi uchrash tartibida qaytaring.|d={r['sid']:r['status'] for r in a}~return [k for k,v in d.items() if v=='queued']
+Telefon bo‘yicha yozuvlar|Har to uchun sid larni uchrash tartibida, takrorsiz bering.|out={}~for r in a:~    ids=out.setdefault(r['to'],[])~    if r['sid'] not in ids: ids.append(r['sid'])~return out
+Bir segmentga sig‘ish|Faqat oddiy lotin harflari va probellardan iborat body matnlarini ko‘ring. 1–160 belgili yozuvlarning indekslarini qaytaring.|[i for i,r in enumerate(a) if basic(r['body']) and 1<=len(r['body'])<=160]
+SMS uzunlik bo‘yicha navbat|Yozuvlarni body uzunligi kamayishi bo‘yicha saralab sid larni bering; tenglikda asl tartib.|[r['sid'] for r in sorted(a,key=lambda r:-len(r['body']))]
+SMS yuborish parametrlari|q raqamga tegishli birinchi yozuvdan {'To':raqam,'Body':matn} lug‘atini tayyorlang; topilmasa None.|next(({'To':r['to'],'Body':r['body']} for r in a if r['to']==q),None)
+SMS segmentlar hisoboti|Faqat oddiy lotin harflari va probelli SMS uchun segment sonini toping: bo‘shda 0, 160 gacha 1, undan uzunida har 153 belgi bir segment. Boshqa belgili xabar uchun None bering.|[segments(r['body']) for r in a]
+SMS bo‘laklarini yasash|Birinchi yozuv oddiy lotin harflari va probelli bo‘lsa 160 gacha bitta bo‘lak, uzunida 153 belgilik bo‘laklar bering. Bo‘sh, mos kelmagan yoki yozuvsiz holatda [].|s=a[0]['body'] if a else ''~return [s[i:i+153] for i in range(0,len(s),153)] if basic(s) and len(s)>160 else [s] if s and basic(s) else []
+SMS voqealari yo‘li|Har sid uchun ketma-ket bir xil statuslarni siqib statuslar ro‘yxatini qaytaring.|out={}~for r in a:~    vs=out.setdefault(r['sid'],[])~    if not vs or vs[-1]!=r['status']: vs.append(r['status'])~return out
+Yuborishdan yetkazishgacha|Har sid uchun birinchi sent yozuvidan keyingi birinchi delivered yozuvigacha indeks farqini bering. Ikkalasi tartibda mavjud bo‘lganlar kirsin.|start={}~out={}~for i,r in enumerate(a):~    k=r['sid']~    if r['status']=='sent': start.setdefault(k,i)~    if r['status']=='delivered' and k in start: out.setdefault(k,i-start[k])~return out
+SMS umumiy jo‘natma narxi|Har sid bir marta hisoblansin, oxirgi yozuvdan foydalaning. Har oddiy lotinli segment 2 birlik. Boshqa belgili xabarlarni tashlang. Jami narxni bering.|last={r['sid']:r for r in a}~return 2*sum(segments(r['body']) or 0 for r in last.values())
+SMS dubl so‘rov filtri|Bir xil (to,body) oldin kelgan barcha indekslarni bering. Status farqi ahamiyatsiz.|seen=set()~out=[]~for i,r in enumerate(a):~    k=(r['to'],r['body'])~    if k in seen: out.append(i)~    seen.add(k)~return out
+Xatodan tiklangan jo‘natma|Oldin failed bo‘lgan va keyin delivered bo‘lgan sid larni tiklanish tartibida bir martadan bering.|failed=set()~out=[]~for r in a:~    k=r['sid']~    if r['status']=='failed': failed.add(k)~    if r['status']=='delivered' and k in failed and k not in out: out.append(k)~return out
+SMS bo‘yicha yakuniy ulush|Har sid ning oxirgi statusini oling. Oxirida delivered bo‘lganlar foizini pastga yaxlitlang. Sid yo‘q bo‘lsa 0.|d={r['sid']:r['status'] for r in a}~return 100*sum(v=='delivered' for v in d.values())//len(d) if d else 0
+SMS yuborish uchun toza navbat|Faqat queued yozuvlarni oling. Telefon xalqaro formatga mos va matn qirqilganda bo‘sh emas bo‘lsin. Bir xil (to,asl body) ning faqat birinchi nusxasini juftliklarda bering.|list(dict.fromkeys((r['to'],r['body']) for r in a if r['status']=='queued' and valid(r['to']) and r['body'].strip()))
+SMS dars eslatmasi|Berilgan yubor(to,body) sinov funksiyasini har bir yaroqli queued yozuv uchun chaqiring. Xalqaro raqam va qirqilganda bo‘sh bo‘lmagan matn talab qilinadi. Bir xil sid uchun birinchi yaroqli yozuvni ishlating. Chaqiruvlar natijalari ro‘yxatini qaytaring.|seen=set()~out=[]~for r in a:~    if r['status']=='queued' and valid(r['to']) and r['body'].strip() and r['sid'] not in seen:~        seen.add(r['sid']); out.append(yubor(r['to'],r['body']))~return out

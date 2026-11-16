@@ -1,0 +1,30 @@
+Umumiy raqamlar|pair|Ikkala roʻyxatda uchraydigan turli sonlarni oʻsish tartibida bering.|return sorted(set(a)&set(b))
+Birlashtirilgan katalog|pair|Ikkala roʻyxatdagi barcha turli sonlarni oʻsish tartibida bering.|return sorted(set(a).union(b))
+Omborda qolganlar|pair|Faqat birinchi roʻyxatda mavjud turli sonlarni oʻsish tartibida bering.|return sorted(set(a)-set(b))
+Farqli aʼzolar|pair|Faqat bitta roʻyxatda mavjud turli sonlarni oʻsish tartibida bering.|return sorted(set(a)^set(b))
+Toʻliq qamrov|pair|Birinchi roʻyxatdagi barcha qiymatlar ikkinchisida mavjudmi?|return set(a)<=set(b)
+Birorta moslik|pair|Umumiy son borligini aniqlang.|return not set(a).isdisjoint(b)
+Turli xaridorlar|pair|Birinchi roʻyxatdagi turli xaridorlar sonidan ikkinchidagisini ayiring.|return len(set(a))-len(set(b))
+Takror kuponlar|pair|Ikkala roʻyxatni birlashtirgach har bir qiymatning birinchi nusxasidan tashqari jami nechta nusxa qoladi?|return len(a)+len(b)-len(set(a+b))
+Yetishmagan belgilar|pair|Ikkinchi roʻyxatdagi birinchida yoʻq turli qiymatlarni sanang.|return len(set(b)-set(a))
+Aynan bir xil tarkib|pair|Takrorlar va tartibdan qatʼi nazar ikkala roʻyxat bir xil qiymatlardan iboratmi?|return set(a)==set(b)
+Buyurtma chastotasi|pair|b ning har bir elementi uchun a da uchrash sonini roʻyxat qilib bering.|return [a.count(x) for x in b]
+Birinchi yozuv indeksi|pair|b dagi qiymatlar uchun a da birinchi uchragan indeksni bering. Yoʻq qiymatga -1.|return [a.index(x) if x in a else -1 for x in b]
+Bir xil nusxalar|pair|Har bir umumiy qiymatdan ikkala roʻyxatda ham mavjud nusxalar sonicha olib saralang.|return sorted(x for x in set(a)&set(b) for _ in range(min(a.count(x),b.count(x))))
+Chegirma kodi|pair|a da takrorlangan va b da mavjud kuponlarni saralab bittadan qaytaring.|return sorted(x for x in set(a)&set(b) if a.count(x)>1)
+Yangilar navbati|pair|b ichidan a da yoʻq qiymatlarni birinchi uchrash tartibida bittadan bering.|return list(dict.fromkeys(x for x in b if x not in set(a)))
+Savat nazorati|pair|Ombor a dagi nusxalar har bir buyurtma b ni qoplashga yetadimi?|return all(a.count(x)>=b.count(x) for x in set(b))
+Manba niqobi|pair|Har bir turli qiymat oʻsish tartibida olinadi. Faqat a da boʻlsa 1, faqat b da 2, ikkalasida 3 yozilgan roʻyxatni bering.|return [(x in a)+2*(x in b) for x in sorted(set(a+b))]
+Xaridorlar reytingi|pair|Birlashtirilgan yozuvlarda eng koʻp uchragan qiymatni tanlang. Tenglikda kichigini, boʻsh holatda None qaytaring.|return min(set(a+b),key=lambda x:(-(a+b).count(x),x),default=None)
+Soʻrov juftligi|pair|a va b elementlarini indeks boʻyicha juftlang. Nechta turli juftlik chiqadi? Ortiqcha elementlar olinmaydi.|return len(set(zip(a,b)))
+Nusxa farqi|pair|Har bir turli qiymat uchun a dagi va b dagi chastotalar farqining modulini yigʻing.|return sum(abs(a.count(x)-b.count(x)) for x in set(a+b))
+Katalog almashtirish|pair|a dagi har bir kalitga mos indeksdagi b qiymati bogʻlanadi. Oxirgi juftlik ustun. Kalit boʻyicha saralangan [kalit,qiymat] juftliklarini bering.|return [list(t) for t in sorted(dict(zip(a,b)).items())]
+Eng katta tanqislik|pair|Buyurtma b bo‘yicha a da eng koʻp dona yetishmayotgan qiymatni toping. Tenglikda kichigini, tanqisliksiz None qaytaring.|return min((x for x in set(b) if b.count(x)>a.count(x)),key=lambda x:(a.count(x)-b.count(x),x),default=None)
+Juft chastotalilar|pair|Birlashgan yozuvlarda juft marta uchragan qiymatlarni oʻsish tartibida bering.|return sorted(x for x in set(a+b) if (a+b).count(x)%2==0)
+Ikki ombor balansi|pair|Turli qiymatlar oʻsish tartibida har biri uchun [qiymat, a dagi son minus b dagi son] chiqaring. Nol balanslar tashlansin.|return [[x,a.count(x)-b.count(x)] for x in sorted(set(a+b)) if a.count(x)!=b.count(x)]
+Indekslar kesishuvi|pair|Ikkala roʻyxatda bir xil indeksda bir xil qiymat kelgan oʻrinlarni saralangan [qiymat, takror soni] koʻrinishida sanang.|v=[x for x,y in zip(a,b) if x==y]~return [[x,v.count(x)] for x in sorted(set(v))]
+Guruhlangan buyurtma|pair|Indeks boʻyicha juftlang. a dagi har bir guruh uchun mos b qiymatlari yigʻindisini [guruh,jami] tarzida guruh raqami boʻyicha saralang.|d={}~for k,v in zip(a,b): d[k]=d.get(k,0)+v~return [list(t) for t in sorted(d.items())]
+Koʻpchilik belgisi|pair|Birlashtirilgan roʻyxatning yarmidan koʻpini egallagan qiymatni qaytaring. Topilmasa None.|v=a+b~return next((x for x in set(v) if v.count(x)*2>len(v)),None)
+Tartibli ayirma|pair|b dagi har bir nusxa a dagi birinchi oʻchirilmagan mos nusxani bekor qiladi. a ning qolgan qismini tartibida bering.|out=a.copy()~for x in b:~    if x in out: out.remove(x)~return out
+Yagona manzil|pair|Indeksdagi a kalit va b manzilni juftlang. Bir nechta turli manzilga bogʻlangan kalitlarni oʻsish tartibida bering.|d={}~for k,v in zip(a,b): d.setdefault(k,set()).add(v)~return sorted(k for k in d if len(d[k])>1)
+Oʻxshashlik foizi|pair|Umumiy turli qiymatlar sonining birlashmadagi turli qiymatlar soniga nisbatini butun foizda pastga yaxlitlang. Ikkalasi boʻsh boʻlsa 100.|u=set(a+b)~return 100*len(set(a)&set(b))//len(u) if u else 100

@@ -1,0 +1,3542 @@
+{
+  "practice30-8.11-m01": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, 2)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, 0)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, 5)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, 0)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, 6)"
+    }
+  ],
+  "practice30-8.11-m02": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, ['A'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, ['A', 'B', 'A', 'B', 'A', 'A'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, ['', '', 'S'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, ['B', 'A', 'A'])"
+    }
+  ],
+  "practice30-8.11-m03": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, True)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, False)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, True)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, False)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, False)"
+    }
+  ],
+  "practice30-8.11-m04": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, 2)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, 0)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, 18)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, 0)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, 18)"
+    }
+  ],
+  "practice30-8.11-m05": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, ['B'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, ['', ''])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [])"
+    }
+  ],
+  "practice30-8.11-m06": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [('A', 2)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [('A', 5), ('B', 0), ('A', -5), ('B', 3), ('A', 5), ('A', 5)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [('', 0), ('', 0), ('S', -2)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [('B', 6), ('A', 6), ('A', 6)])"
+    }
+  ],
+  "practice30-8.11-m07": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='A', son=2)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='A', son=5)\", \"Yozuv(nom='B', son=0)\", \"Yozuv(nom='A', son=-5)\", \"Yozuv(nom='B', son=3)\", \"Yozuv(nom='A', son=5)\", \"Yozuv(nom='A', son=5)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='', son=0)\", \"Yozuv(nom='', son=0)\", \"Yozuv(nom='S', son=-2)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='B', son=6)\", \"Yozuv(nom='A', son=6)\", \"Yozuv(nom='A', son=6)\"])"
+    }
+  ],
+  "practice30-8.11-m08": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, 1)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, 0)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, 3)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, 2)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, 1)"
+    }
+  ],
+  "practice30-8.11-m09": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='A', son=2)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='A', son=5)\", \"Yozuv(nom='B', son=0)\", \"Yozuv(nom='A', son=5)\", \"Yozuv(nom='B', son=3)\", \"Yozuv(nom='A', son=5)\", \"Yozuv(nom='A', son=5)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='', son=0)\", \"Yozuv(nom='', son=0)\", \"Yozuv(nom='S', son=2)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='B', son=6)\", \"Yozuv(nom='A', son=6)\", \"Yozuv(nom='A', son=6)\"])"
+    }
+  ],
+  "practice30-8.11-m10": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='A', son=1)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='A', son=1)\", \"Yozuv(nom='B', son=1)\", \"Yozuv(nom='A', son=1)\", \"Yozuv(nom='B', son=1)\", \"Yozuv(nom='A', son=1)\", \"Yozuv(nom='A', son=1)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='', son=1)\", \"Yozuv(nom='', son=1)\", \"Yozuv(nom='S', son=1)\"])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [\"Yozuv(nom='B', son=1)\", \"Yozuv(nom='A', son=1)\", \"Yozuv(nom='A', son=1)\"])"
+    }
+  ],
+  "practice30-8.11-m11": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, 'A')"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, None)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, 'A')"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, '')"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, 'B')"
+    }
+  ],
+  "practice30-8.11-m12": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, {'A': 2})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, {'A': 10, 'B': 3})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, {'': 0, 'S': -2})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, {'B': 6, 'A': 12})"
+    }
+  ],
+  "practice30-8.11-m13": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [4, 5])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [1])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [2])"
+    }
+  ],
+  "practice30-8.11-m14": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, {'A': 2})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, {'A': 5, 'B': 0})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, {'S': -2})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, {'A': 6, 'B': 6})"
+    }
+  ],
+  "practice30-8.11-m15": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [('A', 2)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [('A', 5), ('A', 5), ('A', 5), ('A', -5), ('B', 3), ('B', 0)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [('', 0), ('', 0), ('S', -2)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [('A', 6), ('A', 6), ('B', 6)])"
+    }
+  ],
+  "practice30-8.11-m16": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, ['A: 2'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, ['A: 5', 'B: 0', 'A: -5', 'B: 3', 'A: 5', 'A: 5'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [': 0', ': 0', 'S: -2'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, ['B: 6', 'A: 6', 'A: 6'])"
+    }
+  ],
+  "practice30-8.11-m17": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [1, 2, 3, 4])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [2])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [1])"
+    }
+  ],
+  "practice30-8.11-m18": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, ['A'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, ['S'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [])"
+    }
+  ],
+  "practice30-8.11-m19": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, (2, 2))"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, None)"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, (-5, 5))"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, (-2, 0))"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, (6, 6))"
+    }
+  ],
+  "practice30-8.11-m20": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [('A', 'kirim')])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [('A', 'kirim'), ('B', 'nol'), ('A', 'chiqim'), ('B', 'kirim'), ('A', 'kirim'), ('A', 'kirim')])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [('', 'nol'), ('', 'nol'), ('S', 'chiqim')])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [('B', 'kirim'), ('A', 'kirim'), ('A', 'kirim')])"
+    }
+  ],
+  "practice30-8.11-m21": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, {'A': []})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, {'B': [3], 'A': [-10, 10, 0]})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, {'': [0], 'S': []})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, {'B': [], 'A': [0]})"
+    }
+  ],
+  "practice30-8.11-m22": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, ['A', 'B'])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [])"
+    }
+  ],
+  "practice30-8.11-m23": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [2])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [5, 0, 0, 3, 5, 10])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [0, 0, -2])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [6, 6, 12])"
+    }
+  ],
+  "practice30-8.11-m24": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [2, 3, 4])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [])"
+    }
+  ],
+  "practice30-8.11-m25": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, {'A': 2})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, {'A': 5, 'B': 3})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, {'B': 6, 'A': 6})"
+    }
+  ],
+  "practice30-8.11-m26": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, {'A': 0})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, {'B': 3, 'A': 10})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, {'': 0, 'S': 0})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, {'B': 0, 'A': 0})"
+    }
+  ],
+  "practice30-8.11-m27": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [(0, 2), (2, 4), (2, 5)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [(0, 1)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [])"
+    }
+  ],
+  "practice30-8.11-m28": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, {'A': 0})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, {'B': 0, 'A': 1})"
+    }
+  ],
+  "practice30-8.11-m29": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, {2: ['A']})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, {})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, {5: ['A'], 0: ['B'], -5: ['A'], 3: ['B']})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, {0: [''], -2: ['S']})"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, {6: ['A', 'B']})"
+    }
+  ],
+  "practice30-8.11-m30": [
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',2)]))",
+      "expect": "(True, 1, [('A', 2, 1)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([]))",
+      "expect": "(True, 1, [])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('A',5),Yozuv('B',0),Yozuv('A',-5),Yozuv('B',3),Yozuv('A',5),Yozuv('A',5)]))",
+      "expect": "(True, 1, [('A', 5, 1), ('B', 0, 1), ('A', -5, 1), ('B', 3, 1), ('A', 5, 2)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('',0),Yozuv('',0),Yozuv('S',-2)]))",
+      "expect": "(True, 1, [('', 0, 2), ('S', -2, 1)])"
+    },
+    {
+      "call": "(__import__(\"dataclasses\").is_dataclass(Yozuv), Yozuv(\"x\").son, hisob([Yozuv('B',6),Yozuv('A',6),Yozuv('A',6)]))",
+      "expect": "(True, 1, [('B', 6, 1), ('A', 6, 2)])"
+    }
+  ],
+  "practice30-8.12-m01": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [1, 0])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [2, 2, 1, 0, 1, 2, 0])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [0, 0, 1, 1, 2, 1, 2])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [1, 0, 2, 0, 1, 2, 2])"
+    }
+  ],
+  "practice30-8.12-m02": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, ['ISH', 'KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, ['STOP', 'STOP', 'ISH', 'KUT', 'ISH', 'STOP', 'KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, ['KUT', 'KUT', 'ISH', 'ISH', 'STOP', 'ISH', 'STOP'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, ['ISH', 'KUT', 'STOP', 'KUT', 'ISH', 'STOP', 'STOP'])"
+    }
+  ],
+  "practice30-8.12-m03": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, 3)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, 2)"
+    }
+  ],
+  "practice30-8.12-m04": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, True)"
+    }
+  ],
+  "practice30-8.12-m05": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, 'KUT')"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, None)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, 'KUT')"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, 'STOP')"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, 'STOP')"
+    }
+  ],
+  "practice30-8.12-m06": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [False, True])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [False, False, False, True, False, False, True])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [True, True, False, False, False, False, False])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [False, True, False, True, False, False, False])"
+    }
+  ],
+  "practice30-8.12-m07": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, -1)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, -1)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, 2)"
+    }
+  ],
+  "practice30-8.12-m08": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, ['KUT', 'ISH'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, ['KUT', 'STOP', 'ISH', 'KUT', 'ISH', 'STOP', 'STOP'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, ['STOP', 'ISH', 'STOP', 'ISH', 'ISH', 'KUT', 'KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, ['STOP', 'STOP', 'ISH', 'KUT', 'STOP', 'KUT', 'ISH'])"
+    }
+  ],
+  "practice30-8.12-m09": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [2, 2, 0, 2, 0])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [0, 0, 2, 2])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [0, 2, 0, 2, 2])"
+    }
+  ],
+  "practice30-8.12-m10": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, ['yashil', 'sariq'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, ['qizil', 'qizil', 'yashil', 'sariq', 'yashil', 'qizil', 'sariq'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, ['sariq', 'sariq', 'yashil', 'yashil', 'qizil', 'yashil', 'qizil'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, ['yashil', 'sariq', 'qizil', 'sariq', 'yashil', 'qizil', 'qizil'])"
+    }
+  ],
+  "practice30-8.12-m11": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, {'KUT': 1, 'ISH': 1, 'STOP': 0})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, {'KUT': 0, 'ISH': 0, 'STOP': 0})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, {'KUT': 2, 'ISH': 2, 'STOP': 3})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, {'KUT': 2, 'ISH': 3, 'STOP': 2})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, {'KUT': 2, 'ISH': 2, 'STOP': 3})"
+    }
+  ],
+  "practice30-8.12-m12": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [5])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [4, 6])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [5])"
+    }
+  ],
+  "practice30-8.12-m13": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, 0)"
+    }
+  ],
+  "practice30-8.12-m14": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, ['ISH', 'KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, ['STOP', 'ISH', 'KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, ['KUT', 'ISH', 'STOP'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, ['ISH', 'KUT', 'STOP'])"
+    }
+  ],
+  "practice30-8.12-m15": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, 2)"
+    }
+  ],
+  "practice30-8.12-m16": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, ['ISH:KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, ['STOP:STOP', 'STOP:ISH', 'ISH:KUT', 'KUT:ISH', 'ISH:STOP', 'STOP:KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, ['KUT:KUT', 'KUT:ISH', 'ISH:ISH', 'ISH:STOP', 'STOP:ISH', 'ISH:STOP'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, ['ISH:KUT', 'KUT:STOP', 'STOP:KUT', 'KUT:ISH', 'ISH:STOP', 'STOP:STOP'])"
+    }
+  ],
+  "practice30-8.12-m17": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, True)"
+    }
+  ],
+  "practice30-8.12-m18": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, ['ISH', 'KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, ['STOP', 'ISH', 'KUT', 'ISH', 'STOP', 'KUT'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, ['KUT', 'ISH', 'STOP', 'ISH', 'STOP'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, ['ISH', 'KUT', 'STOP', 'KUT', 'ISH', 'STOP'])"
+    }
+  ],
+  "practice30-8.12-m19": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, ['STOP'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, ['KUT', 'ISH', 'STOP'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [])"
+    }
+  ],
+  "practice30-8.12-m20": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, 'KUT')"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, None)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, 'STOP')"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, 'ISH')"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, 'STOP')"
+    }
+  ],
+  "practice30-8.12-m21": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [None, 'STOP', 'ISH'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, ['ISH', 'ISH'])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, ['KUT', 'ISH', 'STOP'])"
+    }
+  ],
+  "practice30-8.12-m22": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [('ISH', 1), ('KUT', 1)])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [('STOP', 2), ('ISH', 1), ('KUT', 1), ('ISH', 1), ('STOP', 1), ('KUT', 1)])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [('KUT', 2), ('ISH', 2), ('STOP', 1), ('ISH', 1), ('STOP', 1)])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [('ISH', 1), ('KUT', 1), ('STOP', 1), ('KUT', 1), ('ISH', 1), ('STOP', 2)])"
+    }
+  ],
+  "practice30-8.12-m23": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [4])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [5, 6])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [3])"
+    }
+  ],
+  "practice30-8.12-m24": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, 1)"
+    }
+  ],
+  "practice30-8.12-m25": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [2, 1, None])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [1, None])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [2, None, None])"
+    }
+  ],
+  "practice30-8.12-m26": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, {('ISH', 'KUT'): 1})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, {})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, {('STOP', 'ISH'): 1, ('ISH', 'KUT'): 1, ('KUT', 'ISH'): 1, ('ISH', 'STOP'): 1, ('STOP', 'KUT'): 1})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, {('KUT', 'ISH'): 1, ('ISH', 'STOP'): 2, ('STOP', 'ISH'): 1})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, {('ISH', 'KUT'): 1, ('KUT', 'STOP'): 1, ('STOP', 'KUT'): 1, ('KUT', 'ISH'): 1, ('ISH', 'STOP'): 1})"
+    }
+  ],
+  "practice30-8.12-m27": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [1, 3, 4])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [0, 2, 3])"
+    }
+  ],
+  "practice30-8.12-m28": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [100, 50])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [0, 0, 33, 25, 40, 33, 28])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [0, 0, 33, 50, 40, 50, 42])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [100, 50, 33, 25, 40, 33, 28])"
+    }
+  ],
+  "practice30-8.12-m29": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, {'KUT': (1, 1), 'ISH': (0, 0), 'STOP': None})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, {'KUT': None, 'ISH': None, 'STOP': None})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, {'KUT': (3, 6), 'ISH': (2, 4), 'STOP': (0, 5)})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, {'KUT': (0, 1), 'ISH': (2, 5), 'STOP': (4, 6)})"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, {'KUT': (1, 3), 'ISH': (0, 4), 'STOP': (2, 6)})"
+    }
+  ],
+  "practice30-8.12-m30": [
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in []]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [2, 2, 1, 0, 1, 2, 0]]))",
+      "expect": "(True, [3])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [0, 0, 1, 1, 2, 1, 2]]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(issubclass(Panel.Holat,__import__(\"enum\").Enum), hisob([Panel.Holat(n) for n in [1, 0, 2, 0, 1, 2, 2]]))",
+      "expect": "(True, [3])"
+    }
+  ],
+  "practice30-8.13-m01": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('ID-X8', True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('ID-', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('ID- Aa aa  12,B  ', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('ID-a=7.x', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('ID-\\tMirae, , M9=4', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('ID-aba', True)"
+    }
+  ],
+  "practice30-8.13-m02": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(2, True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(0, True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(14, True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(5, True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(14, True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(3, True)"
+    }
+  ],
+  "practice30-8.13-m03": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('X8', 'ABC')"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('', 'ABC')"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('AA AA  12,B', 'ABC')"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('A=7.X', 'ABC')"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('MIRAE, , M9=4', 'ABC')"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('ABA', 'ABC')"
+    }
+  ],
+  "practice30-8.13-m04": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('X8', True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(' Aa ', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('a=7.', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('\\tMir', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('aba', True)"
+    }
+  ],
+  "practice30-8.13-m05": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(False, True)"
+    }
+  ],
+  "practice30-8.13-m06": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    }
+  ],
+  "practice30-8.13-m07": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('x', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    }
+  ],
+  "practice30-8.13-m08": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('X', '8'), True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('', ''), True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "((' ', ' '), True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('a', 'x'), True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('\\t', '4'), True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('a', 'a'), True)"
+    }
+  ],
+  "practice30-8.13-m09": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('8', '')"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('', '')"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('12', '')"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('7', '')"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('94', '')"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('', '')"
+    }
+  ],
+  "practice30-8.13-m10": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('X', True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('AA1', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('A', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('M,M', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('A', True)"
+    }
+  ],
+  "practice30-8.13-m11": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('X8', True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('************  ', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('***.x', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('************=4', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('*ba', True)"
+    }
+  ],
+  "practice30-8.13-m12": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('x8', 'abc')"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('', 'abc')"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('aa-aa-12,b', 'abc')"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('a=7.x', 'abc')"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('mirae,-,-m9=4', 'abc')"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('aba', 'abc')"
+    }
+  ],
+  "practice30-8.13-m13": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([0], True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([1, 11], True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([1, 10], True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    }
+  ],
+  "practice30-8.13-m14": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('X8', True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(' Aa a 12,B ', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('a=7.x', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('\\tMirae, , M9=4', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('aba', True)"
+    }
+  ],
+  "practice30-8.13-m15": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('X8......', 'abc.....')"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('........', 'abc.....')"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(' Aa aa  12,B  ', 'abc.....')"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('a=7.x...', 'abc.....')"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('\\tMirae, , M9=4', 'abc.....')"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('aba.....', 'abc.....')"
+    }
+  ],
+  "practice30-8.13-m16": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(1, True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(0, True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(2, True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(1, True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(2, True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(1, True)"
+    }
+  ],
+  "practice30-8.13-m17": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('X8', True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('AA aa 12,b', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('A=7.X', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('MIRAE, , m9=4', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('ABA', True)"
+    }
+  ],
+  "practice30-8.13-m18": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(True, True)"
+    }
+  ],
+  "practice30-8.13-m19": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('X8', True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('', True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(' Aa aa  12,B  ', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('a=7.x', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('    Mirae, , M9=4', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "('aba', True)"
+    }
+  ],
+  "practice30-8.13-m20": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('X8', ''), True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('', ''), True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('Aa aa  12,B', ''), True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('a', '7.x'), True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('Mirae, , M9', '4'), True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(('aba', ''), True)"
+    }
+  ],
+  "practice30-8.13-m21": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "({'X': 1, '8': 1}, {'a': 1, 'b': 1, 'c': 1})"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "({}, {'a': 1, 'b': 1, 'c': 1})"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "({' ': 6, 'A': 1, 'a': 3, '1': 1, '2': 1, ',': 1, 'B': 1}, {'a': 1, 'b': 1, 'c': 1})"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "({'a': 1, '=': 1, '7': 1, '.': 1, 'x': 1}, {'a': 1, 'b': 1, 'c': 1})"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "({'\\t': 1, 'M': 2, 'i': 1, 'r': 1, 'a': 1, 'e': 1, ',': 2, ' ': 2, '9': 1, '=': 1, '4': 1}, {'a': 1, 'b': 1, 'c': 1})"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "({'a': 2, 'b': 1}, {'a': 1, 'b': 1, 'c': 1})"
+    }
+  ],
+  "practice30-8.13-m22": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "((1, 1), True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(None, True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "((8, 9), True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "((2, 2), True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "((11, 13), True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(None, True)"
+    }
+  ],
+  "practice30-8.13-m23": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('X', True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "(None, True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('A', True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('a', True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('\\t', True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "('b', True)"
+    }
+  ],
+  "practice30-8.13-m24": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('X8', 'abc')"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('', 'abc')"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(' Aa  aa   1 2,B   ', 'abc')"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('a=7 .x', 'abc')"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('\\tMi rae , ,  M9 =4', 'abc')"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "('aba', 'abc')"
+    }
+  ],
+  "practice30-8.13-m25": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "(['aa'], True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([], True)"
+    }
+  ],
+  "practice30-8.13-m26": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "([0, 3, 6, 12], True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "([], True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "([7, 9], True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "([], True)"
+    }
+  ],
+  "practice30-8.13-m27": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(['X8'], ['ab', 'bc'])"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "([], ['ab', 'bc'])"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "([' A', 'Aa', 'a ', ' a', 'aa', '  ', ' 1', '12', '2,', ',B', 'B '], ['ab', 'bc'])"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(['a=', '=7', '7.', '.x'], ['ab', 'bc'])"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(['\\tM', 'Mi', 'ir', 'ra', 'ae', 'e,', ', ', ' ,', ' M', 'M9', '9=', '=4'], ['ab', 'bc'])"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(['ab', 'ba'], ['ab', 'bc'])"
+    }
+  ],
+  "practice30-8.13-m28": [
+    {
+      "call": "(Model('X8').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([2], True)"
+    },
+    {
+      "call": "(Model('').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([0], True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([9, 1], True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([5], True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([5, 0, 4], True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), issubclass(Model, FormatMixin) and hasattr(FormatMixin,\"hisob\"))",
+      "expect": "([3], True)"
+    }
+  ],
+  "practice30-8.13-m29": [
+    {
+      "call": "(Model('X8').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "({'8': ['X8']}, True)"
+    },
+    {
+      "call": "(Model('').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "({}, True)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "({'a': ['Aa', 'aa'], 'B': ['12,B']}, True)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "({'x': ['a=7.x']}, True)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "({',': ['Mirae,', ','], '4': ['M9=4']}, True)"
+    },
+    {
+      "call": "(Model('aba').hisob(), not hasattr(Model(\"\"),\"__dict__\"))",
+      "expect": "({'a': ['aba']}, True)"
+    }
+  ],
+  "practice30-8.13-m30": [
+    {
+      "call": "(Model('X8').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    },
+    {
+      "call": "(Model('').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(Model(' Aa aa  12,B  ').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    },
+    {
+      "call": "(Model('a=7.x').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    },
+    {
+      "call": "(Model('\\tMirae, , M9=4').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(False, False)"
+    },
+    {
+      "call": "(Model('aba').hisob(), bezat(type(\"T\",(),{\"matn\":\"abc\"}))().hisob())",
+      "expect": "(True, False)"
+    }
+  ],
+  "practice30-9.1-m01": [
+    {
+      "call": "hisob([2])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "25"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "3"
+    }
+  ],
+  "practice30-9.1-m02": [
+    {
+      "call": "hisob([2])",
+      "expect": "[6]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[0, 9, 15, 19, 9, 0]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[25, 0, 6, 25]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[3, 3, 0, 6, 0, 3]"
+    }
+  ],
+  "practice30-9.1-m03": [
+    {
+      "call": "hisob([2])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "52"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "56"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "15"
+    }
+  ],
+  "practice30-9.1-m04": [
+    {
+      "call": "hisob([2])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "19"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "25"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "6"
+    }
+  ],
+  "practice30-9.1-m05": [
+    {
+      "call": "hisob([2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "2"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "2"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.1-m06": [
+    {
+      "call": "hisob([2])",
+      "expect": "[True]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[False, True, True, True, True, False]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[True, False, True, True]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[True, True, False, True, False, True]"
+    }
+  ],
+  "practice30-9.1-m07": [
+    {
+      "call": "hisob([2])",
+      "expect": "[6]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[0, 0]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[0, 6]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[0, 6, 0]"
+    }
+  ],
+  "practice30-9.1-m08": [
+    {
+      "call": "hisob([2])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "8"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "14"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.1-m09": [
+    {
+      "call": "hisob([2])",
+      "expect": "-1"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "-1"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.1-m10": [
+    {
+      "call": "hisob([2])",
+      "expect": "(1, 6)"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "(0, 0)"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "(6, 52)"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "(4, 56)"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "(6, 15)"
+    }
+  ],
+  "practice30-9.1-m11": [
+    {
+      "call": "hisob([2])",
+      "expect": "[0]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[0, 5]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[1]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[2, 4]"
+    }
+  ],
+  "practice30-9.1-m12": [
+    {
+      "call": "hisob([2])",
+      "expect": "(0, 1, 0)"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "(0, 0, 0)"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "(2, 2, 2)"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "(1, 1, 2)"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "(2, 4, 0)"
+    }
+  ],
+  "practice30-9.1-m13": [
+    {
+      "call": "hisob([2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[9, 15, 19]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[6, 25]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[6, 3]"
+    }
+  ],
+  "practice30-9.1-m14": [
+    {
+      "call": "hisob([2])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "37"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "43"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "8"
+    }
+  ],
+  "practice30-9.1-m15": [
+    {
+      "call": "hisob([2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[9, 6, 4, 10, 9]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[25, 6, 19]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[0, 3, 6, 6, 3]"
+    }
+  ],
+  "practice30-9.1-m16": [
+    {
+      "call": "hisob([2])",
+      "expect": "[8]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[0, 11, 17, 21, 11, 0]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[27, 0, 8, 27]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[5, 5, 0, 8, 0, 5]"
+    }
+  ],
+  "practice30-9.1-m17": [
+    {
+      "call": "hisob([2])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "2"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "None"
+    }
+  ],
+  "practice30-9.1-m18": [
+    {
+      "call": "hisob([2])",
+      "expect": "[0]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[3, 2, 1, 4, 0, 5]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[0, 3, 2, 1]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[3, 0, 1, 5, 2, 4]"
+    }
+  ],
+  "practice30-9.1-m19": [
+    {
+      "call": "hisob([2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "10"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.1-m20": [
+    {
+      "call": "hisob([2])",
+      "expect": "{6: 1}"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "{0: 2, 9: 2, 15: 1, 19: 1}"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "{25: 2, 0: 1, 6: 1}"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "{3: 3, 0: 2, 6: 1}"
+    }
+  ],
+  "practice30-9.1-m21": [
+    {
+      "call": "hisob([2])",
+      "expect": "[100]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[0, 17, 28, 36, 17, 0]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[44, 0, 10, 44]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[20, 20, 0, 40, 0, 20]"
+    }
+  ],
+  "practice30-9.1-m22": [
+    {
+      "call": "hisob([2])",
+      "expect": "[6]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[24, 28]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[31, 25]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[6, 9]"
+    }
+  ],
+  "practice30-9.1-m23": [
+    {
+      "call": "hisob([2])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "1"
+    }
+  ],
+  "practice30-9.1-m24": [
+    {
+      "call": "hisob([2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[15, 19, 9, 0]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[25, 0, 6, 25]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[6, 0, 3]"
+    }
+  ],
+  "practice30-9.1-m25": [
+    {
+      "call": "hisob([2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[1]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[2, 4]"
+    }
+  ],
+  "practice30-9.1-m26": [
+    {
+      "call": "hisob([2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[(0, 5), (1, 4)]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[(0, 3)]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[(0, 1), (0, 5), (1, 5), (2, 4)]"
+    }
+  ],
+  "practice30-9.1-m27": [
+    {
+      "call": "hisob([2])",
+      "expect": "[1]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[4, 1, 1]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[1, 3]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[1, 1, 2, 2]"
+    }
+  ],
+  "practice30-9.1-m28": [
+    {
+      "call": "hisob([2])",
+      "expect": "(0, 0)"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "(0, None)"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "(33, 3)"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "(31, 0)"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "(9, 3)"
+    }
+  ],
+  "practice30-9.1-m29": [
+    {
+      "call": "hisob([2])",
+      "expect": "[0]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[52, 43, 37, 33, 43, 52]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[31, 56, 50, 31]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[12, 12, 15, 9, 15, 12]"
+    }
+  ],
+  "practice30-9.1-m30": [
+    {
+      "call": "hisob([2])",
+      "expect": "[0]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 3, 5, 7, 3, 0])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([10, 0, 2, 10])",
+      "expect": "[2]"
+    },
+    {
+      "call": "hisob([1, 1, 0, 2, 0, 1])",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m01": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "'app'"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "'lib'"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "'app'"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "None"
+    }
+  ],
+  "practice30-9.2-m02": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "2"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "3"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.2-m03": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "True"
+    }
+  ],
+  "practice30-9.2-m04": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['app', 'lib']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['lib', 'app', 'lib']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['app']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m05": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "'app'"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "'lib'"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "'none'"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "'none'"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "'none'"
+    }
+  ],
+  "practice30-9.2-m06": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "'dars.py'"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "'q.py'"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "'dars.py'"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "'q.py'"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "'a.py'"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "'dars.py'"
+    }
+  ],
+  "practice30-9.2-m07": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "'old'"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "None"
+    }
+  ],
+  "practice30-9.2-m08": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "True"
+    }
+  ],
+  "practice30-9.2-m09": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "'lib'"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "'lib'"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "'app'"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "None"
+    }
+  ],
+  "practice30-9.2-m10": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['none', 'lib', 'app']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['none', 'lib']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "['none']"
+    }
+  ],
+  "practice30-9.2-m11": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "'fayl'"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "'yo‘q'"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "'kesh'"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "'yo‘q'"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "'fayl'"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "'kesh'"
+    }
+  ],
+  "practice30-9.2-m12": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "3"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "2"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.2-m13": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['lib']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['app']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m14": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "[2]"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m15": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['app', 'lib']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['lib', 'app']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['none', 'lib', 'app']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['none', 'app', 'lib']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "['none']"
+    }
+  ],
+  "practice30-9.2-m16": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "('app', 'dars.py')"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "('lib', 'dars.py')"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "('app', 'a.py')"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "None"
+    }
+  ],
+  "practice30-9.2-m17": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['dars', 'gone']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['a']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['q']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "['dars']"
+    }
+  ],
+  "practice30-9.2-m18": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['extra']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['extra']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['extra']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "['app', 'extra', 'lib']"
+    }
+  ],
+  "practice30-9.2-m19": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['app', 'lib']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['lib', 'app']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['lib', 'app']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['app', 'lib']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m20": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "[1, 1]"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "[1, 1, 1]"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "[0, 1, 1]"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "[0, 1, 1]"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[0]"
+    }
+  ],
+  "practice30-9.2-m21": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['app']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['none', 'lib', 'app']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['none', 'app']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m22": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "{'dars.py': 'app', 'x.py': 'lib', 'a.py': 'app'}"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "{'dars.py': 'lib', 'x.py': 'lib', 'a.py': 'app'}"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "{'dars.py': 'lib', 'a.py': 'app', 'x.py': 'lib'}"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "{'dars.py': 'app', 'x.py': 'lib', 'a.py': 'app'}"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "{}"
+    }
+  ],
+  "practice30-9.2-m23": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['gone']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['q']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "['dars']"
+    }
+  ],
+  "practice30-9.2-m24": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['a', 'dars', 'x']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['a', 'x']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['dars', 'x']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['a', 'dars', 'x']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m25": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "False"
+    }
+  ],
+  "practice30-9.2-m26": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "'lib'"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "'app'"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "'app'"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "None"
+    }
+  ],
+  "practice30-9.2-m27": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "{'dars': 'app'}"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "{'dars': 'old', 'gone': 'past'}"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "{'a': 'old'}"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "{'q': 'q', 'a': 'app'}"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "{'dars': None}"
+    }
+  ],
+  "practice30-9.2-m28": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['dars.py']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['dars.py']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['dars.py']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['dars.py']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.2-m29": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "{'app': (2, 1), 'lib': (2, 1)}"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "{'lib': (2, 1), 'app': (2, 1)}"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "{'none': (0, 0), 'lib': (2, 1), 'app': (2, 1)}"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "{'none': (0, 0), 'app': (2, 1), 'lib': (2, 1)}"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "{'none': (0, 0)}"
+    }
+  ],
+  "practice30-9.2-m30": [
+    {
+      "call": "hisob('dars', ['app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {})",
+      "expect": "['lib', 'app']"
+    },
+    {
+      "call": "hisob('q', [], {}, {})",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('dars', ['lib', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': 'old', 'gone': 'past'})",
+      "expect": "['lib', 'app']"
+    },
+    {
+      "call": "hisob('q', ['none', 'lib', 'app'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'a': 'old'})",
+      "expect": "['none', 'lib', 'app']"
+    },
+    {
+      "call": "hisob('a', ['none', 'app', 'lib'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'q': 'q'})",
+      "expect": "['app', 'none', 'lib']"
+    },
+    {
+      "call": "hisob('dars', ['none'], {'app': ['dars.py', 'a.py', 'a.pyc'], 'lib': ['dars.py', 'x.py', 'dars.pyc'], 'extra': ['q.py', 'dars.py']}, {'dars': None})",
+      "expect": "['none']"
+    }
+  ]
+}

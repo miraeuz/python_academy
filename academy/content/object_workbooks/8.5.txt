@@ -1,0 +1,30 @@
+Javondagi elementlar uzunligi|len|a|len(obyekt) roʻyxatdagi elementlar soni boʻlsin.|return len(self.v)
+Haqiqiy yozuvlar uzunligi|len|s|len(obyekt) matndagi oddiy boʻshliqdan boshqa belgilar sonini bersin.|return sum(c!=' ' for c in self.v)
+Qator aʼzolik operatori|in|a|k in obyekt roʻyxatdagi k mavjudligini qaytarsin.|return k in self.v
+Maydonning nol holati|bool|n|bool(obyekt) faqat musbat v uchun True boʻlsin.|return self.v>0
+Indeksli katak olish|get|a|obyekt[k] Python roʻyxat indeksi qoidasi bilan qiymatni qaytarsin. Test indekslari yaroqli.|return self.v[k]
+Koʻpaytiruvchi chaqiruv|call|n|obyekt(k) natijasi v*k boʻlsin.|return self.v*k
+Matnda satr qidirish|in|s|k in obyekt matnda k satrining mavjudligini bersin.|return k in self.v
+Raqamli yigʻindi obyekti|add|n|Ikki Model ni qoʻshganda v qiymatlari yigʻindisi bilan yangi Model qaytaring.|return Model(self.v+other.v)
+Farq qaytaradigan obyekt|sub|n|Ikki Model ayirmasi v=chap.v−oʻng.v boʻlgan yangi Model boʻlsin.|return Model(self.v-other.v)
+Teskarilangan iterator|iter|a|Obyekt boʻylab yurilganda roʻyxat qiymatlari oxiridan boshiga chiqsin.|return reversed(self.v)
+Tengsiz qiymatlar sigʻimi|len|a|len(obyekt) turli qiymatlar sonini qaytarsin.|return len(set(self.v))
+Faol matnning rostligi|bool|s|Chetlar tozalanganda matn boʻsh boʻlmasa obyekt rost boʻlsin.|return bool(self.v.strip())
+Roʻyxatlarni ulash operatori|add|a|Chap va oʻng roʻyxatlarni ketma-ket ulagan yangi Model qaytaring. Ikkala operand saqlansin.|return Model(self.v+other.v)
+Takrorlovchi obyekt operatori|mul|s|Model * k natijasi matni k marta takrorlangan yangi Model. Manfiy k boʻlsa boʻsh satr.|return Model(self.v*max(0,k))
+Bitta asosli murojaat|get|a|obyekt[k] da 1 birinchi element. k 1..uzunlik tashqarisida boʻlsa None.|return self.v[k-1] if 1<=k<=len(self.v) else None
+Qadam bilan indekslash|call|a|obyekt(k) har k-indeks qadamidagi yozuvlar nusxasini 0 dan boshlab bersin. k<=0 boʻlsa boʻsh roʻyxat.|return self.v[::k] if k>0 else []
+Faqat musbat iterator|iter|a|Iteratsiyada faqat musbat sonlar kelish tartibida chiqsin.|return (x for x in self.v if x>0)
+Kesma ichida son tekshiruvi|in|a|Roʻyxat boʻsh boʻlmasa k minimum va maksimum orasida (chegaralari bilan) ekanini tekshiring.|return bool(self.v) and min(self.v)<=k<=max(self.v)
+Birlikka siljituvchi chaqiruv|call|n|obyekt(k) v ga k qoʻshib, yangilangan v ni qaytarsin. Ketma-ket chaqiruvlar holatni saqlaydi.|self.v+=k~return self.v
+Faqat juftlardan iboratmi|bool|a|Boʻsh boʻlmagan va faqat juft qiymatlardan iborat Model rost deb hisoblansin.|return bool(self.v) and all(n%2==0 for n in self.v)
+Satrli birlashtirish operatori|add|s|Ikki matn ham boʻsh boʻlmasa / bilan tutashtiring. Bittasi boʻsh boʻlsa boshqasini oling. Yangi Model qaytsin.|return Model('/'.join(p for p in (self.v,other.v) if p))
+Ustun boʻyicha roʻyxat yigʻindisi|add|a|Mos indekslardagi sonlarni qoʻshing. Yetishmagan joyda 0 ishlating. Natija yangi Model boʻlsin.|a,b=self.v,other.v~return Model([(a[i] if i<len(a) else 0)+(b[i] if i<len(b) else 0) for i in range(max(len(a),len(b)))])
+Element nusxalarini ayirish|sub|a|Oʻng roʻyxatdagi har qiymat uchun chap roʻyxat nusxasidan birinchi mos qiymatni olib tashlang. Yangi Model qaytsin.|v=self.v.copy()~for n in other.v:~    if n in v: v.remove(n)~return Model(v)
+Oyna boʻyicha ogʻirlik|mul|a|Model*k har elementini k bilan koʻpaytirgan yangi Model qaytarsin. List takrori emas, elementlar miqyosi oʻzgarsin.|return Model([x*k for x in self.v])
+Juft indeksli juftliklar|iter|a|Iteratsiyada faqat juft 0 asosli indekslar uchun (indeks,qiymat) juftlarini bering.|return ((i,x) for i,x in enumerate(self.v) if i%2==0)
+Navbatdan chaqirish|call|a|obyekt(k) boshidan koʻpi bilan max(0,k) elementni olib qaytarsin. Olinganlar obyekt holatidan oʻchadi.|n=max(0,k)~out=self.v[:n]~self.v=self.v[n:]~return out
+Katak chegarasidagi qoʻshnilar|get|a|0 asosli k yaroqli boʻlsa (chap qoʻshni,qiymat,oʻng qoʻshni) qaytaring. Yoʻq qoʻshni None. Yaroqsiz indeksga None.|if not 0<=k<len(self.v): return None~return self.v[k-1] if k else None,self.v[k],self.v[k+1] if k+1<len(self.v) else None
+Takror yozuvlar aʼzoligi|in|a|k in obyekt roʻyxatda k kamida ikki marta uchraganini bildirsin.|return self.v.count(k)>=2
+Yangi koʻrilganlar iteratori|iter|a|Har yangi iteratsiyada takrorsiz qiymatlar birinchi kelish tartibida chiqsin.|return iter(dict.fromkeys(self.v))
+Pogʻonali tarifni chaqirish|call|n|v boshlangʻich bepul kvota (manfiy boʻlsa 0). obyekt(k) musbat k dan boricha kvota ishlatib, qolgan pulli birlikni qaytarsin. k<=0 da haq 0 va qolgan kvota kamaymasin.|bor=max(0,self.v)~talab=max(0,k)~ishlat=min(bor,talab)~self.v=bor-ishlat~return talab-ishlat

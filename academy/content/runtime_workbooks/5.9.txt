@@ -1,0 +1,30 @@
+Navbat talonlari|n|1 dan n gacha talon raqamlarini ketma-ket yield qiling.|yield from range(1,n+1)
+Teskari start signali|n|n dan 1 gacha teskari sanang. n=0 da oqim boʻsh.|yield from range(n,0,-1)
+Juft kataklar oqimi|n|0 dan n gacha, n ham kiradi, faqat juft indekslarni bering.|yield from range(0,n+1,2)
+Qator raqamli nishonlar|n|1 dan n gacha har raqamga A prefiksini qoʻshib satrlar bering.|for i in range(1,n+1): yield 'A'+str(i)
+Bosqich kvadratlari|n|Dastlabki n ta musbat butun son kvadratlarini bering.|for i in range(1,n+1): yield i*i
+Faqat kirim yozuvlari|v|Musbat qiymatlarni asl tartibida chiqaring.|for x in v:~    if x>0: yield x
+Teskari ombor tekshiruvi|v|Oxirgi yozuvdan birinchisiga qarab barcha qiymatlarni bering.|yield from reversed(v)
+Satrlarni belgima-belgi uzatish|s|Matnni belgilarga ajrating. Oddiy boʻshliqlarni tashlang.|for c in s:~    if c!=' ': yield c
+Raqamli kod boʻlaklari|s|Matndagi ASCII raqamlarini butun sonlar oqimi qilib bering.|for c in s:~    if c in '0123456789': yield int(c)
+Ikki martalik signal|v|Har bir yozuvni ketma-ket ikki marta chiqaring.|for x in v:~    yield x~    yield x
+Joriy ombor balansi|v|Boshlangʻich balans 0. Har oʻzgarishdan keyingi balansni bering.|bal=0~for x in v:~    bal+=x~    yield bal
+Qoʻshni kunlar tafovuti|v|Ikkinchi yozuvdan boshlab har biridan oldingisini ayirib bering.|for i in range(1,len(v)): yield v[i]-v[i-1]
+Eng yuqori signal tarixi|v|Har yangi qiymatdan keyingi joriy maksimumni bering.|eng=None~for x in v:~    eng=x if eng is None else max(eng,x)~    yield eng
+Takror bloklar boshidagi kod|v|Yonma-yon teng yozuvlar guruhidan bittadan chiqaring.|for i,x in enumerate(v):~    if i==0 or x!=v[i-1]: yield x
+Manfiygacha xizmat|v|Birinchi manfiy yozuvgacha boʻlgan qiymatlarni bering. Manfiy yozuvning oʻzi kirmaydi.|for x in v:~    if x<0: return~    yield x
+Soʻz va belgilar miqdori|s|Boʻshliq bilan ajratilgan har bir soʻz uchun (soʻz, uzunlik) juftini bering.|for w in s.split(): yield w,len(w)
+Juft ustunli skaner|v|0,2,4,... indeksli qiymatlarni (indeks,qiymat) koʻrinishida bering.|for i in range(0,len(v),2): yield i,v[i]
+Birinchi marta kelgan kod|v|Har qiymatni faqat birinchi kelganida chiqaring.|seen=set()~for x in v:~    if x not in seen:~        seen.add(x)~        yield x
+Hafta oynalari|n|1..n kunlarni yettitadan guruhlang. Har guruhning (birinchi,oxirgi) kunini bering.|for start in range(1,n+1,7): yield start,min(start+6,n)
+Orqadan sanaluvchi yuklar|v|Har yozuv bilan undan keyin qolgan yozuvlar sonini juft qilib chiqaring.|for i,x in enumerate(v): yield x,len(v)-i-1
+Uchlikning sirgʻaluvchi yigʻindisi|v|Har toʻliq ketma-ket uchlik uchun yigʻindini bering. Uch yozuv yetishmasa oqim boʻsh.|for i in range(2,len(v)): yield sum(v[i-2:i+1])
+Oqimdagi rekord qatorlari|v|Har oldingi maksimumdan qatʼiy katta yozuvning (1 asosli raqami, qiymati) ni bering. Birinchi yozuv ham rekord.|eng=None~for i,x in enumerate(v,1):~    if eng is None or x>eng:~        eng=x~        yield i,x
+Siqilgan signal bloklari|v|Har ketma-ket teng blok uchun (qiymat,uzunlik) bering.|i=0~while i<len(v):~    j=i+1~    while j<len(v) and v[j]==v[i]: j+=1~    yield v[i],j-i~    i=j
+Bir martalik satr indekslari|s|Matnda aynan bir marta kelgan belgilarning indekslarini oʻsish tartibida bering.|for i,c in enumerate(s):~    if s.count(c)==1: yield i
+Zaxira chegarasidan chiqish|v|Jami 0 dan boshlanadi. Jami birinchi marta hamda keyingi safarlarda manfiy emas holatdan manfiyga oʻtganda 1 asosli yozuv raqamini bering.|bal=0~for i,x in enumerate(v,1):~    if bal>=0 and bal+x<0: yield i~    bal+=x
+Pogʻonali jamgʻarma|n|1, 3, 6, 10 kabi ketma-ket musbat butun sonlar yigʻindilarini n dan oshmaguncha chiqaring.|jami=0~k=1~while jami+k<=n:~    jami+=k~    yield jami~    k+=1
+Nol bilan ajralgan summalar|v|Nollar orasidagi har bir boʻsh boʻlmagan nolsiz blok yigʻindisini bering. Oxirgi blok ham hisoblanadi.|total=0~active=False~for x in v:~    if x:~        total+=x~        active=True~    elif active:~        yield total~        total=0~        active=False~if active: yield total
+Boʻlinuvchilar jadvali|n|n musbat boʻlsa barcha musbat boʻluvchilarini oʻsish tartibida bering. n=0 da oqim boʻsh.|for k in range(1,n+1):~    if n%k==0: yield k
+Ikki qadamli oʻsish oqimi|n|0 va 1 dan boshlang. Keyingi son oldingi ikkitasining yigʻindisi. Faqat dastlabki n ta sonni bering.|a,b=0,1~for i in range(n):~    yield a~    a,b=b,a+b
+Sahifaning juft nusxalari|v|Yozuvlarni ikkitadan guruhlab kortej sifatida bering. Toq uzunlikda soʻnggi guruh bittalik kortej boʻlsin.|for i in range(0,len(v),2): yield tuple(v[i:i+2])

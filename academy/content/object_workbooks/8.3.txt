@@ -1,0 +1,30 @@
+Akademiya tarif koeffitsiyenti|shared|2|Sinfning tarif atributini x ga koʻpaytiring.|return x*self.tarif
+Umumiy bepul limit|shared|3|x dan bepul tarif birliklarini ayiring. Natija kamida nol.|return max(0,x-self.tarif)
+Sinf bo‘yicha yuqori chegara|shared|5|x ni 0 va tarif orasida chegaralang.|return min(self.tarif,max(0,x))
+Statik birlik konvertori|static|n|Minutni sekundga aylantiring.|return x*60
+Statik katalog belgisi|static|s|Matn oldiga K- qoʻshing.|return 'K-'+x
+Statik juft nazorati|static|n|x juftligini qaytaring.|return x%2==0
+Statik satr sarlavhasi|static|s|Matnning chetlarini tozalab katta harfga oʻtkazing.|return x.strip().upper()
+Bazaviy ball usuli|shared|10|Boshlangʻich tarif balliga x ni qoʻshing.|return self.tarif+x
+Sinfga tegishli bo‘luvchi|shared|4|Butun x ni musbat tarif ga boʻlgandagi qoldiqni qaytaring.|return x%self.tarif
+Statik yozuvlar soni|static|a|Roʻyxatdagi turli sonlar miqdorini qaytaring.|return len(set(x))
+Juft son asosida fabrika|factory|n|Sinf metodida x ni ikki baravar qilib shu sinf obyektini yarating. Uning v atributi natija boʻlsin.|return cls(x*2)
+Manfiydan himoyalangan fabrika|factory|n|cls orqali v=max(0,x) boʻlgan obyekt yarating.|return cls(max(0,x))
+Soʻzlar fabrikasi|factory|s|v atributi x matnidagi soʻzlar roʻyxatiga teng boʻlgan obyekt yarating.|return cls(x.split())
+Ustun chegaralaridan obyekt|factory|a|v atributida (min,max) boʻlsin. Boʻsh roʻyxatda None saqlovchi obyekt yarating.|return cls((min(x),max(x)) if x else None)
+Sinf usulida harf belgisi|factory|s|v atributida birinchi va oxirgi belgi tutashgan satr boʻlsin. Boʻsh kirishda boʻsh satr.|return cls(x[0]+x[-1] if x else '')
+Standart qadoqlash normasi|shared|3|Manfiy boʻlmagan x uchun talab qilinadigan tarif sigʻimli qutilar sonini bering. Manfiy x ni nol deb oling. Tarif musbat.|return (max(0,x)+self.tarif-1)//self.tarif
+Umumiy ogohlantirish darajasi|shared|5|x tarif dan past, teng yoki yuqori boʻlsa mos ravishda PAST, TENG, YUQORI yozing.|return 'PAST' if x<self.tarif else 'YUQORI' if x>self.tarif else 'TENG'
+Statik birinchi rekord|static|a|3 dan katta birinchi element indeksini, topilmasa None qaytaring.|return next((i for i,n in enumerate(x) if n>3),None)
+Qisqa hisobot fabrikasi|factory|a|v da (elementlar soni,yigʻindi) saqlaydigan obyekt yarating.|return cls((len(x),sum(x)))
+Statik ortiqcha boʻshliq|static|s|Har soʻz orasi yagona boʻshliq boʻlgan satr va olib tashlangan belgilar sonini kortejda bering.|s=' '.join(x.split())~return s,len(x)-len(s)
+Sinf bo‘yicha ketma-ket raqam|counter|0|Har yangi obyekt yaratilganda sinfning hisob atributiga 1 qoʻshing. Obyekt v atributiga shu yangi raqam yozilsin. x maʼlumot sifatida beriladi.|type(self).hisob+=1~self.v=type(self).hisob
+Yigʻma ombor sanogʻi|counter|0|Har yangi obyekt uchun int x ni sinf hisobiga qoʻshing. self.v da oʻzgarishdan oldingi va keyingi hisob saqlansin.|old=type(self).hisob~type(self).hisob+=x~self.v=old,type(self).hisob
+Eng katta yukli partiya|counter|0|Har yangi obyekt sinf hisobida avvalgi va x ning kattasini saqlasin. self.v da rekord oʻzgarganligi bool boʻlsin.|old=type(self).hisob~type(self).hisob=max(old,x)~self.v=type(self).hisob!=old
+Markazga eng yaqin yozuv|static|a|Roʻyxatdan 2 ga eng yaqin qiymatni oling. Teng masofada kichik son tanlansin. Boʻshda None.|return min(x,key=lambda v:(abs(v-2),v),default=None)
+Turli satrlar fabrikasi|factory|s|v da birinchi uchrash tartibidagi turli belgilar satri saqlansin. Boʻshliqlar ham belgi.|return cls(''.join(dict.fromkeys(x)))
+Konstruktor orqali jadval siqish|factory|a|v da har yonma-yon teng blok uchun (son,uzunlik) saqlangan roʻyxat boʻlsin.|out=[]~for n in x:~    if out and out[-1][0]==n: out[-1]=(n,out[-1][1]+1)~    else: out.append((n,1))~return cls(out)
+Umumiy tarif bilan ikki ustun|shared|4|x ni musbat tarif ga divmod qilib (toʻliq guruh,qoldiq,keyingi guruhgacha kerakli birlik) ni bering. Toʻliq boʻlinsa oxirgi qiymat 0.|q,r=divmod(x,self.tarif)~return q,r,(-r)%self.tarif
+Faqat musbatlar sinf hisobi|counter|0|Sinf hisobi musbat x li obyektlar sonini yigʻadi. Har obyekt v maydonida (x,hozirgi hisob) saqlansin.|if x>0: type(self).hisob+=1~self.v=x,type(self).hisob
+Birliklar aylanasida sinf holati|counter|0|Sinf hisobini x qadamga siljiting va 7 ga qoldiqni saqlang. self.v da (eski,yangi) qiymatlar boʻlsin.|old=type(self).hisob~type(self).hisob=(old+x)%7~self.v=old,type(self).hisob
+Statik toʻlovlar tahlili|static|a|Roʻyxat 0 dan boshlangan balans oʻzgarishlari. (oxirgi balans,eng past balans,manfiy balans kuzatilgan qadamlar soni) ni qaytaring.|b=low=cnt=0~for v in x:~    b+=v~    low=min(low,b)~    cnt+=b<0~return b,low,cnt

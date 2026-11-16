@@ -1,0 +1,6 @@
+export const books = [
+ {id:'aripov',title:'Python dasturlash tili',authors:'M. M. Aripov · N. A. Otahanov',pages:296,file:'./books/aripov.pdf',description:'Asoslar, standart kutubxona, Turtle, Tkinter, OOP va maʼlumotlar bazasi.',contents:[['Boshlangʻich maʼlumotlar',6],['Roʻyxatlar',38],['Funksiyalar',57],['Fayllar',88],['Turtle',154],['Tkinter',163],['Sana va vaqt',181],['OOP',197],['SQLite',225],['Mundarija',291]]},
+ {id:'axatov',title:'Python tilida dasturlash asoslari',authors:'A. Axatov · F. Nazarov · I qism, 2020',pages:181,file:'./books/axatov.pdf',description:'Algoritmlashdan funksiyalar, tuzilmalar va grafiklargacha.',contents:[['Mundarija',3],['Algoritmlash',8],['Python muhiti',23],['Shartlar',50],['Sikllar',56],['Funksiyalar',83],['Tuzilmalar',103],['Satrlar',133],['Fayllar',141],['Grafika',156]]},
+ {id:'mengliyev',title:'Python dasturlash tili',authors:'Sh. A. Mengliyev va hammualliflar · 2021',pages:158,file:'./books/mengliyev.pdf',description:'Boshlangʻich dasturlash, operatorlar, massivlar, funksiyalar va matnlar.',contents:[['Muhit va oʻrnatish',7],['Kiritish-chiqarish',15],['Operatorlar',18],['Shartlar',54],['Sikllar',87],['Massivlar',105],['Funksiyalar',126],['Matnlar',142],['Mundarija',156]]}
+] as const;
+export type Book = typeof books[number];

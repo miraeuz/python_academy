@@ -1,0 +1,30 @@
+Sana yili|date|Sanadagi yil raqamini bering.|return d.year
+Oy raqami|date|Sanadagi oy raqamini bering.|return d.month
+Kun raqami|date|Oy boshidan sanalgan kun raqamini bering.|return d.day
+Ertangi sana|date|Keyingi kunni ISO formatida bering.|return (d+timedelta(days=1)).isoformat()
+Kechagi smena|date|Oldingi kunni ISO formatida bering.|return (d-timedelta(days=1)).isoformat()
+Hafta kuni|date|Dushanba 1, yakshanba 7 boʻlgan kun raqamini bering.|return d.isoweekday()
+Dam olish kuni|date|Sana shanba yoki yakshanbaga toʻgʻri kelishini tekshiring.|return d.weekday()>=5
+Oyning boshi|date|Shu oyning birinchi sanasini ISO formatida bering.|return d.replace(day=1).isoformat()
+Mahalliy sana|date|Sanani KK.OO.YYYY shaklida yozing.|return d.strftime('%d.%m.%Y')
+Yetkazish muddati|date|Bugundan 14 kalendar kun keyingi sanani ISO formatida bering.|return (d+timedelta(days=14)).isoformat()
+Yildagi tartib|date|1-yanvarni bir deb olib yil ichidagi kun tartibini hisoblang.|return (d-date(d.year,1,1)).days+1
+Haftaning boshi|date|Shu haftaning dushanbasini ISO formatida bering.|return (d-timedelta(days=d.weekday())).isoformat()
+Hisobot choragi|date|Sanaga tegishli chorakni 1..4 shaklida bering.|return (d.month-1)//3+1
+Yil yakunigacha|date|31-dekabrgacha qolgan kunlar sonini bering.|return (date(d.year,12,31)-d).days
+Kelasi oyning boshi|date|Keyingi oyning birinchi kunini ISO formatida qaytaring.|return ((d.replace(day=28)+timedelta(days=4)).replace(day=1)).isoformat()
+Yaqin juma|date|Bugun yoki undan keyin keladigan eng yaqin juma sanasini ISO formatida bering.|return (d+timedelta(days=(4-d.weekday())%7)).isoformat()
+Yarim yillik|date|Shu yarim yillikning soʻnggi kunini ISO formatida bering.|return date(d.year,6,30).isoformat() if d.month<=6 else date(d.year,12,31).isoformat()
+Oʻtgan toʻliq haftalar|date|1-yanvardan sanagacha oʻtgan toʻliq yetti kunlik oraliqlar sonini bering.|return (d-date(d.year,1,1)).days//7
+Toʻlov davri|date|Oy kuni 15 gacha boʻlsa toʻlov shu oyning 15-kuni, aks holda oyning oxirgi kuni. ISO sanani bering.|nextmonth=(d.replace(day=28)+timedelta(days=4)).replace(day=1)~return (d.replace(day=15) if d.day<=15 else nextmonth-timedelta(days=1)).isoformat()
+ISO hafta|date|ISO hafta yilini va hafta raqamini ikki elementli roʻyxatda bering.|return list(d.isocalendar()[:2])
+Ish kuni bilan qaytarish|date|Bugunni hisoblamay uchinchi ish kuni sanasini toping. Dushanba–juma ish kuni. ISO formatini ishlating.|k=0~while k<3:~    d+=timedelta(days=1)~    k+=d.weekday()<5~return d.isoformat()
+Oy oxiri taʼtili|date|Shu oyning oxirgi shanbasi sanasini ISO formatida bering.|e=(d.replace(day=28)+timedelta(days=4)).replace(day=1)-timedelta(days=1)~return (e-timedelta(days=(e.weekday()-5)%7)).isoformat()
+Ish kunlari hisoboti|date|Shu oyning birinchi kunidan berilgan sanagacha ikkala chegarani qoʻshib dushanba–juma kunlarini sanang.|return sum(d.replace(day=i).weekday()<5 for i in range(1,d.day+1))
+Keyingi chorak|date|Navbatdagi chorak boshlanadigan sanani ISO shaklida yozing.|m=(d.month-1)//3*3+4~return date(d.year+(m>12),(m-1)%12+1,1).isoformat()
+Qolgan yakshanbalar|date|Shu yil oxirigacha bugunni ham hisoblab nechta yakshanba qolgan?|return sum((d+timedelta(days=i)).weekday()==6 for i in range((date(d.year,12,31)-d).days+1))
+Kun tartibining nusxasi|date|Keyingi yilda aynan shu oy va kun sanasini ISO formatida qaytaring. 29-fevral oʻrniga 28-fevral ishlating.|try: return d.replace(year=d.year+1).isoformat()~except ValueError: return d.replace(year=d.year+1,day=28).isoformat()
+Oy ichidagi uchrashuv|date|Shu hafta kuni ushbu oyda nechanchi marta kelganini bering.|return (d.day-1)//7+1
+Dam olish ketma-ketligi|date|Bugundan boshlangan ketma-ket dam olish kunlari sonini bering. Ish kunida 0.|return max(0,7-d.weekday()) if d.weekday()>=5 else 0
+Chorak ichidagi kun|date|Chorak boshini 1 deb olib sananing chorakdagi tartibini hisoblang.|return (d-date(d.year,(d.month-1)//3*3+1,1)).days+1
+Oy almashganda|date|Bir oy keyinga oʻting. Oʻsha kun mavjud boʻlmasa keyingi oyning oxirgi kunini oling. ISO formatida bering.|first=(d.replace(day=28)+timedelta(days=4)).replace(day=1)~last=(first.replace(day=28)+timedelta(days=4)).replace(day=1)-timedelta(days=1)~return first.replace(day=min(d.day,last.day)).isoformat()

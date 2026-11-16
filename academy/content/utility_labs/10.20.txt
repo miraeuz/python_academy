@@ -1,0 +1,30 @@
+Saqlangan yozuvlarni ochish|Barcha yozuvlarni asl tartibida qaytaring.|a
+Saqlangan kartalar soni|Yozuvlar sonini bering.|len(a)
+Arxivdagi birinchi kalit|Birinchi nom yoki None.|a[0][0] if a else None
+Saqlangan kassa yig‘indisi|Qiymatlar yig‘indisini qaytaring.|sum(v for k,v in a)
+Arxivdagi nomlar ketma-ketligi|Nomlarni asl tartibida bering.|[k for k,v in a]
+Tiklangan eng katta o‘lchov|Eng katta qiymat yoki None.|max((v for k,v in a),default=None)
+Arxivda belgilangan nom|q nomi uchraganmi?|any(k==q for k,v in a)
+Saqlangan qaytarishlar|Manfiy qiymatli nomlarni tartibida bering.|[k for k,v in a if v<0]
+Arxivdan yakuniy holat|Har nomga oxirgi qiymatini bog‘lagan lug‘at tuzing.|dict(a)
+Binar arxivdan tanlov|q nomi uchragan indekslarni bering.|[i for i,(k,v) in enumerate(a) if k==q]
+Binar kartoteka nusxasi|Faqat q nomli yozuvlarni saqlang.|[(k,v) for k,v in a if k==q]
+Saralangan binar kartoteka|Nom o‘sishi, tenglikda qiymat kamayishi tartibida saqlang.|sorted(a,key=lambda p:(p[0],-p[1]))
+Ikki nusxadagi arxiv yozuvlari|Teng juftlarning birinchi nusxalarini tartibida saqlang.|list(dict.fromkeys(a))
+Tasniflangan binar arxiv|Har nom uchun qiymatlar ketma-ketligini lug‘atga yig‘ib saqlang.|{k:[x for n,x in a if n==k] for k,v in a}
+Binar arxivdan ikki ro‘yxat|Nomlar ro‘yxati va sonlar ro‘yxatini juftlikda saqlang.|([k for k,v in a],[v for k,v in a])
+Binar ombor bo‘sh joylari|Qiymati nol yozuvlar indekslarini saqlang.|[i for i,(k,v) in enumerate(a) if v==0]
+Arxivdagi o‘zgarish nuqtalari|Yonma-yon nomlar teng, qiymatlar farqli bo‘lganda ikkinchi yozuv indeksini saqlang. Barcha shunday indekslar ro‘yxatini yozing.|[i for i in range(1,len(a)) if a[i][0]==a[i-1][0] and a[i][1]!=a[i-1][1]]
+Yozuvlar arxivini ixchamlash|Har nomning oxirgi yozuvini qoldiring. Oxirgi uchrash tartibida ro‘yxat saqlang.|[p for i,p in enumerate(a) if all(k!=p[0] for k,v in a[i+1:])]
+Saqlangan tanlov narxi|Har nom uchun eng kichik qiymatni lug‘atga saqlang.|{k:min(x for n,x in a if n==k) for k,v in a}
+Binar navbatdan ajratish|q nomli yozuvlar va boshqa yozuvlar ro‘yxatlarini juftlikda saqlang.|([p for p in a if p[0]==q],[p for p in a if p[0]!=q])
+Tokchada umumiy qiymat|Har nom bo‘yicha qiymatlar yig‘indisini yozing.|{k:sum(x for n,x in a if n==k) for k,v in a}
+Tokchada kuzatuv tarixi|Har nomga qiymatlarning kelish tartibidagi ro‘yxatini yozing.|{k:[x for n,x in a if n==k] for k,v in a}
+Tokchada birinchi kartochka|Har nomning faqat birinchi qiymatini saqlang.|{k:v for k,v in reversed(a)}
+Tokchadagi oraliqlar|Har nom uchun (minimum,maksimum) juftligini saqlang.|{k:(min(xs),max(xs)) for k,v in a for xs in [[x for n,x in a if n==k]]}
+Tokchadagi so‘nggi ijobiy yozuv|Har nomning oxirgi musbat qiymatini saqlang. Musbat qiymatsiz nom yozilmasin.|{k:v for k,v in a if v>0}
+Tokchada nomning o‘rinlari|Har nom uchun birinchi va oxirgi indeks juftligini saqlang.|{k:(ids[0],ids[-1]) for k,v in a for ids in [[i for i,(n,x) in enumerate(a) if n==k]]}
+Tokchadan bekor yozuvni chiqarish|Har nomning oxirgi qiymatini saqlang, oxirgi qiymati nol bo‘lgan nomni tashlang.|{k:v for k,v in dict(a).items() if v!=0}
+Tokchadagi chastota jadvali|Har nom uchun uning qiymatlari necha martadan uchraganini ichki lug‘atda saqlang.|{k:{v:xs.count(v) for v in xs} for k,_ in a for xs in [[x for n,x in a if n==k]]}
+Tokchada balans ogohlantirishi|Har nom uchun jamlanma balans birinchi marta manfiy bo‘lgan asl indeksni saqlang. Bunday holat yo‘q bo‘lsa kalit yozilmasin.|{k:min(ids) for k,_ in a for ids in [[i for i,(n,v) in enumerate(a) if n==k and sum(x for name,x in a[:i+1] if name==k)<0]] if ids}
+Tokcha holatining qayta qurilishi|Har nom uchun (birinchi qiymat,oxirgi qiymat,qiymat almashishlar soni) saqlang. Almashishni shu nomning ketma-ket yozuvlari orasida hisoblang.|{k:(xs[0],xs[-1],sum(x!=y for x,y in zip(xs,xs[1:]))) for k,_ in a for xs in [[v for n,v in a if n==k]]}

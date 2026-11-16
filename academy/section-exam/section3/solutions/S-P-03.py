@@ -1,0 +1,5 @@
+asos=int(input())
+p=int(input())
+birlik=int(input())
+son=int(input())
+print(asos+son*p==son*birlik)

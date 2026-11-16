@@ -1,0 +1,30 @@
+Ikki gʻildirak umumiy qadami :: num :: a va b ning eng katta umumiy boʻluvchisini toping. :: return math.gcd(a,b) :: 2
+Signal davrlari moslashuvi :: num :: Davrlari a va b boʻlgan ikkita signal yana bir vaqtda yonadigan birinchi musbat vaqtni toping. :: return math.lcm(a,b) :: 12
+Yukni yuqoriga butunlash :: num :: a/b ogʻirlik uchun yuqoriga yaxlitlangan yuk birliklari qancha? :: return math.ceil(a/b) :: 2
+Pastki panjara indeksi :: num :: Manfiy −a/b koordinataning pastga yaxlitlangan katak raqamini toping. :: return math.floor(-a/b) :: -2
+Nol tomonga kesilgan siljish :: num :: −a/b ni nol tomonga kesib butun son qaytaring. :: return math.trunc(-a/b) :: -1
+Toʻliq kvadrat pol tomoni :: num :: a*b dona plitkadan yasaladigan eng katta toʻliq kvadratning butun tomonini toping. :: return math.isqrt(a*b) :: 4
+Doira uzunligi yozuvi :: num :: Radius a va b ta bir xil doiraning jami aylana uzunligini 2 kasr xonasida matn sifatida qaytaring. :: return f'{2*math.pi*a*b:.2f}' :: '150.80'
+Gipotenuza uzunligi yorligʻi :: num :: Katetlari a,b boʻlgan uchburchak gipotenuzasini 2 kasrli satrda qaytaring. :: return f'{math.hypot(a,b):.2f}' :: '7.21'
+Tartiblash variantlari :: num :: a ta joy band, yana b ta boʻsh joy bor. Faqat boʻsh joylarni b xil odam bilan toʻldirish tartiblari sonini qaytaring. :: return math.factorial(b) :: 24
+Burchakni radianga oʻtkazish :: num :: a+b gradusni radianga oʻtkazib toʻrt kasrli satr qaytaring. :: return f'{math.radians(a+b):.4f}' :: '0.1745'
+Ikki uzunlikdan bir xil boʻlaklar :: num :: a va b uzunliklarni qoldiqsiz boʻladigan eng katta teng boʻlak bilan kesing. Jami boʻlaklar sonini qaytaring. :: size=math.gcd(a,b)~return a//size+b//size :: 5
+Kvadratga yetmagan plitkalar :: num :: a*b dan katta yoki teng eng yaqin butun kvadratga qancha plitka yetmaydi? :: total=a*b~side=math.isqrt(total)~return (side if side*side==total else side+1)**2-total :: 1
+Aynan kvadrat partiya :: num :: a*b plitka ortmasdan kvadrat boʻladimi? Suzuvchi nuqtalarsiz tekshiring. :: total=a*b~return math.isqrt(total)**2==total :: False
+Nisbatning qisqa yorligʻi :: num :: a:b nisbatini eng kichik musbat butun hadlar bilan matnga aylantiring. :: g=math.gcd(a,b)~return f'{a//g}:{b//g}' :: '3:2'
+Juftlik tanlash lotereyasi :: num :: a+b ishtirokchidan tartibni hisobga olmay 2 kishini tanlash usullari soni. :: return math.comb(a+b,2) :: 45
+Oʻringa nomzod tanlash :: num :: a nomzoddan turli b ta tartibli oʻrinni toʻldirish usullari soni. b>a boʻlsa 0. :: return math.perm(a,b) :: 360
+Butun daraja chegarasi :: num :: 2 ning darajalari orasida a*b dan oshmaydigan eng katta daraja koʻrsatkichini qaytaring. :: return math.floor(math.log2(a*b)) :: 4
+Masofa uchun butun metr :: num :: (a,0) va (0,b) orasidagi toʻgʻri chiziqli masofani qoplaydigan eng kam butun metrni toping. :: return math.ceil(math.dist((a,0),(0,b))) :: 8
+Eng katta ichki diagonal soni :: num :: a×b toʻrtburchakning (0,0) dan (a,b) gacha diagonali ustida ikki chetidan tashqari nechta butun koordinatali nuqta yotadi? Boʻlaklar soni gcd(a,b). :: return math.gcd(a,b)-1 :: 1
+Ikki davrda kuzatuvlar :: num :: 1..100 minutda a yoki b davrga karrali minutlar sonini toping. Ustma-ust kelgani bir marta sanaladi. :: return 100//a+100//b-100//math.lcm(a,b) :: 33
+Yopiq doiradagi qator :: num :: Radius a doiraning markazidan vertikal b birlik uzoqda yotgan qatorda nechta butun x koordinatasi doira ichiga yoki chegarasiga tushadi? b>a boʻlsa 0. :: if b>a: return 0~return 2*math.isqrt(a*a-b*b)+1 :: 9
+Bir katakdan diagonal oʻtishi :: num :: a×b katakli toʻrtburchakda burchakdan qarama-qarshi burchakka chiziq aynan nechta katak ichidan oʻtadi? Formula a+b−gcd(a,b). :: return a+b-math.gcd(a,b) :: 8
+Toʻliq uchburchak tokcha :: num :: a*b buyumdan 1,2,3,... buyumli necha toʻliq qator tuzish mumkin? :: return (math.isqrt(8*a*b+1)-1)//2 :: 6
+Pastki va yuqori ustunlar :: num :: −a/b uchun [pastga yaxlitlangan, nol tomon, yuqoriga yaxlitlangan] qiymatlarni qaytaring. :: x=-a/b~return [math.floor(x),math.trunc(x),math.ceil(x)] :: [-2,-1,-1]
+Gipotenuzasi butun loyiha :: num :: a va b katetli uchburchak gipotenuzasi aniq butun boʻlsa qiymatini, aks holda None qaytaring. :: square=a*a+b*b~side=math.isqrt(square)~return side if side*side==square else None :: None
+Toʻrtburchakka teng yuzli doira :: num :: Yuzasi a*b ga teng doira radiusini uch kasrli satrda qaytaring. :: return f'{math.sqrt(a*b/math.pi):.3f}' :: '2.764'
+Bir xil koʻrsatkichli paketlar :: num :: a va b ga ham boʻluvchi barcha musbat sonlarni oʻsish tartibida qaytaring. Avval gcd orqali yuqori chegarani toping. :: g=math.gcd(a,b)~return [x for x in range(1,g+1) if g%x==0] :: [1,2]
+Monoton yoʻl variantlari :: num :: Chap yuqoridan a qadam oʻngga va b qadam pastga yurib manzilga borishning turli tartiblari sonini qaytaring. :: return math.comb(a+b,a) :: 210
+Minimal birgalikdagi navbatchilik :: num :: a va b davrli navbatchilar 0-kun birga ishlagan. 100-kundan oldin boʻlmagan birinchi qoʻshma navbatchilik kunini toping. :: period=math.lcm(a,b)~return math.ceil(100/period)*period :: 108
+Butun ildiz oraligʻi :: num :: [min(a,b),max(a,b)] yopiq oraliqda nechta musbat mukammal kvadrat bor? :: lo,hi=sorted((a,b))~return math.isqrt(hi)-math.isqrt(lo-1) :: 1

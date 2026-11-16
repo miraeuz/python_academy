@@ -1,0 +1,30 @@
+Debug kaliti|DEBUG satri aynan 1 bo‘lsa True qaytaring.|env.get('DEBUG')=='1'
+Hostlar ro‘yxati|HOSTS qiymatini verguldan ajratib, ikki uchini tozalang va bo‘sh bandlarni tashlang.|[x.strip() for x in env.get('HOSTS','').split(',') if x.strip()]
+Kalit uzunligi|KEY qiymatining uzunligini qaytaring, yo‘q bo‘lsa 0.|len(env.get('KEY',''))
+Talablar soni|deps ichidagi paket yozuvlari sonini toping.|len(deps)
+Statik katalog|root oxiridagi / larni tashlab, /staticfiles qo‘shing.|root.rstrip('/')+'/staticfiles'
+Muhit nomi|STAGE qiymatini qaytaring, yo‘q bo‘lsa dev.|env.get('STAGE','dev')
+Port sozlamasi|PORT qiymatini butun songa aylantiring, berilmasa 8000.|int(env.get('PORT','8000'))
+Sozlamalar inventari|Muhit kalitlarini alifbo tartibida qaytaring.|sorted(env)
+Aniq versiyalar|Ichida == bor deps satrlarini kirish tartibida qaytaring.|[x for x in deps if '==' in x]
+Bo‘sh sozlamalar|Qiymati tozalanganda bo‘sh bo‘lgan kalitlar ro‘yxatini alifbo tartibida qaytaring.|sorted(k for k,v in env.items() if not v.strip())
+Paket nomlari|Har talabning == gacha bo‘lgan qismini kichik harflarda qaytaring.|[x.split('==')[0].lower() for x in deps]
+Gunicorn mavjudligi|Talablarda gunicorn nomli paket bormi? Registr va ==versiya qismini hisobga olmang.|any(x.split('==')[0].lower()=='gunicorn' for x in deps)
+Ishlab chiqarish rejimi|STAGE qiymati prod va DEBUG aynan 1 dan farqli bo‘lsa True qaytaring.|env.get('STAGE')=='prod' and env.get('DEBUG')!='1'
+Yulduzli host|HOSTS ro‘yxatida alohida * bandi borligini aniqlang.|'*' in [x.strip() for x in env.get('HOSTS','').split(',')]
+Takrorsiz hostlar|HOSTS ichidagi nomlarni tozalab, kichik harflarda birinchi tartibda takrorsiz qaytaring. Bo‘sh bandlarni tashlang.|list(dict.fromkeys(x.strip().lower() for x in env.get('HOSTS','').split(',') if x.strip()))
+Relizda versiyasi belgilanmagan paketlar|== belgisisiz paket nomlarini alifbo tartibida qaytaring.|sorted(x for x in deps if '==' not in x)
+Loyiha modul yo‘li|PROJECT bo‘sh yoki yo‘q bo‘lsa mysite deb olib, paket.wsgi:application satrini yasang.|(env.get('PROJECT') or 'mysite')+'.wsgi:application'
+Kalitni yashirish|env nusxasida faqat KEY mavjud bo‘lsa qiymatini *** ga almashtiring.|{k:('***' if k=='KEY' else v) for k,v in env.items()}
+Majburiy qiymatlar|HOSTS va KEY dan qiymati yo‘q yoki bo‘sh bo‘lgan nomlarni alifbo tartibida qaytaring.|[k for k in ('HOSTS','KEY') if not env.get(k,'').strip()]
+Reliz katalogi|root va STAGE (yo‘q bo‘lsa dev) dan root/releases/STAGE yo‘lini yig‘ing.|root.rstrip('/')+'/releases/'+env.get('STAGE','dev')
+Paket versiyalari|== bilan berilgan paketlarni kichik harfli nomdan versiyaga lug‘at qiling. Takrorda oxirgisi yutsin.|{x.split('==')[0].lower():x.split('==')[1] for x in deps if '==' in x}
+Port oralig‘i|PORT mavjud va 1..65535 oralig‘ida bo‘lsa True. Yo‘q bo‘lsa False.|'PORT' in env and 1<=int(env['PORT'])<=65535
+Host nazorati|HOST muhit qiymati HOSTS dagi aniq nomlardan biriga mosmi? Registr va chekka bo‘sh joylarni tashlang, bo‘sh hostni rad eting.|bool(env.get('HOST','').strip()) and env['HOST'].strip().lower() in [x.strip().lower() for x in env.get('HOSTS','').split(',')]
+Takror paketlar|Versiyadan qat’i nazar ikki yoki ko‘p marta ko‘rsatilgan paket nomlarini kichik harfda alifbo tartibida qaytaring.|(lambda a:sorted(k for k in set(a) if a.count(k)>1))([x.split('==')[0].lower() for x in deps])
+Reliz ogohlantirishlari|DEBUG=1 uchun debug, bo‘sh KEY uchun key, bo‘sh HOSTS uchun hosts belgilarini shu tartibda qaytaring.|[k for k,b in [('debug',env.get('DEBUG')=='1'),('key',not env.get('KEY','').strip()),('hosts',not env.get('HOSTS','').strip())] if b]
+Statik fayl manzili|STATIC_ROOT qiymati bo‘sh yoki mavjud bo‘lmasa root/staticfiles qaytaring. root oxiridagi / takrorlanmasin.|env.get('STATIC_ROOT') or root.rstrip('/')+'/staticfiles'
+Ishga tushirish satri|gunicorn P.wsgi:application --bind 0.0.0.0:N yasang. PROJECT va PORT berilmasa mysite va 8000 ishlating.|'gunicorn '+env.get('PROJECT','mysite')+'.wsgi:application --bind 0.0.0.0:'+env.get('PORT','8000')
+Reliz tafovuti|Django va gunicorn dan deps da yo‘qlarini kichik harfda alifbo tartibida qaytaring.|sorted({'django','gunicorn'}-{x.split('==')[0].lower() for x in deps})
+Konfiguratsiya qisqacha|stage, debug, packages kalitlarida muhit nomi (odatda dev), DEBUG=1 belgisi va paketlar sonini qaytaring.|{'stage':env.get('STAGE','dev'),'debug':env.get('DEBUG')=='1','packages':len(deps)}
+Ziddiyatli versiyalar|Bir nomga ikki yoki ko‘p turli aniq versiya berilgan paketlarni kichik harfda alifbo tartibida qaytaring. Versiyasiz satrlarni tashlang.|(lambda a:sorted(k for k in {x[0] for x in a} if len({v for p,v in a if p==k})>1))([x.lower().split('==') for x in deps if '==' in x])

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+electron/config.cjs
+public/pyodide/
+__pycache__/
+
+private.pem
+*.sqlite*
+.env

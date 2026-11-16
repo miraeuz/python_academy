@@ -1,0 +1,30 @@
+Qutining boshlangʻich yozuvi|s|self.v ga berilgan matnni aynan saqlang.|self.v=x
+Toza sarlavha konstruktori|s|self.v ga sarlavhaning chetlari tozalanganini yozing.|self.v=x.strip()
+Kirishdagi manfiy zaxira|n|self.v ni kamida 0 qiling.|self.v=max(0,x)
+Oʻquvchi kodi registri|s|self.v ga katta harfdagi kod yozilsin.|self.v=x.upper()
+Aylana soat koʻrsatkichi|n|self.v ga istalgan butun soatning 0..23 shaklini yozing.|self.v=x%24
+Birlik va juft nusxa|n|self.v da (x,2*x) korteji saqlansin.|self.v=(x,2*x)
+Satr boshidagi belgi keshi|s|self.v ga birinchi belgi yoki boʻsh satrni yozing.|self.v=x[:1]
+Roʻyxat nusxasi alohida|a|self.v ga kirish roʻyxatining yangi nusxasini joylang. Asl roʻyxatga keyingi qoʻshimchalar taʼsir qilmasin.|self.v=x.copy()
+Konstruktorning dona standarti|default|self.v ga x va k koʻpaytmasini yozing. k standarti 2.|self.v=x*k
+Xotiraga yozilgan uzunlik|a|self.v ga kirishdagi elementlar sonini yozing.|self.v=len(x)
+Ikki maydonning yorligʻi|pair|self.v da x va k ning kichigi va kattasini shu tartibda kortej qiling.|self.v=min(x,k),max(x,k)
+Sotuvning toʻliq qutilari|default|k musbat boʻlsa self.v da divmod(x,k), k musbat boʻlmasa None saqlang. Standart k=2.|self.v=divmod(x,k) if k>0 else None
+Tomonlari teng ramka|default|x va k tomonlar. self.v da (perimetr,yuza) saqlang. Har bir manfiy tomon avval 0 qilinadi. k standarti 2.|a,b=max(x,0),max(k,0)~self.v=(2*(a+b),a*b)
+Roʻyxatni muzlatib saqlash|a|self.v ga roʻyxat qiymatlarining kortej nusxasini yozing.|self.v=tuple(x)
+Shahar yorligʻidan kalit|s|self.v ga kichik harfga oʻtkazilgan soʻzlarni pastki chiziq bilan birlashtirib yozing.|self.v='_'.join(x.lower().split())
+Datchikning dastlabki jufti|a|self.v ga (birinchi,oxirgi) juftini joylang. Boʻsh roʻyxatda ikkala qiymat None.|self.v=(x[0],x[-1]) if x else (None,None)
+Topshiriq foizini chegaralash|pair|x bajarilgan, k reja. k musbat boʻlmasa self.v=None. Aks holda butun foizni pastga yaxlitlab 0..100 da saqlang.|self.v=min(100,max(0,100*x//k)) if k>0 else None
+Boshlangʻich tezlik belgisi|pair|self.v ga x−k va uning ishorasini (−1,0,1) juftida yozing.|d=x-k~self.v=d,(d>0)-(d<0)
+Mahsulotning noyob kodlari|a|self.v da takrorsiz raqamlar birinchi uchrash tartibida yangi roʻyxat boʻlsin.|self.v=list(dict.fromkeys(x))
+Satrni chapdan oʻrash|default|x sonini satrga aylantirib k kenglikda zfill bilan toʻldiring. Standart k=2. self.v satr boʻlsin.|self.v=str(x).zfill(k)
+Oʻziga tegishli urinishlar|bag|self.v obyektga tegishli roʻyxat boʻlsin. Konstruktor roʻyxat qabul qilmasa boʻsh; berilsa nusxa. yoz(k) oxiriga k qoʻshib nusxani qaytarsin.|self.v=[] if x is None else x.copy()|self.v.append(k)~return self.v.copy()
+Qayd sigʻimini saqlash|bag|self.v boshlangʻich yozuvlarning oxirgi ikkitasi. yoz(k) k ni qoʻshib yana faqat oxirgi ikkitasini saqlasin va nusxa qaytarsin.|self.v=[] if x is None else x[-2:]|self.v=(self.v+[k])[-2:]~return self.v.copy()
+Kalitni takrorlamaslik|bag|Konstruktor self.v da takrorsiz roʻyxat yaratsin. yoz(k) faqat yangi qiymatni qoʻshsin va roʻyxat nusxasini bersin.|self.v=list(dict.fromkeys(x or []))|if k not in self.v: self.v.append(k)~return self.v.copy()
+Oʻlchovlar boshlangʻich balansi|a|self.v da (yigʻindi,eng past oraliq yigʻindi) boʻlsin. Hisob 0 dan boshlanadi va dastlabki 0 ham minimumga kiradi.|j=low=0~for v in x:~    j+=v~    low=min(low,j)~self.v=j,low
+Satrli kartaning mazmuni|s|self.v ga (soʻzlar soni,eng uzun soʻz) yozilsin. Tenglikda birinchi, soʻzsiz holatda None.|w=x.split()~self.v=len(w),max(w,key=len,default=None)
+Indekslar xaritasi obyekti|a|self.v ga har bir turli qiymatni uning barcha 0 asosli indekslari roʻyxatiga bogʻlagan lugʻat yozing.|self.v={}~for i,n in enumerate(x): self.v.setdefault(n,[]).append(i)
+Boshlangʻich sikl jadvali|default|x dan boshlab k ta ketma-ket qiymatning har birini 7 ga qoldiq qilib self.v da saqlang. k musbat boʻlmasa roʻyxat boʻsh. Standart k=2.|self.v=[(x+i)%7 for i in range(k)]
+Nusxadan orqaga yurish|bag|self.v kirish roʻyxatining nusxasi yoki boʻsh roʻyxat. yoz(k) oxiridan koʻpi bilan max(0,k) elementni oʻchirsin va qolganining nusxasini qaytarsin.|self.v=list(x or [])|if k>0: self.v=self.v[:max(0,len(self.v)-k)]~return self.v.copy()
+Qurilgan qiymatlar tafovuti|a|self.v da qoʻshni qiymatlarning (eski,yangi,farq) kortejlari roʻyxati boʻlsin.|self.v=[(a,b,b-a) for a,b in zip(x,x[1:])]
+Roʻyxatli boshlangʻich reja|bag|self.v ga manfiy boʻlmagan kirish qiymatlarining yangi roʻyxatini yozing. yoz(k) k manfiy boʻlsa tashlasin, boshqa holatda qoʻshsin; natija roʻyxat nusxasi.|self.v=[n for n in (x or []) if n>=0]|if k>=0: self.v.append(k)~return self.v.copy()

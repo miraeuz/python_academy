@@ -1,0 +1,30 @@
+Pip inventari hajmi|Muhitda nechta paket bor?|len(d)
+Pip nomlari vitrinasida|O‘rnatilgan nomlarni alifbo tartibida bering.|sorted(d)
+Pip aniq versiya so‘rovi|q nomining versiyasini yoki None qaytaring.|d.get(q)
+Pip mavjudlik belgisi|q muhitda mavjudmi?|q in d
+O‘rnatish argumentlari|q uchun python -m pip install buyrug‘ining argumentlarini ro‘yxatda bering.|['python','-m','pip','install',q]
+Paket tafsilotlari buyrug‘i|q tafsilotlarini ko‘rsatish uchun python -m pip show argumentlarini bering.|['python','-m','pip','show',q]
+Paketni olib tashlash rejasi|q mavjud bo‘lsagina python -m pip uninstall argumentlarini bering, aks holda [].|['python','-m','pip','uninstall',q] if q in d else []
+Bitta aniq pin|q mavjud bo‘lsa nom==versiya satrini, aks holda None bering.|q+'=='+d[q] if q in d else None
+Paket asosiy raqami|q versiyasining birinchi sonini yoki None qaytaring.|int(d[q].split('.')[0]) if q in d else None
+Inventar prefiksi|q bilan boshlanuvchi o‘rnatilgan nomlarni saralang.|sorted(k for k in d if k.startswith(q))
+Freeze nusxasi|Paketlarni nom bo‘yicha saralab nom==versiya satrlarini yangi satr bilan ulang.|'\n'.join(k+'=='+d[k] for k in sorted(d))
+Tanlangan versiyaga o‘rnatish|Katalogda q uchun versiyalar bo‘lsa eng katta sonli versiyasini aniq pin bilan o‘rnatish argumentlarini bering. Aks holda [].|['python','-m','pip','install',q+'=='+max(c[q],key=ver)] if c.get(q) else []
+Yangilanishni bilish|q o‘rnatilgan va katalogda yuqoriroq versiyasi bo‘lsa True bering.|q in d and any(ver(v)>ver(d[q]) for v in c.get(q,[]))
+Paket ro‘yxatida etishmayotganlar|Katalogdagi muhitda yo‘q paket nomlarini saralang.|sorted(set(c).difference(d))
+Indeksda qolmagan nomlar|Muhitdagi, katalogda nomi yo‘q paketlarni saralang.|sorted(set(d).difference(c))
+Paketning ikkinchi nashri|q uchun turli versiyalardan son bo‘yicha ikkinchi eng yangisini yoki None qaytaring.|vs=sorted(set(c.get(q,[])),key=ver,reverse=True)~return vs[1] if len(vs)>1 else None
+Mos asosiy nashrlar|q o‘rnatilgan bo‘lsa uning asosiy raqami bilan bir xil katalog versiyalarini takrorsiz sonli tartibda bering.|sorted({v for v in c.get(q,[]) if q in d and ver(v)[0]==ver(d[q])[0]},key=ver)
+Pip eksportidan juftliklar|Har bir o‘rnatilgan paket uchun (nom, asosiy versiya soni) juftliklarini nom bo‘yicha saralang.|[(k,ver(d[k])[0]) for k in sorted(d)]
+Nashrni chekinish tanlovi|q ning o‘rnatilganidan kichik eng katta katalog versiyasini yoki None qaytaring.|max((v for v in c.get(q,[]) if q in d and ver(v)<ver(d[q])),key=ver,default=None)
+Paketni qayta tiklash|q ning ayni o‘rnatilgan versiyasi katalogda mavjud bo‘lsa aniq pin, aks holda None qaytaring.|q+'=='+d[q] if q in d and d[q] in c.get(q,[]) else None
+Inventarni yangilash rejasi|Yangilanishi mumkin bo‘lgan paketlarga nom tartibida eng yangi nom==versiya yozuvlarini bering.|[k+'=='+max(c[k],key=ver) for k in sorted(d) if any(ver(v)>ver(d[k]) for v in c.get(k,[]))]
+Paket nomini moslashtirish|Harf registrini tenglashtirib, -, _ va nuqtani bir xil - deb olib q ga mos o‘rnatilgan nomlarni saralang. Ajratgichlar ketma-ket kelmaydi.|norm=lambda s:s.lower().replace('_','-').replace('.','-')~return sorted(k for k in d if norm(k)==norm(q))
+Versiya pog‘onasi|q uchun o‘rnatilgandan katta eng yaqin versiyani yoki None qaytaring.|min((v for v in c.get(q,[]) if q in d and ver(v)>ver(d[q])),key=ver,default=None)
+Katalogning asosiy shoxlari|q uchun har asosiy raqamga o‘sha shoxdagi eng yangi versiyani lug‘atda bering.|vs=c.get(q,[])~return {m:max((v for v in vs if ver(v)[0]==m),key=ver) for m in {ver(v)[0] for v in vs}}
+Indeksdagi egizak nashrlar|Har paket uchun katalogda takror yozilgan versiyalarni takrorsiz sonli tartibda bering. Takrorsiz paketlarni kiritmang.|return_map={}~for k,vs in c.items():~    dup=sorted({v for v in vs if vs.count(v)>1},key=ver)~    if dup: return_map[k]=dup~return return_map
+Pip yangilanish toifasi|q uchun eng yangi nashr o‘rnatilgandan baland bo‘lsa o‘zgargan birinchi qismga qarab major, minor yoki patch bering. Aks holda None.|if q not in d or not c.get(q): return None~old=ver(d[q])~new=max(map(ver,c[q]))~return next((name for name,a,b in zip(('major','minor','patch'),old,new) if a!=b),None) if new>old else None
+Muzlatilgan muhit auditi|O‘rnatilgan versiyasi katalogda aynan mavjud bo‘lmagan paketlarning nomlarini saralang.|sorted(k for k,v in d.items() if v not in c.get(k,[]))
+Yangi asosiy versiyaga o‘tmaslik|Har o‘rnatilgan paket uchun o‘sha asosiy raqamdagi eng yangi nashrni tanlang. Faqat amalda yuqorilaydiganlarini lug‘atga yozing.|out={}~for k,old in d.items():~    vs=[v for v in c.get(k,[]) if ver(v)[0]==ver(old)[0] and ver(v)>ver(old)]~    if vs: out[k]=max(vs,key=ver)~return out
+Pip katalogining umumiy versiyalari|Katalogdagi kamida ikki xil paketda uchragan versiyalarni takrorsiz sonli tartibda bering.|sorted({v for vs in c.values() for v in vs if sum(v in xs for xs in c.values())>=2},key=ver)
+Paket holati hisobot jadvali|Har o‘rnatilgan paket uchun (nom, hozirgi, katalogdagi eng yangi yoki None) qatorlarini nom bo‘yicha saralang.|[(k,d[k],max(c.get(k,[]),key=ver,default=None)) for k in sorted(d)]

@@ -1,0 +1,30 @@
+Sarlavha satrini oʻqish|read|Birinchi satrni oxiridagi LF bilan birga qaytaring. Boʻsh faylda boʻsh matn.|return f.readline()
+Ikkinchi satrga oʻtish|read|Ikkinchi satrni oxiridagi LF bilan qaytaring. Mavjud boʻlmasa boʻsh satr.|f.readline()~return f.readline()
+Matn oqimi uzunligi|read|Butun matn belgilarini, LF larni ham qoʻshib sanang.|return len(f.read())
+Uch belgili namuna|read|Oqim boshidan koʻpi bilan uch belgini oʻqing.|return f.read(3)
+Boʻsh oqim belgisi|read|Birinchi oʻqishda hech bir belgi kelmasa True qaytaring.|return f.read(1)==''
+Oxirgi belgi keshda|read|Oxirgi belgini, boʻsh oqimda None qaytaring.|s=f.read()~return s[-1] if s else None
+Qatorlar iteratorini sanash|read|Fayl iteratsiyasi nechta satr berishini hisoblang.|return sum(1 for line in f)
+Tabli maydon mavjudligi|read|Matnda haqiqiy tab belgisi borligini aniqlang.|return '\t' in f.read()
+Izoh satrlari nazorati|read|Chetlari tozalangach # bilan boshlanadigan satrlar sonini bering.|return sum(l.strip().startswith('#') for l in f)
+Birinchi soʻz maʼlumoti|read|Matndagi birinchi soʻzni, soʻz boʻlmasa None qaytaring. Ajratish split qoidasi boʻyicha.|v=f.read().split()~return v[0] if v else None
+Boshidan qayta oʻqish|read|Birinchi 2 belgini oʻqing, seek(0) bilan qayting va 4 belgini oʻqing. Ikkala natija kortej boʻlsin.|a=f.read(2)~f.seek(0)~return a,f.read(4)
+Kursor joyini qaytarish|read|Birinchi satrni oʻqigach (satr, tell() pozitsiyasi) ni qaytaring.|a=f.readline()~return a,f.tell()
+Oxirgi mazmunli satr|read|Chetlari tozalanganda boʻsh boʻlmagan eng soʻnggi satrni tozalangan holda qaytaring. Hech biri boʻlmasa None.|v=[l.strip() for l in f if l.strip()]~return v[-1] if v else None
+Fayl ichidagi raqamlar|read|Oqimdagi ASCII raqam belgilarini tartibda bir satrga yigʻing.|return ''.join(c for c in f.read() if c in '0123456789')
+Satrlarni raqamlab olish|read|Har qator uchun (1 asosli indeks, oxirgi LF olib tashlangan matn) qaytaring. Boshqa boʻshliq saqlansin.|return [(i,l.removesuffix('\n')) for i,l in enumerate(f,1)]
+Eng uzun fayl qatori|read|LF olib tashlangach eng uzun satrni qaytaring. Tenglikda birinchi. Boʻsh oqim uchun None.|return max((l.removesuffix('\n') for l in f),key=len,default=None)
+Fayldagi kalit satr|read|Birinchi = belgisi bor satrda shu belgidan oldingi qismni tozalab bering. Mos satr boʻlmasa None.|return next((l.partition('=')[0].strip() for l in f if '=' in l),None)
+Ikki belgili oʻqish bloklari|read|read(2) bilan ketma-ket bloklar roʻyxatini oling. Oxirgi qisqa blok saqlansin, boʻsh blok olinmasin.|v=[]~while True:~    s=f.read(2)~    if not s: break~    v.append(s)~return v
+Oqimdan nusxa matni|read|Har yangi qator LF oʻrniga / yozilgan bitta satr qaytaring. Oxirgi LF ham almashtiriladi.|return f.read().replace('\n','/')
+Sarlavhadan keyingi maʼlumot|read|Birinchi qator sarlavha. Qolgan matnni oʻzgarishsiz qaytaring.|f.readline()~return f.read()
+Qator sonlarining jamlanmasi|read|Har qatorni int bilan oʻqing. Yaroqlilar yigʻindisi va yaroqsizlar sonini qaytaring.|j=bad=0~for l in f:~    try: j+=int(l)~    except ValueError: bad+=1~return j,bad
+Takrorlangan satrlar manzili|read|LF ni olib, har satrning birinchi uchrashidan keyingi nusxalarining 1 asosli indekslarini qaytaring.|seen=set()~out=[]~for i,l in enumerate(f,1):~    s=l.removesuffix('\n')~    if s in seen: out.append(i)~    seen.add(s)~return out
+Jadval faylidagi ustunlar|read|Har qatorning oxirgi LF sini olib, tab bilan ajratilgan maydonlar sonini roʻyxat qiling. Boʻsh qator bitta maydon.|return [len(l.removesuffix('\n').split('\t')) for l in f]
+Matn ichidagi boʻlimlar|read|Boʻsh yoki faqat boʻshliqdan iborat qatorlar abzas ajratadi. Har abzasdagi satrlar sonini roʻyxat qiling.|out=[]~n=0~for l in f:~    if l.strip(): n+=1~    elif n:~        out.append(n)~        n=0~if n: out.append(n)~return out
+Izohdan keyingi matn|read|Har satrdan birinchi # va undan keyingi qismini oʻchiring, qolganini strip qiling. Faqat boʻsh boʻlmagan natijalarni roʻyxat qiling.|out=[]~for l in f:~    s=l.partition('#')[0].strip()~    if s: out.append(s)~return out
+Faylning ikki cheti|read|Birinchi va oxirgi satrni LF siz juft qilib qaytaring. Faqat bitta satr boʻlsa ikkala qism teng. Boʻsh faylda None.|v=[l.removesuffix('\n') for l in f]~return (v[0],v[-1]) if v else None
+Belgilar boʻyicha ofset|read|Har satr boshidan oldin necha belgi oʻqilganini roʻyxat qiling. LF bir belgi hisoblanadi.|out=[]~pos=0~for l in f:~    out.append(pos)~    pos+=len(l)~return out
+Fayldan kalitlar importi|read|= bor satrni birinchi = boʻyicha ajrating, kalit va qiymatni strip qiling. Boʻsh kalit tashlansin. Takrorda oxirgi qiymat qolsin. Lugʻat qaytsin.|d={}~for l in f:~    k,sep,v=l.partition('=')~    if sep and k.strip(): d[k.strip()]=v.strip()~return d
+Birinchi format xatosida yopish|read|Butun son qatorlarini yigʻing. Birinchi yaroqsiz satrda (jami,1 asosli indeks) bilan darhol chiqing. Hammasi toʻgʻri boʻlsa (jami,None).|j=0~for i,l in enumerate(f,1):~    try: j+=int(l)~    except ValueError: return j,i~return j,None
+Qator yozuvlarining hisoboti|read|Uch qiymat qaytaring: barcha satrlar soni, strip qilinganda boʻsh qatorlar soni, eng uzun LF siz satrning uzunligi (boʻsh faylda 0).|v=[l.removesuffix('\n') for l in f]~return len(v),sum(not l.strip() for l in v),max(map(len,v),default=0)

@@ -1,0 +1,30 @@
+Kuniga ikki daqiqa qoʻshish|n|Birinchi kuni 5 minut va keyingi har kuni 2 minut koʻproq. Dastlabki n kunning jami minutini sikl bilan qaytaring.|return sum(5+2*i for i in range(n))
+Har uchinchi qadamda dam|n|1..n ichidagi dam olish (3 ga karrali) qadamlar roʻyxatini qaytaring.|return list(range(3,n+1,3))
+Soatni teskari sanash belgisi|n|n dan 0 gacha 2 qadam kamayib boradigan manfiy boʻlmagan sonlar roʻyxatini qaytaring.|return list(range(n,-1,-2))
+Toq qavat chiroqlari|n|1..n ichida toq qavatlarning raqamlarini jamlang.|return sum(range(1,n+1,2))
+Navbatchi aylanishi|n|n kunlik A,B,C navbatchilik satrini qaytaring. Birinchi kun A.|return ''.join('ABC'[i%3] for i in range(n))
+Birinchi kub chegarasi|n|Kubi n dan qatʼiy katta eng kichik musbat butun sonni sikl bilan toping.|i=1~while i**3<=n: i+=1~return i
+Boʻlib borilgan daraxt|n|Har qadamda n ni 2 ga butun boʻling. Nolga yetguncha olingan musbat qiymatlarni, boshlangʻich qiymat bilan, qaytaring.|out=[]~while n:~    out.append(n)~    n//=2~return out
+Kunlik foyda belgisi|arr|Har yozuv musbat, nol yoki manfiy boʻlishiga qarab +,0,- belgilaridan iborat bitta satr qaytaring.|return ''.join('+' if x>0 else '-' if x<0 else '0' for x in a)
+Ballardan ketma-ket ayirish|arr|Boshlangʻich hisob 100. Har qiymatni ayiring; manfiy yozuv hisobni oshiradi. Oxirgi hisobni qaytaring.|bal=100~for x in a: bal-=x~return bal
+Birinchi 0 gacha xarajat|arr|Birinchi nolga qadar barcha qiymatlarni qoʻshing. Nol yoʻq boʻlsa hammasini qoʻshing.|total=0~for x in a:~    if x==0: break~    total+=x~return total
+Raqamni qayta tiklash qadamlari|n|1 dan n gacha sonlarni matn sifatida yonma-yon yozing. Yakunda necha belgi chiqadi?|return sum(len(str(i)) for i in range(1,n+1))
+Har bir uchlik uchun belgi|arr|Har toʻliq uchta ketma-ket yozuvni (kesishmaydigan) yigʻib natija roʻyxatiga qoʻshing. Yakuniy chala guruh tashlanadi.|return [sum(a[i:i+3]) for i in range(0,len(a)-2,3)]
+Birinchi marta oʻrtachadan oshish|arr|Butun roʻyxat oʻrtachasidan yuqori birinchi qiymat indeksini qaytaring, topilmasa −1.|return next((i for i,x in enumerate(a) if x*len(a)>sum(a)),-1)
+Raqam qatorining tekis oraligʻi|arr|Ketma-ket teng qoʻshni juftlar sonini emas, uzunligi kamida 2 boʻlgan teng qiymatli guruhlar sonini qaytaring.|run=0~groups=0~for i,x in enumerate(a):~    run=run+1 if i and x==a[i-1] else 1~    if run==2: groups+=1~return groups
+Limitdan oshgan birinchi qadam|n|1,2,3,... sonlarni ketma-ket qoʻshing. Yigʻindi n dan qatʼiy oshgan qadam raqami va yigʻindini [qadam,jami] qilib bering.|i=total=0~while total<=n:~    i+=1~    total+=i~return [i,total]
+Takrorlar orasidagi yozuvlar|arr|Bir qiymat qayta kelganida avvalgi nusxasi bilan orasida nechta yozuv borligini natijaga qoʻshing. Faqat qaytishlar uchun yozing.|last={}~out=[]~for i,x in enumerate(a):~    if x in last: out.append(i-last[x]-1)~    last[x]=i~return out
+Qadamlar bo‘yicha ikkilik chiroq|n|1..n sonlari ichida ikkilik yozuvida aynan bitta 1 boʻlganlarini qaytaring.|out=[]~p=1~while p<=n:~    out.append(p)~    p*=2~return out
+Ustma-ust juftlarning balansi|arr|Har qoʻshni juft yigʻindisi musbat boʻlgan indekslarning birinchisini (juft boshini) roʻyxat qilib qaytaring.|return [i for i in range(len(a)-1) if a[i]+a[i+1]>0]
+Koʻpayuvchi yozuvlar soni|n|1 dan n gacha har sonning musbat boʻluvchilari sonini ketma-ket roʻyxatga yozing.|return [sum(i%j==0 for j in range(1,i+1)) for i in range(1,n+1)]
+Yuborishlar orasidagi tanaffus|arr|Nol boʻlmagan ikki yozuv orasida kelgan eng uzun nol ketma-ketligini toping. Boshi yoki oxiridagi nollar hisoblanmaydi.|best=run=0~started=False~for x in a:~    if x:~        if started: best=max(best,run)~        started=True~        run=0~    elif started: run+=1~return best
+Qaytalanuvchi ikki faza|n|Dastlab qiymat 1. Toq qadamda 3 qoʻshing, juft qadamda 2 ga koʻpaytiring. n qadamdan soʻng natijani bering.|x=1~for i in range(1,n+1): x=x+3 if i%2 else x*2~return x
+Yigʻindisi juft oraliqlar|arr|Boʻsh boʻlmagan uzluksiz qismlar orasida yigʻindisi juft boʻlganlari nechta?|count=0~for i in range(len(a)):~    total=0~    for x in a[i:]:~        total+=x~        count+=int(total%2==0)~return count
+Eng katta sakrash boshlanishi|arr|Qoʻshni ikki qiymatning mutlaq farqi eng katta joyning chap indeksini qaytaring. Tenglikda avvalgisi. Juft yoʻq boʻlsa −1.|return max(range(len(a)-1),key=lambda i:abs(a[i+1]-a[i]),default=-1)
+Joyida toʻxtagan ketma-ketlik|arr|Boshlangʻich balans 0. Birinchi marta oldin uchragan balansga qaytganda nechanchi yozuv qayta ishlanganini qaytaring (1 dan). Hech qaytmasa 0.|seen={0}~bal=0~for i,x in enumerate(a,1):~    bal+=x~    if bal in seen: return i~    seen.add(bal)~return 0
+Musbat boʻlak tushumlari|arr|Nol yoki manfiy qiymatlar kunlar guruhini uzadi. Har maksimal musbat uzluksiz guruh yigʻindisini qaytaring.|out=[]~total=0~for x in a+[0]:~    if x>0: total+=x~    elif total:~        out.append(total)~        total=0~return out
+Qoʻshma jadval diagonallari|n|1..n koʻpaytirish jadvalining ikki diagonali birlashmasidagi qiymatlarni qoʻshing. Markazni ikki marta sanamang.|total=0~for i in range(1,n+1):~    total+=i*i~    j=n+1-i~    if i!=j: total+=i*j~return total
+Qisqa o‘sish yozuvlari|arr|Har bir qatʼiy oʻsuvchi maksimal uzluksiz boʻlak uzunligini qaytaring. Bitta sonli boʻlak ham kiradi.|out=[]~for i,x in enumerate(a):~    if i and x>a[i-1]: out[-1]+=1~    else: out.append(1)~return out
+Ikki kvadrat yigʻindisi|n|i va j manfiy emas, i≤j. i²+j²=n boʻlgan [i,j] larni i oʻsish tartibida toping.|return [[i,j] for i in range(n+1) for j in range(i,n+1) if i*i+j*j==n]
+Sarfning eng past nuqtasi|arr|Boshlangʻich balans 0, har yozuv qoʻshiladi. Eng past balans va unga birinchi yetgan yozuv raqamini [balans,raqam] qaytaring. Boshlanish 0-raqam.|low=bal=pos=0~for i,x in enumerate(a,1):~    bal+=x~    if bal<low: low,pos=bal,i~return [low,pos]
+Almashinuvchi sikl uzunligi|arr|Qoʻshni qiymatlari bir musbat, biri manfiy boʻlgan eng uzun uzluksiz boʻlak uzunligini toping. Nol boʻlakka kirmaydi.|best=run=0~prev=0~for x in a:~    run=0 if x==0 else run+1 if x*prev<0 else 1~    best=max(best,run)~    prev=x~return best

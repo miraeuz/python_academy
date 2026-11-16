@@ -1,0 +1,30 @@
+Satr minimumlarining jami|mat|Har satrdagi eng kichik elementlarni qoʻshing.|return sum(min(row) for row in m)
+Ustun oxiridagi yigʻindi|mat|Oxirgi ustun qiymatlari yigʻindisini qaytaring.|return sum(row[-1] for row in m)
+Nol kataklarning xaritasi|mat|Nol qiymatli kataklarning [satr,ustun] manzillarini qatorlab chiqaring. Indekslar 0 dan.|return [[i,j] for i,row in enumerate(m) for j,v in enumerate(row) if v==0]
+Satrlar boʻyicha energiya|mat|Har satrning kvadratlar yigʻindisini roʻyxat qilib qaytaring.|return [sum(x*x for x in row) for row in m]
+Kataklar soni va shakli|mat|Jadvalni [satr soni, ustun soni, katak soni] bilan tavsiflang.|return [len(m),len(m[0]),len(m)*len(m[0])]
+Ish haqi yuqori ustun|mat|Har ustundagi eng katta qiymatlarni qaytaring.|return [max(c) for c in zip(*m)]
+Kirish tartibini vertikal qilish|mat|Jadvalni ustunma-ustun, yuqoridan pastga bitta roʻyxatga yozing.|return [x for col in zip(*m) for x in col]
+Boʻsh qatordagi joylar|mat|Butun satri nol boʻlgan satrlar indekslarini qaytaring.|return [i for i,row in enumerate(m) if not any(row)]
+Eng chekka toʻrt kod|mat|[yuqori chap,yuqori oʻng,pastki chap,pastki oʻng] qiymatlarini qaytaring. Bitta katak bir necha burchakka mos boʻlishi mumkin.|return [m[0][0],m[0][-1],m[-1][0],m[-1][-1]]
+Satr boʻyicha noldan oshish|mat|Har qatorda musbat sonlar sonini chiqaring.|return [sum(x>0 for x in row) for row in m]
+Raqamlashni pastdan boshlash|mat|Jadval satrlarining tartibini teskarilang. Har satrdagi ustun tartibini saqlang.|return m[::-1]
+Yarim aylantirilgan sxema|mat|Jadvalni 180 daraja aylantirib qaytaring.|return [row[::-1] for row in reversed(m)]
+Satrlar bir xilmi|mat|Birinchi satrga aynan teng keyingi satrlar nechta?|return sum(row==m[0] for row in m[1:])
+Ustunlarning nol zaxirasi|mat|Faqat nollardan iborat ustunlarning indekslarini toping.|return [j for j,col in enumerate(zip(*m)) if not any(col)]
+Chekka satrlararo tafovut|mat|Har ustunda pastki qiymatdan yuqori qiymatni ayirib roʻyxat qaytaring.|return [b-a for a,b in zip(m[0],m[-1])]
+Kichikdan kattaga qatorlar|mat|Har satrni mustaqil oʻsish tartibida saralab yangi jadval tuzing.|return [sorted(row) for row in m]
+Roʻyxatda chet qiymat qidiruvi|mat|Jadval maksimumining birinchi uchrashuvini [satr,ustun] bilan qaytaring. Qatorlab qidiring.|v=max(max(row) for row in m)~return next([i,row.index(v)] for i,row in enumerate(m) if v in row)
+Ustunli o‘rtacha balandlik|mat|Har ustundagi qiymatlar oʻrtachasini pastga butun yaxlitlab qaytaring.|return [sum(col)//len(col) for col in zip(*m)]
+Asosiy diagonalgacha farq|mat|Har katakni satr va ustun indekslari farqining moduliga koʻpaytirib hosil boʻlgan jadvalni qaytaring.|return [[v*abs(i-j) for j,v in enumerate(row)] for i,row in enumerate(m)]
+Manfiylar bilan ustun qirqish|mat|Kamida bitta manfiy qiymati bor har ustunni butunlay olib tashlang. Satrlar soni saqlansin.|keep=[j for j,col in enumerate(zip(*m)) if min(col)>=0]~return [[row[j] for j in keep] for row in m]
+Har qatorning oʻrtacha belgisi|mat|Har katak oʻz satrining oʻrtachasidan qatʼiy katta boʻlsa 1, aks holda 0 qilib yangi jadval qaytaring.|return [[int(x*len(row)>sum(row)) for x in row] for row in m]
+Ichki chuqurlar koordinatasi|mat|Jadval chetida boʻlmagan va toʻrtta bevosita qoʻshnisidan qatʼiy kichik kataklarni [satr,ustun] tartibida chiqaring.|out=[]~for i in range(1,len(m)-1):~    for j in range(1,len(m[0])-1):~        if m[i][j]<min(m[i-1][j],m[i+1][j],m[i][j-1],m[i][j+1]): out.append([i,j])~return out
+Toʻldirilgan satrlar chegarasi|mat|Kamida bitta musbat qiymat uchragan eng yuqori va eng past satr indekslarini qaytaring. Musbat yoʻq boʻlsa [].|ids=[i for i,row in enumerate(m) if max(row)>0]~return [ids[0],ids[-1]] if ids else []
+Raqamli transpozitsiya farqi|mat|Jadvalning yuqori chapdagi eng katta kvadrat qismini oling. Simmetrik juftlardan qiymatlari farq qiladiganlarini bir martadan sanang.|n=min(len(m),len(m[0]))~return sum(m[i][j]!=m[j][i] for i in range(n) for j in range(i))
+Diagonal guruhlar yigʻindisi|mat|i+j teng boʻlgan kataklarning yigʻindilarini i+j oʻsishi boʻyicha roʻyxat qilib qaytaring.|out=[0]*(len(m)+len(m[0])-1)~for i,row in enumerate(m):~    for j,v in enumerate(row): out[i+j]+=v~return out
+Satr roʻyxatida birinchi yangilik|mat|Har bir satrda avvalgi satrlarda umuman kelmagan turli qiymatlar sonini qaytaring.|seen=set()~out=[]~for row in m:~    now=set(row)~    out.append(len(now-seen))~    seen.update(now)~return out
+Gorizontal segmentlar maksimumi|mat|Har bir satrdagi eng uzun teng qiymatli uzluksiz segment uzunligini qaytaring.|out=[]~for row in m:~    run=best=1~    for j in range(1,len(row)):~        run=run+1 if row[j]==row[j-1] else 1~        best=max(best,run)~    out.append(best)~return out
+Toʻrt katakli muvozanat|mat|Har 2×2 kvadratda ikkala diagonal yigʻindisi teng boʻlsa sanang. Yetarli oʻlcham boʻlmasa 0.|return sum(m[i][j]+m[i+1][j+1]==m[i+1][j]+m[i][j+1] for i in range(len(m)-1) for j in range(len(m[0])-1))
+Qator va ustun kesishuvi|mat|Katak oʻz qatorida maksimal va oʻz ustunida minimal boʻlsa uning manzilini chiqaring. Tengliklar mos. Qatorlab sanang.|mins=[min(col) for col in zip(*m)]~return [[i,j] for i,row in enumerate(m) for j,v in enumerate(row) if v==max(row) and v==mins[j]]
+Pastdan yuqoriga optimal yoʻl|mat|Pastki satrning istalgan katagidan boshlang. Har qadam yuqoriga, xuddi shu yoki qoʻshni ustunga. Yuqori satrgacha eng katta jami qiymatni qaytaring.|best=m[-1][:]~for row in reversed(m[:-1]):~    best=[x+max(best[max(0,j-1):j+2]) for j,x in enumerate(row)]~return max(best)

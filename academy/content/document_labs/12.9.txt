@@ -1,0 +1,30 @@
+Ombor CQS sanog‘i|So‘rov. Ombordagi kalitlar sonini bering.|len(d)
+CQS bitta mahsulot|So‘rov. q mavjud bo‘lsa qiymatini, aks holda 0 ni bering.|d.get(q,0)
+Mahsulot mavjudlik so‘rovi|So‘rov. q kaliti omborda bormi?|q in d
+Ombor nomlari so‘rovi|So‘rov. Kalitlarni alifbo tartibida bering.|sorted(d)
+Ombor qoldiqlari yig‘indisi|So‘rov. Barcha qiymatlarni jamlang.|sum(d.values())
+Ombor yozuvi buyrug‘i|Buyruq. q ning qiymatini n qilib belgilang.|d[q]=n
+Ombor qo‘shish buyrug‘i|Buyruq. q qoldig‘iga n qo‘shing. Yangi kalit noldan boshlansin.|d[q]=d.get(q,0)+n
+Ombor o‘chirish buyrug‘i|Buyruq. q bor bo‘lsa uni o‘chiring.|d.pop(q,None)
+Ombor bo‘sh qoldiq belgisi|So‘rov. Mavjud q qiymati nol bo‘lsa True, yo‘q bo‘lsa False.|d.get(q)==0
+Ombor zaxirasini ochish|Buyruq. q yo‘q bo‘lsagina boshlang‘ich n qiymatini yozing.|d.setdefault(q,n)
+Ombor chegarasi so‘rovi|So‘rov. Qiymati n dan past bo‘lgan kalitlarni saralang.|sorted(k for k,v in d.items() if v<n)
+CQS ombor yetakchisi|So‘rov. Eng ko‘p qoldiqli kalit, tenglikda alifbo bo‘yicha birinchi yoki None.|min(d,key=lambda k:(-d[k],k),default=None)
+Ombor chegirma tuzatishi|Buyruq. q mavjud bo‘lsa qiymatini n ga kamaytiring, lekin 0 dan pastga tushirmang. n nomanfiy qismi ishlatilsin.|if q in d: d[q]=max(0,d[q]-max(n,0))
+Ombor bo‘shlarini tozalash|Buyruq. Qiymati nol bo‘lgan barcha yozuvlarni o‘chiring.|for k in list(d):~    if d[k]==0: del d[k]
+CQS saralangan nusxa|So‘rov. (kalit,qiymat) juftliklarini qiymat o‘sishi, so‘ng kalit bo‘yicha bering.|sorted(d.items(),key=lambda p:(p[1],p[0]))
+Nomanfiy ombor buyrug‘i|Buyruq. Manfiy qiymatlarni 0 ga almashtiring.|for k in d: d[k]=max(d[k],0)
+Ombor ajratish so‘rovi|So‘rov. Kalitlar q bilan boshlanadigan qismning yangi lug‘atini qaytaring.|{k:v for k,v in d.items() if k.startswith(q)}
+CQS ombor sig‘imi|Buyruq. Barcha musbat qoldiqlarni max(0,n) chegarasiga tushiring. Nol va manfiylar saqlansin.|for k in d: d[k]=min(d[k],max(0,n))
+Ombor qayta buyurtma hajmi|So‘rov. Har kalit qoldig‘ini kamida n ga yetkazish uchun jami qancha qo‘shish kerak?|sum(max(0,n-v) for v in d.values())
+Mavjud ombor kalitini ko‘paytirish|Buyruq. Faqat q mavjud bo‘lsa qiymatini n ga ko‘paytiring.|if q in d: d[q]*=n
+Ombor harakatini oldindan ko‘rish|So‘rov. (kalit,farq) harakatlari ro‘yxatini d nusxasiga qo‘llang va taxminiy holatni bering. Yangi kalit noldan boshlanadi.|out=d.copy()~for k,x in a: out[k]=out.get(k,0)+x~return out
+Ombor harakatlarini bajarish|Buyruq. (kalit,farq) harakatlarini berilgan tartibda d ga qo‘llang, yangi kalit noldan boshlanadi.|for k,x in a: d[k]=d.get(k,0)+x
+Yetishmaydigan ombor harakati|So‘rov. Noldan pastga olib boradigan birinchi harakat indeksini yoki None qaytaring. Oldingi harakatlar hisobga olinsin.|out=d.copy()~for i,(k,x) in enumerate(a):~    out[k]=out.get(k,0)+x~    if out[k]<0: return i~return None
+Omborga atomar kirim|Buyruq. Agar biror harakat o‘z kalitini noldan pastga olib borsa hech bir harakat qo‘llanmasin. Aks holda barchasi bajarilsin.|out=d.copy()~for k,x in a:~    out[k]=out.get(k,0)+x~    if out[k]<0: return~d.update(out)
+Omborni ikki kalitga o‘tkazish|Buyruq. q dan «zaxira» kalitiga n o‘tkazing. Faqat q boshqa nom, n musbat va mablag‘ yetarli bo‘lganda bajaring.|if q!='zaxira' and n>0 and d.get(q,0)>=n:~    d[q]-=n; d['zaxira']=d.get('zaxira',0)+n
+Ombor harakatlar farqi|So‘rov. Har kalit uchun harakatlarning sof yig‘indisini bering. Sof yig‘indisi nol kalitlar kirmasin.|out={}~for k,x in a: out[k]=out.get(k,0)+x~return {k:v for k,v in out.items() if v}
+Ombor balans kuzatuvi|So‘rov. Har harakatdan keyin aynan shu kalitning yangi qiymatini ro‘yxat qilib bering.|state=d.copy(); out=[]~for k,x in a:~    state[k]=state.get(k,0)+x; out.append(state[k])~return out
+Ombordan ortiqcha taqsimlash|Buyruq. q dan boshqa har kalitning max(0,n) dan ortgan qismini q ga yig‘ing. Ortiqcha bo‘lmasa q ni yaratmang.|total=0~for k in list(d):~    if k!=q and d[k]>max(0,n):~        total+=d[k]-max(0,n); d[k]=max(0,n)~if total: d[q]=d.get(q,0)+total
+Ombor harakatlar taqqoslash|So‘rov. Barcha harakatlarni nusxaga qo‘llab, asl holat bilan yakuniy holatda qiymati turlicha kalitlarni saralang. Yo‘q kalit 0 deb olinadi.|out=d.copy()~for k,x in a: out[k]=out.get(k,0)+x~return sorted(k for k in out if out[k]!=d.get(k,0))
+Ombor buyruq va rad jurnali|Buyruq. Har harakatni tartibida ko‘ring. Kalitning yangi qiymati manfiy bo‘lsa uni tashlang, boshqalarini qo‘llang. Manfiy bo‘lib rad etilgan yangi kalit yaratilmasin.|for k,x in a:~    val=d.get(k,0)+x~    if val>=0: d[k]=val

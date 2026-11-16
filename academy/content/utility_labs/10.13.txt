@@ -1,0 +1,30 @@
+Hisobotchi dastur chiqishi|Standart chiqish matnini aynan bering.|r.stdout
+Ish yakunining raqami|Qaytish kodini bering.|r.returncode
+Hisobotchi xato oqimi|Xato oqimi matnini aynan bering.|r.stderr
+Jarayon muvaffaqiyat belgisi|Kod nol bo‘lsa True qaytaring.|r.returncode==0
+Ishchi chiqish satrlari|Standart chiqishni splitlines bilan satrlarga ajrating.|r.stdout.splitlines()
+Chiqish oxiridagi bo‘shliq|Standart chiqishning oxiridagi bo‘shliqlarni olib tashlang.|r.stdout.rstrip()
+Ikki oqim uzunligi|Standart va xato chiqishlarning belgi sonlarini juftlikda bering.|(len(r.stdout),len(r.stderr))
+Jarayonning birinchi javobi|Birinchi stdout satri yoki None qaytaring.|next(iter(r.stdout.splitlines()),None)
+Jarayon xabar berganmi|stderr bo‘shliqlarni qirqishdan keyin ham bo‘sh emasligini qaytaring.|bool(r.stderr.strip())
+Chiqish so‘zlari hisobi|Stdout ichidagi so‘zlar sonini qaytaring.|len(r.stdout.split())
+Nosozlik xabari tanlovi|Kod nol bo‘lsa stdout, aks holda stderr ni qirqib qaytaring.|(r.stdout if r.returncode==0 else r.stderr).strip()
+Jarayon matn raqamlari|Stdout satrlaridan int bilan o‘qiladiganlarini butun sonlar ko‘rinishida bering.|out=[]~for x in r.stdout.splitlines():~    try: out.append(int(x))~    except ValueError: pass~return out
+Oqimdagi ogohlantirishlar|Ikkala oqimdan WARN bilan boshlangan satrlarni yig‘ing, stdout birinchi.|[x for text in (r.stdout,r.stderr) for x in text.splitlines() if x.startswith('WARN')]
+Ijro hisobotining oxiri|Stdout ichidagi oxirgi mazmunli satrni qirqib bering; yo‘q bo‘lsa None.|next((x.strip() for x in reversed(r.stdout.splitlines()) if x.strip()),None)
+Jarayonlararo ma’lumot satri|Stdout da = bor satrlarni birinchi = bo‘yicha ajrating. Kalit va qiymat chetlarini qirqing; takrorda oxirgisi ustun.|{x.partition('=')[0].strip():x.partition('=')[2].strip() for x in r.stdout.splitlines() if '=' in x}
+Natija oqimi takrorlari|Stdout ichidagi yonma-yon aynan teng satrlarni bitta nusxaga siqing.|v=r.stdout.splitlines()~return [x for i,x in enumerate(v) if not i or x!=v[i-1]]
+Qaytish holati toifasi|0 uchun ok, manfiy uchun signal, musbat uchun xato satrini bering.|'ok' if r.returncode==0 else 'signal' if r.returncode<0 else 'xato'
+Xatodagi satrlar xaritasi|Har bo‘sh bo‘lmagan stderr satri uchun uning 1 dan boshlangan satr raqamlarini lug‘atda bering.|v=r.stderr.splitlines()~return {x:[i for i,s in enumerate(v,1) if s==x] for x in v if x}
+Ijrodagi tasdiqlar|Stdout satrlarida OK so‘zi mustaqil so‘z sifatida kelgan indekslarni 0 dan bering.|[i for i,x in enumerate(r.stdout.splitlines()) if 'OK' in x.split()]
+Ikki oqimda umumiy so‘zlar|Stdout va stderr da uchragan umumiy so‘zlarni takrorsiz alifbo tartibida bering.|sorted(set(r.stdout.split()).intersection(r.stderr.split()))
+Vaqt chegarali chaqiruv|Buyruqni timeout=3 bilan bajaring. Natijada (kod,stdout) qaytaring.|TIME|(r.returncode,r.stdout)
+Jarayonga kiritish uzatish|Buyruqqa input=matn uzating. Stdout ni qaytaring.|INPUT|r.stdout
+Argumentni butun saqlash|Buyruq argumentlari oxiriga matnni bitta argument qilib qo‘shing, stdout va kod juftligini qaytaring.|ARG|(r.stdout,r.returncode)
+Jarayon uchun ish katalogi|cwd=matn bilan chaqiring; kod nol bo‘lsa stdout, aks holda stderr qaytaring.|CWD|r.stdout if r.returncode==0 else r.stderr
+Limitli ikkinchi urinish|Kod 1 bo‘lsa aynan bir marta o‘sha buyruqni takrorlang; oxirgi (kod,stdout) ni bering.|RETRY|(r.returncode,r.stdout)
+Ketma-ket hisobot dasturlari|Buyruqni bajaring. Kod nol bo‘lsa ikkinchi buyruq sifatida ayni argumentlarga --summary qo‘shib bajaring. Oxirgi stdout ni bering.|SUMMARY|r.stdout
+Jarayonga kichik quvur|Buyruqni bajaring; nol kodda ['hisobot','--read'] ga birinchi stdout ni input qilib uzating. Oxirgi ishlagan buyruqning kodini bering.|PIPE|r.returncode
+Jarayon vaqtini ushlash|timeout=2 bilan bajaring. TimeoutExpired sodir bo‘lsa «vaqt», aks holda qaytish kodini bering.|EXCEPT|r.returncode
+Chiqishdan fayl nomi tanlash|Kod nol bo‘lsa stdout dagi .txt bilan tugagan birinchi satrni ikkinchi ['hisobot',nom] buyrug‘iga bering. Ikkinchi bajarilsa uning stdout i, aks holda None.|FILE|r.stdout
+Jarayonlar ijro kundaligi|Asl buyruqni bajaring. Keyin birinchi kod nol bo‘lsa --save, boshqa holatda --log argumentini qo‘shib yana bajaring. Ikkala kodni ketma-ket ro‘yxatda bering.|LOG|[first,r.returncode]

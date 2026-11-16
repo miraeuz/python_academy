@@ -1,0 +1,30 @@
+Shaxsiy taklifnoma|Taklif matnidagi maydonlarni to‘ldiring. Yo‘q qiymat joyida o‘z maydoni qolsin.|t.safe_substitute(d)
+Qat’iy chek shabloni|Barcha qiymatlar bor bo‘lsa matnni, kalit yetishmasa None qaytaring.|try:~    return t.substitute(d)~except KeyError:~    return None
+Shablon asl nusxasi|Tayyor matn va asl shablonni juftlikda bering. Yo‘q maydonlar saqlansin.|(t.safe_substitute(d),s)
+Bo‘sh andoza belgisi|Qiymatlarni xavfsiz qo‘yib, natija bo‘sh satr ekanini tekshiring.|t.safe_substitute(d)==''
+Maydon borligini aniqlash|Shablonda aynan nom identifikatori bormi?| 'nom' in t.get_identifiers()
+Taklifnoma satrlari|Qiymatlarni xavfsiz qo‘ygandan keyin splitlines bo‘yicha satrlar ro‘yxatini qaytaring.|t.safe_substitute(d).splitlines()
+Tayyor yorliq uzunligi|Qiymatlarni xavfsiz qo‘yib, natijaning belgilar sonini bering.|len(t.safe_substitute(d))
+Shablondagi nomlar tartibi|Kerakli kalitlarni birinchi kelish tartibida, takrorsiz bering.|t.get_identifiers()
+Qirqilgan taklif matni|Qiymatlarni xavfsiz qo‘yib tayyor matnning ikki chetidagi bo‘shliqlarni olib tashlang.|t.safe_substitute(d).strip()
+Shablonli narx belgisi|Qiymatlarni xavfsiz qo‘yib, natijadagi dollar belgilarini sanang.|t.safe_substitute(d).count('$')
+Yetishmagan maydonlar ro‘yxati|Shablonda talab qilingan va lug‘atda yo‘q kalitlarni birinchi uchrash tartibida bering.|[k for k in t.get_identifiers() if k not in d]
+Ortiqcha anketa maydonlari|Lug‘atda berilgan, shablonda ishlatilmagan kalitlarni saralang.|sorted(set(d).difference(t.get_identifiers()))
+Shablon uchun zaxira yozuvi|Yo‘q maydonlar o‘rniga «?» qo‘yib tayyor matnni bering.|t.substitute({k:d.get(k,'?') for k in t.get_identifiers()})
+Ismsiz taklif kartasi|nom yo‘q bo‘lsa «mehmon» ishlating. Boshqa yetishmagan maydonlarni saqlang.|t.safe_substitute(dict({'nom':'mehmon'},**d))
+Bir xil yozuv uslubi|Faqat satr qiymatlarni katta harfga o‘tkazing, keyin maydonlarni xavfsiz to‘ldiring.|t.safe_substitute({k:v.upper() if isinstance(v,str) else v for k,v in d.items()})
+Shablondagi yashirilgan raqam|kod qiymati bor bo‘lsa, uning matndagi har bir belgisi o‘rniga * qo‘ying. Boshqa maydonlarni xavfsiz to‘ldiring.|t.safe_substitute(dict(d,kod='*'*len(str(d['kod']))) if 'kod' in d else d)
+Qiymatsiz maydon ogohlantirishi|Qiymati berilmagan yoki aynan bo‘sh satr bo‘lgan talab qilingan kalitlarni tartibida qaytaring.|[k for k in t.get_identifiers() if d.get(k,'')=='']
+Pul birligi bilan yorliq|sum kaliti bor bo‘lsa qiymatiga « so‘m» qo‘shing. Boshqa maydonlarni xavfsiz to‘ldiring.|t.safe_substitute(dict(d,sum=str(d['sum'])+' so‘m') if 'sum' in d else d)
+Shablon qatorlari o‘lchami|Xavfsiz to‘ldirilgan matndagi har satrning uzunligini qaytaring.|[len(x) for x in t.safe_substitute(d).splitlines()]
+Taklif kartasi nazorati|Tayyor matn va to‘liqlik belgisini qaytaring. Belgisi barcha maydonlarning kaliti lug‘atda borligiga bog‘liq.|(t.safe_substitute(d),all(k in d for k in t.get_identifiers()))
+Satrma-satr maydon xaritasi|Har bir asl satrdagi talab qilingan kalitlarni takrorsiz, uchrash tartibida bering.|[Template(x).get_identifiers() for x in s.splitlines()]
+Yig‘ma xatlar jurnali|Har kalitga u uchragan satr raqamlarini 1 dan boshlab lug‘atda bering.|{k:[i for i,x in enumerate(s.splitlines(),1) if k in Template(x).get_identifiers()] for k in t.get_identifiers()}
+Tayyor satrlar filtri|Faqat barcha talab qilingan qiymatlari bor satrlarni to‘ldirib ro‘yxatda qaytaring. Oddiy satrlar ham kirsin.|[Template(x).substitute(d) for x in s.splitlines() if all(k in d for k in Template(x).get_identifiers())]
+Ikki bosqichli taklifnoma|Ikkinchi qatlamda shablon bo‘lishi mumkin. Lug‘atni ishlatib safe_substitute ni ikki marta ketma-ket qo‘llang.|Template(t.safe_substitute(d)).safe_substitute(d)
+Qolgan o‘rinlar tekshiruvi|Birinchi xavfsiz almashtirishdan so‘ng hosil bo‘lgan matnni yangi shablon sifatida o‘qing va identifikatorlarini bering.|Template(t.safe_substitute(d)).get_identifiers()
+Ajratilgan shablon kalitlari|Talab qilingan kalitlarni (mavjudlar, yetishmaganlar) ro‘yxat juftligiga ajrating. Har birida uchrash tartibi.|([k for k in t.get_identifiers() if k in d],[k for k in t.get_identifiers() if k not in d])
+Shablonli hisobot satr raqami|Birinchi to‘liq to‘ldirib bo‘lmaydigan satr raqamini (1 dan), hammasi to‘liq bo‘lsa None qaytaring.|next((i for i,x in enumerate(s.splitlines(),1) if any(k not in d for k in Template(x).get_identifiers())),None)
+Anonim yorliq nusxasi|Qiymati berilgan har kalitni uchrash tartibidagi raqami bilan «M1», «M2» shaklida almashtiring. Raqamlashga yo‘q kalitlar ham kiradi; ular matnda o‘z holicha qoladi.|t.safe_substitute({k:'M'+str(i) for i,k in enumerate(t.get_identifiers(),1) if k in d})
+Shablon kengayish o‘lchovi|Har asl satrni alohida xavfsiz to‘ldiring va uzunlikning asl satrga nisbatan o‘zgarishini bering.|[len(Template(x).safe_substitute(d))-len(x) for x in s.splitlines()]
+Yorliqlarni guruhlash|Xavfsiz to‘ldirilgan aynan teng satrlarni guruhlang. Har natija matni uchun asl satr raqamlarini (1 dan) qaytaring.|rows=[Template(x).safe_substitute(d) for x in s.splitlines()]~return {v:[i for i,x in enumerate(rows,1) if x==v] for v in rows}

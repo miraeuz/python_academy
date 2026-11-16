@@ -1,0 +1,30 @@
+Xatning to‘liq nusxasi|Fayl matnini o‘z holicha qaytaring.|s
+Belgi va bayt|Matndagi belgilar soni va UTF-8 baytlari sonini juftlikda bering.|(len(s),len(s.encode()))
+Jo‘natma sarlavhasi|Birinchi satrni yoki satr yo‘q bo‘lsa None qaytaring.|a[0] if a else None
+Daftar satrlari|Satrlar sonini qaytaring. Yakuniy yangi satr belgisi ortiqcha satr yaratmaydi.|len(a)
+Yopuvchi satr belgisi|Fayl yangi satr belgisi bilan tugaydimi?|s.endswith('\n')
+Izohli qatorlar|Chet bo‘shliqlarini olib tashlaganda # bilan boshlanadigan satrlar sonini bering.|sum(x.strip().startswith('#') for x in a)
+Manzillarni tozalash|Har satrning chet bo‘shliqlarini olib tashlang va qolgan bo‘sh satrlarni tashlang.|[x.strip() for x in a if x.strip()]
+Matndagi tabulyatsiya|Tab belgisi qatnashgan satrlarning 1 dan boshlangan raqamlarini bering.|[i for i,x in enumerate(a,1) if '\t' in x]
+Oxirgi qayd matni|Bo‘shliqlarni qirqib, oxirgi mazmunli satrni yoki None qaytaring.|next((x.strip() for x in reversed(a) if x.strip()),None)
+Jurnaldagi so‘zlar|Bo‘shliq bilan ajratilgan so‘zlar umumiy sonini bering.|len(s.split())
+Satrlarga raqam yozish|Har satrni «1. matn» shaklida raqamlab natija fayliga yozing. Satrlar orasida yangi satr, oxirida qo‘shimcha belgi bo‘lmasin.|'\n'.join(f'{i}. {x}' for i,x in enumerate(a,1))
+Tablarni tekislash|Har tab belgisini ikki probelga almashtirib natija fayliga yozing.|s.replace('\t','  ')
+Izohsiz matn fayli|Qirqilganda # bilan boshlanadigan satrlarni chiqarib tashlang. Qolgan satrlarni yangi satr bilan birlashtirib natija fayliga yozing.|'\n'.join(x for x in a if not x.strip().startswith('#'))
+Ariza so‘zlarini ajratish|Har bir so‘zni natija faylining alohida satriga yozing; oxirida yangi satr qo‘shmang.|'\n'.join(s.split())
+Takrorlanmagan satrlar fayli|Aynan teng satrlarning birinchi nusxalarini tartibida natija fayliga yozing. Satrlarni yangi satr bilan ulang.|'\n'.join(dict.fromkeys(a))
+Maxsus qidiruv satrlari|Ichida registrdan qat’i nazar «ok» bor satr raqamlarini 1 dan boshlab vergul bilan natija fayliga yozing.|','.join(str(i) for i,x in enumerate(a,1) if 'ok' in x.lower())
+Teskari satrli nusxa|Satrlarni oxiridan boshiga yangi satr bilan birlashtirib natija fayliga yozing.|'\n'.join(reversed(a))
+Fayldagi chekka bo‘shliqlar|Har satrdan faqat oxirgi bo‘shliqlarni olib tashlab natija fayliga yozing. Satrlarni yangi satr bilan ulang.|'\n'.join(x.rstrip() for x in a)
+Jurnalga yakun yozish|Natija faylidagi avvalgi matnni saqlab, uning oxiriga manba fayl matnini aynan qo‘shing.|APPEND
+Satrlardan mundarija|# bilan boshlangan satrlarni oling. Birinchi # ni va chet bo‘shliqlarini olib, sarlavhalarni yangi satr bilan natija fayliga yozing.|'\n'.join(x[1:].strip() for x in a if x.startswith('#'))
+Matndagi paragraf o‘lchovi|Bo‘sh yoki probelli satr bilan ajratilgan har uzluksiz mazmunli satrlar guruhining uzunligini bering.|[next((j for j in range(i+1,len(a)) if not a[j].strip()),len(a))-i for i,x in enumerate(a) if x.strip() and (not i or not a[i-1].strip())]
+Xatdagi so‘z indeksi|Har kichik harfga o‘tkazilgan so‘z uchun u uchragan satr raqamlarini takrorsiz, 1 dan boshlab bering.|{w:[i for i,x in enumerate(a,1) if w in x.lower().split()] for w in s.lower().split()}
+Kvitansiya kalitlari|Ichida = bo‘lgan satrlarni birinchi = da bo‘ling. Kalit va qiymat chetini qirqing. Takror kalitda oxirgi qiymatni oling.|{x.partition('=')[0].strip():x.partition('=')[2].strip() for x in a if '=' in x}
+Ketma-ket satrlarni qisqartirish|Yonma-yon aynan teng satrlar guruhlarini (satr, takror soni) juftliklariga aylantiring.|[(x,next((j for j in range(i+1,len(a)) if a[j]!=x),len(a))-i) for i,x in enumerate(a) if not i or x!=a[i-1]]
+Eng uzun so‘zli satr|Ichida eng uzun so‘z bor satrning birinchi raqamini (1 dan) bering. So‘z yo‘q bo‘lsa None.|max(range(len(a)),key=lambda i:max(map(len,a[i].split()),default=0))+1 if s.split() else None
+Matnning almashtirish jurnali|Ikkinchi satrdan boshlab avvalgi satr bilan uzunlik farqlarini bering.|[len(y)-len(x) for x,y in zip(a,a[1:])]
+Satrli palindromlar|Registr va bo‘shliqlarni hisobga olmay ikki tomondan teng o‘qiladigan mazmunli satrlarning raqamlarini 1 dan bering.|[i for i,x in enumerate(a,1) if (v:=''.join(x.lower().split())) and v==v[::-1]]
+Ikki nusxadagi paragraﬂar|Chetlarini qirqib, takror kelgan bo‘sh bo‘lmagan satrlarni saralab bir martadan bering.|sorted({x for x in map(str.strip,a) if x and [y.strip() for y in a].count(x)>1})
+Faylni baytlar bo‘yicha ajratish|Har satrning UTF-8 baytlardagi uzunligini qaytaring, satr oxiri belgisi hisoblanmasin.|[len(x.encode()) for x in a]
+Fayldagi tuzatish izlari|Har bir = qatnashgan satrdagi qirqilgan kalit uchun qaysi satr raqamlarida berilganini lug‘atda qaytaring.|{k:[i for i,x in enumerate(a,1) if '=' in x and x.partition('=')[0].strip()==k] for k in [x.partition('=')[0].strip() for x in a if '=' in x]}

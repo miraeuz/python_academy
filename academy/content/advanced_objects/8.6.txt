@@ -1,0 +1,30 @@
+Tungi yetkazish|Buyurtma narxiga 12 birlik tungi haq qo‘shing.|n+12
+Kutubxona imtiyozi|Jarimaning yarmini pastga yaxlitlang.|n//2
+Zaxira ombori|Qoldiqdan uch donani zaxiraga ajrating, sotuv miqdori manfiy bo‘lmasin.|max(0,n-3)
+Chipta juftligi|Har ikki yo‘lovchiga bittadan talon, toq qoldiqqa ham bitta talon bering.|(n+1)//2
+Muzlatkich signali|Harorat 4 dan oshsa True qaytaring.|n>4
+Stansiya ekrani|Daqiqalarni soat va daqiqa juftligiga aylantiring.|divmod(n,60)
+Usta buyurtmasi|Mehnat haqiga kamida 15 birlik hisoblang.|max(15,n)
+Yorug‘lik tugmasi|Foizni 0–100 oralig‘ida cheklang.|min(100,max(0,n))
+Ombor yorlig‘i|Raqamni kamida to‘rt xonali, oldi nolli matnga aylantiring.|str(n).zfill(4)
+Pochta zonasi|Indeksning oxirgi ikki raqamini son sifatida oling.|n%100
+Kuryer yo‘l haqi|Birinchi 5 km bepul, qolgan har km uchun 3 birlik oling.|max(0,n-5)*3
+Maktab navbati|1 dan boshlangan navbat raqamidan besh kishilik guruh raqamini toping (0 uchun 0).|(n+4)//5
+Valyuta kassasi|Summani 20 lik kupyuralar soni va qoldiqqa ajrating.|divmod(n,20)
+Suv hisoblagichi|Dastlabki 10 birlikning har biri 2, qolganlari 5 turadi.|min(n,10)*2+max(0,n-10)*5
+Stol joylashuvi|To‘rt kishilik stollardagi bo‘sh joylar sonini toping.|(-n)%4
+Smena chegarasi|Smena 22:00 da boshlanadi. n soatdan keyingi soatni 0–23 shaklida qaytaring.|(22+n)%24
+Yig‘im uchun chegirma|Qiymat kamida 50 bo‘lsa 10 foiz chegirma bering. Chegirmani pastga yaxlitlang.|n-(n//10 if n>=50 else 0)
+Musobaqa nishoni|Ball 80 dan boshlab oltin, 40 dan kumush, aks holda bronza.|'oltin' if n>=80 else 'kumush' if n>=40 else 'bronza'
+Printer to‘plami|Varaqlar soniga qarab 25 lik to‘liq bog‘lam va alohida varaqlar sonini bering.|divmod(n,25)
+Vaqt oynasi|Daqiqani keyingi beshga karrali daqiqaga yaxlitlang, aniq karrali qiymatni saqlang.|((n+4)//5)*5
+Safardagi tiklanish|Har to‘liq 7 kun uchun 2 ta, qolgan kunlar kamida 4 bo‘lsa yana bitta dam olish taloni bering.|2*(n//7)+int(n%7>=4)
+To‘lov terminali|Summani 10, 5 va 1 birlikli eng kam tangalar soni uchligiga ajrating.|(n//10,n%10//5,n%5)
+Turnir jadvali|n jamoa bir-biri bilan bir martadan o‘ynasa, o‘yinlar sonini toping.|n*(n-1)//2
+Hisoblagich displeyi|Raqamlar yig‘indisini qaytaring.|sum(map(int,str(n)))
+Qadoqlash smetasi|Har 8 donaga bitta quti, har ochilgan qutiga 3 birlik va har donaga 2 birlik narx hisoblang.|3*((n+7)//8)+2*n
+Film taymkodi|Jami sekundni HH:MM:SS shaklida bering, soatlar 24 da aylanmasin.|f'{n//3600:02}:{n//60%60:02}:{n%60:02}'
+Xona belgilari|1 dan n gacha eshik raqamlarida nechta 1 raqami yozilishini hisoblang.|sum(str(i).count('1') for i in range(1,n+1))
+Bosqichli badal|Dastlabki 5 dona bepul, keyingi 10 dona 2 birlikdan, ortgani 4 birlikdan.|min(10,max(0,n-5))*2+max(0,n-15)*4
+Nazorat raqami|O‘nlik yozuvni o‘ngdan boshlab raqamlarga navbat bilan 1 va 3 vazn bering. Yig‘indining oxirgi raqamini qaytaring.|sum(int(d)*(1 if i%2==0 else 3) for i,d in enumerate(str(n)[::-1]))%10
+Yetkazish taqvimi|Dushanbadan boshlangan n kun ichida nechta ish kuni bor? Shanba va yakshanba dam olish kunlari.|n//7*5+min(n%7,5)

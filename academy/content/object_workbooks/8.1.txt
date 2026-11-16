@@ -1,0 +1,30 @@
+Darsning qisqa belgisi|s|Kodning dastlabki ikki belgisini qaytaring.|return self.v[:2]
+Qutining sof massasi|n|Quti massasi v. Idishning 2 birlik ogʻirligini ayiring; javob kamida 0.|return max(0,self.v-2)
+Roʻyxatning soʻnggi bahosi|a|Oxirgi bahoni, boʻsh roʻyxatda None qaytaring.|return self.v[-1] if self.v else None
+Eʼlon satrining eni|s|Saqlangan satr uzunligini bering.|return len(self.v)
+Yorliqdagi qatorlar|s|Saqlangan matnning splitlines boʻyicha qatorlarini bering.|return self.v.splitlines()
+Masofa belgisi|n|Saqlangan koordinataning noldan masofasini bering.|return abs(self.v)
+Dars raqami juftmi|n|Dars raqami juft boʻlsa True.|return self.v%2==0
+Guruhdagi qatnashchilar|a|Roʻyxatda nechta yozuv borligini bering.|return len(self.v)
+Qatorning ochilish belgisi|s|Matn boʻsh boʻlsa None, aks holda birinchi belgini bering.|return self.v[0] if self.v else None
+Kassa koʻpaytirgichi|n|Saqlangan miqdor uchun uch birlikdan haq hisoblang.|return 3*self.v
+Qadam yozib borish|m|v ga k ni qoʻshib yangi holatni qaytaring.|self.v+=k~return self.v
+Quvvatni pasaytirish|m|Saqlangan zaryaddan k ni ayiring. Natijani 0..100 oraligʻida saqlab qaytaring.|self.v=max(0,min(100,self.v-k))~return self.v
+Holatni bosishdan oldin|m|Eski v ni qaytaring, obyektga yangi k ni yozing.|old=self.v~self.v=k~return old
+Yangi yuqori koʻrsatkich|m|v bilan k dan kattasini saqlab qaytaring.|self.v=max(self.v,k)~return self.v
+Minimal oʻlchovni yangilash|m|k v dan kichik boʻlsa saqlang va True, boshqa holatda False qaytaring.|if k>=self.v: return False~self.v=k~return True
+Koddan harflar ajratish|s|Saqlangan yozuvdan harflarni tartibda ajratib satr bering.|return ''.join(c for c in self.v if c.isalpha())
+Savdo qatori balansi|a|Musbat va manfiy yozuvlar yigʻindilarini alohida kortejda bering.|return sum(x for x in self.v if x>0),sum(x for x in self.v if x<0)
+Tartib buzilganmi|a|Biror keyingi qiymat oldingisidan kichik boʻlsa True qaytaring.|return any(b<a for a,b in zip(self.v,self.v[1:]))
+Juftlik uchun joy yetadimi|m|k musbat va v dan oshmasa v dan ayirib True qaytaring. Aks holda False.|if not 0<k<=self.v: return False~self.v-=k~return True
+Belgilar orasidagi tire|s|Soʻzlarni boʻshliq boʻyicha ajratib yagona tire bilan ulang.|return '-'.join(self.v.split())
+Soʻnggi oʻzgarish kattaligi|m|v ni k bilan almashtiring va farqning modulini qaytaring.|delta=abs(self.v-k)~self.v=k~return delta
+Qadamli aylana tablosi|m|0..11 raqamli aylana. v ga ishorali k qadamni qoʻshing, yangi raqamni saqlab qaytaring.|self.v=(self.v+k)%12~return self.v
+Omborning yetmagan donasi|m|k manfiy boʻlmasa ombordagi v dan boricha bering. (berilgan,qolgan talab) qaytsin. Manfiy qiymatlarni 0 deb oling va saqlangan qoldiqni yangilang.|talab=max(0,k)~bor=max(0,self.v)~ber=min(bor,talab)~self.v=bor-ber~return ber,talab-ber
+Oʻlchovning ikki chegarasi|a|Boʻsh boʻlmasa (minimum,maksimum,farq) qaytaring, boʻsh boʻlsa None.|if not self.v: return None~lo,hi=min(self.v),max(self.v)~return lo,hi,hi-lo
+Yuqorilashlar soni|a|Har oldingi elementdan katta kelgan qoʻshni qiymatlarni sanang.|return sum(b>a for a,b in zip(self.v,self.v[1:]))
+Juftsiz oxirgi quti|a|Yozuvlarni ketma-ket ikki donadan kortejlarga ajrating. Oxirgi yolgʻiz qiymat bittalik kortejda qolsin.|return [tuple(self.v[i:i+2]) for i in range(0,len(self.v),2)]
+Oʻzgarishdan avval va keyin|m|v ga k foiz emas, k birlik qoʻshing. Eski va yangi qiymatning ishoralari (−1,0,1) juftini qaytaring.|old=self.v~self.v+=k~return (old>0)-(old<0),(self.v>0)-(self.v<0)
+Oylik belgi takrorlari|s|Boʻshliqdan tashqari bir martadan koʻp uchragan belgilarni dastlabki tartibda bittadan qaytaring.|return ''.join(c for c in dict.fromkeys(self.v) if c!=' ' and self.v.count(c)>1)
+Bir xil yozuvlar ketma-ketligi|a|Ketma-ket teng yozuvlarning eng uzun blok uzunligini bering. Boʻsh roʻyxatda 0.|run=best=0~for i,x in enumerate(self.v):~    run=run+1 if i and x==self.v[i-1] else 1~    best=max(best,run)~return best
+Bandlovni qaytaruvchi tugma|m|k musbat boʻlsa v ni k taga oshiring, nol boʻlsa v ni tiklab 0 qiling, manfiy boʻlsa v ga tegmang. (eski,yangi) qiymatlarni bering.|old=self.v~if k>0: self.v+=k~elif k==0: self.v=0~return old,self.v

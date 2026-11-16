@@ -1,0 +1,30 @@
+Javob oldiga belgi|dt|Bezatilgan funksiya qaytargan matn boshiga # qoʻshing.|return '#'+f(*args,**kwargs)
+Natijani qavsga olish|dt|Matnli natijani kvadrat qavslar orasiga oling.|return '['+f(*args,**kwargs)+']'
+Sonli javobni ikki baravar qilish|di|Asl funksiya natijasini ikki baravar qaytaring.|return 2*f(*args,**kwargs)
+Qiymatning modulini berish|di|Asl sonli natijaning mutlaq qiymatini qaytaring.|return abs(f(*args,**kwargs))
+Xabar chetini tozalash|dt|Asl matnli natijaning ikki chetidagi boʻshliqni olib tashlang.|return f(*args,**kwargs).strip()
+Registrni bir xillashtirish|dt|Funksiyaning matnli javobini kichik harfga aylantiring.|return f(*args,**kwargs).lower()
+Natija mavjudligi|di|Asl butun natija nol boʻlmasa True, nol boʻlsa False qaytaring.|return bool(f(*args,**kwargs))
+Xabarga uzunlik qoʻshish|dt|Asl matn va uning uzunligini kortej shaklida qaytaring.|x=f(*args,**kwargs)~return x,len(x)
+Musbatlik bayrogʻi|di|Funksiya natijasi musbat ekanini tekshirib bool qaytaring.|return f(*args,**kwargs)>0
+Qatorlarga ajratuvchi qobiq|dt|Matnli natijani splitlines bilan roʻyxatga ajrating.|return f(*args,**kwargs).splitlines()
+Natijaga ruxsat chegarasi|di|Asl sonni 0..10 oraligʻida cheklang.|return max(0,min(10,f(*args,**kwargs)))
+Yoʻq matn zaxirasi|dt|Natija boʻsh satr boʻlsa BOSH qaytaring. Faqat boʻshliqdan iborat satr saqlansin.|x=f(*args,**kwargs)~return x if x!='' else 'BOSH'
+Saralovchi qobiq|dv|Funksiya bergan sonlar roʻyxatini oʻsish tartibidagi yangi roʻyxatga aylantiring.|return sorted(f(*args,**kwargs))
+Noyob javoblar filtri|dv|Takrorlarni birinchi kelgan tartibida olib tashlang.|return list(dict.fromkeys(f(*args,**kwargs)))
+Eng yaxshi natijalar jufti|dv|Roʻyxatning eng katta ikkita elementini kamayish tartibida qaytaring. Element kam boʻlsa mavjudlarini bering.|return sorted(f(*args,**kwargs),reverse=True)[:2]
+Kiritilgan argumentlar soni|di|Asl qiymat bilan birga (qiymat,pozitsion argumentlar soni,kalitli argumentlar soni) qaytaring.|return f(*args,**kwargs),len(args),len(kwargs)
+Qiymat va tur nomi|di|Natijani bir marta hisoblab (tur nomi,natija) juftini bering.|x=f(*args,**kwargs)~return type(x).__name__,x
+Qisqartirilgan eʼlon|dt|Matn 4 belgidan oshsa dastlabki 4 belgiga uch nuqta qoʻshing. Boshqa holatda matnni saqlang.|x=f(*args,**kwargs)~return x[:4]+'...' if len(x)>4 else x
+Kuzatuv jadvali|dv|Asl roʻyxat uchun (elementlar soni,yigʻindi) qaytaring.|x=f(*args,**kwargs)~return len(x),sum(x)
+Nolni maxsus belgilash|di|Natija 0 boʻlsa None, boshqa holda natijaning oʻzi qaytsin.|x=f(*args,**kwargs)~return x if x!=0 else None
+Ketma-ket chaqiruv raqami|di|Har bir alohida bezatilgan funksiya uchun 1 dan sanang. (chaqiruv raqami,natija) qaytsin.|STATE:count=0~nonlocal count~count+=1~return count,f(*args,**kwargs)
+Oldingi javobni saqlash|di|Har chaqiruvda (oldingi natija,joriy natija) qaytsin. Birinchi oldingi qiymat None.|STATE:old=None~nonlocal old~x=f(*args,**kwargs)~pair=old,x~old=x~return pair
+Yigʻiladigan natija|di|Bitta bezatilgan funksiya chaqiruvlarida sonli javoblar yigʻindisini qaytaring. Boshlanishi 0.|STATE:total=0~nonlocal total~total+=f(*args,**kwargs)~return total
+Oʻzgarish aniqlagichi|di|Birinchi chaqiruvda (natija,None), keyingilarida (natija,oldingi natijadan farqlimi) qaytsin. Asl natijalar butun son.|STATE:old=None~nonlocal old~x=f(*args,**kwargs)~changed=None if old is None else x!=old~old=x~return x,changed
+Har funksiya uchun alohida rekord|di|Ayni bezatilgan funksiyaning barcha chaqiruvlaridan eng katta sonli natijani bering. Manfiy qiymatlar ham mumkin.|STATE:best=None~nonlocal best~x=f(*args,**kwargs)~best=x if best is None else max(best,x)~return best
+Soʻnggi ikki natija tarixi|di|Har chaqiruvdan keyin koʻpi bilan oxirgi ikkita natijadan iborat mustaqil roʻyxat qaytaring.|STATE:history=[]~history.append(f(*args,**kwargs))~return history[-2:]
+Takrorlanish seriyasi|di|Har chaqiruvda oxirgi bir xil javob ketma-ket necha marta kelganini qaytaring. Javoblar butun son.|STATE:old=None; count=0~nonlocal old,count~x=f(*args,**kwargs)~count=count+1 if x==old else 1~old=x~return count
+Qobiqda oʻrtacha yuritish|di|Har chaqiruvda shu paytgacha qaytgan butun qiymatlarning oʻrtachasini bering.|STATE:total=count=0~nonlocal total,count~total+=f(*args,**kwargs)~count+=1~return total/count
+Ketma-ket musbatlar rekordi|di|Asl javoblar oqimida hozirgacha erishilgan eng uzun ketma-ket musbat javoblar sonini qaytaring.|STATE:run=best=0~nonlocal run,best~run=run+1 if f(*args,**kwargs)>0 else 0~best=max(best,run)~return best
+Javobning ilk uchrash raqami|di|Funksiyaning har bir butun javobi ilk bor nechanchi chaqiruvda kelganini qaytaring. Chaqiruvlar 1 dan sanaladi.|STATE:seen={}; count=0~nonlocal count~count+=1~x=f(*args,**kwargs)~return seen.setdefault(x,count)

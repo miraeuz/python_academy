@@ -1,0 +1,5402 @@
+{
+  "practice30-2.14-c01": [
+    {
+      "stdin": "Ali\n",
+      "expect": "kurs/Ali\n"
+    },
+    {
+      "stdin": "D\n",
+      "expect": "kurs/D\n"
+    },
+    {
+      "stdin": "2ab\n",
+      "expect": "kurs/2ab\n"
+    },
+    {
+      "stdin": "x_y\n",
+      "expect": "kurs/x_y\n"
+    }
+  ],
+  "practice30-2.14-c02": [
+    {
+      "stdin": "4\n",
+      "expect": "B-4\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "B-100\n"
+    },
+    {
+      "stdin": "50\n",
+      "expect": "B-50\n"
+    },
+    {
+      "stdin": "2\n",
+      "expect": "B-2\n"
+    }
+  ],
+  "practice30-2.14-c03": [
+    {
+      "stdin": "Ali\nValiyev\n",
+      "expect": "Valiyev, Ali\n"
+    },
+    {
+      "stdin": "D05\nD05\n",
+      "expect": "D05, D05\n"
+    },
+    {
+      "stdin": ".pdf\n.pdf\n",
+      "expect": ".pdf, .pdf\n"
+    },
+    {
+      "stdin": "[ab]\n[ab]\n",
+      "expect": "[ab], [ab]\n"
+    }
+  ],
+  "practice30-2.14-c04": [
+    {
+      "stdin": "7\nUSD\n",
+      "expect": "7 USD\n"
+    },
+    {
+      "stdin": "16\n100\n",
+      "expect": "16 100\n"
+    },
+    {
+      "stdin": "16\nXYZ\n",
+      "expect": "16 XYZ\n"
+    },
+    {
+      "stdin": "4\n!\n",
+      "expect": "4 !\n"
+    }
+  ],
+  "practice30-2.14-c05": [
+    {
+      "stdin": "dars\npy\n",
+      "expect": "dars.py\n"
+    },
+    {
+      "stdin": "[ab]\nx_y\n",
+      "expect": "[ab].x_y\n"
+    },
+    {
+      "stdin": "v=7\n0\n",
+      "expect": "v=7.0\n"
+    },
+    {
+      "stdin": "١\nQ\n",
+      "expect": "١.Q\n"
+    }
+  ],
+  "practice30-2.14-c06": [
+    {
+      "stdin": "\nuz\n",
+      "expect": "|uz\n"
+    },
+    {
+      "stdin": ".pdf\n000\n",
+      "expect": ".pdf|000\n"
+    },
+    {
+      "stdin": "\nv=7\n",
+      "expect": "|v=7\n"
+    },
+    {
+      "stdin": "x_y\nx_y\n",
+      "expect": "x_y|x_y\n"
+    }
+  ],
+  "practice30-2.14-c07": [
+    {
+      "stdin": "ok\n",
+      "expect": "(ok)\n"
+    },
+    {
+      "stdin": "!\n",
+      "expect": "(!)\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "(100)\n"
+    },
+    {
+      "stdin": "١\n",
+      "expect": "(١)\n"
+    }
+  ],
+  "practice30-2.14-c08": [
+    {
+      "stdin": "ha\n2\n",
+      "expect": "haha\n"
+    },
+    {
+      "stdin": "12\n30\n",
+      "expect": "121212121212121212121212121212121212121212121212121212121212\n"
+    },
+    {
+      "stdin": "2ab\n4\n",
+      "expect": "2ab2ab2ab2ab\n"
+    },
+    {
+      "stdin": ".pdf\n7\n",
+      "expect": ".pdf.pdf.pdf.pdf.pdf.pdf.pdf\n"
+    }
+  ],
+  "practice30-2.14-c09": [
+    {
+      "stdin": "2\n",
+      "expect": "[__]\n"
+    },
+    {
+      "stdin": "60\n",
+      "expect": "[____________________________________________________________]\n"
+    },
+    {
+      "stdin": "50\n",
+      "expect": "[__________________________________________________]\n"
+    },
+    {
+      "stdin": "80\n",
+      "expect": "[________________________________________________________________________________]\n"
+    }
+  ],
+  "practice30-2.14-c10": [
+    {
+      "stdin": "2\n10\n",
+      "expect": "210\n"
+    },
+    {
+      "stdin": "99\n0\n",
+      "expect": "990\n"
+    },
+    {
+      "stdin": "99\n60\n",
+      "expect": "9960\n"
+    },
+    {
+      "stdin": "0\n90\n",
+      "expect": "090\n"
+    }
+  ],
+  "practice30-2.14-c11": [
+    {
+      "stdin": "2\n4\n",
+      "expect": "Q2:4\n"
+    },
+    {
+      "stdin": "9\n9\n",
+      "expect": "Q9:9\n"
+    },
+    {
+      "stdin": "3\n25\n",
+      "expect": "Q3:25\n"
+    },
+    {
+      "stdin": "8\n8\n",
+      "expect": "Q8:8\n"
+    }
+  ],
+  "practice30-2.14-c12": [
+    {
+      "stdin": "Ali\nK\n",
+      "expect": "A.K\n"
+    },
+    {
+      "stdin": "D\nA-B\n",
+      "expect": "D.A-B\n"
+    },
+    {
+      "stdin": "D05\nv=7\n",
+      "expect": "D.v=7\n"
+    },
+    {
+      "stdin": "Ali Vali\n.pdf\n",
+      "expect": "A..pdf\n"
+    }
+  ],
+  "practice30-2.14-c13": [
+    {
+      "stdin": "Python\n26\n",
+      "expect": "Py-26\n"
+    },
+    {
+      "stdin": "!\n4\n",
+      "expect": "!-4\n"
+    },
+    {
+      "stdin": "XYZ\n3\n",
+      "expect": "XY-3\n"
+    },
+    {
+      "stdin": "0\n6\n",
+      "expect": "0-6\n"
+    }
+  ],
+  "practice30-2.14-c14": [
+    {
+      "stdin": "a//\n/b\n",
+      "expect": "a/b\n"
+    },
+    {
+      "stdin": "D\n!\n",
+      "expect": "D/!\n"
+    },
+    {
+      "stdin": "١\nß\n",
+      "expect": "١/ß\n"
+    },
+    {
+      "stdin": "(ok)\n(ok)\n",
+      "expect": "(ok)/(ok)\n"
+    }
+  ],
+  "practice30-2.14-c15": [
+    {
+      "stdin": " Ali \n B \n",
+      "expect": "[Ali B]\n"
+    },
+    {
+      "stdin": "Ali\n١\n",
+      "expect": "[Ali ١]\n"
+    },
+    {
+      "stdin": "x_y\nD\n",
+      "expect": "[x_y D]\n"
+    },
+    {
+      "stdin": "100\nAli\n",
+      "expect": "[100 Ali]\n"
+    }
+  ],
+  "practice30-2.14-c16": [
+    {
+      "stdin": "IT\n",
+      "expect": "IT [2]\n"
+    },
+    {
+      "stdin": "2ab\n",
+      "expect": "2ab [3]\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "12 [2]\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "A [1]\n"
+    }
+  ],
+  "practice30-2.14-c17": [
+    {
+      "stdin": "abc\n",
+      "expect": "abc/cba\n"
+    },
+    {
+      "stdin": "[ab]\n",
+      "expect": "[ab]/]ba[\n"
+    },
+    {
+      "stdin": "Ali\n",
+      "expect": "Ali/ilA\n"
+    },
+    {
+      "stdin": "IT\n",
+      "expect": "IT/TI\n"
+    }
+  ],
+  "practice30-2.14-c18": [
+    {
+      "stdin": "Ali\n",
+      "expect": "A**\n"
+    },
+    {
+      "stdin": "Ali Vali\n",
+      "expect": "A*******\n"
+    },
+    {
+      "stdin": "!\n",
+      "expect": "!\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "1**\n"
+    }
+  ],
+  "practice30-2.14-c19": [
+    {
+      "stdin": "OK\n+=\n",
+      "expect": "+=OK+=\n"
+    },
+    {
+      "stdin": "12\nXYZ\n",
+      "expect": "XYZ12XYZ\n"
+    },
+    {
+      "stdin": "[ab]\n!\n",
+      "expect": "![ab]!\n"
+    },
+    {
+      "stdin": "a=b=c\n!\n",
+      "expect": "!a=b=c!\n"
+    }
+  ],
+  "practice30-2.14-c20": [
+    {
+      "stdin": "IT\n",
+      "expect": "IT\n==\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "100\n===\n"
+    },
+    {
+      "stdin": "١\n",
+      "expect": "١\n=\n"
+    },
+    {
+      "stdin": "[ab]\n",
+      "expect": "[ab]\n====\n"
+    }
+  ],
+  "practice30-2.14-c21": [
+    {
+      "stdin": "ABCD\n7\n",
+      "expect": "AB7CD\n"
+    },
+    {
+      "stdin": "-12\n12\n",
+      "expect": "-1212\n"
+    },
+    {
+      "stdin": "Ali\n50\n",
+      "expect": "A50li\n"
+    },
+    {
+      "stdin": "v=7\n7\n",
+      "expect": "v7=7\n"
+    }
+  ],
+  "practice30-2.14-c22": [
+    {
+      "stdin": "non\n8\n6\n",
+      "expect": "non: 8 -> 6\n"
+    },
+    {
+      "stdin": "[ab]\n8\n7\n",
+      "expect": "[ab]: 8 -> 7\n"
+    },
+    {
+      "stdin": "D05\n16\n4\n",
+      "expect": "D05: 16 -> 4\n"
+    },
+    {
+      "stdin": "-12\n1\n16\n",
+      "expect": "-12: 1 -> 16\n"
+    }
+  ],
+  "practice30-2.14-c23": [
+    {
+      "stdin": "abcd\nXYZ\n",
+      "expect": "abYZ\n"
+    },
+    {
+      "stdin": "-12\n-12\n",
+      "expect": "-12\n"
+    },
+    {
+      "stdin": "A\n0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "101\n[ab]\n",
+      "expect": "1b]\n"
+    }
+  ],
+  "practice30-2.14-c24": [
+    {
+      "stdin": "A\n2\n",
+      "expect": "((A))\n"
+    },
+    {
+      "stdin": "-12\n70\n",
+      "expect": "((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((-12))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))\n"
+    },
+    {
+      "stdin": "A\n5\n",
+      "expect": "(((((A)))))\n"
+    },
+    {
+      "stdin": "uz\n7\n",
+      "expect": "(((((((uz)))))))\n"
+    }
+  ],
+  "practice30-2.14-c25": [
+    {
+      "stdin": "abc\nxyz\n",
+      "expect": "ab/yz\n"
+    },
+    {
+      "stdin": "١\n0\n",
+      "expect": "/\n"
+    },
+    {
+      "stdin": "A\nuz\n",
+      "expect": "/z\n"
+    },
+    {
+      "stdin": "A-B\nD05\n",
+      "expect": "A-/05\n"
+    }
+  ],
+  "practice30-2.14-c26": [
+    {
+      "stdin": "ab\n4\n",
+      "expect": "ab..\n"
+    },
+    {
+      "stdin": "12\n5\n",
+      "expect": "12...\n"
+    },
+    {
+      "stdin": "Q\n10\n",
+      "expect": "Q.........\n"
+    },
+    {
+      "stdin": "A\n16\n",
+      "expect": "A...............\n"
+    }
+  ],
+  "practice30-2.14-c27": [
+    {
+      "stdin": "8\n3\n",
+      "expect": "XX..\n"
+    },
+    {
+      "stdin": "9\n12\n",
+      "expect": ".........\n"
+    },
+    {
+      "stdin": "3\n4\n",
+      "expect": "...\n"
+    },
+    {
+      "stdin": "12\n16\n",
+      "expect": "............\n"
+    }
+  ],
+  "practice30-2.14-c28": [
+    {
+      "stdin": "ab\nC\n3\n",
+      "expect": "abCab\n"
+    },
+    {
+      "stdin": "ß\nAli\n80\n",
+      "expect": "ßAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAlißAli\n"
+    },
+    {
+      "stdin": "Ali\n2ab\n0\n",
+      "expect": "\n"
+    },
+    {
+      "stdin": "١\n000\n9\n",
+      "expect": "١000١000١000١000١\n"
+    }
+  ],
+  "practice30-2.14-c29": [
+    {
+      "stdin": "Fargona\nzalA\n5\n",
+      "expect": "FAR/LA/5\n"
+    },
+    {
+      "stdin": "D\nAli\n90\n",
+      "expect": "D/LI/90\n"
+    },
+    {
+      "stdin": ".pdf\nß\n20\n",
+      "expect": ".PD/SS/20\n"
+    },
+    {
+      "stdin": "v=7\n!\n15\n",
+      "expect": "V=7/!/15\n"
+    }
+  ],
+  "practice30-2.14-c30": [
+    {
+      "stdin": "AB\n",
+      "expect": "####\n#AB#\n####\n"
+    },
+    {
+      "stdin": "v=7\n",
+      "expect": "#####\n#v=7#\n#####\n"
+    },
+    {
+      "stdin": "  A \n",
+      "expect": "######\n#  A #\n######\n"
+    },
+    {
+      "stdin": "IT\n",
+      "expect": "####\n#IT#\n####\n"
+    }
+  ],
+  "practice30-2.15-c01": [
+    {
+      "stdin": "5\n",
+      "expect": "0.05\n"
+    },
+    {
+      "stdin": "80\n",
+      "expect": "0.80\n"
+    },
+    {
+      "stdin": "30\n",
+      "expect": "0.30\n"
+    },
+    {
+      "stdin": "3\n",
+      "expect": "0.03\n"
+    }
+  ],
+  "practice30-2.15-c02": [
+    {
+      "stdin": "7\n",
+      "expect": "INV007\n"
+    },
+    {
+      "stdin": "10\n",
+      "expect": "INV010\n"
+    },
+    {
+      "stdin": "30\n",
+      "expect": "INV030\n"
+    },
+    {
+      "stdin": "16\n",
+      "expect": "INV016\n"
+    }
+  ],
+  "practice30-2.15-c03": [
+    {
+      "stdin": "0\n",
+      "expect": "+0\n"
+    },
+    {
+      "stdin": "20\n",
+      "expect": "+20\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "+100\n"
+    },
+    {
+      "stdin": "60\n",
+      "expect": "+60\n"
+    }
+  ],
+  "practice30-2.15-c04": [
+    {
+      "stdin": "1\n4\n",
+      "expect": "25.0%\n"
+    },
+    {
+      "stdin": "80\n99\n",
+      "expect": "80.8%\n"
+    },
+    {
+      "stdin": "9\n10\n",
+      "expect": "90.0%\n"
+    },
+    {
+      "stdin": "12\n15\n",
+      "expect": "80.0%\n"
+    }
+  ],
+  "practice30-2.15-c05": [
+    {
+      "stdin": "-1\n3\n",
+      "expect": "(-1, 3)\n"
+    },
+    {
+      "stdin": "0\n10\n",
+      "expect": "(0, 10)\n"
+    },
+    {
+      "stdin": "25\n99\n",
+      "expect": "(25, 99)\n"
+    },
+    {
+      "stdin": "3\n70\n",
+      "expect": "(3, 70)\n"
+    }
+  ],
+  "practice30-2.15-c06": [
+    {
+      "stdin": "IT\n",
+      "expect": "|IT    |\n"
+    },
+    {
+      "stdin": "XYZ\n",
+      "expect": "|XYZ   |\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "|A     |\n"
+    },
+    {
+      "stdin": "D05\n",
+      "expect": "|D05   |\n"
+    }
+  ],
+  "practice30-2.15-c07": [
+    {
+      "stdin": "A\n",
+      "expect": "|    A|\n"
+    },
+    {
+      "stdin": "Ali Vali\n",
+      "expect": "|Ali Vali|\n"
+    },
+    {
+      "stdin": "١\n",
+      "expect": "|    ١|\n"
+    },
+    {
+      "stdin": "(ok)\n",
+      "expect": "| (ok)|\n"
+    }
+  ],
+  "practice30-2.15-c08": [
+    {
+      "stdin": "15\n",
+      "expect": "0F\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "0C\n"
+    },
+    {
+      "stdin": "70\n",
+      "expect": "46\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "00\n"
+    }
+  ],
+  "practice30-2.15-c09": [
+    {
+      "stdin": "3\n",
+      "expect": "0011\n"
+    },
+    {
+      "stdin": "7\n",
+      "expect": "0111\n"
+    },
+    {
+      "stdin": "25\n",
+      "expect": "11001\n"
+    },
+    {
+      "stdin": "4\n",
+      "expect": "0100\n"
+    }
+  ],
+  "practice30-2.15-c10": [
+    {
+      "stdin": "67\n",
+      "expect": "01:07\n"
+    },
+    {
+      "stdin": "70\n",
+      "expect": "01:10\n"
+    },
+    {
+      "stdin": "99\n",
+      "expect": "01:39\n"
+    },
+    {
+      "stdin": "4\n",
+      "expect": "00:04\n"
+    }
+  ],
+  "practice30-2.15-c11": [
+    {
+      "stdin": "3\n4\n",
+      "expect": "Jami=12.00\n"
+    },
+    {
+      "stdin": "90\n2\n",
+      "expect": "Jami=180.00\n"
+    },
+    {
+      "stdin": "12\n50\n",
+      "expect": "Jami=600.00\n"
+    },
+    {
+      "stdin": "10\n25\n",
+      "expect": "Jami=250.00\n"
+    }
+  ],
+  "practice30-2.15-c12": [
+    {
+      "stdin": "3\n9\n",
+      "expect": "03/09\n"
+    },
+    {
+      "stdin": "6\n15\n",
+      "expect": "06/15\n"
+    },
+    {
+      "stdin": "4\n10\n",
+      "expect": "04/10\n"
+    },
+    {
+      "stdin": "24\n100\n",
+      "expect": "24/100\n"
+    }
+  ],
+  "practice30-2.15-c13": [
+    {
+      "stdin": "AB\n5\n",
+      "expect": "...AB\n"
+    },
+    {
+      "stdin": "Q\n5\n",
+      "expect": "....Q\n"
+    },
+    {
+      "stdin": "12\n0\n",
+      "expect": "12\n"
+    },
+    {
+      "stdin": "!\n10\n",
+      "expect": ".........!\n"
+    }
+  ],
+  "practice30-2.15-c14": [
+    {
+      "stdin": "A\n",
+      "expect": "---A---\n"
+    },
+    {
+      "stdin": "(ok)\n",
+      "expect": "-(ok)--\n"
+    },
+    {
+      "stdin": "IT\n",
+      "expect": "--IT---\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "-------\n"
+    }
+  ],
+  "practice30-2.15-c15": [
+    {
+      "stdin": "abcd\n2\n",
+      "expect": "KEY:ab\n"
+    },
+    {
+      "stdin": "12\n20\n",
+      "expect": "KEY:12\n"
+    },
+    {
+      "stdin": "١\n4\n",
+      "expect": "KEY:١\n"
+    },
+    {
+      "stdin": "(ok)\n25\n",
+      "expect": "KEY:(ok)\n"
+    }
+  ],
+  "practice30-2.15-c16": [
+    {
+      "stdin": "6\n",
+      "expect": "6=110(2)\n"
+    },
+    {
+      "stdin": "5\n",
+      "expect": "5=101(2)\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0=0(2)\n"
+    },
+    {
+      "stdin": "20\n",
+      "expect": "20=10100(2)\n"
+    }
+  ],
+  "practice30-2.15-c17": [
+    {
+      "stdin": "2\n3\n",
+      "expect": "0.667\n"
+    },
+    {
+      "stdin": "99\n60\n",
+      "expect": "1.650\n"
+    },
+    {
+      "stdin": "16\n1\n",
+      "expect": "16.000\n"
+    },
+    {
+      "stdin": "1\n8\n",
+      "expect": "0.125\n"
+    }
+  ],
+  "practice30-2.15-c18": [
+    {
+      "stdin": "5\n",
+      "expect": "C=5 F=41.0\n"
+    },
+    {
+      "stdin": "9\n",
+      "expect": "C=9 F=48.2\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "C=12 F=53.6\n"
+    },
+    {
+      "stdin": "20\n",
+      "expect": "C=20 F=68.0\n"
+    }
+  ],
+  "practice30-2.15-c19": [
+    {
+      "stdin": "50\n50\n",
+      "expect": "2,500\n"
+    },
+    {
+      "stdin": "10\n7\n",
+      "expect": "70\n"
+    },
+    {
+      "stdin": "60\n100\n",
+      "expect": "6,000\n"
+    },
+    {
+      "stdin": "90\n100\n",
+      "expect": "9,000\n"
+    }
+  ],
+  "practice30-2.15-c20": [
+    {
+      "stdin": "sut\n7\n",
+      "expect": "sut   |  7\n"
+    },
+    {
+      "stdin": "D05\n6\n",
+      "expect": "D05   |  6\n"
+    },
+    {
+      "stdin": "ß\n60\n",
+      "expect": "ß     | 60\n"
+    },
+    {
+      "stdin": "D05\n16\n",
+      "expect": "D05   | 16\n"
+    }
+  ],
+  "practice30-2.15-c21": [
+    {
+      "stdin": "20\n15\n",
+      "expect": "-25.0%\n"
+    },
+    {
+      "stdin": "60\n9\n",
+      "expect": "-85.0%\n"
+    },
+    {
+      "stdin": "60\n90\n",
+      "expect": "+50.0%\n"
+    },
+    {
+      "stdin": "25\n1\n",
+      "expect": "-96.0%\n"
+    }
+  ],
+  "practice30-2.15-c22": [
+    {
+      "stdin": "IT\n3\n",
+      "expect": "{\"nom\":\"IT\",\"son\":3}\n"
+    },
+    {
+      "stdin": "uz\n10\n",
+      "expect": "{\"nom\":\"uz\",\"son\":10}\n"
+    },
+    {
+      "stdin": "000\n80\n",
+      "expect": "{\"nom\":\"000\",\"son\":80}\n"
+    },
+    {
+      "stdin": "A-B\n90\n",
+      "expect": "{\"nom\":\"A-B\",\"son\":90}\n"
+    }
+  ],
+  "practice30-2.15-c23": [
+    {
+      "stdin": "1\n4\n3\n",
+      "expect": "0.250\n"
+    },
+    {
+      "stdin": "6\n4\n100\n",
+      "expect": "1.500000\n"
+    },
+    {
+      "stdin": "12\n50\n16\n",
+      "expect": "0.240000\n"
+    },
+    {
+      "stdin": "20\n6\n99\n",
+      "expect": "3.333333\n"
+    }
+  ],
+  "practice30-2.15-c24": [
+    {
+      "stdin": "5\n20\n",
+      "expect": "5.00 -> 4.00\n"
+    },
+    {
+      "stdin": "30\n12\n",
+      "expect": "30.00 -> 26.40\n"
+    },
+    {
+      "stdin": "0\n10\n",
+      "expect": "0.00 -> 0.00\n"
+    },
+    {
+      "stdin": "25\n3\n",
+      "expect": "25.00 -> 24.25\n"
+    }
+  ],
+  "practice30-2.15-c25": [
+    {
+      "stdin": "31\n",
+      "expect": "1:F\n"
+    },
+    {
+      "stdin": "30\n",
+      "expect": "1:E\n"
+    },
+    {
+      "stdin": "4\n",
+      "expect": "0:4\n"
+    },
+    {
+      "stdin": "90\n",
+      "expect": "5:A\n"
+    }
+  ],
+  "practice30-2.15-c26": [
+    {
+      "stdin": "2\n5\n",
+      "expect": "-0003\n"
+    },
+    {
+      "stdin": "10\n15\n",
+      "expect": "-0005\n"
+    },
+    {
+      "stdin": "4\n100\n",
+      "expect": "-0096\n"
+    },
+    {
+      "stdin": "-2\n-2\n",
+      "expect": "+0000\n"
+    }
+  ],
+  "practice30-2.15-c27": [
+    {
+      "stdin": "1\n2\n",
+      "expect": "|    +0.50|\n"
+    },
+    {
+      "stdin": "24\n80\n",
+      "expect": "|    +0.30|\n"
+    },
+    {
+      "stdin": "-100\n10\n",
+      "expect": "|   -10.00|\n"
+    },
+    {
+      "stdin": "10\n6\n",
+      "expect": "|    +1.67|\n"
+    }
+  ],
+  "practice30-2.15-c28": [
+    {
+      "stdin": "17\n5\n",
+      "expect": "Q=003 R=02\n"
+    },
+    {
+      "stdin": "30\n60\n",
+      "expect": "Q=000 R=30\n"
+    },
+    {
+      "stdin": "6\n3\n",
+      "expect": "Q=002 R=00\n"
+    },
+    {
+      "stdin": "4\n50\n",
+      "expect": "Q=000 R=04\n"
+    }
+  ],
+  "practice30-2.15-c29": [
+    {
+      "stdin": "non\n7\n",
+      "expect": "non /7.00\n"
+    },
+    {
+      "stdin": "100\n2\n",
+      "expect": "100 /2.00\n"
+    },
+    {
+      "stdin": "XYZ\n15\n",
+      "expect": "XYZ /15.00\n"
+    },
+    {
+      "stdin": "A-B\n20\n",
+      "expect": "A-B /20.00\n"
+    }
+  ],
+  "practice30-2.15-c30": [
+    {
+      "stdin": "7\n5\n",
+      "expect": "A=7\nD=-2\n"
+    },
+    {
+      "stdin": "8\n8\n",
+      "expect": "A=8\nD=+0\n"
+    },
+    {
+      "stdin": "70\n30\n",
+      "expect": "A=70\nD=-40\n"
+    },
+    {
+      "stdin": "30\n-99\n",
+      "expect": "A=30\nD=-129\n"
+    }
+  ],
+  "practice30-3.10-c01": [
+    {
+      "stdin": "\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "Ali\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "v=7\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c02": [
+    {
+      "stdin": "0\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "70\n9\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\n1\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c03": [
+    {
+      "stdin": "\nIT\n",
+      "expect": "IT\n"
+    },
+    {
+      "stdin": "x_y\n100\n",
+      "expect": "x_y\n"
+    },
+    {
+      "stdin": "XYZ\n-12\n",
+      "expect": "XYZ\n"
+    },
+    {
+      "stdin": "D\nA-B\n",
+      "expect": "D\n"
+    }
+  ],
+  "practice30-3.10-c04": [
+    {
+      "stdin": " \n",
+      "expect": "Standart\n"
+    },
+    {
+      "stdin": "a=b=c\n",
+      "expect": "a=b=c\n"
+    },
+    {
+      "stdin": "D05\n",
+      "expect": "D05\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "100\n"
+    }
+  ],
+  "practice30-3.10-c05": [
+    {
+      "stdin": "x2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "a=b=c\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c06": [
+    {
+      "stdin": "A-B\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "101\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c07": [
+    {
+      "stdin": "8\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "99\n60\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "20\n7\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n8\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c08": [
+    {
+      "stdin": "3\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n12\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "15\n15\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c09": [
+    {
+      "stdin": "\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "ab\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "  A \n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c10": [
+    {
+      "stdin": "0\n8\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "99\n3\n",
+      "expect": "99\n"
+    },
+    {
+      "stdin": "7\n90\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "3\n80\n",
+      "expect": "3\n"
+    }
+  ],
+  "practice30-3.10-c11": [
+    {
+      "stdin": "4\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-99\n24\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "50\n50\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "99\n2\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c12": [
+    {
+      "stdin": "007\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "!\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c13": [
+    {
+      "stdin": " \n Q \n",
+      "expect": "Q\n"
+    },
+    {
+      "stdin": "  A \nA\n",
+      "expect": "A\n"
+    },
+    {
+      "stdin": "12\nA\n",
+      "expect": "12\n"
+    },
+    {
+      "stdin": "x_y\n\n",
+      "expect": "x_y\n"
+    }
+  ],
+  "practice30-3.10-c14": [
+    {
+      "stdin": "1\n2\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "60\n20\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "30\n0\n",
+      "expect": "XATO\n"
+    },
+    {
+      "stdin": "100\n8\n",
+      "expect": "12\n"
+    }
+  ],
+  "practice30-3.10-c15": [
+    {
+      "stdin": "0\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "25\n8\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n9\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "2\n9\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c16": [
+    {
+      "stdin": "000\n",
+      "expect": "80\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "100\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "12\n"
+    },
+    {
+      "stdin": "Q\n",
+      "expect": "80\n"
+    }
+  ],
+  "practice30-3.10-c17": [
+    {
+      "stdin": "x.py\n",
+      "expect": "py\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "YOQ\n"
+    },
+    {
+      "stdin": ".pdf\n",
+      "expect": "pdf\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "YOQ\n"
+    }
+  ],
+  "practice30-3.10-c18": [
+    {
+      "stdin": "A\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": ".pdf\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "a=b=c\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "101\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c19": [
+    {
+      "stdin": "abcd\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "[ab]\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "١\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "Ali Vali\n4\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c20": [
+    {
+      "stdin": "ABC\n1\n",
+      "expect": "B\n"
+    },
+    {
+      "stdin": "  A \n80\n",
+      "expect": "?\n"
+    },
+    {
+      "stdin": "  A \n2\n",
+      "expect": "A\n"
+    },
+    {
+      "stdin": "D05\n2\n",
+      "expect": "5\n"
+    }
+  ],
+  "practice30-3.10-c21": [
+    {
+      "stdin": " Ali\n",
+      "expect": "A\n"
+    },
+    {
+      "stdin": "x_y\n",
+      "expect": "x\n"
+    },
+    {
+      "stdin": "IT\n",
+      "expect": "I\n"
+    },
+    {
+      "stdin": "XYZ\n",
+      "expect": "X\n"
+    }
+  ],
+  "practice30-3.10-c22": [
+    {
+      "stdin": "x= 7 \n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "101\n",
+      "expect": "YOQ\n"
+    },
+    {
+      "stdin": "a=b=c\n",
+      "expect": "b=c\n"
+    },
+    {
+      "stdin": "uz\n",
+      "expect": "YOQ\n"
+    }
+  ],
+  "practice30-3.10-c23": [
+    {
+      "stdin": "9\n2\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "30\n15\n24\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n80\n80\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\n1\n10\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c24": [
+    {
+      "stdin": " \n\n5\n",
+      "expect": "ID5\n"
+    },
+    {
+      "stdin": "  A \n  A \n3\n",
+      "expect": "A\n"
+    },
+    {
+      "stdin": ".pdf\n0\n60\n",
+      "expect": ".pdf\n"
+    },
+    {
+      "stdin": "ß\nD05\n50\n",
+      "expect": "ß\n"
+    }
+  ],
+  "practice30-3.10-c25": [
+    {
+      "stdin": "-12\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "  A \n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "IT\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c26": [
+    {
+      "stdin": "9\n3\n2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "9\n90\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "4\n1\n50\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n90\n8\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.10-c27": [
+    {
+      "stdin": "D05\n5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "A-B\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "Ali\n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D05\n8\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.10-c28": [
+    {
+      "stdin": "0\n12\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": ".pdf\n-12\n",
+      "expect": "YOQ\n"
+    },
+    {
+      "stdin": "100\n(ok)\n",
+      "expect": "100\n"
+    },
+    {
+      "stdin": "[ab]\n101\n",
+      "expect": "101\n"
+    }
+  ],
+  "practice30-3.10-c29": [
+    {
+      "stdin": "2ab\n",
+      "expect": "b\n"
+    },
+    {
+      "stdin": "A-B\n",
+      "expect": "X\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "2\n"
+    }
+  ],
+  "practice30-3.10-c30": [
+    {
+      "stdin": "7\n3\n2\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "50\n50\n9\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "4\n4\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n4\n2\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.2-c01": [
+    {
+      "stdin": "9\n3\n",
+      "expect": "12\n"
+    },
+    {
+      "stdin": "100\n15\n",
+      "expect": "115\n"
+    },
+    {
+      "stdin": "3\n16\n",
+      "expect": "19\n"
+    },
+    {
+      "stdin": "2\n7\n",
+      "expect": "9\n"
+    }
+  ],
+  "practice30-3.2-c02": [
+    {
+      "stdin": "7\n3\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "70\n80\n",
+      "expect": "-10\n"
+    },
+    {
+      "stdin": "3\n0\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "6\n6\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-3.2-c03": [
+    {
+      "stdin": "5\n4\n",
+      "expect": "20\n"
+    },
+    {
+      "stdin": "60\n24\n",
+      "expect": "1440\n"
+    },
+    {
+      "stdin": "60\n2\n",
+      "expect": "120\n"
+    },
+    {
+      "stdin": "16\n100\n",
+      "expect": "1600\n"
+    }
+  ],
+  "practice30-3.2-c04": [
+    {
+      "stdin": "14\n4\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "4\n7\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "24\n6\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "30\n1\n",
+      "expect": "30\n"
+    }
+  ],
+  "practice30-3.2-c05": [
+    {
+      "stdin": "14\n4\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "15\n16\n",
+      "expect": "15\n"
+    },
+    {
+      "stdin": "25\n10\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "50\n25\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-3.2-c06": [
+    {
+      "stdin": "6\n",
+      "expect": "36\n"
+    },
+    {
+      "stdin": "80\n",
+      "expect": "6400\n"
+    },
+    {
+      "stdin": "24\n",
+      "expect": "576\n"
+    },
+    {
+      "stdin": "9\n",
+      "expect": "81\n"
+    }
+  ],
+  "practice30-3.2-c07": [
+    {
+      "stdin": "24\n",
+      "expect": "0.024\n"
+    },
+    {
+      "stdin": "2\n",
+      "expect": "0.002\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "0.012\n"
+    },
+    {
+      "stdin": "60\n",
+      "expect": "0.060\n"
+    }
+  ],
+  "practice30-3.2-c08": [
+    {
+      "stdin": "-2\n3\n",
+      "expect": "-5\n"
+    },
+    {
+      "stdin": "12\n5\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "90\n9\n",
+      "expect": "81\n"
+    },
+    {
+      "stdin": "-99\n60\n",
+      "expect": "-159\n"
+    }
+  ],
+  "practice30-3.2-c09": [
+    {
+      "stdin": "ab\n3\n",
+      "expect": "ababab\n"
+    },
+    {
+      "stdin": "2ab\n5\n",
+      "expect": "2ab2ab2ab2ab2ab\n"
+    },
+    {
+      "stdin": "IT\n20\n",
+      "expect": "ITITITITITITITITITITITITITITITITITITITIT\n"
+    },
+    {
+      "stdin": "0\n12\n",
+      "expect": "000000000000\n"
+    }
+  ],
+  "practice30-3.2-c10": [
+    {
+      "stdin": "K\nB\n",
+      "expect": "K/B\n"
+    },
+    {
+      "stdin": "uz\n000\n",
+      "expect": "uz/000\n"
+    },
+    {
+      "stdin": "IT\n12\n",
+      "expect": "IT/12\n"
+    },
+    {
+      "stdin": "Ali\nQ\n",
+      "expect": "Ali/Q\n"
+    }
+  ],
+  "practice30-3.2-c11": [
+    {
+      "stdin": "2\n8\n4\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "3\n25\n15\n",
+      "expect": "13\n"
+    },
+    {
+      "stdin": "60\n80\n2\n",
+      "expect": "138\n"
+    },
+    {
+      "stdin": "6\n6\n16\n",
+      "expect": "-4\n"
+    }
+  ],
+  "practice30-3.2-c12": [
+    {
+      "stdin": "3\n5\n",
+      "expect": "11\n"
+    },
+    {
+      "stdin": "15\n0\n",
+      "expect": "30\n"
+    },
+    {
+      "stdin": "99\n60\n",
+      "expect": "258\n"
+    },
+    {
+      "stdin": "7\n50\n",
+      "expect": "64\n"
+    }
+  ],
+  "practice30-3.2-c13": [
+    {
+      "stdin": "10\n2\n3\n",
+      "expect": "36\n"
+    },
+    {
+      "stdin": "20\n60\n2\n",
+      "expect": "160\n"
+    },
+    {
+      "stdin": "2\n7\n50\n",
+      "expect": "450\n"
+    },
+    {
+      "stdin": "2\n2\n20\n",
+      "expect": "80\n"
+    }
+  ],
+  "practice30-3.2-c14": [
+    {
+      "stdin": "5\n6\n",
+      "expect": "27\n"
+    },
+    {
+      "stdin": "60\n9\n",
+      "expect": "486\n"
+    },
+    {
+      "stdin": "5\n24\n",
+      "expect": "108\n"
+    },
+    {
+      "stdin": "12\n100\n",
+      "expect": "1080\n"
+    }
+  ],
+  "practice30-3.2-c15": [
+    {
+      "stdin": "1\n-3\n",
+      "expect": "22\n"
+    },
+    {
+      "stdin": "19\n-1\n",
+      "expect": "18\n"
+    },
+    {
+      "stdin": "12\n90\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "12\n3\n",
+      "expect": "15\n"
+    }
+  ],
+  "practice30-3.2-c16": [
+    {
+      "stdin": "25\n10\n",
+      "expect": "27\n"
+    },
+    {
+      "stdin": "1\n1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "6\n4\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "6\n50\n",
+      "expect": "9\n"
+    }
+  ],
+  "practice30-3.2-c17": [
+    {
+      "stdin": "-3\n",
+      "expect": "-4\n"
+    },
+    {
+      "stdin": "-1\n",
+      "expect": "-2\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "100\n"
+    },
+    {
+      "stdin": "90\n",
+      "expect": "90\n"
+    }
+  ],
+  "practice30-3.2-c18": [
+    {
+      "stdin": "12\n4\n2\n",
+      "expect": "2.50\n"
+    },
+    {
+      "stdin": "20\n50\n9\n",
+      "expect": "0.22\n"
+    },
+    {
+      "stdin": "99\n5\n60\n",
+      "expect": "7.80\n"
+    },
+    {
+      "stdin": "5\n5\n0\n",
+      "expect": "1.00\n"
+    }
+  ],
+  "practice30-3.2-c19": [
+    {
+      "stdin": "4\n2\n",
+      "expect": "16\n"
+    },
+    {
+      "stdin": "80\n10\n",
+      "expect": "200\n"
+    },
+    {
+      "stdin": "3\n16\n",
+      "expect": "70\n"
+    },
+    {
+      "stdin": "25\n10\n",
+      "expect": "90\n"
+    }
+  ],
+  "practice30-3.2-c20": [
+    {
+      "stdin": "12\n",
+      "expect": "125\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "1002\n"
+    },
+    {
+      "stdin": "8\n",
+      "expect": "81\n"
+    },
+    {
+      "stdin": "70\n",
+      "expect": "700\n"
+    }
+  ],
+  "practice30-3.2-c21": [
+    {
+      "stdin": "5\n-3\n",
+      "expect": "5/2\n"
+    },
+    {
+      "stdin": "25\n25\n",
+      "expect": "25/50\n"
+    },
+    {
+      "stdin": "90\n90\n",
+      "expect": "90/180\n"
+    },
+    {
+      "stdin": "99\n80\n",
+      "expect": "99/179\n"
+    }
+  ],
+  "practice30-3.2-c22": [
+    {
+      "stdin": "10\n5\n",
+      "expect": "7/8\n"
+    },
+    {
+      "stdin": "3\n25\n",
+      "expect": "2/26\n"
+    },
+    {
+      "stdin": "1\n3\n",
+      "expect": "1/3\n"
+    },
+    {
+      "stdin": "99\n16\n",
+      "expect": "66/49\n"
+    }
+  ],
+  "practice30-3.2-c23": [
+    {
+      "stdin": "4\n3\n6\n",
+      "expect": "0/1\n"
+    },
+    {
+      "stdin": "5\n15\n0\n",
+      "expect": "5/15\n"
+    },
+    {
+      "stdin": "30\n15\n20\n",
+      "expect": "10/15\n"
+    },
+    {
+      "stdin": "5\n24\n4\n",
+      "expect": "1/24\n"
+    }
+  ],
+  "practice30-3.2-c24": [
+    {
+      "stdin": "10\n50\n",
+      "expect": "22\n"
+    },
+    {
+      "stdin": "4\n12\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "12\n60\n",
+      "expect": "30\n"
+    },
+    {
+      "stdin": "3\n8\n",
+      "expect": "3\n"
+    }
+  ],
+  "practice30-3.2-c25": [
+    {
+      "stdin": "80\n25\n10\n",
+      "expect": "54\n"
+    },
+    {
+      "stdin": "70\n15\n60\n",
+      "expect": "24\n"
+    },
+    {
+      "stdin": "1\n12\n20\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "99\n90\n30\n",
+      "expect": "7\n"
+    }
+  ],
+  "practice30-3.2-c26": [
+    {
+      "stdin": "14\n4\n",
+      "expect": "11\n"
+    },
+    {
+      "stdin": "90\n4\n",
+      "expect": "486\n"
+    },
+    {
+      "stdin": "4\n50\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "70\n50\n",
+      "expect": "21\n"
+    }
+  ],
+  "practice30-3.2-c27": [
+    {
+      "stdin": "4\n2\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "70\n12\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "30\n8\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "25\n90\n",
+      "expect": "4\n"
+    }
+  ],
+  "practice30-3.2-c28": [
+    {
+      "stdin": "2\n-5\n",
+      "expect": "-3/9\n"
+    },
+    {
+      "stdin": "20\n5\n",
+      "expect": "25/625\n"
+    },
+    {
+      "stdin": "90\n90\n",
+      "expect": "180/32400\n"
+    },
+    {
+      "stdin": "30\n99\n",
+      "expect": "129/16641\n"
+    }
+  ],
+  "practice30-3.2-c29": [
+    {
+      "stdin": "7\n3\n5\n",
+      "expect": "22\n"
+    },
+    {
+      "stdin": "0\n3\n10\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "99\n3\n80\n",
+      "expect": "2739\n"
+    },
+    {
+      "stdin": "30\n50\n30\n",
+      "expect": "60\n"
+    }
+  ],
+  "practice30-3.2-c30": [
+    {
+      "stdin": "2\n3\n",
+      "expect": "-10\n"
+    },
+    {
+      "stdin": "-99\n3\n",
+      "expect": "-9504\n"
+    },
+    {
+      "stdin": "7\n4\n",
+      "expect": "-77\n"
+    },
+    {
+      "stdin": "12\n50\n",
+      "expect": "-744\n"
+    }
+  ],
+  "practice30-3.3-c01": [
+    {
+      "stdin": "4\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "2\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "90\n80\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "3\n3\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c02": [
+    {
+      "stdin": "5\n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "24\n16\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n10\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\n-1\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c03": [
+    {
+      "stdin": "01\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "(ok)\n(ok)\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "Q\nIT\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "A\nA\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c04": [
+    {
+      "stdin": "0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "8\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-2\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c05": [
+    {
+      "stdin": "3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "99\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "9\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c06": [
+    {
+      "stdin": "abc\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "A-B\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "A-B\n2\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c07": [
+    {
+      "stdin": "Ali\nZebo\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "Q\nD05\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "١\n١\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "101\nx_y\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c08": [
+    {
+      "stdin": "4\n5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "100\n15\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n60\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "4\n3\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c09": [
+    {
+      "stdin": "20\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "6\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "60\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "1\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c10": [
+    {
+      "stdin": "ab\nCD\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\nx_y\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "A\nXYZ\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\nAli\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c11": [
+    {
+      "stdin": "9\n3\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "5\n5\n6\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "20\n2\n90\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "60\n5\n8\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c12": [
+    {
+      "stdin": "10\n6\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "7\n7\n16\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n1\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n15\n3\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c13": [
+    {
+      "stdin": "-2\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n-5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "16\n25\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "60\n1\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c14": [
+    {
+      "stdin": "2\n6\n3\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "6\n8\n30\n2\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "50\n70\n60\n20\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "6\n15\n6\n30\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c15": [
+    {
+      "stdin": "6\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\n60\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "7\n2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "80\n16\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c16": [
+    {
+      "stdin": "Ali\nanor\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": ".pdf\n[ab]\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "ab\n١\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": ".pdf\n.pdf\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c17": [
+    {
+      "stdin": "21\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "80\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "6\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "30\n30\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c18": [
+    {
+      "stdin": " A \nA\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D\n!\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "!\n!\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "[ab]\nAli\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c19": [
+    {
+      "stdin": "12\n3\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "7\n9\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "1\n10\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "50\n6\n5\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c20": [
+    {
+      "stdin": "-2\n2\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "3\n80\n9\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "12\n12\n30\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "100\n24\n5\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c21": [
+    {
+      "stdin": "2\n3\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "4\n3\n-10\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "5\n99\n25\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-5\n30\n30\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c22": [
+    {
+      "stdin": "1\n3\n2\n5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "4\n5\n4\n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n70\n25\n16\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n5\n80\n90\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c23": [
+    {
+      "stdin": "3\n4\n5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-99\n99\n8\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "3\n16\n50\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "50\n15\n9\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c24": [
+    {
+      "stdin": "8\n4\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "6\n5\n70\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "10\n4\n2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "4\n25\n70\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c25": [
+    {
+      "stdin": "6\n2\n4\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n60\n12\n16\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "16\n10\n80\n12\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n0\n0\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c26": [
+    {
+      "stdin": "50\n10\n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "90\n20\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "30\n12\n6\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "24\n60\n10\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c27": [
+    {
+      "stdin": "12\n3\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "10\n1\n60\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "90\n5\n60\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n12\n-10\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.3-c28": [
+    {
+      "stdin": "7\n60\n8\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "19\n99\n7\n10\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "7\n1\n16\n9\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "22\n1\n7\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c29": [
+    {
+      "stdin": "-3\n7\n2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n16\n50\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-2\n99\n-5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-100\n-100\n-100\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.3-c30": [
+    {
+      "stdin": "8\n2\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "80\n80\n2\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-10\n4\n30\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-100\n-100\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c01": [
+    {
+      "stdin": "1\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n1\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c02": [
+    {
+      "stdin": " \nAli\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "\n\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D\n2ab\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "IT\n(ok)\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c03": [
+    {
+      "stdin": "1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "70\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c04": [
+    {
+      "stdin": "16\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "25\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "6\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "80\n1\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c05": [
+    {
+      "stdin": "7\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "8\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "20\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "6\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c06": [
+    {
+      "stdin": "30\n80\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n100\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n25\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "80\n24\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c07": [
+    {
+      "stdin": "\n \n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "101\na=b=c\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "12\n101\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "\n\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c08": [
+    {
+      "stdin": "1\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n0\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c09": [
+    {
+      "stdin": "10\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "99\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-10\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "2\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c10": [
+    {
+      "stdin": "0\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "6\n9\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n30\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n20\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c11": [
+    {
+      "stdin": "1\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "1\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n0\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c12": [
+    {
+      "stdin": "0\n1\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n1\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n1\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n0\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c13": [
+    {
+      "stdin": "1\n1\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n1\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n1\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n0\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c14": [
+    {
+      "stdin": " \n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "2ab\n5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "Ali Vali\n99\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "\n5\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c15": [
+    {
+      "stdin": "-3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "6\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c16": [
+    {
+      "stdin": "3\n0\n8\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "9\n8\n100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "8\n3\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "5\n5\n2\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c17": [
+    {
+      "stdin": "0\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "50\n50\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-100\n100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "10\n60\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c18": [
+    {
+      "stdin": "50\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "99\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "15\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "70\n1\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c19": [
+    {
+      "stdin": "(A)\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-12\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "(ok)\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c20": [
+    {
+      "stdin": "3\n4\n6\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "16\n16\n16\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "7\n2\n9\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\n9\n70\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c21": [
+    {
+      "stdin": "0\n1\n1\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n1\n1\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n1\n1\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n0\n0\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c22": [
+    {
+      "stdin": "1\n0\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "1\n0\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n0\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n1\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c23": [
+    {
+      "stdin": "1\n1\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "0\n1\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "1\n0\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n0\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c24": [
+    {
+      "stdin": "1\n4\n4\n7\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "24\n1\n20\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "100\n15\n6\n20\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "30\n25\n1\n7\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c25": [
+    {
+      "stdin": "23\n1\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "16\n1\n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n0\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "20\n1\n1\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c26": [
+    {
+      "stdin": "2\n0\n2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-99\n5\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "20\n1\n10\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n1\n9\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c27": [
+    {
+      "stdin": "ABZ\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "101\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "Ali Vali\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.4-c28": [
+    {
+      "stdin": "1\n0\n4\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n1\n9\n90\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "1\n0\n99\n25\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "1\n1\n80\n0\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c29": [
+    {
+      "stdin": "-2\n3\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n0\n0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-100\n-1\n50\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "0\n0\n50\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.4-c30": [
+    {
+      "stdin": "40\n80\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "80\n8\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "50\n24\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "90\n90\n0\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.7-c01": [
+    {
+      "stdin": "1\n",
+      "expect": "YONIQ\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "OCHIQ_ZANJIR\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "YONIQ\n"
+    },
+    {
+      "stdin": "90\n",
+      "expect": "YONIQ\n"
+    }
+  ],
+  "practice30-3.7-c02": [
+    {
+      "stdin": "10\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "20\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "4\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-3.7-c03": [
+    {
+      "stdin": "3\n3\n",
+      "expect": "CHAP\n"
+    },
+    {
+      "stdin": "100\n60\n",
+      "expect": "ONG\n"
+    },
+    {
+      "stdin": "3\n24\n",
+      "expect": "CHAP\n"
+    },
+    {
+      "stdin": "30\n5\n",
+      "expect": "ONG\n"
+    }
+  ],
+  "practice30-3.7-c04": [
+    {
+      "stdin": "-4\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "-99\n",
+      "expect": "99\n"
+    }
+  ],
+  "practice30-3.7-c05": [
+    {
+      "stdin": "  \n",
+      "expect": "Mehmon\n"
+    },
+    {
+      "stdin": "uz\n",
+      "expect": "uz\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "100\n"
+    },
+    {
+      "stdin": "!\n",
+      "expect": "!\n"
+    }
+  ],
+  "practice30-3.7-c06": [
+    {
+      "stdin": "8\n5\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "16\n16\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "25\n4\n",
+      "expect": "21\n"
+    },
+    {
+      "stdin": "12\n2\n",
+      "expect": "10\n"
+    }
+  ],
+  "practice30-3.7-c07": [
+    {
+      "stdin": "-1\n",
+      "expect": "R\n"
+    },
+    {
+      "stdin": "30\n",
+      "expect": "L\n"
+    },
+    {
+      "stdin": "99\n",
+      "expect": "R\n"
+    },
+    {
+      "stdin": "70\n",
+      "expect": "L\n"
+    }
+  ],
+  "practice30-3.7-c08": [
+    {
+      "stdin": "1\n",
+      "expect": "10\n"
+    },
+    {
+      "stdin": "7\n",
+      "expect": "15\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "10\n"
+    },
+    {
+      "stdin": "6\n",
+      "expect": "15\n"
+    }
+  ],
+  "practice30-3.7-c09": [
+    {
+      "stdin": "Python\n",
+      "expect": "Pytho\n"
+    },
+    {
+      "stdin": "ab\n",
+      "expect": "ab\n"
+    },
+    {
+      "stdin": "Ali Vali\n",
+      "expect": "Ali V\n"
+    },
+    {
+      "stdin": "a=b=c\n",
+      "expect": "a=b=c\n"
+    }
+  ],
+  "practice30-3.7-c10": [
+    {
+      "stdin": "0\n",
+      "expect": "OQ\n"
+    },
+    {
+      "stdin": "-2\n",
+      "expect": "KOK\n"
+    },
+    {
+      "stdin": "4\n",
+      "expect": "OQ\n"
+    },
+    {
+      "stdin": "-1\n",
+      "expect": "KOK\n"
+    }
+  ],
+  "practice30-3.7-c11": [
+    {
+      "stdin": "5\n8\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "1\n70\n",
+      "expect": "70\n"
+    },
+    {
+      "stdin": "0\n60\n",
+      "expect": "60\n"
+    },
+    {
+      "stdin": "99\n99\n",
+      "expect": "99\n"
+    }
+  ],
+  "practice30-3.7-c12": [
+    {
+      "stdin": "1\n5\n3\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "30\n16\n70\n",
+      "expect": "14\n"
+    },
+    {
+      "stdin": "99\n10\n4\n",
+      "expect": "178\n"
+    },
+    {
+      "stdin": "30\n70\n1\n",
+      "expect": "80\n"
+    }
+  ],
+  "practice30-3.7-c13": [
+    {
+      "stdin": "7\n1\n",
+      "expect": "19\n"
+    },
+    {
+      "stdin": "24\n1\n",
+      "expect": "36\n"
+    },
+    {
+      "stdin": "70\n1\n",
+      "expect": "82\n"
+    },
+    {
+      "stdin": "5\n1\n",
+      "expect": "17\n"
+    }
+  ],
+  "practice30-3.7-c14": [
+    {
+      "stdin": "1\n",
+      "expect": "01\n"
+    },
+    {
+      "stdin": "30\n",
+      "expect": "30\n"
+    },
+    {
+      "stdin": "2\n",
+      "expect": "02\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "12\n"
+    }
+  ],
+  "practice30-3.7-c15": [
+    {
+      "stdin": " \n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "101\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "(ok)\n",
+      "expect": "4\n"
+    }
+  ],
+  "practice30-3.7-c16": [
+    {
+      "stdin": "-3\n3\n",
+      "expect": "-3\n"
+    },
+    {
+      "stdin": "-99\n10\n",
+      "expect": "10\n"
+    },
+    {
+      "stdin": "50\n50\n",
+      "expect": "50\n"
+    },
+    {
+      "stdin": "24\n5\n",
+      "expect": "5\n"
+    }
+  ],
+  "practice30-3.7-c17": [
+    {
+      "stdin": "3\n5\n",
+      "expect": "K:2\n"
+    },
+    {
+      "stdin": "16\n60\n",
+      "expect": "K:44\n"
+    },
+    {
+      "stdin": "100\n4\n",
+      "expect": "Q:96\n"
+    },
+    {
+      "stdin": "99\n100\n",
+      "expect": "K:1\n"
+    }
+  ],
+  "practice30-3.7-c18": [
+    {
+      "stdin": "-2\n1\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "3\n0\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "16\n0\n",
+      "expect": "16\n"
+    },
+    {
+      "stdin": "80\n0\n",
+      "expect": "80\n"
+    }
+  ],
+  "practice30-3.7-c19": [
+    {
+      "stdin": "01\n",
+      "expect": "NUM\n"
+    },
+    {
+      "stdin": "-12\n",
+      "expect": "TXT\n"
+    },
+    {
+      "stdin": "XYZ\n",
+      "expect": "TXT\n"
+    },
+    {
+      "stdin": "000\n",
+      "expect": "NUM\n"
+    }
+  ],
+  "practice30-3.7-c20": [
+    {
+      "stdin": "abc\n",
+      "expect": "c\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "١\n",
+      "expect": "١\n"
+    },
+    {
+      "stdin": "D\n",
+      "expect": "D\n"
+    }
+  ],
+  "practice30-3.7-c21": [
+    {
+      "stdin": "0\n",
+      "expect": "NOL\n"
+    },
+    {
+      "stdin": "8\n",
+      "expect": "PLUS\n"
+    },
+    {
+      "stdin": "-99\n",
+      "expect": "MINUS\n"
+    },
+    {
+      "stdin": "80\n",
+      "expect": "PLUS\n"
+    }
+  ],
+  "practice30-3.7-c22": [
+    {
+      "stdin": "50\n",
+      "expect": "15\n"
+    },
+    {
+      "stdin": "6\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "25\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "5\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-3.7-c23": [
+    {
+      "stdin": "4\n4\n",
+      "expect": "AB\n"
+    },
+    {
+      "stdin": "-99\n80\n",
+      "expect": "B\n"
+    },
+    {
+      "stdin": "9\n6\n",
+      "expect": "A\n"
+    },
+    {
+      "stdin": "5\n9\n",
+      "expect": "B\n"
+    }
+  ],
+  "practice30-3.7-c24": [
+    {
+      "stdin": " 7 \n",
+      "expect": "RAQAM\n"
+    },
+    {
+      "stdin": "A-B\n",
+      "expect": "MATN\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "BOSH\n"
+    },
+    {
+      "stdin": "2ab\n",
+      "expect": "MATN\n"
+    }
+  ],
+  "practice30-3.7-c25": [
+    {
+      "stdin": "5\n5\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "80\n6\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "9\n12\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "1\n9\n",
+      "expect": "16\n"
+    }
+  ],
+  "practice30-3.7-c26": [
+    {
+      "stdin": "19\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "20\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "6\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "8\n",
+      "expect": "8\n"
+    }
+  ],
+  "practice30-3.7-c27": [
+    {
+      "stdin": "21\n0\n",
+      "expect": "16\n"
+    },
+    {
+      "stdin": "100\n0\n",
+      "expect": "95\n"
+    },
+    {
+      "stdin": "25\n0\n",
+      "expect": "20\n"
+    },
+    {
+      "stdin": "12\n1\n",
+      "expect": "36\n"
+    }
+  ],
+  "practice30-3.7-c28": [
+    {
+      "stdin": "Diqqat!\n",
+      "expect": "MUHIM\n"
+    },
+    {
+      "stdin": "v=7\n",
+      "expect": "ODDIY\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "YOQ\n"
+    },
+    {
+      "stdin": "D\n",
+      "expect": "ODDIY\n"
+    }
+  ],
+  "practice30-3.7-c29": [
+    {
+      "stdin": "5\n4\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "25\n1\n",
+      "expect": "12\n"
+    },
+    {
+      "stdin": "4\n12\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "8\n50\n",
+      "expect": "25\n"
+    }
+  ],
+  "practice30-3.7-c30": [
+    {
+      "stdin": "5\n10\n",
+      "expect": "VELO\n"
+    },
+    {
+      "stdin": "80\n7\n",
+      "expect": "AVTO\n"
+    },
+    {
+      "stdin": "0\n99\n",
+      "expect": "YUK_YOQ\n"
+    },
+    {
+      "stdin": "20\n20\n",
+      "expect": "AVTO\n"
+    }
+  ],
+  "practice30-3.8-c01": [
+    {
+      "stdin": "2\n3\n4\n",
+      "expect": "14\n"
+    },
+    {
+      "stdin": "0\n60\n4\n",
+      "expect": "240\n"
+    },
+    {
+      "stdin": "50\n100\n1\n",
+      "expect": "150\n"
+    },
+    {
+      "stdin": "24\n8\n3\n",
+      "expect": "48\n"
+    }
+  ],
+  "practice30-3.8-c02": [
+    {
+      "stdin": "2\n3\n4\n",
+      "expect": "20\n"
+    },
+    {
+      "stdin": "70\n20\n7\n",
+      "expect": "630\n"
+    },
+    {
+      "stdin": "90\n16\n60\n",
+      "expect": "6360\n"
+    },
+    {
+      "stdin": "2\n70\n12\n",
+      "expect": "864\n"
+    }
+  ],
+  "practice30-3.8-c03": [
+    {
+      "stdin": "3\n2\n",
+      "expect": "11\n"
+    },
+    {
+      "stdin": "90\n90\n",
+      "expect": "8190\n"
+    },
+    {
+      "stdin": "50\n15\n",
+      "expect": "2515\n"
+    },
+    {
+      "stdin": "30\n2\n",
+      "expect": "902\n"
+    }
+  ],
+  "practice30-3.8-c04": [
+    {
+      "stdin": "-3\n",
+      "expect": "-9\n"
+    },
+    {
+      "stdin": "24\n",
+      "expect": "-576\n"
+    },
+    {
+      "stdin": "2\n",
+      "expect": "-4\n"
+    },
+    {
+      "stdin": "60\n",
+      "expect": "-3600\n"
+    }
+  ],
+  "practice30-3.8-c05": [
+    {
+      "stdin": "2\n5\n",
+      "expect": "9\n"
+    },
+    {
+      "stdin": "6\n2\n",
+      "expect": "16\n"
+    },
+    {
+      "stdin": "7\n25\n",
+      "expect": "324\n"
+    },
+    {
+      "stdin": "2\n2\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-3.8-c06": [
+    {
+      "stdin": "11\n4\n2\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "100\n1\n100\n",
+      "expect": "100\n"
+    },
+    {
+      "stdin": "24\n10\n4\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "100\n60\n30\n",
+      "expect": "70\n"
+    }
+  ],
+  "practice30-3.8-c07": [
+    {
+      "stdin": "5\n3\n4\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "60\n3\n70\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "12\n50\n5\n",
+      "expect": "12\n"
+    },
+    {
+      "stdin": "20\n10\n4\n",
+      "expect": "7\n"
+    }
+  ],
+  "practice30-3.8-c08": [
+    {
+      "stdin": "3\n3\n4\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "30\n25\n5\n",
+      "expect": "11\n"
+    },
+    {
+      "stdin": "20\n50\n7\n",
+      "expect": "9\n"
+    },
+    {
+      "stdin": "25\n99\n20\n",
+      "expect": "5\n"
+    }
+  ],
+  "practice30-3.8-c09": [
+    {
+      "stdin": "10\n3\n4\n",
+      "expect": "-2\n"
+    },
+    {
+      "stdin": "60\n70\n30\n",
+      "expect": "-2040\n"
+    },
+    {
+      "stdin": "99\n16\n16\n",
+      "expect": "-157\n"
+    },
+    {
+      "stdin": "8\n1\n1\n",
+      "expect": "7\n"
+    }
+  ],
+  "practice30-3.8-c10": [
+    {
+      "stdin": "8\n2\n3\n",
+      "expect": "30\n"
+    },
+    {
+      "stdin": "99\n25\n12\n",
+      "expect": "1488\n"
+    },
+    {
+      "stdin": "16\n15\n25\n",
+      "expect": "775\n"
+    },
+    {
+      "stdin": "25\n16\n4\n",
+      "expect": "164\n"
+    }
+  ],
+  "practice30-3.8-c11": [
+    {
+      "stdin": "11\n4\n3\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "6\n9\n100\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "99\n10\n9\n",
+      "expect": "81\n"
+    },
+    {
+      "stdin": "70\n12\n8\n",
+      "expect": "40\n"
+    }
+  ],
+  "practice30-3.8-c12": [
+    {
+      "stdin": "75\n10\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "99\n15\n",
+      "expect": "14\n"
+    },
+    {
+      "stdin": "12\n20\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "10\n6\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-3.8-c13": [
+    {
+      "stdin": "5\n7\n3\n",
+      "expect": "-67\n"
+    },
+    {
+      "stdin": "10\n7\n15\n",
+      "expect": "20\n"
+    },
+    {
+      "stdin": "8\n3\n30\n",
+      "expect": "16\n"
+    },
+    {
+      "stdin": "16\n80\n90\n",
+      "expect": "-72\n"
+    }
+  ],
+  "practice30-3.8-c14": [
+    {
+      "stdin": "2\n4\n3\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "16\n20\n2\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "4\n16\n1\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "9\n16\n20\n",
+      "expect": "3\n"
+    }
+  ],
+  "practice30-3.8-c15": [
+    {
+      "stdin": "2\n3\n5\n",
+      "expect": "13\n"
+    },
+    {
+      "stdin": "1\n25\n90\n",
+      "expect": "115\n"
+    },
+    {
+      "stdin": "30\n15\n9\n",
+      "expect": "285\n"
+    },
+    {
+      "stdin": "2\n7\n8\n",
+      "expect": "23\n"
+    }
+  ],
+  "practice30-3.8-c16": [
+    {
+      "stdin": "12\n5\n2\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "10\n80\n10\n",
+      "expect": "-80\n"
+    },
+    {
+      "stdin": "6\n2\n9\n",
+      "expect": "-5\n"
+    },
+    {
+      "stdin": "1\n0\n16\n",
+      "expect": "-15\n"
+    }
+  ],
+  "practice30-3.8-c17": [
+    {
+      "stdin": "3\n-2\n",
+      "expect": "-12\n"
+    },
+    {
+      "stdin": "6\n6\n",
+      "expect": "72\n"
+    },
+    {
+      "stdin": "50\n16\n",
+      "expect": "1600\n"
+    },
+    {
+      "stdin": "99\n7\n",
+      "expect": "1386\n"
+    }
+  ],
+  "practice30-3.8-c18": [
+    {
+      "stdin": "2\n5\n3\n",
+      "expect": "42\n"
+    },
+    {
+      "stdin": "9\n25\n30\n",
+      "expect": "2040\n"
+    },
+    {
+      "stdin": "30\n90\n2\n",
+      "expect": "480\n"
+    },
+    {
+      "stdin": "25\n25\n25\n",
+      "expect": "2500\n"
+    }
+  ],
+  "practice30-3.8-c19": [
+    {
+      "stdin": "14\n4\n10\n",
+      "expect": "23\n"
+    },
+    {
+      "stdin": "0\n70\n12\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "80\n7\n90\n",
+      "expect": "281\n"
+    },
+    {
+      "stdin": "100\n25\n15\n",
+      "expect": "4\n"
+    }
+  ],
+  "practice30-3.8-c20": [
+    {
+      "stdin": "-3\n2\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "3\n10\n",
+      "expect": "91\n"
+    },
+    {
+      "stdin": "4\n70\n",
+      "expect": "4884\n"
+    },
+    {
+      "stdin": "0\n4\n",
+      "expect": "16\n"
+    }
+  ],
+  "practice30-3.8-c21": [
+    {
+      "stdin": "0\n0\n-1\n",
+      "expect": "1439\n"
+    },
+    {
+      "stdin": "9\n3\n3\n",
+      "expect": "546\n"
+    },
+    {
+      "stdin": "22\n0\n25\n",
+      "expect": "1345\n"
+    },
+    {
+      "stdin": "21\n16\n7\n",
+      "expect": "1283\n"
+    }
+  ],
+  "practice30-3.8-c22": [
+    {
+      "stdin": "14\n4\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "2\n3\n80\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "24\n5\n70\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "70\n80\n70\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.8-c23": [
+    {
+      "stdin": "3\n4\n5\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "8\n8\n9\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "7\n90\n4\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "70\n60\n24\n",
+      "expect": "20\n"
+    }
+  ],
+  "practice30-3.8-c24": [
+    {
+      "stdin": "10\n3\n4\n2\n",
+      "expect": "28\n"
+    },
+    {
+      "stdin": "25\n12\n1\n50\n",
+      "expect": "-299\n"
+    },
+    {
+      "stdin": "5\n50\n90\n90\n",
+      "expect": "-4160\n"
+    },
+    {
+      "stdin": "60\n7\n24\n2\n",
+      "expect": "430\n"
+    }
+  ],
+  "practice30-3.8-c25": [
+    {
+      "stdin": "1\n4\n8\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "8\n30\n60\n",
+      "expect": "38\n"
+    },
+    {
+      "stdin": "9\n9\n10\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "70\n8\n6\n",
+      "expect": "2\n"
+    }
+  ],
+  "practice30-3.8-c26": [
+    {
+      "stdin": "8\n3\n4\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "100\n70\n30\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "6\n99\n60\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "20\n30\n6\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-3.8-c27": [
+    {
+      "stdin": "1\n2\n3\n10\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "4\n4\n4\n5\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "5\n8\n0\n99\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "3\n70\n7\n100\n",
+      "expect": "44\n"
+    }
+  ],
+  "practice30-3.8-c28": [
+    {
+      "stdin": "2\n1\n1\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "30\n0\n1\n",
+      "expect": "870\n"
+    },
+    {
+      "stdin": "9\n0\n0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "4\n1\n1\n",
+      "expect": "60\n"
+    }
+  ],
+  "practice30-3.8-c29": [
+    {
+      "stdin": "7\n1\n2\n",
+      "expect": "11\n"
+    },
+    {
+      "stdin": "9\n0\n30\n",
+      "expect": "30\n"
+    },
+    {
+      "stdin": "50\n60\n90\n",
+      "expect": "162\n"
+    },
+    {
+      "stdin": "12\n7\n16\n",
+      "expect": "51\n"
+    }
+  ],
+  "practice30-3.8-c30": [
+    {
+      "stdin": "2\n3\n4\n",
+      "expect": "2.25\n"
+    },
+    {
+      "stdin": "5\n80\n-10\n",
+      "expect": "2756.25\n"
+    },
+    {
+      "stdin": "24\n24\n24\n",
+      "expect": "0.00\n"
+    },
+    {
+      "stdin": "99\n-5\n50\n",
+      "expect": "9.00\n"
+    }
+  ],
+  "practice30-3.9-c01": [
+    {
+      "stdin": "8\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "25\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c02": [
+    {
+      "stdin": "0\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "6\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "5\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c03": [
+    {
+      "stdin": "17\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "16\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "23\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c04": [
+    {
+      "stdin": "20\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "30\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "16\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c05": [
+    {
+      "stdin": "2\n3\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-100\n10\n15\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n80\n-10\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "20\n70\n99\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c06": [
+    {
+      "stdin": "5\n3\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-2\n10\n6\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "30\n90\n60\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "50\n15\n-10\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c07": [
+    {
+      "stdin": "4\n4\n5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "5\n3\n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n99\n9\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "5\n25\n80\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c08": [
+    {
+      "stdin": "x\nx\nx\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "A\nab\n!\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D05\n  A \nIT\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "2ab\n2ab\n2ab\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c09": [
+    {
+      "stdin": "A\nB\nA\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "!\n!\n!\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "uz\n  A \n0\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "a=b=c\na=b=c\n١\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c10": [
+    {
+      "stdin": "2\n6\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "16\n50\n90\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n4\n80\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "20\n24\n4\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c11": [
+    {
+      "stdin": "5\n2\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "3\n9\n15\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "25\n-10\n1\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-5\n6\n99\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c12": [
+    {
+      "stdin": "8\n2\n2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "60\n24\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-100\n30\n15\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "60\n-2\n100\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c13": [
+    {
+      "stdin": "AA\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "ab\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "D\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c14": [
+    {
+      "stdin": "-10\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-99\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "8\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c15": [
+    {
+      "stdin": " A \n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "Ali Vali\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "12\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c16": [
+    {
+      "stdin": "4\n6\n2\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n-1\n4\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-100\n16\n90\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "5\n30\n60\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c17": [
+    {
+      "stdin": "2\n-1\n8\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "80\n8\n6\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "90\n90\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "100\n-1\n16\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c18": [
+    {
+      "stdin": "2\n5\n5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "3\n8\n-10\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "90\n15\n25\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-10\n1\n30\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c19": [
+    {
+      "stdin": "4\n4\n6\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n8\n50\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "4\n30\n60\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n80\n80\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c20": [
+    {
+      "stdin": "2\n4\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-99\n3\n7\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "70\n4\n10\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-2\n20\n20\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c21": [
+    {
+      "stdin": "-1\n3\n-5\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "50\n30\n-99\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "25\n9\n100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "2\n24\n100\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c22": [
+    {
+      "stdin": "3\n4\n12\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "24\n90\n3\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "2\n6\n16\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "4\n6\n5\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c23": [
+    {
+      "stdin": "5\n10\n10\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "2\n99\n60\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "99\n99\n99\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "3\n80\n60\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c24": [
+    {
+      "stdin": "2\n3\n2\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-5\n25\n7\n-99\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "24\n60\n10\n100\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "2\n15\n25\n9\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c25": [
+    {
+      "stdin": "5\n2\n2\n3\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "4\n90\n9\n1\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "80\n10\n12\n-100\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "2\n15\n0\n90\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c26": [
+    {
+      "stdin": "1\n8\n2\n8\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "30\n90\n-100\n-99\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "30\n30\n30\n30\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "-5\n4\n2\n-2\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c27": [
+    {
+      "stdin": "1\n5\n3\n7\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "10\n100\n25\n2\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "10\n2\n7\n2\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "-5\n2\n-2\n50\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c28": [
+    {
+      "stdin": "5\n0\n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "4\n4\n90\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "15\n1\n7\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "9\n60\n90\n",
+      "expect": "True\n"
+    }
+  ],
+  "practice30-3.9-c29": [
+    {
+      "stdin": "9\n4\n9\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "12\n3\n99\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "70\n2\n8\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "80\n80\n80\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-3.9-c30": [
+    {
+      "stdin": "-2\n1\n4\n",
+      "expect": "True\n"
+    },
+    {
+      "stdin": "5\n16\n5\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "12\n-10\n80\n",
+      "expect": "False\n"
+    },
+    {
+      "stdin": "16\n30\n16\n",
+      "expect": "False\n"
+    }
+  ],
+  "practice30-4.2-c01": [
+    {
+      "stdin": "4\n4\n",
+      "expect": "BERILDI\n"
+    },
+    {
+      "stdin": "16\n0\n",
+      "expect": "TALAB_YOQ\n"
+    },
+    {
+      "stdin": "1\n99\n",
+      "expect": "KUTILADI\n"
+    },
+    {
+      "stdin": "6\n6\n",
+      "expect": "BERILDI\n"
+    }
+  ],
+  "practice30-4.2-c02": [
+    {
+      "stdin": "100\n1\n",
+      "expect": "TOLIQ\n"
+    },
+    {
+      "stdin": "6\n1\n",
+      "expect": "ZARYAD\n"
+    },
+    {
+      "stdin": "0\n0\n",
+      "expect": "AVTONOM\n"
+    },
+    {
+      "stdin": "60\n1\n",
+      "expect": "ZARYAD\n"
+    }
+  ],
+  "practice30-4.2-c03": [
+    {
+      "stdin": "0\n90\n",
+      "expect": "KELMADI\n"
+    },
+    {
+      "stdin": "1\n70\n",
+      "expect": "OTDI\n"
+    },
+    {
+      "stdin": "1\n6\n",
+      "expect": "QAYTA\n"
+    },
+    {
+      "stdin": "0\n60\n",
+      "expect": "KELMADI\n"
+    }
+  ],
+  "practice30-4.2-c04": [
+    {
+      "stdin": "1\n0\n",
+      "expect": "BLOK\n"
+    },
+    {
+      "stdin": "0\n1\n",
+      "expect": "KARTA_KERAK\n"
+    },
+    {
+      "stdin": "1\n1\n",
+      "expect": "KIRING\n"
+    },
+    {
+      "stdin": "0\n0\n",
+      "expect": "KARTA_KERAK\n"
+    }
+  ],
+  "practice30-4.2-c05": [
+    {
+      "stdin": "1\n0\n",
+      "expect": "BEKOR\n"
+    },
+    {
+      "stdin": "0\n1\n",
+      "expect": "MAYDON\n"
+    },
+    {
+      "stdin": "1\n1\n",
+      "expect": "ZAL\n"
+    },
+    {
+      "stdin": "0\n0\n",
+      "expect": "MAYDON\n"
+    }
+  ],
+  "practice30-4.2-c06": [
+    {
+      "stdin": "1\n0\n",
+      "expect": "SUV\n"
+    },
+    {
+      "stdin": "0\n-5\n",
+      "expect": "XATO\n"
+    },
+    {
+      "stdin": "1\n-99\n",
+      "expect": "MUZ\n"
+    },
+    {
+      "stdin": "1\n70\n",
+      "expect": "SUV\n"
+    }
+  ],
+  "practice30-4.2-c07": [
+    {
+      "stdin": ".env\n",
+      "expect": "YASHIRIN\n"
+    },
+    {
+      "stdin": "A\n",
+      "expect": "ODDIY\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "BOSH\n"
+    },
+    {
+      "stdin": "Ali Vali\n",
+      "expect": "ODDIY\n"
+    }
+  ],
+  "practice30-4.2-c08": [
+    {
+      "stdin": "007\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "[ab]\n",
+      "expect": "XATO\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "BOSH\n"
+    },
+    {
+      "stdin": "101\n",
+      "expect": "101\n"
+    }
+  ],
+  "practice30-4.2-c09": [
+    {
+      "stdin": "22\n1\n",
+      "expect": "NAVBATCHI\n"
+    },
+    {
+      "stdin": "9\n0\n",
+      "expect": "QABUL\n"
+    },
+    {
+      "stdin": "5\n0\n",
+      "expect": "YOPIQ\n"
+    },
+    {
+      "stdin": "5\n1\n",
+      "expect": "NAVBATCHI\n"
+    }
+  ],
+  "practice30-4.2-c10": [
+    {
+      "stdin": "3\n0\n",
+      "expect": "SOVGA\n"
+    },
+    {
+      "stdin": "10\n25\n",
+      "expect": "250\n"
+    },
+    {
+      "stdin": "60\n24\n",
+      "expect": "1440\n"
+    },
+    {
+      "stdin": "20\n5\n",
+      "expect": "100\n"
+    }
+  ],
+  "practice30-4.2-c11": [
+    {
+      "stdin": "0\n0\n3\n",
+      "expect": "10\n"
+    },
+    {
+      "stdin": "1\n0\n0\n",
+      "expect": "RAD\n"
+    },
+    {
+      "stdin": "0\n1\n30\n",
+      "expect": "30\n"
+    },
+    {
+      "stdin": "0\n0\n1\n",
+      "expect": "8\n"
+    }
+  ],
+  "practice30-4.2-c12": [
+    {
+      "stdin": "4\n4\n",
+      "expect": "KV\n"
+    },
+    {
+      "stdin": "2\n16\n",
+      "expect": "BOY\n"
+    },
+    {
+      "stdin": "50\n4\n",
+      "expect": "EN\n"
+    },
+    {
+      "stdin": "0\n1\n",
+      "expect": "XATO\n"
+    }
+  ],
+  "practice30-4.2-c13": [
+    {
+      "stdin": "60\n0\n",
+      "expect": "SUHBAT\n"
+    },
+    {
+      "stdin": "5\n1\n",
+      "expect": "RAD\n"
+    },
+    {
+      "stdin": "80\n1\n",
+      "expect": "QABUL\n"
+    },
+    {
+      "stdin": "100\n0\n",
+      "expect": "BEVOSITA\n"
+    }
+  ],
+  "practice30-4.2-c14": [
+    {
+      "stdin": "7\n7\n0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "4\n10\n0\n",
+      "expect": "YETMAYDI\n"
+    },
+    {
+      "stdin": "4\n80\n1\n",
+      "expect": "YAROQSIZ\n"
+    },
+    {
+      "stdin": "24\n20\n0\n",
+      "expect": "4\n"
+    }
+  ],
+  "practice30-4.2-c15": [
+    {
+      "stdin": "4\n6\n",
+      "expect": "28\n"
+    },
+    {
+      "stdin": "5\n7\n",
+      "expect": "30\n"
+    },
+    {
+      "stdin": "4\n1\n",
+      "expect": "14\n"
+    },
+    {
+      "stdin": "25\n6\n",
+      "expect": "70\n"
+    }
+  ],
+  "practice30-4.2-c16": [
+    {
+      "stdin": "3\n3\n2\n",
+      "expect": "A\n"
+    },
+    {
+      "stdin": "16\n7\n20\n",
+      "expect": "C\n"
+    },
+    {
+      "stdin": "0\n80\n8\n",
+      "expect": "B\n"
+    },
+    {
+      "stdin": "6\n6\n6\n",
+      "expect": "A\n"
+    }
+  ],
+  "practice30-4.2-c17": [
+    {
+      "stdin": "2\n0\n2\n",
+      "expect": "BURCHAK\n"
+    },
+    {
+      "stdin": "12\n10\n1\n",
+      "expect": "TASHQI\n"
+    },
+    {
+      "stdin": "16\n20\n20\n",
+      "expect": "QIRRA\n"
+    },
+    {
+      "stdin": "1\n4\n24\n",
+      "expect": "ICHKI\n"
+    }
+  ],
+  "practice30-4.2-c18": [
+    {
+      "stdin": " A B \n",
+      "expect": "BOSHLIQ\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "KERAK\n"
+    },
+    {
+      "stdin": "Q\n",
+      "expect": "QISQA\n"
+    },
+    {
+      "stdin": "2ab\n",
+      "expect": "OK\n"
+    }
+  ],
+  "practice30-4.2-c19": [
+    {
+      "stdin": "30\n0\n",
+      "expect": "SOROV\n"
+    },
+    {
+      "stdin": "5\n1\n",
+      "expect": "RUXSAT\n"
+    },
+    {
+      "stdin": "60\n0\n",
+      "expect": "YOPIQ\n"
+    },
+    {
+      "stdin": "24\n1\n",
+      "expect": "RUXSAT\n"
+    }
+  ],
+  "practice30-4.2-c20": [
+    {
+      "stdin": "0\n0\n1\n",
+      "expect": "SUV_KERAK\n"
+    },
+    {
+      "stdin": "7\n0\n1\n",
+      "expect": "QOPQOQ\n"
+    },
+    {
+      "stdin": "70\n1\n0\n",
+      "expect": "KUTISH\n"
+    },
+    {
+      "stdin": "8\n1\n1\n",
+      "expect": "QIZISH\n"
+    }
+  ],
+  "practice30-4.2-c21": [
+    {
+      "stdin": "5\n6\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "3\n3\n",
+      "expect": "KARRALI\n"
+    },
+    {
+      "stdin": "-1\n5\n",
+      "expect": "MIQDOR\n"
+    },
+    {
+      "stdin": "30\n16\n",
+      "expect": "BALANS\n"
+    }
+  ],
+  "practice30-4.2-c22": [
+    {
+      "stdin": "2\n5\n1\n",
+      "expect": "W3\n"
+    },
+    {
+      "stdin": "90\n30\n1\n",
+      "expect": "60\n"
+    },
+    {
+      "stdin": "6\n7\n0\n",
+      "expect": "RAD\n"
+    },
+    {
+      "stdin": "24\n16\n1\n",
+      "expect": "8\n"
+    }
+  ],
+  "practice30-4.2-c23": [
+    {
+      "stdin": "7\n3\n1\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "70\n3\n1\n",
+      "expect": "24\n"
+    },
+    {
+      "stdin": "90\n99\n0\n",
+      "expect": "RAD\n"
+    },
+    {
+      "stdin": "50\n60\n1\n",
+      "expect": "1\n"
+    }
+  ],
+  "practice30-4.2-c24": [
+    {
+      "stdin": "1\n7\n1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "1\n25\n0\n",
+      "expect": "25\n"
+    },
+    {
+      "stdin": "1\n70\n1\n",
+      "expect": "60\n"
+    },
+    {
+      "stdin": "1\n15\n0\n",
+      "expect": "15\n"
+    }
+  ],
+  "practice30-4.2-c25": [
+    {
+      "stdin": "8\n5\n1\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "60\n12\n1\n",
+      "expect": "96\n"
+    },
+    {
+      "stdin": "99\n99\n0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "50\n12\n0\n",
+      "expect": "114\n"
+    }
+  ],
+  "practice30-4.2-c26": [
+    {
+      "stdin": "9\n1\n0\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "1\n1\n1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "25\n1\n1\n",
+      "expect": "25\n"
+    },
+    {
+      "stdin": "30\n0\n1\n",
+      "expect": "35\n"
+    }
+  ],
+  "practice30-4.2-c27": [
+    {
+      "stdin": "1\n8\n2\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "1\n7\n6\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "1\n25\n0\n",
+      "expect": "25\n"
+    },
+    {
+      "stdin": "0\n1\n10\n",
+      "expect": "1\n"
+    }
+  ],
+  "practice30-4.2-c28": [
+    {
+      "stdin": "1\n0\n9\n",
+      "expect": "SAQLANDI\n"
+    },
+    {
+      "stdin": "1\n1\n90\n",
+      "expect": "YOZILDI\n"
+    },
+    {
+      "stdin": "0\n1\n5\n",
+      "expect": "YANGI\n"
+    },
+    {
+      "stdin": "0\n0\n0\n",
+      "expect": "BOSH_YANGI\n"
+    }
+  ],
+  "practice30-4.2-c29": [
+    {
+      "stdin": "-6\n3\n",
+      "expect": "-2\n"
+    },
+    {
+      "stdin": "-10\n8\n",
+      "expect": "QOLDIQ\n"
+    },
+    {
+      "stdin": "12\n6\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "0\n25\n",
+      "expect": "0\n"
+    }
+  ],
+  "practice30-4.2-c30": [
+    {
+      "stdin": "8\n8\n2\n4\n",
+      "expect": "A\n"
+    },
+    {
+      "stdin": "3\n99\n70\n7\n",
+      "expect": "B\n"
+    },
+    {
+      "stdin": "10\n10\n10\n10\n",
+      "expect": "DURANG\n"
+    },
+    {
+      "stdin": "25\n2\n2\n10\n",
+      "expect": "A\n"
+    }
+  ]
+}

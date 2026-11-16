@@ -1,0 +1,30 @@
+Skript nomini ajratish|argv[0] dagi dastur nomini bering.|a[0]
+Buyruqda operandlar soni|Dastur nomidan keyingi argumentlar sonini toping.|len(a)-1
+Birinchi terminal fayli|Birinchi argument yoki None qaytaring.|a[1] if len(a)>1 else None
+Yordam bayrog‘i borligi|Argumentlar orasida --help yoki -h bormi?|any(x in ('-h','--help') for x in a[1:])
+Oxirgi terminal tanlovi|Oxirgi argument yoki argument bo‘lmasa bo‘sh satr qaytaring.|a[-1] if len(a)>1 else ''
+Oddiy parametrlar nusxasi|Dastur nomisiz argumentlar nusxasini bering.|a[1:]
+Jim rejim so‘rovi|Argumentlarda --quiet aynan necha marta borligini bering.|a[1:].count('--quiet')
+Uzun variant nomlari|-- bilan boshlanadigan, aynan -- bo‘lmagan argumentlarni tartibida bering.|[x for x in a[1:] if x.startswith('--') and x!='--']
+Terminal bo‘sh qiymati|Aynan bo‘sh satr argumentlari indekslarini argv dagi asl o‘rinlarda qaytaring.|[i for i,x in enumerate(a) if i and x=='']
+Terminal qayta nomlash|Argumentlar o‘zgarishsiz qolgan holda dastur nomini mirae.py ga almashtirgan yangi ro‘yxat yarating.|['mirae.py']+a[1:]
+Chegara belgisidan keyin|Birinchi -- dan keyingi barcha argumentlarni bering. -- yo‘q bo‘lsa bo‘sh ro‘yxat.|a[a.index('--',1)+1:] if '--' in a[1:] else []
+Terminal kalit qiymatlari|--nom=qiymat shaklidagi argumentlarni lug‘atga ajrating. Birinchi = da bo‘ling, bo‘sh kalitni tashlang, takrorda oxirgisi ustun.|{x[2:].partition('=')[0]:x.partition('=')[2] for x in a[1:] if x.startswith('--') and '=' in x and x[2:].partition('=')[0]}
+Chiqish yo‘li parametri|--out dan bevosita keyingi satrni oling, birinchi --out ishlatiladi. Qiymat yo‘q bo‘lsa None.|next((a[i+1] if i+1<len(a) else None for i in range(1,len(a)) if a[i]=='--out'),None)
+Terminaldagi sonli operandlar|int bilan o‘qiladigan barcha argumentlarni butun sonlar ro‘yxatiga yig‘ing.|v=[]~for x in a[1:]:~    try: v.append(int(x))~    except ValueError: pass~return v
+Terminalda nom takrorlanishi|Kamida ikki marta berilgan argumentlarni birinchi uchrash tartibida bir martadan bering.|[x for x in dict.fromkeys(a[1:]) if a[1:].count(x)>1]
+Buyruq qisqa bayroqlari|Bitta - va undan keyin faqat ASCII harflari bo‘lgan guruhlarni harflarga ajrating. Masalan -ab ikkita bayroq.|[c for x in a[1:] if x.startswith('-') and x[1:].isascii() and x[1:].isalpha() for c in x[1:]]
+Operandlar va ajratgich|Birinchi -- oldidagi va keyingi argumentlarni ikkita ro‘yxat qilib bering. Ajratgich yo‘q bo‘lsa hammasi birinchida.|i=a.index('--',1) if '--' in a[1:] else len(a)~return a[1:i],a[i+1:]
+Terminal fayl kengaytmalari|Bayroq bo‘lmagan va .txt bilan tugaydigan argumentlarni takrorsiz tartibda bering.|list(dict.fromkeys(x for x in a[1:] if not x.startswith('-') and x.endswith('.txt')))
+Terminaldan muhit juftligi|--env dan keyingi argumentda = bo‘lsa birinchi = da bo‘lib (kalit,qiymat) juftligini bering. Barcha mosliklar tartibida.|[tuple(y.split('=',1)) for x,y in zip(a[1:],a[2:]) if x=='--env' and '=' in y]
+Terminal birinchi buyruq|Birinchi -- gacha bo‘lgan, bo‘sh bo‘lmagan va - bilan boshlanmagan birinchi argumentni yoki None qaytaring.|next((x for x in a[1:a.index('--',1) if '--' in a[1:] else len(a)] if x and not x.startswith('-')),None)
+Guruh bo‘yicha CLI filtri|argparse bilan --guruh qiymatini o‘qing (standart A), lug‘atga «guruh» kaliti bilan yozing.|guruh|p.add_argument('--guruh',default='A')|{'guruh':v.guruh}
+Terminal tanlovlar soni|argparse bilan takroriy -v larni sanang, yo‘q bo‘lsa 0.|verbose|p.add_argument('-v',action='count',default=0)|v.v
+CLI hujjatlar ro‘yxati|argparse orqali nol yoki ko‘p pozitsion fayl nomlarini tartibida qaytaring.|files|p.add_argument('fayl',nargs='*')|v.fayl
+Chegarali hisobot CLI|--son butun parametrini o‘qing (standart 3). 0–10 orasiga cheklab qaytaring.|number|p.add_argument('--son',type=int,default=3)|min(10,max(0,v.son))
+Takrorlanadigan CLI teg|--teg bir necha marta berilishi mumkin. Qiymatlarni birinchi uchrash tartibida takrorsiz bering.|tags|p.add_argument('--teg',action='append',default=[])|list(dict.fromkeys(v.teg))
+Hisobotda teskari tartib CLI|Pozitsion so‘zlarni oling; --teskari bo‘lsa teskari tartibda bering.|rev|p.add_argument('--teskari',action='store_true')~p.add_argument('soz',nargs='*')|v.soz[::-1] if v.teskari else v.soz
+CLI ballarni tanlash|--min (standart 0) va pozitsion butun ballar beriladi. Chegaraga teng yoki yuqori ballarni qaytaring.|min|p.add_argument('--min',type=int,default=0)~p.add_argument('ball',type=int,nargs='*')|[x for x in v.ball if x>=v.min]
+Yorliq takrorlash CLI|--marta (standart 1) va bitta pozitsion matnni oling. Matnni ko‘rsatilgan marta probel bilan ulang. Manfiy son uchun bo‘sh matn.|repeat|p.add_argument('--marta',type=int,default=1)~p.add_argument('matn')|' '.join([v.matn]*max(0,v.marta))
+CLI hisobot formati|--format tanlovi txt yoki csv, standart txt. Pozitsion so‘zlarni txt uchun probel, csv uchun vergul bilan ulang.|format|p.add_argument('--format',choices=['txt','csv'],default='txt')~p.add_argument('soz',nargs='*')|(',' if v.format=='csv' else ' ').join(v.soz)
+Qidirish natijasi CLI|--q (standart bo‘sh satr), --limit (standart 2) va pozitsion nomlarni oling. q ni o‘z ichiga olgan dastlabki limit nomni bering. Manfiy limit 0 hisoblanadi.|search|p.add_argument('--q',default='')~p.add_argument('--limit',type=int,default=2)~p.add_argument('nom',nargs='*')|[x for x in v.nom if v.q in x][:max(0,v.limit)]

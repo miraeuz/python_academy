@@ -1,0 +1,30 @@
+Konsolda jo‘natma soni|Kiritilgan butun sonlar nechta ekanini chiqaring.|len(a)
+Skript orqali to‘lov jami|Sonlarni jamlang.|sum(a)
+Konsolda qoldiq belgisi|Oxirgi son yoki ro‘yxat bo‘sh bo‘lsa «yo‘q» chiqaring.|a[-1] if a else 'yo‘q'
+Skriptning manfiy yozuvlari|Manfiy sonlar sonini chiqaring.|sum(x<0 for x in a)
+Hisobchi skriptning boshi|Birinchi sonning modulini, yozuv bo‘lmasa 0 chiqaring.|abs(a[0]) if a else 0
+Nol yozuvli chek|Nechta yozuv aynan nolga tengligini chiqaring.|a.count(0)
+Satr bo‘yicha maksimum|Eng katta sonni, bo‘sh ro‘yxat uchun «yo‘q» chiqaring.|max(a) if a else 'yo‘q'
+Import qilinadigan juftlik sanog‘i|Juft qiymatlar sonini chiqaring.|sum(x%2==0 for x in a)
+Bitta qatordagi qarz|Manfiy qiymatlar mutlaq qiymatlari yig‘indisini chiqaring.|-sum(x for x in a if x<0)
+Skriptning yakuniy kodi|Kamida bitta musbat qiymat bo‘lsa «bor», aks holda «yo‘q» chiqaring.|'bor' if any(x>0 for x in a) else 'yo‘q'
+Nazorat yig‘indisi skripti|1 dan boshlanadigan indeks bilan har qiymatni ko‘paytirib jamlang.|sum(i*x for i,x in enumerate(a,1))
+O‘zgarish amplitudasi skripti|Eng katta va eng kichik farqini, qiymat bo‘lmasa 0 chiqaring.|max(a)-min(a) if a else 0
+Skript chiqishida noyoblar|Turli qiymatlar sonini chiqaring.|len(set(a))
+Konsolga birinchi buzilish|Avvalgi qiymatdan kichik bo‘lgan birinchi qiymatning indeksini yoki -1 chiqaring.|next((i for i in range(1,len(a)) if a[i]<a[i-1]),-1)
+Hisoblagich uchun kod satri|Qiymatlarni vergul bilan ulang. Bo‘sh kirishda «bo‘sh» chiqaring.|','.join(map(str,a)) or 'bo‘sh'
+Skript orqali o‘rtacha|Arifmetik o‘rtachani pastga yaxlitlab chiqaring. Bo‘sh bo‘lsa «yo‘q».|sum(a)//len(a) if a else 'yo‘q'
+To‘lovlarning toq o‘rinlari|1 dan boshlab toq o‘rinlarda turgan sonlarni jamlang.|sum(a[::2])
+Skriptli navbatning markazi|Qiymatlarni saralab, pastki medianani chiqaring. Bo‘sh bo‘lsa «yo‘q».|sorted(a)[(len(a)-1)//2] if a else 'yo‘q'
+Yonma-yon teng kuzatuvlar|Yonma-yon teng qiymatlar juftlari sonini chiqaring.|sum(x==y for x,y in zip(a,a[1:]))
+Raqamli hisobot minimumi|Eng kichik qiymatning birinchi indeksini yoki -1 chiqaring.|a.index(min(a)) if a else -1
+Skript xarajatning tub nuqtasi|Noldan boshlab jamlanma balansning eng kichik qiymatini chiqaring.|min(sum(a[:i]) for i in range(len(a)+1))
+Qaytuvchi balanslar skripti|Bo‘sh boshlang‘ich balansni hisoblamay, jamlanma nol bo‘lgan qadamlar sonini chiqaring.|sum(sum(a[:i])==0 for i in range(1,len(a)+1))
+Konsol bo‘yicha cho‘qqilar|Ikki qo‘shnisidan ham qat’iy baland ichki qiymatlarning indekslarini vergulda bering. Topilmasa «yo‘q».|','.join(str(i) for i in range(1,len(a)-1) if a[i-1]<a[i]>a[i+1]) or 'yo‘q'
+Ketma-ketlikni ixcham chiqarish|Yonma-yon takrorlarni birlashtirib qiymatlarni vergulda bering. Bo‘sh kirishda «bo‘sh».|','.join(str(x) for i,x in enumerate(a) if not i or x!=a[i-1]) or 'bo‘sh'
+Skriptning eng katta sakrashi|Qo‘shni sonlar orasidagi eng katta mutlaq farqni, juft yo‘q bo‘lsa 0 chiqaring.|max((abs(x-y) for x,y in zip(a,a[1:])),default=0)
+Toq takrorlangan qiymatlar|Toq marta uchragan turli sonlarni o‘sish tartibida vergulda bering. Topilmasa «yo‘q».|','.join(str(x) for x in sorted(set(a)) if a.count(x)%2) or 'yo‘q'
+Import qilinadigan dubl detektori|Birinchi takroriy uchrash indeksini yoki -1 chiqaring.|next((i for i,x in enumerate(a) if x in a[:i]),-1)
+Transfer oynasi skripti|Eng katta yig‘indili qo‘shni juftning boshlanish indeksini chiqaring. Tenglikda birinchisi, juft bo‘lmasa -1.|max(range(len(a)-1),key=lambda i:a[i]+a[i+1],default=-1)
+Yuklamaning belgi almashishi|Nollarni tashlab, qolgan ketma-ketlikdagi ishora almashuvlari sonini chiqaring.|sum(x*y<0 for x,y in zip([x for x in a if x],[x for x in a if x][1:]))
+Oxirgi rekord qachon|Oldingi barcha qiymatlardan qat’iy baland oxirgi rekordning indeksini chiqaring; birinchisi rekord, bo‘sh kirishda -1.|a.index(max(a)) if a else -1

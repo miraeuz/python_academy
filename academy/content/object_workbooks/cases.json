@@ -1,0 +1,6066 @@
+{
+ "practice30-8.1-o01": [
+  {
+   "call": "(lambda o: (setattr(o,'v',' Ali '),o.hisob())[1])(Model())",
+   "expect": "' A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',''),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a'),o.hisob())[1])(Model())",
+   "expect": "'a'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A'),o.hisob())[1])(Model())",
+   "expect": "'A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a A'),o.hisob())[1])(Model())",
+   "expect": "'a '"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','Hi\\nA'),o.hisob())[1])(Model())",
+   "expect": "'Hi'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',\"O'rik\"),o.hisob())[1])(Model())",
+   "expect": "\"O'\""
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','ABC'),o.hisob())[1])(Model())",
+   "expect": "'AB'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A A'),o.hisob())[1])(Model())",
+   "expect": "'A '"
+  }
+ ],
+ "practice30-8.1-o02": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),o.hisob())[1])(Model())",
+   "expect": "10"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),o.hisob())[1])(Model())",
+   "expect": "1441"
+  }
+ ],
+ "practice30-8.1-o03": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "None"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "4"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "-1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "4"
+  }
+ ],
+ "practice30-8.1-o04": [
+  {
+   "call": "(lambda o: (setattr(o,'v',' Ali '),o.hisob())[1])(Model())",
+   "expect": "5"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',''),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a'),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A'),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a A'),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','Hi\\nA'),o.hisob())[1])(Model())",
+   "expect": "4"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',\"O'rik\"),o.hisob())[1])(Model())",
+   "expect": "5"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','ABC'),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A A'),o.hisob())[1])(Model())",
+   "expect": "3"
+  }
+ ],
+ "practice30-8.1-o05": [
+  {
+   "call": "(lambda o: (setattr(o,'v',' Ali '),o.hisob())[1])(Model())",
+   "expect": "[' Ali ']"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',''),o.hisob())[1])(Model())",
+   "expect": "[]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a'),o.hisob())[1])(Model())",
+   "expect": "['a']"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A'),o.hisob())[1])(Model())",
+   "expect": "['A']"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a A'),o.hisob())[1])(Model())",
+   "expect": "['a A']"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','Hi\\nA'),o.hisob())[1])(Model())",
+   "expect": "['Hi', 'A']"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',\"O'rik\"),o.hisob())[1])(Model())",
+   "expect": "[\"O'rik\"]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','ABC'),o.hisob())[1])(Model())",
+   "expect": "['ABC']"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A A'),o.hisob())[1])(Model())",
+   "expect": "['A A']"
+  }
+ ],
+ "practice30-8.1-o06": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),o.hisob())[1])(Model())",
+   "expect": "12"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),o.hisob())[1])(Model())",
+   "expect": "5"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),o.hisob())[1])(Model())",
+   "expect": "1443"
+  }
+ ],
+ "practice30-8.1-o07": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),o.hisob())[1])(Model())",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),o.hisob())[1])(Model())",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),o.hisob())[1])(Model())",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),o.hisob())[1])(Model())",
+   "expect": "False"
+  }
+ ],
+ "practice30-8.1-o08": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "4"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "5"
+  }
+ ],
+ "practice30-8.1-o09": [
+  {
+   "call": "(lambda o: (setattr(o,'v',' Ali '),o.hisob())[1])(Model())",
+   "expect": "' '"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',''),o.hisob())[1])(Model())",
+   "expect": "None"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a'),o.hisob())[1])(Model())",
+   "expect": "'a'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A'),o.hisob())[1])(Model())",
+   "expect": "'A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a A'),o.hisob())[1])(Model())",
+   "expect": "'a'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','Hi\\nA'),o.hisob())[1])(Model())",
+   "expect": "'H'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',\"O'rik\"),o.hisob())[1])(Model())",
+   "expect": "'O'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','ABC'),o.hisob())[1])(Model())",
+   "expect": "'A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A A'),o.hisob())[1])(Model())",
+   "expect": "'A'"
+  }
+ ],
+ "practice30-8.1-o10": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),o.hisob())[1])(Model())",
+   "expect": "9"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),o.hisob())[1])(Model())",
+   "expect": "-6"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),o.hisob())[1])(Model())",
+   "expect": "36"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),o.hisob())[1])(Model())",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),o.hisob())[1])(Model())",
+   "expect": "15"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),o.hisob())[1])(Model())",
+   "expect": "4329"
+  }
+ ],
+ "practice30-8.1-o11": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(5, 5), (5, 5), (2, 2), (3, 3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(2, 2), (2, 2), (-1, -1), (0, 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(0, 0), (0, 0), (-3, -3), (-2, -2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(14, 14), (14, 14), (11, 11), (12, 12)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(3, 3), (3, 3), (0, 0), (1, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(7, 7), (7, 7), (4, 4), (5, 5)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1445, 1445), (1445, 1445), (1442, 1442), (1443, 1443)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(5, 8)"
+  }
+ ],
+ "practice30-8.1-o12": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1, 1), (1, 1), (4, 4), (3, 3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(0, 0), (0, 0), (3, 3), (2, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(0, 0), (0, 0), (3, 3), (2, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(10, 10), (10, 10), (13, 13), (12, 12)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(0, 0), (0, 0), (3, 3), (2, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(3, 3), (3, 3), (6, 6), (5, 5)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(100, 100), (100, 100), (100, 100), (99, 99)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(1, 8)"
+  }
+ ],
+ "practice30-8.1-o13": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(3, 2), (2, 0), (0, -3), (-3, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(0, 2), (2, 0), (0, -3), (-3, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(-2, 2), (2, 0), (0, -3), (-3, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(12, 2), (2, 0), (0, -3), (-3, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1, 2), (2, 0), (0, -3), (-3, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(5, 2), (2, 0), (0, -3), (-3, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1443, 2), (2, 0), (0, -3), (-3, 1)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(2, 8)"
+  }
+ ],
+ "practice30-8.1-o14": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(3, 3), (3, 3), (3, 3), (3, 3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(2, 2), (2, 2), (2, 2), (2, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(2, 2), (2, 2), (2, 2), (2, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(12, 12), (12, 12), (12, 12), (12, 12)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(2, 2), (2, 2), (2, 2), (2, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(5, 5), (5, 5), (5, 5), (5, 5)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1443, 1443), (1443, 1443), (1443, 1443), (1443, 1443)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(3, 8)"
+  }
+ ],
+ "practice30-8.1-o15": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 2), (True, 0), (True, -3), (False, -3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(False, 0), (False, 0), (True, -3), (False, -3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(False, -2), (False, -2), (True, -3), (False, -3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 2), (True, 0), (True, -3), (False, -3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(False, 1), (True, 0), (True, -3), (False, -3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 2), (True, 0), (True, -3), (False, -3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 2), (True, 0), (True, -3), (False, -3)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(2, 8)"
+  }
+ ],
+ "practice30-8.1-o16": [
+  {
+   "call": "(lambda o: (setattr(o,'v',' Ali '),o.hisob())[1])(Model())",
+   "expect": "'Ali'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',''),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a'),o.hisob())[1])(Model())",
+   "expect": "'a'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A'),o.hisob())[1])(Model())",
+   "expect": "'A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a A'),o.hisob())[1])(Model())",
+   "expect": "'aA'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','Hi\\nA'),o.hisob())[1])(Model())",
+   "expect": "'HiA'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',\"O'rik\"),o.hisob())[1])(Model())",
+   "expect": "'Orik'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','ABC'),o.hisob())[1])(Model())",
+   "expect": "'ABC'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A A'),o.hisob())[1])(Model())",
+   "expect": "'AA'"
+  }
+ ],
+ "practice30-8.1-o17": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "(7, 0)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "(4, -2)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "(11, 0)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "(2, 0)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "(0, -6)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "(8, 0)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "(10, 0)"
+  }
+ ],
+ "practice30-8.1-o18": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "False"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "False"
+  }
+ ],
+ "practice30-8.1-o19": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 1), (False, 1), (False, 1), (True, 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(False, 0), (False, 0), (False, 0), (False, 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(False, -2), (False, -2), (False, -2), (False, -2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 10), (False, 10), (False, 10), (True, 9)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(False, 1), (False, 1), (False, 1), (True, 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 3), (False, 3), (False, 3), (True, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(True, 1441), (False, 1441), (False, 1441), (True, 1440)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(1, 8)"
+  }
+ ],
+ "practice30-8.1-o20": [
+  {
+   "call": "(lambda o: (setattr(o,'v',' Ali '),o.hisob())[1])(Model())",
+   "expect": "'Ali'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',''),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a'),o.hisob())[1])(Model())",
+   "expect": "'a'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A'),o.hisob())[1])(Model())",
+   "expect": "'A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a A'),o.hisob())[1])(Model())",
+   "expect": "'a-A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','Hi\\nA'),o.hisob())[1])(Model())",
+   "expect": "'Hi-A'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',\"O'rik\"),o.hisob())[1])(Model())",
+   "expect": "\"O'rik\""
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','ABC'),o.hisob())[1])(Model())",
+   "expect": "'ABC'"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A A'),o.hisob())[1])(Model())",
+   "expect": "'A-A'"
+  }
+ ],
+ "practice30-8.1-o21": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1, 2), (2, 0), (3, -3), (4, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(2, 2), (2, 0), (3, -3), (4, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(4, 2), (2, 0), (3, -3), (4, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(10, 2), (2, 0), (3, -3), (4, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1, 2), (2, 0), (3, -3), (4, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(3, 2), (2, 0), (3, -3), (4, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(1441, 2), (2, 0), (3, -3), (4, 1)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(2, 8)"
+  }
+ ],
+ "practice30-8.1-o22": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(5, 5), (5, 5), (2, 2), (3, 3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(2, 2), (2, 2), (11, 11), (0, 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(0, 0), (0, 0), (9, 9), (10, 10)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(2, 2), (2, 2), (11, 11), (0, 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(3, 3), (3, 3), (0, 0), (1, 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(7, 7), (7, 7), (4, 4), (5, 5)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[(5, 5), (5, 5), (2, 2), (3, 3)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(5, 8)"
+  }
+ ],
+ "practice30-8.1-o23": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((2, 0), 1), ((0, 0), 1), ((0, 0), 1), ((1, 0), 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((0, 2), 0), ((0, 0), 0), ((0, 0), 0), ((0, 1), 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((0, 2), 0), ((0, 0), 0), ((0, 0), 0), ((0, 1), 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((2, 0), 10), ((0, 0), 10), ((0, 0), 10), ((1, 0), 9)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1, 1), 0), ((0, 0), 0), ((0, 0), 0), ((0, 1), 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((2, 0), 3), ((0, 0), 3), ((0, 0), 3), ((1, 0), 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((2, 0), 1441), ((0, 0), 1441), ((0, 0), 1441), ((1, 0), 1440)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(1, 8)"
+  }
+ ],
+ "practice30-8.1-o24": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "(1, 3, 2)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "None"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "(0, 0, 0)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "(-2, 4, 6)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "(1, 5, 4)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "(0, 2, 2)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "(-3, -1, 2)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "(1, 3, 2)"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "(0, 4, 4)"
+  }
+ ],
+ "practice30-8.1-o25": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "4"
+  }
+ ],
+ "practice30-8.1-o26": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "[(3, 1), (3,)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "[]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "[(0,)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "[(-2, 4)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "[(5, 5), (1,)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "[(0, 0), (2,)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "[(-3, -2), (-1,)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "[(1, 2), (3, 2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "[(0, 1), (2, 3), (4,)]"
+  }
+ ],
+ "practice30-8.1-o27": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1, 1), 5), ((1, 1), 5), ((1, 1), 2), ((1, 1), 3)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((0, 1), 2), ((1, 1), 2), ((1, -1), -1), ((-1, 0), 0)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((-1, 0), 0), ((0, 0), 0), ((0, -1), -3), ((-1, -1), -2)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1, 1), 14), ((1, 1), 14), ((1, 1), 11), ((1, 1), 12)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1, 1), 3), ((1, 1), 3), ((1, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1, 1), 7), ((1, 1), 7), ((1, 1), 4), ((1, 1), 5)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1, 1), 1445), ((1, 1), 1445), ((1, 1), 1442), ((1, 1), 1443)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(5, 8)"
+  }
+ ],
+ "practice30-8.1-o28": [
+  {
+   "call": "(lambda o: (setattr(o,'v',' Ali '),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',''),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a'),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A'),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','a A'),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','Hi\\nA'),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',\"O'rik\"),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','ABC'),o.hisob())[1])(Model())",
+   "expect": "''"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v','A A'),o.hisob())[1])(Model())",
+   "expect": "'A'"
+  }
+ ],
+ "practice30-8.1-o29": [
+  {
+   "call": "(lambda o: (setattr(o,'v',[3, 1, 3]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[]),o.hisob())[1])(Model())",
+   "expect": "0"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-2, 4]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[5, 5, 1]),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 0, 2]),o.hisob())[1])(Model())",
+   "expect": "2"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[-3, -2, -1]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[1, 2, 3, 2]),o.hisob())[1])(Model())",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',[0, 1, 2, 3, 4]),o.hisob())[1])(Model())",
+   "expect": "1"
+  }
+ ],
+ "practice30-8.1-o30": [
+  {
+   "call": "(lambda o: (setattr(o,'v',3),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((3, 5), 5), ((5, 0), 0), ((0, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',0),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((0, 2), 2), ((2, 0), 0), ((0, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',-2),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((-2, 0), 0), ((0, 0), 0), ((0, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',12),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((12, 14), 14), ((14, 0), 0), ((0, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1, 3), 3), ((3, 0), 0), ((0, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',5),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((5, 7), 7), ((7, 0), 0), ((0, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda o: (setattr(o,'v',1443),[(o.hisob(k),o.v) for k in (2,0,-3,1)])[1])(Model())",
+   "expect": "[((1443, 1445), 1445), ((1445, 0), 0), ((0, 0), 0), ((0, 1), 1)]"
+  },
+  {
+   "call": "(lambda a,b:(setattr(a,'v',3),setattr(b,'v',8),a.hisob(2),a.v,b.v)[-2:])(Model(),Model())",
+   "expect": "(5, 8)"
+  }
+ ],
+ "practice30-8.2-o01": [
+  {
+   "call": "Model(' Ali ').v",
+   "expect": "' Ali '"
+  },
+  {
+   "call": "Model('').v",
+   "expect": "''"
+  },
+  {
+   "call": "Model('a').v",
+   "expect": "'a'"
+  },
+  {
+   "call": "Model('A').v",
+   "expect": "'A'"
+  },
+  {
+   "call": "Model('a A').v",
+   "expect": "'a A'"
+  },
+  {
+   "call": "Model('Hi\\nA').v",
+   "expect": "'Hi\\nA'"
+  },
+  {
+   "call": "Model(\"O'rik\").v",
+   "expect": "\"O'rik\""
+  },
+  {
+   "call": "Model('ABC').v",
+   "expect": "'ABC'"
+  },
+  {
+   "call": "Model('A A').v",
+   "expect": "'A A'"
+  }
+ ],
+ "practice30-8.2-o02": [
+  {
+   "call": "Model(' Ali ').v",
+   "expect": "'Ali'"
+  },
+  {
+   "call": "Model('').v",
+   "expect": "''"
+  },
+  {
+   "call": "Model('a').v",
+   "expect": "'a'"
+  },
+  {
+   "call": "Model('A').v",
+   "expect": "'A'"
+  },
+  {
+   "call": "Model('a A').v",
+   "expect": "'a A'"
+  },
+  {
+   "call": "Model('Hi\\nA').v",
+   "expect": "'Hi\\nA'"
+  },
+  {
+   "call": "Model(\"O'rik\").v",
+   "expect": "\"O'rik\""
+  },
+  {
+   "call": "Model('ABC').v",
+   "expect": "'ABC'"
+  },
+  {
+   "call": "Model('A A').v",
+   "expect": "'A A'"
+  }
+ ],
+ "practice30-8.2-o03": [
+  {
+   "call": "Model(3).v",
+   "expect": "3"
+  },
+  {
+   "call": "Model(0).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model(-2).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model(12).v",
+   "expect": "12"
+  },
+  {
+   "call": "Model(1).v",
+   "expect": "1"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "5"
+  },
+  {
+   "call": "Model(1443).v",
+   "expect": "1443"
+  }
+ ],
+ "practice30-8.2-o04": [
+  {
+   "call": "Model(' Ali ').v",
+   "expect": "' ALI '"
+  },
+  {
+   "call": "Model('').v",
+   "expect": "''"
+  },
+  {
+   "call": "Model('a').v",
+   "expect": "'A'"
+  },
+  {
+   "call": "Model('A').v",
+   "expect": "'A'"
+  },
+  {
+   "call": "Model('a A').v",
+   "expect": "'A A'"
+  },
+  {
+   "call": "Model('Hi\\nA').v",
+   "expect": "'HI\\nA'"
+  },
+  {
+   "call": "Model(\"O'rik\").v",
+   "expect": "\"O'RIK\""
+  },
+  {
+   "call": "Model('ABC').v",
+   "expect": "'ABC'"
+  },
+  {
+   "call": "Model('A A').v",
+   "expect": "'A A'"
+  }
+ ],
+ "practice30-8.2-o05": [
+  {
+   "call": "Model(3).v",
+   "expect": "3"
+  },
+  {
+   "call": "Model(0).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model(-2).v",
+   "expect": "22"
+  },
+  {
+   "call": "Model(12).v",
+   "expect": "12"
+  },
+  {
+   "call": "Model(1).v",
+   "expect": "1"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "5"
+  },
+  {
+   "call": "Model(1443).v",
+   "expect": "3"
+  }
+ ],
+ "practice30-8.2-o06": [
+  {
+   "call": "Model(3).v",
+   "expect": "(3, 6)"
+  },
+  {
+   "call": "Model(0).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model(-2).v",
+   "expect": "(-2, -4)"
+  },
+  {
+   "call": "Model(12).v",
+   "expect": "(12, 24)"
+  },
+  {
+   "call": "Model(1).v",
+   "expect": "(1, 2)"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "(5, 10)"
+  },
+  {
+   "call": "Model(1443).v",
+   "expect": "(1443, 2886)"
+  }
+ ],
+ "practice30-8.2-o07": [
+  {
+   "call": "Model(' Ali ').v",
+   "expect": "' '"
+  },
+  {
+   "call": "Model('').v",
+   "expect": "''"
+  },
+  {
+   "call": "Model('a').v",
+   "expect": "'a'"
+  },
+  {
+   "call": "Model('A').v",
+   "expect": "'A'"
+  },
+  {
+   "call": "Model('a A').v",
+   "expect": "'a'"
+  },
+  {
+   "call": "Model('Hi\\nA').v",
+   "expect": "'H'"
+  },
+  {
+   "call": "Model(\"O'rik\").v",
+   "expect": "'O'"
+  },
+  {
+   "call": "Model('ABC').v",
+   "expect": "'A'"
+  },
+  {
+   "call": "Model('A A').v",
+   "expect": "'A'"
+  }
+ ],
+ "practice30-8.2-o08": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "[3, 1, 3]"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "[0]"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "[-2, 4]"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "[5, 5, 1]"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "[0, 0, 2]"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "[-3, -2, -1]"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "[1, 2, 3, 2]"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "call": "(lambda x:(lambda o:(x.append(9),o.v)[1])(Model(x)))([1])",
+   "expect": "[1]"
+  }
+ ],
+ "practice30-8.2-o09": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "24"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "-8"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "-5"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "4"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "10"
+  }
+ ],
+ "practice30-8.2-o10": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "3"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "1"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "2"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "3"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "3"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "3"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "4"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "5"
+  }
+ ],
+ "practice30-8.2-o11": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "(3, 8)"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "(-2, 4)"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "(-1, 5)"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "(1, 4)"
+  }
+ ],
+ "practice30-8.2-o12": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "None"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "(-1, 2)"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "None"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "(4, 0)"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "(2, 1)"
+  }
+ ],
+ "practice30-8.2-o13": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "(22, 24)"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "(8, 0)"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "(10, 0)"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "(10, 4)"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "(14, 10)"
+  }
+ ],
+ "practice30-8.2-o14": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "(3, 1, 3)"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "()"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "(0,)"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "(-2, 4)"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "(5, 5, 1)"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "(0, 0, 2)"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "(-3, -2, -1)"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "(1, 2, 3, 2)"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "(0, 1, 2, 3, 4)"
+  }
+ ],
+ "practice30-8.2-o15": [
+  {
+   "call": "Model(' Ali ').v",
+   "expect": "'ali'"
+  },
+  {
+   "call": "Model('').v",
+   "expect": "''"
+  },
+  {
+   "call": "Model('a').v",
+   "expect": "'a'"
+  },
+  {
+   "call": "Model('A').v",
+   "expect": "'a'"
+  },
+  {
+   "call": "Model('a A').v",
+   "expect": "'a_a'"
+  },
+  {
+   "call": "Model('Hi\\nA').v",
+   "expect": "'hi_a'"
+  },
+  {
+   "call": "Model(\"O'rik\").v",
+   "expect": "\"o'rik\""
+  },
+  {
+   "call": "Model('ABC').v",
+   "expect": "'abc'"
+  },
+  {
+   "call": "Model('A A').v",
+   "expect": "'a_a'"
+  }
+ ],
+ "practice30-8.2-o16": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "(3, 3)"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "(-2, 4)"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "(5, 1)"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "(0, 2)"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "(-3, -1)"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "(1, 2)"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "(0, 4)"
+  }
+ ],
+ "practice30-8.2-o17": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "100"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "None"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "None"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "100"
+  }
+ ],
+ "practice30-8.2-o18": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "(5, 1)"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "(-6, -1)"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "(6, 1)"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "(3, 1)"
+  }
+ ],
+ "practice30-8.2-o19": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "[3, 1]"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "[0]"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "[-2, 4]"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "[5, 1]"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "[0, 2]"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "[-3, -2, -1]"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "[1, 2, 3]"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "[0, 1, 2, 3, 4]"
+  }
+ ],
+ "practice30-8.2-o20": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "'008'"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "'0'"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "'-002'"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "'5'"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "'4'"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "'05'"
+  }
+ ],
+ "practice30-8.2-o21": [
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([3, 1, 3]))",
+   "expect": "([3, 1, 3], [[3, 1, 3, 2], [3, 1, 3, 2, 2], [3, 1, 3, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([]))",
+   "expect": "([], [[2], [2, 2], [2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0]))",
+   "expect": "([0], [[0, 2], [0, 2, 2], [0, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-2, 4]))",
+   "expect": "([-2, 4], [[-2, 4, 2], [-2, 4, 2, 2], [-2, 4, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([5, 5, 1]))",
+   "expect": "([5, 5, 1], [[5, 5, 1, 2], [5, 5, 1, 2, 2], [5, 5, 1, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 0, 2]))",
+   "expect": "([0, 0, 2], [[0, 0, 2, 2], [0, 0, 2, 2, 2], [0, 0, 2, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-3, -2, -1]))",
+   "expect": "([-3, -2, -1], [[-3, -2, -1, 2], [-3, -2, -1, 2, 2], [-3, -2, -1, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([1, 2, 3, 2]))",
+   "expect": "([1, 2, 3, 2], [[1, 2, 3, 2, 2], [1, 2, 3, 2, 2, 2], [1, 2, 3, 2, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([0, 1, 2, 3, 4], [[0, 1, 2, 3, 4, 2], [0, 1, 2, 3, 4, 2, 2], [0, 1, 2, 3, 4, 2, 2, -1]])"
+  },
+  {
+   "call": "(lambda a,b:(a.yoz(3),b.v))(Model(),Model())",
+   "expect": "([3], [])"
+  }
+ ],
+ "practice30-8.2-o22": [
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([3, 1, 3]))",
+   "expect": "([1, 3], [[3, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([]))",
+   "expect": "([], [[2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0]))",
+   "expect": "([0], [[0, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-2, 4]))",
+   "expect": "([-2, 4], [[4, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([5, 5, 1]))",
+   "expect": "([5, 1], [[1, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 0, 2]))",
+   "expect": "([0, 2], [[2, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-3, -2, -1]))",
+   "expect": "([-2, -1], [[-1, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([1, 2, 3, 2]))",
+   "expect": "([3, 2], [[2, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([3, 4], [[4, 2], [2, 2], [2, -1]])"
+  },
+  {
+   "call": "(lambda a,b:(a.yoz(3),b.v))(Model(),Model())",
+   "expect": "([3], [])"
+  }
+ ],
+ "practice30-8.2-o23": [
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([3, 1, 3]))",
+   "expect": "([3, 1], [[3, 1, 2], [3, 1, 2], [3, 1, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([]))",
+   "expect": "([], [[2], [2], [2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0]))",
+   "expect": "([0], [[0, 2], [0, 2], [0, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-2, 4]))",
+   "expect": "([-2, 4], [[-2, 4, 2], [-2, 4, 2], [-2, 4, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([5, 5, 1]))",
+   "expect": "([5, 1], [[5, 1, 2], [5, 1, 2], [5, 1, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 0, 2]))",
+   "expect": "([0, 2], [[0, 2], [0, 2], [0, 2, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-3, -2, -1]))",
+   "expect": "([-3, -2, -1], [[-3, -2, -1, 2], [-3, -2, -1, 2], [-3, -2, -1, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([1, 2, 3, 2]))",
+   "expect": "([1, 2, 3], [[1, 2, 3], [1, 2, 3], [1, 2, 3, -1]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([0, 1, 2, 3, 4], [[0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4, -1]])"
+  },
+  {
+   "call": "(lambda a,b:(a.yoz(3),b.v))(Model(),Model())",
+   "expect": "([3], [])"
+  }
+ ],
+ "practice30-8.2-o24": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "(7, 0)"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "(2, -2)"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "(11, 0)"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "(2, 0)"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "(-6, -6)"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "(8, 0)"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "(10, 0)"
+  }
+ ],
+ "practice30-8.2-o25": [
+  {
+   "call": "Model(' Ali ').v",
+   "expect": "(1, 'Ali')"
+  },
+  {
+   "call": "Model('').v",
+   "expect": "(0, None)"
+  },
+  {
+   "call": "Model('a').v",
+   "expect": "(1, 'a')"
+  },
+  {
+   "call": "Model('A').v",
+   "expect": "(1, 'A')"
+  },
+  {
+   "call": "Model('a A').v",
+   "expect": "(2, 'a')"
+  },
+  {
+   "call": "Model('Hi\\nA').v",
+   "expect": "(2, 'Hi')"
+  },
+  {
+   "call": "Model(\"O'rik\").v",
+   "expect": "(1, \"O'rik\")"
+  },
+  {
+   "call": "Model('ABC').v",
+   "expect": "(1, 'ABC')"
+  },
+  {
+   "call": "Model('A A').v",
+   "expect": "(2, 'A')"
+  }
+ ],
+ "practice30-8.2-o26": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "{3: [0, 2], 1: [1]}"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "{}"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "{0: [0]}"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "{-2: [0], 4: [1]}"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "{5: [0, 1], 1: [2]}"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "{0: [0, 1], 2: [2]}"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "{-3: [0], -2: [1], -1: [2]}"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "{1: [0], 2: [1, 3], 3: [2]}"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "{0: [0], 1: [1], 2: [2], 3: [3], 4: [4]}"
+  }
+ ],
+ "practice30-8.2-o27": [
+  {
+   "call": "Model(8,3).v",
+   "expect": "[1, 2, 3]"
+  },
+  {
+   "call": "Model(0,0).v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model(-2,4).v",
+   "expect": "[5, 6, 0, 1]"
+  },
+  {
+   "call": "Model(5,-1).v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model(4,1).v",
+   "expect": "[4]"
+  },
+  {
+   "call": "Model(5).v",
+   "expect": "[5, 6]"
+  }
+ ],
+ "practice30-8.2-o28": [
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([3, 1, 3]))",
+   "expect": "([3, 1, 3], [[3], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([]))",
+   "expect": "([], [[], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0]))",
+   "expect": "([0], [[], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-2, 4]))",
+   "expect": "([-2, 4], [[], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([5, 5, 1]))",
+   "expect": "([5, 5, 1], [[5], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 0, 2]))",
+   "expect": "([0, 0, 2], [[0], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-3, -2, -1]))",
+   "expect": "([-3, -2, -1], [[-3], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([1, 2, 3, 2]))",
+   "expect": "([1, 2, 3, 2], [[1, 2], [], []])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([0, 1, 2, 3, 4], [[0, 1, 2], [0], [0]])"
+  },
+  {
+   "call": "(lambda a,b:(a.yoz(3),b.v))(Model(),Model())",
+   "expect": "([], [])"
+  }
+ ],
+ "practice30-8.2-o29": [
+  {
+   "call": "Model([3, 1, 3]).v",
+   "expect": "[(3, 1, -2), (1, 3, 2)]"
+  },
+  {
+   "call": "Model([]).v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model([0]).v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model([-2, 4]).v",
+   "expect": "[(-2, 4, 6)]"
+  },
+  {
+   "call": "Model([5, 5, 1]).v",
+   "expect": "[(5, 5, 0), (5, 1, -4)]"
+  },
+  {
+   "call": "Model([0, 0, 2]).v",
+   "expect": "[(0, 0, 0), (0, 2, 2)]"
+  },
+  {
+   "call": "Model([-3, -2, -1]).v",
+   "expect": "[(-3, -2, 1), (-2, -1, 1)]"
+  },
+  {
+   "call": "Model([1, 2, 3, 2]).v",
+   "expect": "[(1, 2, 1), (2, 3, 1), (3, 2, -1)]"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4]).v",
+   "expect": "[(0, 1, 1), (1, 2, 1), (2, 3, 1), (3, 4, 1)]"
+  }
+ ],
+ "practice30-8.2-o30": [
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([3, 1, 3]))",
+   "expect": "([3, 1, 3], [[3, 1, 3, 2], [3, 1, 3, 2, 2], [3, 1, 3, 2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([]))",
+   "expect": "([], [[2], [2, 2], [2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0]))",
+   "expect": "([0], [[0, 2], [0, 2, 2], [0, 2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-2, 4]))",
+   "expect": "([4], [[4, 2], [4, 2, 2], [4, 2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([5, 5, 1]))",
+   "expect": "([5, 5, 1], [[5, 5, 1, 2], [5, 5, 1, 2, 2], [5, 5, 1, 2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 0, 2]))",
+   "expect": "([0, 0, 2], [[0, 0, 2, 2], [0, 0, 2, 2, 2], [0, 0, 2, 2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([-3, -2, -1]))",
+   "expect": "([], [[2], [2, 2], [2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([1, 2, 3, 2]))",
+   "expect": "([1, 2, 3, 2], [[1, 2, 3, 2, 2], [1, 2, 3, 2, 2, 2], [1, 2, 3, 2, 2, 2]])"
+  },
+  {
+   "call": "(lambda o: (o.v.copy(),[o.yoz(k) for k in (2,2,-1)]))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([0, 1, 2, 3, 4], [[0, 1, 2, 3, 4, 2], [0, 1, 2, 3, 4, 2, 2], [0, 1, 2, 3, 4, 2, 2]])"
+  },
+  {
+   "call": "(lambda a,b:(a.yoz(3),b.v))(Model(),Model())",
+   "expect": "([3], [])"
+  }
+ ],
+ "practice30-8.3-o01": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "6"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "-4"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "24"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "2"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "10"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "2886"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "24"
+  }
+ ],
+ "practice30-8.3-o02": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "9"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "2"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "1440"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "5"
+  }
+ ],
+ "practice30-8.3-o03": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "3"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "5"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "1"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "5"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "5"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "3"
+  }
+ ],
+ "practice30-8.3-o04": [
+  {
+   "call": "(Model.hisob(3),Model().hisob(3))",
+   "expect": "(180, 180)"
+  },
+  {
+   "call": "(Model.hisob(0),Model().hisob(0))",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "(Model.hisob(-2),Model().hisob(-2))",
+   "expect": "(-120, -120)"
+  },
+  {
+   "call": "(Model.hisob(12),Model().hisob(12))",
+   "expect": "(720, 720)"
+  },
+  {
+   "call": "(Model.hisob(1),Model().hisob(1))",
+   "expect": "(60, 60)"
+  },
+  {
+   "call": "(Model.hisob(5),Model().hisob(5))",
+   "expect": "(300, 300)"
+  },
+  {
+   "call": "(Model.hisob(1443),Model().hisob(1443))",
+   "expect": "(86580, 86580)"
+  }
+ ],
+ "practice30-8.3-o05": [
+  {
+   "call": "(Model.hisob(' Ali '),Model().hisob(' Ali '))",
+   "expect": "('K- Ali ', 'K- Ali ')"
+  },
+  {
+   "call": "(Model.hisob(''),Model().hisob(''))",
+   "expect": "('K-', 'K-')"
+  },
+  {
+   "call": "(Model.hisob('a'),Model().hisob('a'))",
+   "expect": "('K-a', 'K-a')"
+  },
+  {
+   "call": "(Model.hisob('A'),Model().hisob('A'))",
+   "expect": "('K-A', 'K-A')"
+  },
+  {
+   "call": "(Model.hisob('a A'),Model().hisob('a A'))",
+   "expect": "('K-a A', 'K-a A')"
+  },
+  {
+   "call": "(Model.hisob('Hi\\nA'),Model().hisob('Hi\\nA'))",
+   "expect": "('K-Hi\\nA', 'K-Hi\\nA')"
+  },
+  {
+   "call": "(Model.hisob(\"O'rik\"),Model().hisob(\"O'rik\"))",
+   "expect": "(\"K-O'rik\", \"K-O'rik\")"
+  },
+  {
+   "call": "(Model.hisob('ABC'),Model().hisob('ABC'))",
+   "expect": "('K-ABC', 'K-ABC')"
+  },
+  {
+   "call": "(Model.hisob('A A'),Model().hisob('A A'))",
+   "expect": "('K-A A', 'K-A A')"
+  }
+ ],
+ "practice30-8.3-o06": [
+  {
+   "call": "(Model.hisob(3),Model().hisob(3))",
+   "expect": "(False, False)"
+  },
+  {
+   "call": "(Model.hisob(0),Model().hisob(0))",
+   "expect": "(True, True)"
+  },
+  {
+   "call": "(Model.hisob(-2),Model().hisob(-2))",
+   "expect": "(True, True)"
+  },
+  {
+   "call": "(Model.hisob(12),Model().hisob(12))",
+   "expect": "(True, True)"
+  },
+  {
+   "call": "(Model.hisob(1),Model().hisob(1))",
+   "expect": "(False, False)"
+  },
+  {
+   "call": "(Model.hisob(5),Model().hisob(5))",
+   "expect": "(False, False)"
+  },
+  {
+   "call": "(Model.hisob(1443),Model().hisob(1443))",
+   "expect": "(False, False)"
+  }
+ ],
+ "practice30-8.3-o07": [
+  {
+   "call": "(Model.hisob(' Ali '),Model().hisob(' Ali '))",
+   "expect": "('ALI', 'ALI')"
+  },
+  {
+   "call": "(Model.hisob(''),Model().hisob(''))",
+   "expect": "('', '')"
+  },
+  {
+   "call": "(Model.hisob('a'),Model().hisob('a'))",
+   "expect": "('A', 'A')"
+  },
+  {
+   "call": "(Model.hisob('A'),Model().hisob('A'))",
+   "expect": "('A', 'A')"
+  },
+  {
+   "call": "(Model.hisob('a A'),Model().hisob('a A'))",
+   "expect": "('A A', 'A A')"
+  },
+  {
+   "call": "(Model.hisob('Hi\\nA'),Model().hisob('Hi\\nA'))",
+   "expect": "('HI\\nA', 'HI\\nA')"
+  },
+  {
+   "call": "(Model.hisob(\"O'rik\"),Model().hisob(\"O'rik\"))",
+   "expect": "(\"O'RIK\", \"O'RIK\")"
+  },
+  {
+   "call": "(Model.hisob('ABC'),Model().hisob('ABC'))",
+   "expect": "('ABC', 'ABC')"
+  },
+  {
+   "call": "(Model.hisob('A A'),Model().hisob('A A'))",
+   "expect": "('A A', 'A A')"
+  }
+ ],
+ "practice30-8.3-o08": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "13"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "10"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "8"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "22"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "11"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "15"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "1453"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "11"
+  }
+ ],
+ "practice30-8.3-o09": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "3"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "2"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "1"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "1"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "2"
+  }
+ ],
+ "practice30-8.3-o10": [
+  {
+   "call": "(Model.hisob([3, 1, 3]),Model().hisob([3, 1, 3]))",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "(Model.hisob([]),Model().hisob([]))",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "(Model.hisob([0]),Model().hisob([0]))",
+   "expect": "(1, 1)"
+  },
+  {
+   "call": "(Model.hisob([-2, 4]),Model().hisob([-2, 4]))",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "(Model.hisob([5, 5, 1]),Model().hisob([5, 5, 1]))",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "(Model.hisob([0, 0, 2]),Model().hisob([0, 0, 2]))",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "(Model.hisob([-3, -2, -1]),Model().hisob([-3, -2, -1]))",
+   "expect": "(3, 3)"
+  },
+  {
+   "call": "(Model.hisob([1, 2, 3, 2]),Model().hisob([1, 2, 3, 2]))",
+   "expect": "(3, 3)"
+  },
+  {
+   "call": "(Model.hisob([0, 1, 2, 3, 4]),Model().hisob([0, 1, 2, 3, 4]))",
+   "expect": "(5, 5)"
+  }
+ ],
+ "practice30-8.3-o11": [
+  {
+   "call": "Model.yarat(3).v",
+   "expect": "6"
+  },
+  {
+   "call": "Model.yarat(0).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model.yarat(-2).v",
+   "expect": "-4"
+  },
+  {
+   "call": "Model.yarat(12).v",
+   "expect": "24"
+  },
+  {
+   "call": "Model.yarat(1).v",
+   "expect": "2"
+  },
+  {
+   "call": "Model.yarat(5).v",
+   "expect": "10"
+  },
+  {
+   "call": "Model.yarat(1443).v",
+   "expect": "2886"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat(3)) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o12": [
+  {
+   "call": "Model.yarat(3).v",
+   "expect": "3"
+  },
+  {
+   "call": "Model.yarat(0).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model.yarat(-2).v",
+   "expect": "0"
+  },
+  {
+   "call": "Model.yarat(12).v",
+   "expect": "12"
+  },
+  {
+   "call": "Model.yarat(1).v",
+   "expect": "1"
+  },
+  {
+   "call": "Model.yarat(5).v",
+   "expect": "5"
+  },
+  {
+   "call": "Model.yarat(1443).v",
+   "expect": "1443"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat(3)) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o13": [
+  {
+   "call": "Model.yarat(' Ali ').v",
+   "expect": "['Ali']"
+  },
+  {
+   "call": "Model.yarat('').v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model.yarat('a').v",
+   "expect": "['a']"
+  },
+  {
+   "call": "Model.yarat('A').v",
+   "expect": "['A']"
+  },
+  {
+   "call": "Model.yarat('a A').v",
+   "expect": "['a', 'A']"
+  },
+  {
+   "call": "Model.yarat('Hi\\nA').v",
+   "expect": "['Hi', 'A']"
+  },
+  {
+   "call": "Model.yarat(\"O'rik\").v",
+   "expect": "[\"O'rik\"]"
+  },
+  {
+   "call": "Model.yarat('ABC').v",
+   "expect": "['ABC']"
+  },
+  {
+   "call": "Model.yarat('A A').v",
+   "expect": "['A', 'A']"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat(' Ali ')) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o14": [
+  {
+   "call": "Model.yarat([3, 1, 3]).v",
+   "expect": "(1, 3)"
+  },
+  {
+   "call": "Model.yarat([]).v",
+   "expect": "None"
+  },
+  {
+   "call": "Model.yarat([0]).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model.yarat([-2, 4]).v",
+   "expect": "(-2, 4)"
+  },
+  {
+   "call": "Model.yarat([5, 5, 1]).v",
+   "expect": "(1, 5)"
+  },
+  {
+   "call": "Model.yarat([0, 0, 2]).v",
+   "expect": "(0, 2)"
+  },
+  {
+   "call": "Model.yarat([-3, -2, -1]).v",
+   "expect": "(-3, -1)"
+  },
+  {
+   "call": "Model.yarat([1, 2, 3, 2]).v",
+   "expect": "(1, 3)"
+  },
+  {
+   "call": "Model.yarat([0, 1, 2, 3, 4]).v",
+   "expect": "(0, 4)"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat([3, 1, 3])) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o15": [
+  {
+   "call": "Model.yarat(' Ali ').v",
+   "expect": "'  '"
+  },
+  {
+   "call": "Model.yarat('').v",
+   "expect": "''"
+  },
+  {
+   "call": "Model.yarat('a').v",
+   "expect": "'aa'"
+  },
+  {
+   "call": "Model.yarat('A').v",
+   "expect": "'AA'"
+  },
+  {
+   "call": "Model.yarat('a A').v",
+   "expect": "'aA'"
+  },
+  {
+   "call": "Model.yarat('Hi\\nA').v",
+   "expect": "'HA'"
+  },
+  {
+   "call": "Model.yarat(\"O'rik\").v",
+   "expect": "'Ok'"
+  },
+  {
+   "call": "Model.yarat('ABC').v",
+   "expect": "'AC'"
+  },
+  {
+   "call": "Model.yarat('A A').v",
+   "expect": "'AA'"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat(' Ali ')) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o16": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "1"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "0"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "4"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "1"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "2"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "481"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "3"
+  }
+ ],
+ "practice30-8.3-o17": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "'PAST'"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "'PAST'"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "'PAST'"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "'YUQORI'"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "'PAST'"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "'TENG'"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "'YUQORI'"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "'YUQORI'"
+  }
+ ],
+ "practice30-8.3-o18": [
+  {
+   "call": "(Model.hisob([3, 1, 3]),Model().hisob([3, 1, 3]))",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "(Model.hisob([]),Model().hisob([]))",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "(Model.hisob([0]),Model().hisob([0]))",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "(Model.hisob([-2, 4]),Model().hisob([-2, 4]))",
+   "expect": "(1, 1)"
+  },
+  {
+   "call": "(Model.hisob([5, 5, 1]),Model().hisob([5, 5, 1]))",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "(Model.hisob([0, 0, 2]),Model().hisob([0, 0, 2]))",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "(Model.hisob([-3, -2, -1]),Model().hisob([-3, -2, -1]))",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "(Model.hisob([1, 2, 3, 2]),Model().hisob([1, 2, 3, 2]))",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "(Model.hisob([0, 1, 2, 3, 4]),Model().hisob([0, 1, 2, 3, 4]))",
+   "expect": "(4, 4)"
+  }
+ ],
+ "practice30-8.3-o19": [
+  {
+   "call": "Model.yarat([3, 1, 3]).v",
+   "expect": "(3, 7)"
+  },
+  {
+   "call": "Model.yarat([]).v",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "Model.yarat([0]).v",
+   "expect": "(1, 0)"
+  },
+  {
+   "call": "Model.yarat([-2, 4]).v",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "Model.yarat([5, 5, 1]).v",
+   "expect": "(3, 11)"
+  },
+  {
+   "call": "Model.yarat([0, 0, 2]).v",
+   "expect": "(3, 2)"
+  },
+  {
+   "call": "Model.yarat([-3, -2, -1]).v",
+   "expect": "(3, -6)"
+  },
+  {
+   "call": "Model.yarat([1, 2, 3, 2]).v",
+   "expect": "(4, 8)"
+  },
+  {
+   "call": "Model.yarat([0, 1, 2, 3, 4]).v",
+   "expect": "(5, 10)"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat([3, 1, 3])) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o20": [
+  {
+   "call": "(Model.hisob(' Ali '),Model().hisob(' Ali '))",
+   "expect": "(('Ali', 2), ('Ali', 2))"
+  },
+  {
+   "call": "(Model.hisob(''),Model().hisob(''))",
+   "expect": "(('', 0), ('', 0))"
+  },
+  {
+   "call": "(Model.hisob('a'),Model().hisob('a'))",
+   "expect": "(('a', 0), ('a', 0))"
+  },
+  {
+   "call": "(Model.hisob('A'),Model().hisob('A'))",
+   "expect": "(('A', 0), ('A', 0))"
+  },
+  {
+   "call": "(Model.hisob('a A'),Model().hisob('a A'))",
+   "expect": "(('a A', 0), ('a A', 0))"
+  },
+  {
+   "call": "(Model.hisob('Hi\\nA'),Model().hisob('Hi\\nA'))",
+   "expect": "(('Hi A', 0), ('Hi A', 0))"
+  },
+  {
+   "call": "(Model.hisob(\"O'rik\"),Model().hisob(\"O'rik\"))",
+   "expect": "((\"O'rik\", 0), (\"O'rik\", 0))"
+  },
+  {
+   "call": "(Model.hisob('ABC'),Model().hisob('ABC'))",
+   "expect": "(('ABC', 0), ('ABC', 0))"
+  },
+  {
+   "call": "(Model.hisob('A A'),Model().hisob('A A'))",
+   "expect": "(('A A', 0), ('A A', 0))"
+  }
+ ],
+ "practice30-8.3-o21": [
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [2, 3]],Model.hisob)[1:]",
+   "expect": "([1, 2], 2)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in []],Model.hisob)[1:]",
+   "expect": "([], 0)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [-1, -3, 0]],Model.hisob)[1:]",
+   "expect": "([1, 2, 3], 3)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [5, 5, 7]],Model.hisob)[1:]",
+   "expect": "([1, 2, 3], 3)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [0, 1, -4, 9]],Model.hisob)[1:]",
+   "expect": "([1, 2, 3, 4], 4)"
+  }
+ ],
+ "practice30-8.3-o22": [
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [2, 3]],Model.hisob)[1:]",
+   "expect": "([(0, 2), (2, 5)], 5)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in []],Model.hisob)[1:]",
+   "expect": "([], 0)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [-1, -3, 0]],Model.hisob)[1:]",
+   "expect": "([(0, -1), (-1, -4), (-4, -4)], -4)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [5, 5, 7]],Model.hisob)[1:]",
+   "expect": "([(0, 5), (5, 10), (10, 17)], 17)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [0, 1, -4, 9]],Model.hisob)[1:]",
+   "expect": "([(0, 0), (0, 1), (1, -3), (-3, 6)], 6)"
+  }
+ ],
+ "practice30-8.3-o23": [
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [2, 3]],Model.hisob)[1:]",
+   "expect": "([True, True], 3)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in []],Model.hisob)[1:]",
+   "expect": "([], 0)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [-1, -3, 0]],Model.hisob)[1:]",
+   "expect": "([False, False, False], 0)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [5, 5, 7]],Model.hisob)[1:]",
+   "expect": "([True, False, True], 7)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [0, 1, -4, 9]],Model.hisob)[1:]",
+   "expect": "([False, True, False, True], 9)"
+  }
+ ],
+ "practice30-8.3-o24": [
+  {
+   "call": "(Model.hisob([3, 1, 3]),Model().hisob([3, 1, 3]))",
+   "expect": "(1, 1)"
+  },
+  {
+   "call": "(Model.hisob([]),Model().hisob([]))",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "(Model.hisob([0]),Model().hisob([0]))",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "(Model.hisob([-2, 4]),Model().hisob([-2, 4]))",
+   "expect": "(4, 4)"
+  },
+  {
+   "call": "(Model.hisob([5, 5, 1]),Model().hisob([5, 5, 1]))",
+   "expect": "(1, 1)"
+  },
+  {
+   "call": "(Model.hisob([0, 0, 2]),Model().hisob([0, 0, 2]))",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "(Model.hisob([-3, -2, -1]),Model().hisob([-3, -2, -1]))",
+   "expect": "(-1, -1)"
+  },
+  {
+   "call": "(Model.hisob([1, 2, 3, 2]),Model().hisob([1, 2, 3, 2]))",
+   "expect": "(2, 2)"
+  },
+  {
+   "call": "(Model.hisob([0, 1, 2, 3, 4]),Model().hisob([0, 1, 2, 3, 4]))",
+   "expect": "(2, 2)"
+  }
+ ],
+ "practice30-8.3-o25": [
+  {
+   "call": "Model.yarat(' Ali ').v",
+   "expect": "' Ali'"
+  },
+  {
+   "call": "Model.yarat('').v",
+   "expect": "''"
+  },
+  {
+   "call": "Model.yarat('a').v",
+   "expect": "'a'"
+  },
+  {
+   "call": "Model.yarat('A').v",
+   "expect": "'A'"
+  },
+  {
+   "call": "Model.yarat('a A').v",
+   "expect": "'a A'"
+  },
+  {
+   "call": "Model.yarat('Hi\\nA').v",
+   "expect": "'Hi\\nA'"
+  },
+  {
+   "call": "Model.yarat(\"O'rik\").v",
+   "expect": "\"O'rik\""
+  },
+  {
+   "call": "Model.yarat('ABC').v",
+   "expect": "'ABC'"
+  },
+  {
+   "call": "Model.yarat('A A').v",
+   "expect": "'A '"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat(' Ali ')) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o26": [
+  {
+   "call": "Model.yarat([3, 1, 3]).v",
+   "expect": "[(3, 1), (1, 1), (3, 1)]"
+  },
+  {
+   "call": "Model.yarat([]).v",
+   "expect": "[]"
+  },
+  {
+   "call": "Model.yarat([0]).v",
+   "expect": "[(0, 1)]"
+  },
+  {
+   "call": "Model.yarat([-2, 4]).v",
+   "expect": "[(-2, 1), (4, 1)]"
+  },
+  {
+   "call": "Model.yarat([5, 5, 1]).v",
+   "expect": "[(5, 2), (1, 1)]"
+  },
+  {
+   "call": "Model.yarat([0, 0, 2]).v",
+   "expect": "[(0, 2), (2, 1)]"
+  },
+  {
+   "call": "Model.yarat([-3, -2, -1]).v",
+   "expect": "[(-3, 1), (-2, 1), (-1, 1)]"
+  },
+  {
+   "call": "Model.yarat([1, 2, 3, 2]).v",
+   "expect": "[(1, 1), (2, 1), (3, 1), (2, 1)]"
+  },
+  {
+   "call": "Model.yarat([0, 1, 2, 3, 4]).v",
+   "expect": "[(0, 1), (1, 1), (2, 1), (3, 1), (4, 1)]"
+  },
+  {
+   "call": "(lambda Sub:type(Sub.yarat([3, 1, 3])) is Sub)(type('Sub',(Model,),{}))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.3-o27": [
+  {
+   "call": "Model().hisob(3)",
+   "expect": "(0, 3, 1)"
+  },
+  {
+   "call": "Model().hisob(0)",
+   "expect": "(0, 0, 0)"
+  },
+  {
+   "call": "Model().hisob(-2)",
+   "expect": "(-1, 2, 2)"
+  },
+  {
+   "call": "Model().hisob(12)",
+   "expect": "(3, 0, 0)"
+  },
+  {
+   "call": "Model().hisob(1)",
+   "expect": "(0, 1, 3)"
+  },
+  {
+   "call": "Model().hisob(5)",
+   "expect": "(1, 1, 3)"
+  },
+  {
+   "call": "Model().hisob(1443)",
+   "expect": "(360, 3, 1)"
+  },
+  {
+   "call": "(lambda old:(setattr(Model,'tarif',3),Model().hisob(8),setattr(Model,'tarif',old))[1])(Model.tarif)",
+   "expect": "(2, 2, 1)"
+  }
+ ],
+ "practice30-8.3-o28": [
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [2, 3]],Model.hisob)[1:]",
+   "expect": "([(2, 1), (3, 2)], 2)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in []],Model.hisob)[1:]",
+   "expect": "([], 0)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [-1, -3, 0]],Model.hisob)[1:]",
+   "expect": "([(-1, 0), (-3, 0), (0, 0)], 0)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [5, 5, 7]],Model.hisob)[1:]",
+   "expect": "([(5, 1), (5, 2), (7, 3)], 3)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [0, 1, -4, 9]],Model.hisob)[1:]",
+   "expect": "([(0, 0), (1, 1), (-4, 1), (9, 2)], 2)"
+  }
+ ],
+ "practice30-8.3-o29": [
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [2, 3]],Model.hisob)[1:]",
+   "expect": "([(0, 2), (2, 5)], 5)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in []],Model.hisob)[1:]",
+   "expect": "([], 0)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [-1, -3, 0]],Model.hisob)[1:]",
+   "expect": "([(0, 6), (6, 3), (3, 3)], 3)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [5, 5, 7]],Model.hisob)[1:]",
+   "expect": "([(0, 5), (5, 3), (3, 3)], 3)"
+  },
+  {
+   "call": "(setattr(Model,'hisob',0),[Model(x).v for x in [0, 1, -4, 9]],Model.hisob)[1:]",
+   "expect": "([(0, 0), (0, 1), (1, 4), (4, 6)], 6)"
+  }
+ ],
+ "practice30-8.3-o30": [
+  {
+   "call": "(Model.hisob([3, 1, 3]),Model().hisob([3, 1, 3]))",
+   "expect": "((7, 0, 0), (7, 0, 0))"
+  },
+  {
+   "call": "(Model.hisob([]),Model().hisob([]))",
+   "expect": "((0, 0, 0), (0, 0, 0))"
+  },
+  {
+   "call": "(Model.hisob([0]),Model().hisob([0]))",
+   "expect": "((0, 0, 0), (0, 0, 0))"
+  },
+  {
+   "call": "(Model.hisob([-2, 4]),Model().hisob([-2, 4]))",
+   "expect": "((2, -2, 1), (2, -2, 1))"
+  },
+  {
+   "call": "(Model.hisob([5, 5, 1]),Model().hisob([5, 5, 1]))",
+   "expect": "((11, 0, 0), (11, 0, 0))"
+  },
+  {
+   "call": "(Model.hisob([0, 0, 2]),Model().hisob([0, 0, 2]))",
+   "expect": "((2, 0, 0), (2, 0, 0))"
+  },
+  {
+   "call": "(Model.hisob([-3, -2, -1]),Model().hisob([-3, -2, -1]))",
+   "expect": "((-6, -6, 3), (-6, -6, 3))"
+  },
+  {
+   "call": "(Model.hisob([1, 2, 3, 2]),Model().hisob([1, 2, 3, 2]))",
+   "expect": "((8, 0, 0), (8, 0, 0))"
+  },
+  {
+   "call": "(Model.hisob([0, 1, 2, 3, 4]),Model().hisob([0, 1, 2, 3, 4]))",
+   "expect": "((10, 0, 0), (10, 0, 0))"
+  }
+ ],
+ "practice30-8.4-o01": [
+  {
+   "call": "str(Model(' Ali '))",
+   "expect": "'Kod:  Ali '"
+  },
+  {
+   "call": "str(Model(''))",
+   "expect": "'Kod: '"
+  },
+  {
+   "call": "str(Model('a'))",
+   "expect": "'Kod: a'"
+  },
+  {
+   "call": "str(Model('A'))",
+   "expect": "'Kod: A'"
+  },
+  {
+   "call": "str(Model('a A'))",
+   "expect": "'Kod: a A'"
+  },
+  {
+   "call": "str(Model('Hi\\nA'))",
+   "expect": "'Kod: Hi\\nA'"
+  },
+  {
+   "call": "str(Model(\"O'rik\"))",
+   "expect": "\"Kod: O'rik\""
+  },
+  {
+   "call": "str(Model('ABC'))",
+   "expect": "'Kod: ABC'"
+  },
+  {
+   "call": "str(Model('A A'))",
+   "expect": "'Kod: A A'"
+  }
+ ],
+ "practice30-8.4-o02": [
+  {
+   "call": "str(Model(3))",
+   "expect": "'#3'"
+  },
+  {
+   "call": "str(Model(0))",
+   "expect": "'#0'"
+  },
+  {
+   "call": "str(Model(-2))",
+   "expect": "'#-2'"
+  },
+  {
+   "call": "str(Model(12))",
+   "expect": "'#12'"
+  },
+  {
+   "call": "str(Model(1))",
+   "expect": "'#1'"
+  },
+  {
+   "call": "str(Model(5))",
+   "expect": "'#5'"
+  },
+  {
+   "call": "str(Model(1443))",
+   "expect": "'#1443'"
+  }
+ ],
+ "practice30-8.4-o03": [
+  {
+   "call": "str(Model(' Ali '))",
+   "expect": "'Ali'"
+  },
+  {
+   "call": "str(Model(''))",
+   "expect": "''"
+  },
+  {
+   "call": "str(Model('a'))",
+   "expect": "'a'"
+  },
+  {
+   "call": "str(Model('A'))",
+   "expect": "'A'"
+  },
+  {
+   "call": "str(Model('a A'))",
+   "expect": "'a A'"
+  },
+  {
+   "call": "str(Model('Hi\\nA'))",
+   "expect": "'Hi A'"
+  },
+  {
+   "call": "str(Model(\"O'rik\"))",
+   "expect": "\"O'rik\""
+  },
+  {
+   "call": "str(Model('ABC'))",
+   "expect": "'ABC'"
+  },
+  {
+   "call": "str(Model('A A'))",
+   "expect": "'A A'"
+  }
+ ],
+ "practice30-8.4-o04": [
+  {
+   "call": "str(Model([3, 1, 3]))",
+   "expect": "'3 dona'"
+  },
+  {
+   "call": "str(Model([]))",
+   "expect": "'0 dona'"
+  },
+  {
+   "call": "str(Model([0]))",
+   "expect": "'1 dona'"
+  },
+  {
+   "call": "str(Model([-2, 4]))",
+   "expect": "'2 dona'"
+  },
+  {
+   "call": "str(Model([5, 5, 1]))",
+   "expect": "'3 dona'"
+  },
+  {
+   "call": "str(Model([0, 0, 2]))",
+   "expect": "'3 dona'"
+  },
+  {
+   "call": "str(Model([-3, -2, -1]))",
+   "expect": "'3 dona'"
+  },
+  {
+   "call": "str(Model([1, 2, 3, 2]))",
+   "expect": "'4 dona'"
+  },
+  {
+   "call": "str(Model([0, 1, 2, 3, 4]))",
+   "expect": "'5 dona'"
+  }
+ ],
+ "practice30-8.4-o05": [
+  {
+   "call": "repr(Model(' Ali '))",
+   "expect": "\"Model(' Ali ')\""
+  },
+  {
+   "call": "repr(Model(''))",
+   "expect": "\"Model('')\""
+  },
+  {
+   "call": "repr(Model('a'))",
+   "expect": "\"Model('a')\""
+  },
+  {
+   "call": "repr(Model('A'))",
+   "expect": "\"Model('A')\""
+  },
+  {
+   "call": "repr(Model('a A'))",
+   "expect": "\"Model('a A')\""
+  },
+  {
+   "call": "repr(Model('Hi\\nA'))",
+   "expect": "\"Model('Hi\\\\nA')\""
+  },
+  {
+   "call": "repr(Model(\"O'rik\"))",
+   "expect": "'Model(\"O\\'rik\")'"
+  },
+  {
+   "call": "repr(Model('ABC'))",
+   "expect": "\"Model('ABC')\""
+  },
+  {
+   "call": "repr(Model('A A'))",
+   "expect": "\"Model('A A')\""
+  }
+ ],
+ "practice30-8.4-o06": [
+  {
+   "call": "repr(Model(3))",
+   "expect": "'Model(v=3)'"
+  },
+  {
+   "call": "repr(Model(0))",
+   "expect": "'Model(v=0)'"
+  },
+  {
+   "call": "repr(Model(-2))",
+   "expect": "'Model(v=-2)'"
+  },
+  {
+   "call": "repr(Model(12))",
+   "expect": "'Model(v=12)'"
+  },
+  {
+   "call": "repr(Model(1))",
+   "expect": "'Model(v=1)'"
+  },
+  {
+   "call": "repr(Model(5))",
+   "expect": "'Model(v=5)'"
+  },
+  {
+   "call": "repr(Model(1443))",
+   "expect": "'Model(v=1443)'"
+  }
+ ],
+ "practice30-8.4-o07": [
+  {
+   "call": "Model('Ali') == Model('ali')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('a') == Model('A')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('') == Model('')",
+   "expect": "True"
+  },
+  {
+   "call": "Model(' a') == Model('a ')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('ab') == Model('cd')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('a') == Model('ab')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('Z') == Model('a')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('x x') == Model('x  x')",
+   "expect": "False"
+  },
+  {
+   "call": "Model(' Ali ').__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o08": [
+  {
+   "call": "Model(3) == Model(0)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(0) == Model(0)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-2) == Model(2)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(3) == Model(6)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(0) == Model(1440)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-1) == Model(9)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(2) == Model(3)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(-8) == Model(-2)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(3).__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o09": [
+  {
+   "call": "Model('Ali') < Model('ali')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('a') < Model('A')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('') < Model('')",
+   "expect": "False"
+  },
+  {
+   "call": "Model(' a') < Model('a ')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('ab') < Model('cd')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('a') < Model('ab')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('Z') < Model('a')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('x x') < Model('x  x')",
+   "expect": "True"
+  },
+  {
+   "call": "Model(' Ali ').__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o10": [
+  {
+   "call": "Model(3) < Model(0)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(0) < Model(0)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(-2) < Model(2)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(3) < Model(6)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(0) < Model(1440)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-1) < Model(9)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(2) < Model(3)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-8) < Model(-2)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(3).__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o11": [
+  {
+   "call": "str(Model(' Ali '))",
+   "expect": "'1 soʻz'"
+  },
+  {
+   "call": "str(Model(''))",
+   "expect": "'0 soʻz'"
+  },
+  {
+   "call": "str(Model('a'))",
+   "expect": "'1 soʻz'"
+  },
+  {
+   "call": "str(Model('A'))",
+   "expect": "'1 soʻz'"
+  },
+  {
+   "call": "str(Model('a A'))",
+   "expect": "'2 soʻz'"
+  },
+  {
+   "call": "str(Model('Hi\\nA'))",
+   "expect": "'2 soʻz'"
+  },
+  {
+   "call": "str(Model(\"O'rik\"))",
+   "expect": "'1 soʻz'"
+  },
+  {
+   "call": "str(Model('ABC'))",
+   "expect": "'1 soʻz'"
+  },
+  {
+   "call": "str(Model('A A'))",
+   "expect": "'2 soʻz'"
+  }
+ ],
+ "practice30-8.4-o12": [
+  {
+   "call": "str(Model([3, 1, 3]))",
+   "expect": "'7/3'"
+  },
+  {
+   "call": "str(Model([]))",
+   "expect": "'0/0'"
+  },
+  {
+   "call": "str(Model([0]))",
+   "expect": "'0/1'"
+  },
+  {
+   "call": "str(Model([-2, 4]))",
+   "expect": "'2/2'"
+  },
+  {
+   "call": "str(Model([5, 5, 1]))",
+   "expect": "'11/3'"
+  },
+  {
+   "call": "str(Model([0, 0, 2]))",
+   "expect": "'2/3'"
+  },
+  {
+   "call": "str(Model([-3, -2, -1]))",
+   "expect": "'-6/3'"
+  },
+  {
+   "call": "str(Model([1, 2, 3, 2]))",
+   "expect": "'8/4'"
+  },
+  {
+   "call": "str(Model([0, 1, 2, 3, 4]))",
+   "expect": "'10/5'"
+  }
+ ],
+ "practice30-8.4-o13": [
+  {
+   "call": "str(Model(3))",
+   "expect": "'00:03'"
+  },
+  {
+   "call": "str(Model(0))",
+   "expect": "'00:00'"
+  },
+  {
+   "call": "str(Model(-2))",
+   "expect": "'23:58'"
+  },
+  {
+   "call": "str(Model(12))",
+   "expect": "'00:12'"
+  },
+  {
+   "call": "str(Model(1))",
+   "expect": "'00:01'"
+  },
+  {
+   "call": "str(Model(5))",
+   "expect": "'00:05'"
+  },
+  {
+   "call": "str(Model(1443))",
+   "expect": "'00:03'"
+  }
+ ],
+ "practice30-8.4-o14": [
+  {
+   "call": "str(Model(3))",
+   "expect": "'+3'"
+  },
+  {
+   "call": "str(Model(0))",
+   "expect": "'BALANS 0'"
+  },
+  {
+   "call": "str(Model(-2))",
+   "expect": "'-2'"
+  },
+  {
+   "call": "str(Model(12))",
+   "expect": "'+12'"
+  },
+  {
+   "call": "str(Model(1))",
+   "expect": "'+1'"
+  },
+  {
+   "call": "str(Model(5))",
+   "expect": "'+5'"
+  },
+  {
+   "call": "str(Model(1443))",
+   "expect": "'+1443'"
+  }
+ ],
+ "practice30-8.4-o15": [
+  {
+   "call": "repr(Model([3, 1, 3]))",
+   "expect": "'Model(values=(3, 1, 3))'"
+  },
+  {
+   "call": "repr(Model([]))",
+   "expect": "'Model(values=())'"
+  },
+  {
+   "call": "repr(Model([0]))",
+   "expect": "'Model(values=(0,))'"
+  },
+  {
+   "call": "repr(Model([-2, 4]))",
+   "expect": "'Model(values=(-2, 4))'"
+  },
+  {
+   "call": "repr(Model([5, 5, 1]))",
+   "expect": "'Model(values=(5, 5, 1))'"
+  },
+  {
+   "call": "repr(Model([0, 0, 2]))",
+   "expect": "'Model(values=(0, 0, 2))'"
+  },
+  {
+   "call": "repr(Model([-3, -2, -1]))",
+   "expect": "'Model(values=(-3, -2, -1))'"
+  },
+  {
+   "call": "repr(Model([1, 2, 3, 2]))",
+   "expect": "'Model(values=(1, 2, 3, 2))'"
+  },
+  {
+   "call": "repr(Model([0, 1, 2, 3, 4]))",
+   "expect": "'Model(values=(0, 1, 2, 3, 4))'"
+  }
+ ],
+ "practice30-8.4-o16": [
+  {
+   "call": "Model('Ali') == Model('ali')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('a') == Model('A')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('') == Model('')",
+   "expect": "True"
+  },
+  {
+   "call": "Model(' a') == Model('a ')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('ab') == Model('cd')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('a') == Model('ab')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('Z') == Model('a')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('x x') == Model('x  x')",
+   "expect": "False"
+  },
+  {
+   "call": "Model(' Ali ').__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o17": [
+  {
+   "call": "Model([3, 1]) == Model([1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([]) == Model([])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([1]) == Model([1, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) == Model([2, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([]) == Model([-1])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]) == Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) == Model([1, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([8]) == Model([2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]).__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o18": [
+  {
+   "call": "Model([3, 1]) == Model([1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([]) == Model([])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([1]) == Model([1, 1])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([1, 3]) == Model([2, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([]) == Model([-1])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]) == Model([1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([1, 3]) == Model([1, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([8]) == Model([2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]).__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o19": [
+  {
+   "call": "Model([3, 1]) < Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([]) < Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1]) < Model([1, 1])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([1, 3]) < Model([2, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([]) < Model([-1])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]) < Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) < Model([1, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([8]) < Model([2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]).__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o20": [
+  {
+   "call": "Model(3) < Model(0)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(0) < Model(0)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(-2) < Model(2)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(3) < Model(6)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(0) < Model(1440)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-1) < Model(9)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(2) < Model(3)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-8) < Model(-2)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(3).__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o21": [
+  {
+   "call": "Model('Ali') < Model('ali')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('a') < Model('A')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('') < Model('')",
+   "expect": "False"
+  },
+  {
+   "call": "Model(' a') < Model('a ')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('ab') < Model('cd')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('a') < Model('ab')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('Z') < Model('a')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('x x') < Model('x  x')",
+   "expect": "False"
+  },
+  {
+   "call": "Model(' Ali ').__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o22": [
+  {
+   "call": "Model('Ali') == Model('ali')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('a') == Model('A')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('') == Model('')",
+   "expect": "True"
+  },
+  {
+   "call": "Model(' a') == Model('a ')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('ab') == Model('cd')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('a') == Model('ab')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('Z') == Model('a')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('x x') == Model('x  x')",
+   "expect": "True"
+  },
+  {
+   "call": "Model(' Ali ').__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o23": [
+  {
+   "call": "Model([3, 1]) == Model([1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([]) == Model([])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([1]) == Model([1, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) == Model([2, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([]) == Model([-1])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]) == Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) == Model([1, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([8]) == Model([2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]).__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o24": [
+  {
+   "call": "Model([3, 1]) < Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([]) < Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1]) < Model([1, 1])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([1, 3]) < Model([2, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([]) < Model([-1])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([3, 1, 3]) < Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) < Model([1, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([8]) < Model([2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]).__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o25": [
+  {
+   "call": "str(Model([3, 1, 3]))",
+   "expect": "'1..3 (3)'"
+  },
+  {
+   "call": "str(Model([]))",
+   "expect": "'BOSH'"
+  },
+  {
+   "call": "str(Model([0]))",
+   "expect": "'0..0 (1)'"
+  },
+  {
+   "call": "str(Model([-2, 4]))",
+   "expect": "'-2..4 (2)'"
+  },
+  {
+   "call": "str(Model([5, 5, 1]))",
+   "expect": "'1..5 (3)'"
+  },
+  {
+   "call": "str(Model([0, 0, 2]))",
+   "expect": "'0..2 (3)'"
+  },
+  {
+   "call": "str(Model([-3, -2, -1]))",
+   "expect": "'-3..-1 (3)'"
+  },
+  {
+   "call": "str(Model([1, 2, 3, 2]))",
+   "expect": "'1..3 (4)'"
+  },
+  {
+   "call": "str(Model([0, 1, 2, 3, 4]))",
+   "expect": "'0..4 (5)'"
+  }
+ ],
+ "practice30-8.4-o26": [
+  {
+   "call": "repr(Model(' Ali '))",
+   "expect": "\"Model(text=' Ali ', size=5)\""
+  },
+  {
+   "call": "repr(Model(''))",
+   "expect": "\"Model(text='', size=0)\""
+  },
+  {
+   "call": "repr(Model('a'))",
+   "expect": "\"Model(text='a', size=1)\""
+  },
+  {
+   "call": "repr(Model('A'))",
+   "expect": "\"Model(text='A', size=1)\""
+  },
+  {
+   "call": "repr(Model('a A'))",
+   "expect": "\"Model(text='a A', size=3)\""
+  },
+  {
+   "call": "repr(Model('Hi\\nA'))",
+   "expect": "\"Model(text='Hi\\\\nA', size=4)\""
+  },
+  {
+   "call": "repr(Model(\"O'rik\"))",
+   "expect": "'Model(text=\"O\\'rik\", size=5)'"
+  },
+  {
+   "call": "repr(Model('ABC'))",
+   "expect": "\"Model(text='ABC', size=3)\""
+  },
+  {
+   "call": "repr(Model('A A'))",
+   "expect": "\"Model(text='A A', size=3)\""
+  }
+ ],
+ "practice30-8.4-o27": [
+  {
+   "call": "Model(3) < Model(0)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(0) < Model(0)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(-2) < Model(2)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(3) < Model(6)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(0) < Model(1440)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(-1) < Model(9)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(2) < Model(3)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-8) < Model(-2)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(3).__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o28": [
+  {
+   "call": "Model([3, 1]) < Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([]) < Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1]) < Model([1, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) < Model([2, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([]) < Model([-1])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([3, 1, 3]) < Model([1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([1, 3]) < Model([1, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "Model([8]) < Model([2])",
+   "expect": "False"
+  },
+  {
+   "call": "Model([3, 1, 3]).__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o29": [
+  {
+   "call": "Model(3) == Model(0)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(0) == Model(0)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-2) == Model(2)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(3) == Model(6)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(0) == Model(1440)",
+   "expect": "True"
+  },
+  {
+   "call": "Model(-1) == Model(9)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(2) == Model(3)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(-8) == Model(-2)",
+   "expect": "False"
+  },
+  {
+   "call": "Model(3).__eq__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.4-o30": [
+  {
+   "call": "Model('Ali') < Model('ali')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('a') < Model('A')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('') < Model('')",
+   "expect": "False"
+  },
+  {
+   "call": "Model(' a') < Model('a ')",
+   "expect": "False"
+  },
+  {
+   "call": "Model('ab') < Model('cd')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('a') < Model('ab')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('Z') < Model('a')",
+   "expect": "True"
+  },
+  {
+   "call": "Model('x x') < Model('x  x')",
+   "expect": "True"
+  },
+  {
+   "call": "Model(' Ali ').__lt__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o01": [
+  {
+   "call": "len(Model([3, 1, 3]))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model([]))",
+   "expect": "0"
+  },
+  {
+   "call": "len(Model([0]))",
+   "expect": "1"
+  },
+  {
+   "call": "len(Model([-2, 4]))",
+   "expect": "2"
+  },
+  {
+   "call": "len(Model([5, 5, 1]))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model([0, 0, 2]))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model([-3, -2, -1]))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model([1, 2, 3, 2]))",
+   "expect": "4"
+  },
+  {
+   "call": "len(Model([0, 1, 2, 3, 4]))",
+   "expect": "5"
+  }
+ ],
+ "practice30-8.5-o02": [
+  {
+   "call": "len(Model(' Ali '))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model(''))",
+   "expect": "0"
+  },
+  {
+   "call": "len(Model('a'))",
+   "expect": "1"
+  },
+  {
+   "call": "len(Model('A'))",
+   "expect": "1"
+  },
+  {
+   "call": "len(Model('a A'))",
+   "expect": "2"
+  },
+  {
+   "call": "len(Model('Hi\\nA'))",
+   "expect": "4"
+  },
+  {
+   "call": "len(Model(\"O'rik\"))",
+   "expect": "5"
+  },
+  {
+   "call": "len(Model('ABC'))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model('A A'))",
+   "expect": "2"
+  }
+ ],
+ "practice30-8.5-o03": [
+  {
+   "call": "0 in Model([3, 1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([3, 1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([3, 1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([3, 1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([5, 5, 1])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0, 0, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([1, 2, 3, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([1, 2, 3, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0, 1, 2, 3, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([0, 1, 2, 3, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([0, 1, 2, 3, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([0, 1, 2, 3, 4])",
+   "expect": "False"
+  }
+ ],
+ "practice30-8.5-o04": [
+  {
+   "call": "bool(Model(3))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model(0))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model(-2))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model(12))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model(1))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model(5))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model(1443))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o05": [
+  {
+   "call": "Model([3, 1, 3])[0]",
+   "expect": "3"
+  },
+  {
+   "call": "Model([3, 1, 3])[1]",
+   "expect": "1"
+  },
+  {
+   "call": "Model([3, 1, 3])[-1]",
+   "expect": "3"
+  },
+  {
+   "call": "Model([0])[0]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0])[-1]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([-2, 4])[0]",
+   "expect": "-2"
+  },
+  {
+   "call": "Model([-2, 4])[1]",
+   "expect": "4"
+  },
+  {
+   "call": "Model([-2, 4])[-1]",
+   "expect": "4"
+  },
+  {
+   "call": "Model([5, 5, 1])[0]",
+   "expect": "5"
+  },
+  {
+   "call": "Model([5, 5, 1])[1]",
+   "expect": "5"
+  },
+  {
+   "call": "Model([5, 5, 1])[-1]",
+   "expect": "1"
+  },
+  {
+   "call": "Model([0, 0, 2])[0]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0, 0, 2])[1]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0, 0, 2])[-1]",
+   "expect": "2"
+  },
+  {
+   "call": "Model([-3, -2, -1])[0]",
+   "expect": "-3"
+  },
+  {
+   "call": "Model([-3, -2, -1])[1]",
+   "expect": "-2"
+  },
+  {
+   "call": "Model([-3, -2, -1])[-1]",
+   "expect": "-1"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[0]",
+   "expect": "1"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[1]",
+   "expect": "2"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[-1]",
+   "expect": "2"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[3]",
+   "expect": "2"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[0]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[1]",
+   "expect": "1"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[-1]",
+   "expect": "4"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[3]",
+   "expect": "3"
+  }
+ ],
+ "practice30-8.5-o06": [
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(3))",
+   "expect": "[(6, 3), (0, 3), (-3, 3), (9, 3)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(0))",
+   "expect": "[(0, 0), (0, 0), (0, 0), (0, 0)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(-2))",
+   "expect": "[(-4, -2), (0, -2), (2, -2), (-6, -2)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(12))",
+   "expect": "[(24, 12), (0, 12), (-12, 12), (36, 12)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(1))",
+   "expect": "[(2, 1), (0, 1), (-1, 1), (3, 1)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(5))",
+   "expect": "[(10, 5), (0, 5), (-5, 5), (15, 5)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(1443))",
+   "expect": "[(2886, 1443), (0, 1443), (-1443, 1443), (4329, 1443)]"
+  }
+ ],
+ "practice30-8.5-o07": [
+  {
+   "call": "'A' in Model(' Ali ')",
+   "expect": "True"
+  },
+  {
+   "call": "'a' in Model(' Ali ')",
+   "expect": "False"
+  },
+  {
+   "call": "'' in Model(' Ali ')",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model('')",
+   "expect": "False"
+  },
+  {
+   "call": "'a' in Model('')",
+   "expect": "False"
+  },
+  {
+   "call": "'' in Model('')",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model('a')",
+   "expect": "False"
+  },
+  {
+   "call": "'a' in Model('a')",
+   "expect": "True"
+  },
+  {
+   "call": "'' in Model('a')",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model('A')",
+   "expect": "True"
+  },
+  {
+   "call": "'a' in Model('A')",
+   "expect": "False"
+  },
+  {
+   "call": "'' in Model('A')",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model('a A')",
+   "expect": "True"
+  },
+  {
+   "call": "'a' in Model('a A')",
+   "expect": "True"
+  },
+  {
+   "call": "'' in Model('a A')",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model('Hi\\nA')",
+   "expect": "True"
+  },
+  {
+   "call": "'a' in Model('Hi\\nA')",
+   "expect": "False"
+  },
+  {
+   "call": "'' in Model('Hi\\nA')",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model(\"O'rik\")",
+   "expect": "False"
+  },
+  {
+   "call": "'a' in Model(\"O'rik\")",
+   "expect": "False"
+  },
+  {
+   "call": "'' in Model(\"O'rik\")",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model('ABC')",
+   "expect": "True"
+  },
+  {
+   "call": "'a' in Model('ABC')",
+   "expect": "False"
+  },
+  {
+   "call": "'' in Model('ABC')",
+   "expect": "True"
+  },
+  {
+   "call": "'A' in Model('A A')",
+   "expect": "True"
+  },
+  {
+   "call": "'a' in Model('A A')",
+   "expect": "False"
+  },
+  {
+   "call": "'' in Model('A A')",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o08": [
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(3),Model(0))",
+   "expect": "(3, 3, 0, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(0),Model(0))",
+   "expect": "(0, 0, 0, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(-2),Model(2))",
+   "expect": "(0, -2, 2, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(3),Model(6))",
+   "expect": "(9, 3, 6, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(0),Model(1440))",
+   "expect": "(1440, 0, 1440, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(-1),Model(9))",
+   "expect": "(8, -1, 9, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(2),Model(3))",
+   "expect": "(5, 2, 3, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(-8),Model(-2))",
+   "expect": "(-10, -8, -2, False)"
+  },
+  {
+   "call": "Model(3).__add__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o09": [
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(3),Model(0))",
+   "expect": "(3, 3, 0, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(0),Model(0))",
+   "expect": "(0, 0, 0, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(-2),Model(2))",
+   "expect": "(-4, -2, 2, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(3),Model(6))",
+   "expect": "(-3, 3, 6, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(0),Model(1440))",
+   "expect": "(-1440, 0, 1440, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(-1),Model(9))",
+   "expect": "(-10, -1, 9, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(2),Model(3))",
+   "expect": "(-1, 2, 3, False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model(-8),Model(-2))",
+   "expect": "(-6, -8, -2, False)"
+  },
+  {
+   "call": "Model(3).__sub__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o10": [
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([3, 1, 3]))",
+   "expect": "([3, 1, 3], [3, 1, 3])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0]))",
+   "expect": "([0], [0])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-2, 4]))",
+   "expect": "([4, -2], [4, -2])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([5, 5, 1]))",
+   "expect": "([1, 5, 5], [1, 5, 5])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 0, 2]))",
+   "expect": "([2, 0, 0], [2, 0, 0])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-3, -2, -1]))",
+   "expect": "([-1, -2, -3], [-1, -2, -3])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([1, 2, 3, 2]))",
+   "expect": "([2, 3, 2, 1], [2, 3, 2, 1])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([4, 3, 2, 1, 0], [4, 3, 2, 1, 0])"
+  }
+ ],
+ "practice30-8.5-o11": [
+  {
+   "call": "len(Model([3, 1, 3]))",
+   "expect": "2"
+  },
+  {
+   "call": "len(Model([]))",
+   "expect": "0"
+  },
+  {
+   "call": "len(Model([0]))",
+   "expect": "1"
+  },
+  {
+   "call": "len(Model([-2, 4]))",
+   "expect": "2"
+  },
+  {
+   "call": "len(Model([5, 5, 1]))",
+   "expect": "2"
+  },
+  {
+   "call": "len(Model([0, 0, 2]))",
+   "expect": "2"
+  },
+  {
+   "call": "len(Model([-3, -2, -1]))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model([1, 2, 3, 2]))",
+   "expect": "3"
+  },
+  {
+   "call": "len(Model([0, 1, 2, 3, 4]))",
+   "expect": "5"
+  }
+ ],
+ "practice30-8.5-o12": [
+  {
+   "call": "bool(Model(' Ali '))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model(''))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model('a'))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model('A'))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model('a A'))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model('Hi\\nA'))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model(\"O'rik\"))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model('ABC'))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model('A A'))",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o13": [
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([3, 1]),Model([1, 3]))",
+   "expect": "([3, 1, 1, 3], [3, 1], [1, 3], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([]),Model([]))",
+   "expect": "([], [], [], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([1]),Model([1, 1]))",
+   "expect": "([1, 1, 1], [1], [1, 1], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([1, 3]),Model([2, 2]))",
+   "expect": "([1, 3, 2, 2], [1, 3], [2, 2], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([]),Model([-1]))",
+   "expect": "([-1], [], [-1], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([3, 1, 3]),Model([1, 3]))",
+   "expect": "([3, 1, 3, 1, 3], [3, 1, 3], [1, 3], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([1, 3]),Model([1, 4]))",
+   "expect": "([1, 3, 1, 4], [1, 3], [1, 4], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([8]),Model([2]))",
+   "expect": "([8, 2], [8], [2], False)"
+  },
+  {
+   "call": "Model([3, 1, 3]).__add__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o14": [
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model(' Ali '))",
+   "expect": "('', ' Ali ')"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model(' Ali '))",
+   "expect": "(' Ali  Ali ', ' Ali ')"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model(' Ali '))",
+   "expect": "('', ' Ali ')"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model(''))",
+   "expect": "('', '')"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model(''))",
+   "expect": "('', '')"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model(''))",
+   "expect": "('', '')"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model('a'))",
+   "expect": "('', 'a')"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model('a'))",
+   "expect": "('aa', 'a')"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model('a'))",
+   "expect": "('', 'a')"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model('A'))",
+   "expect": "('', 'A')"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model('A'))",
+   "expect": "('AA', 'A')"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model('A'))",
+   "expect": "('', 'A')"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model('a A'))",
+   "expect": "('', 'a A')"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model('a A'))",
+   "expect": "('a Aa A', 'a A')"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model('a A'))",
+   "expect": "('', 'a A')"
+  }
+ ],
+ "practice30-8.5-o15": [
+  {
+   "call": "Model([3, 1, 3])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([3, 1, 3])[1]",
+   "expect": "3"
+  },
+  {
+   "call": "Model([3, 1, 3])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([3, 1, 3])[3]",
+   "expect": "3"
+  },
+  {
+   "call": "Model([])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([])[1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0])[1]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-2, 4])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-2, 4])[1]",
+   "expect": "-2"
+  },
+  {
+   "call": "Model([-2, 4])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-2, 4])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([5, 5, 1])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([5, 5, 1])[1]",
+   "expect": "5"
+  },
+  {
+   "call": "Model([5, 5, 1])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([5, 5, 1])[3]",
+   "expect": "1"
+  },
+  {
+   "call": "Model([0, 0, 2])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0, 0, 2])[1]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0, 0, 2])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0, 0, 2])[3]",
+   "expect": "2"
+  },
+  {
+   "call": "Model([-3, -2, -1])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-3, -2, -1])[1]",
+   "expect": "-3"
+  },
+  {
+   "call": "Model([-3, -2, -1])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-3, -2, -1])[3]",
+   "expect": "-1"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[1]",
+   "expect": "1"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[3]",
+   "expect": "3"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[1]",
+   "expect": "0"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[3]",
+   "expect": "2"
+  }
+ ],
+ "practice30-8.5-o16": [
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([3, 1, 3]))",
+   "expect": "[([3, 3], [3, 1, 3]), ([], [3, 1, 3]), ([], [3, 1, 3]), ([3], [3, 1, 3])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([]))",
+   "expect": "[([], []), ([], []), ([], []), ([], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([0]))",
+   "expect": "[([0], [0]), ([], [0]), ([], [0]), ([0], [0])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([-2, 4]))",
+   "expect": "[([-2], [-2, 4]), ([], [-2, 4]), ([], [-2, 4]), ([-2], [-2, 4])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([5, 5, 1]))",
+   "expect": "[([5, 1], [5, 5, 1]), ([], [5, 5, 1]), ([], [5, 5, 1]), ([5], [5, 5, 1])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([0, 0, 2]))",
+   "expect": "[([0, 2], [0, 0, 2]), ([], [0, 0, 2]), ([], [0, 0, 2]), ([0], [0, 0, 2])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([-3, -2, -1]))",
+   "expect": "[([-3, -1], [-3, -2, -1]), ([], [-3, -2, -1]), ([], [-3, -2, -1]), ([-3], [-3, -2, -1])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([1, 2, 3, 2]))",
+   "expect": "[([1, 3], [1, 2, 3, 2]), ([], [1, 2, 3, 2]), ([], [1, 2, 3, 2]), ([1, 2], [1, 2, 3, 2])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([0, 1, 2, 3, 4]))",
+   "expect": "[([0, 2, 4], [0, 1, 2, 3, 4]), ([], [0, 1, 2, 3, 4]), ([], [0, 1, 2, 3, 4]), ([0, 3], [0, 1, 2, 3, 4])]"
+  }
+ ],
+ "practice30-8.5-o17": [
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([3, 1, 3]))",
+   "expect": "([3, 1, 3], [3, 1, 3])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-2, 4]))",
+   "expect": "([4], [4])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([5, 5, 1]))",
+   "expect": "([5, 5, 1], [5, 5, 1])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 0, 2]))",
+   "expect": "([2], [2])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-3, -2, -1]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([1, 2, 3, 2]))",
+   "expect": "([1, 2, 3, 2], [1, 2, 3, 2])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([1, 2, 3, 4], [1, 2, 3, 4])"
+  }
+ ],
+ "practice30-8.5-o18": [
+  {
+   "call": "0 in Model([3, 1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([3, 1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([3, 1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([3, 1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([-2, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([-2, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([-2, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([5, 5, 1])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([5, 5, 1])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0, 0, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([0, 0, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([1, 2, 3, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([1, 2, 3, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0, 1, 2, 3, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([0, 1, 2, 3, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "3 in Model([0, 1, 2, 3, 4])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([0, 1, 2, 3, 4])",
+   "expect": "False"
+  }
+ ],
+ "practice30-8.5-o19": [
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(3))",
+   "expect": "[(5, 5), (5, 5), (4, 4), (7, 7)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(0))",
+   "expect": "[(2, 2), (2, 2), (1, 1), (4, 4)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(-2))",
+   "expect": "[(0, 0), (0, 0), (-1, -1), (2, 2)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(12))",
+   "expect": "[(14, 14), (14, 14), (13, 13), (16, 16)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(1))",
+   "expect": "[(3, 3), (3, 3), (2, 2), (5, 5)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(5))",
+   "expect": "[(7, 7), (7, 7), (6, 6), (9, 9)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(1443))",
+   "expect": "[(1445, 1445), (1445, 1445), (1444, 1444), (1447, 1447)]"
+  }
+ ],
+ "practice30-8.5-o20": [
+  {
+   "call": "bool(Model([3, 1, 3]))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model([]))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model([0]))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model([-2, 4]))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model([5, 5, 1]))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model([0, 0, 2]))",
+   "expect": "True"
+  },
+  {
+   "call": "bool(Model([-3, -2, -1]))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model([1, 2, 3, 2]))",
+   "expect": "False"
+  },
+  {
+   "call": "bool(Model([0, 1, 2, 3, 4]))",
+   "expect": "False"
+  }
+ ],
+ "practice30-8.5-o21": [
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model('Ali'),Model('ali'))",
+   "expect": "('Ali/ali', 'Ali', 'ali', False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model('a'),Model('A'))",
+   "expect": "('a/A', 'a', 'A', False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(''),Model(''))",
+   "expect": "('', '', '', False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model(' a'),Model('a '))",
+   "expect": "(' a/a ', ' a', 'a ', False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model('ab'),Model('cd'))",
+   "expect": "('ab/cd', 'ab', 'cd', False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model('a'),Model('ab'))",
+   "expect": "('a/ab', 'a', 'ab', False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model('Z'),Model('a'))",
+   "expect": "('Z/a', 'Z', 'a', False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model('x x'),Model('x  x'))",
+   "expect": "('x x/x  x', 'x x', 'x  x', False)"
+  },
+  {
+   "call": "Model(' Ali ').__add__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o22": [
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([3, 1]),Model([1, 3]))",
+   "expect": "([4, 4], [3, 1], [1, 3], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([]),Model([]))",
+   "expect": "([], [], [], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([1]),Model([1, 1]))",
+   "expect": "([2, 1], [1], [1, 1], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([1, 3]),Model([2, 2]))",
+   "expect": "([3, 5], [1, 3], [2, 2], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([]),Model([-1]))",
+   "expect": "([-1], [], [-1], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([3, 1, 3]),Model([1, 3]))",
+   "expect": "([4, 4, 3], [3, 1, 3], [1, 3], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([1, 3]),Model([1, 4]))",
+   "expect": "([2, 7], [1, 3], [1, 4], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a+b))(Model([8]),Model([2]))",
+   "expect": "([10], [8], [2], False)"
+  },
+  {
+   "call": "Model([3, 1, 3]).__add__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o23": [
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([3, 1]),Model([1, 3]))",
+   "expect": "([], [3, 1], [1, 3], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([]),Model([]))",
+   "expect": "([], [], [], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([1]),Model([1, 1]))",
+   "expect": "([], [1], [1, 1], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([1, 3]),Model([2, 2]))",
+   "expect": "([1, 3], [1, 3], [2, 2], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([]),Model([-1]))",
+   "expect": "([], [], [-1], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([3, 1, 3]),Model([1, 3]))",
+   "expect": "([3], [3, 1, 3], [1, 3], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([1, 3]),Model([1, 4]))",
+   "expect": "([3], [1, 3], [1, 4], False)"
+  },
+  {
+   "call": "(lambda a,b: (lambda r:(r.v,a.v,b.v,r is a or r is b))(a-b))(Model([8]),Model([2]))",
+   "expect": "([8], [8], [2], False)"
+  },
+  {
+   "call": "Model([3, 1, 3]).__sub__(None) is NotImplemented",
+   "expect": "True"
+  }
+ ],
+ "practice30-8.5-o24": [
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model([3, 1, 3]))",
+   "expect": "([0, 0, 0], [3, 1, 3])"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model([3, 1, 3]))",
+   "expect": "([6, 2, 6], [3, 1, 3])"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model([3, 1, 3]))",
+   "expect": "([-3, -1, -3], [3, 1, 3])"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model([]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model([]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model([]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model([0]))",
+   "expect": "([0], [0])"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model([0]))",
+   "expect": "([0], [0])"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model([0]))",
+   "expect": "([0], [0])"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model([-2, 4]))",
+   "expect": "([0, 0], [-2, 4])"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model([-2, 4]))",
+   "expect": "([-4, 8], [-2, 4])"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model([-2, 4]))",
+   "expect": "([2, -4], [-2, 4])"
+  },
+  {
+   "call": "(lambda o: ((o*0).v,o.v))(Model([5, 5, 1]))",
+   "expect": "([0, 0, 0], [5, 5, 1])"
+  },
+  {
+   "call": "(lambda o: ((o*2).v,o.v))(Model([5, 5, 1]))",
+   "expect": "([10, 10, 2], [5, 5, 1])"
+  },
+  {
+   "call": "(lambda o: ((o*-1).v,o.v))(Model([5, 5, 1]))",
+   "expect": "([-5, -5, -1], [5, 5, 1])"
+  }
+ ],
+ "practice30-8.5-o25": [
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([3, 1, 3]))",
+   "expect": "([(0, 3), (2, 3)], [(0, 3), (2, 3)])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0]))",
+   "expect": "([(0, 0)], [(0, 0)])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-2, 4]))",
+   "expect": "([(0, -2)], [(0, -2)])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([5, 5, 1]))",
+   "expect": "([(0, 5), (2, 1)], [(0, 5), (2, 1)])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 0, 2]))",
+   "expect": "([(0, 0), (2, 2)], [(0, 0), (2, 2)])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-3, -2, -1]))",
+   "expect": "([(0, -3), (2, -1)], [(0, -3), (2, -1)])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([1, 2, 3, 2]))",
+   "expect": "([(0, 1), (2, 3)], [(0, 1), (2, 3)])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([(0, 0), (2, 2), (4, 4)], [(0, 0), (2, 2), (4, 4)])"
+  }
+ ],
+ "practice30-8.5-o26": [
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([3, 1, 3]))",
+   "expect": "[([3, 1], [3]), ([], [3]), ([], [3]), ([3], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([]))",
+   "expect": "[([], []), ([], []), ([], []), ([], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([0]))",
+   "expect": "[([0], []), ([], []), ([], []), ([], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([-2, 4]))",
+   "expect": "[([-2, 4], []), ([], []), ([], []), ([], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([5, 5, 1]))",
+   "expect": "[([5, 5], [1]), ([], [1]), ([], [1]), ([1], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([0, 0, 2]))",
+   "expect": "[([0, 0], [2]), ([], [2]), ([], [2]), ([2], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([-3, -2, -1]))",
+   "expect": "[([-3, -2], [-1]), ([], [-1]), ([], [-1]), ([-1], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([1, 2, 3, 2]))",
+   "expect": "[([1, 2], [3, 2]), ([], [3, 2]), ([], [3, 2]), ([3, 2], [])]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model([0, 1, 2, 3, 4]))",
+   "expect": "[([0, 1], [2, 3, 4]), ([], [2, 3, 4]), ([], [2, 3, 4]), ([2, 3, 4], [])]"
+  }
+ ],
+ "practice30-8.5-o27": [
+  {
+   "call": "Model([3, 1, 3])[0]",
+   "expect": "(None, 3, 1)"
+  },
+  {
+   "call": "Model([3, 1, 3])[1]",
+   "expect": "(3, 1, 3)"
+  },
+  {
+   "call": "Model([3, 1, 3])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([3, 1, 3])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([])[0]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([])[1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0])[0]",
+   "expect": "(None, 0, None)"
+  },
+  {
+   "call": "Model([0])[1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-2, 4])[0]",
+   "expect": "(None, -2, 4)"
+  },
+  {
+   "call": "Model([-2, 4])[1]",
+   "expect": "(-2, 4, None)"
+  },
+  {
+   "call": "Model([-2, 4])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-2, 4])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([5, 5, 1])[0]",
+   "expect": "(None, 5, 5)"
+  },
+  {
+   "call": "Model([5, 5, 1])[1]",
+   "expect": "(5, 5, 1)"
+  },
+  {
+   "call": "Model([5, 5, 1])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([5, 5, 1])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0, 0, 2])[0]",
+   "expect": "(None, 0, 0)"
+  },
+  {
+   "call": "Model([0, 0, 2])[1]",
+   "expect": "(0, 0, 2)"
+  },
+  {
+   "call": "Model([0, 0, 2])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0, 0, 2])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-3, -2, -1])[0]",
+   "expect": "(None, -3, -2)"
+  },
+  {
+   "call": "Model([-3, -2, -1])[1]",
+   "expect": "(-3, -2, -1)"
+  },
+  {
+   "call": "Model([-3, -2, -1])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([-3, -2, -1])[3]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[0]",
+   "expect": "(None, 1, 2)"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[1]",
+   "expect": "(1, 2, 3)"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([1, 2, 3, 2])[3]",
+   "expect": "(3, 2, None)"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[0]",
+   "expect": "(None, 0, 1)"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[1]",
+   "expect": "(0, 1, 2)"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[-1]",
+   "expect": "None"
+  },
+  {
+   "call": "Model([0, 1, 2, 3, 4])[3]",
+   "expect": "(2, 3, 4)"
+  }
+ ],
+ "practice30-8.5-o28": [
+  {
+   "call": "0 in Model([3, 1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([3, 1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([3, 1, 3])",
+   "expect": "True"
+  },
+  {
+   "call": "8 in Model([3, 1, 3])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([0])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([-2, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([5, 5, 1])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0, 0, 2])",
+   "expect": "True"
+  },
+  {
+   "call": "1 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([0, 0, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([-3, -2, -1])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([1, 2, 3, 2])",
+   "expect": "False"
+  },
+  {
+   "call": "0 in Model([0, 1, 2, 3, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "1 in Model([0, 1, 2, 3, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "3 in Model([0, 1, 2, 3, 4])",
+   "expect": "False"
+  },
+  {
+   "call": "8 in Model([0, 1, 2, 3, 4])",
+   "expect": "False"
+  }
+ ],
+ "practice30-8.5-o29": [
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([3, 1, 3]))",
+   "expect": "([3, 1], [3, 1])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([]))",
+   "expect": "([], [])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0]))",
+   "expect": "([0], [0])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-2, 4]))",
+   "expect": "([-2, 4], [-2, 4])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([5, 5, 1]))",
+   "expect": "([5, 1], [5, 1])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 0, 2]))",
+   "expect": "([0, 2], [0, 2])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([-3, -2, -1]))",
+   "expect": "([-3, -2, -1], [-3, -2, -1])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([1, 2, 3, 2]))",
+   "expect": "([1, 2, 3], [1, 2, 3])"
+  },
+  {
+   "call": "(lambda o: (list(o),list(o)))(Model([0, 1, 2, 3, 4]))",
+   "expect": "([0, 1, 2, 3, 4], [0, 1, 2, 3, 4])"
+  }
+ ],
+ "practice30-8.5-o30": [
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(3))",
+   "expect": "[(0, 1), (0, 1), (0, 1), (2, 0)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(0))",
+   "expect": "[(2, 0), (0, 0), (0, 0), (3, 0)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(-2))",
+   "expect": "[(2, 0), (0, 0), (0, 0), (3, 0)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(12))",
+   "expect": "[(0, 10), (0, 10), (0, 10), (0, 7)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(1))",
+   "expect": "[(1, 0), (0, 0), (0, 0), (3, 0)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(5))",
+   "expect": "[(0, 3), (0, 3), (0, 3), (0, 0)]"
+  },
+  {
+   "call": "(lambda o: [(o(k),o.v) for k in (2,0,-1,3)])(Model(1443))",
+   "expect": "[(0, 1441), (0, 1441), (0, 1441), (0, 1438)]"
+  }
+ ]
+}

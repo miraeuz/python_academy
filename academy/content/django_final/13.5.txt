@@ -1,0 +1,30 @@
+Jadval hajmi|Barcha kitoblar sonini qaytaring.|len(rows)
+Nomlar ustuni|Kitob nomlarini yozuvlar tartibida chiqaring.|[r[1] for r in rows]
+Arzon javon|Narxi n dan past kitoblarning ID ro‘yxatini qaytaring.|[i for i,t,p in rows if p<n]
+Aniq sarlavha|Nomi q ga aynan teng yozuvlar sonini toping.|sum(t==q for i,t,p in rows)
+Eng qimmat narx|Eng katta narxni yoki jadval bo‘sh bo‘lsa None qaytaring.|max((p for i,t,p in rows),default=None)
+Birinchi yozuv|Birinchi ID ni qaytaring, bo‘sh bo‘lsa None.|next((i for i,t,p in rows),None)
+Mavjud nusxa|ID si n bo‘lgan kitob bormi?|any(i==n for i,t,p in rows)
+Narxlar yig‘indisi|Jadvaldagi barcha narxlarni qo‘shing.|sum(p for i,t,p in rows)
+Limitli tanlov|Birinchi n ta kitob nomini qaytaring.|[t for i,t,p in rows[:n]]
+Qidiruv parchasi|Nomida q bor ID larni toping, harf registrini hisobga olmang.|[i for i,t,p in rows if q.lower() in t.lower()]
+Teskari narx tartibi|ID larni narxi kamayish tartibida qaytaring, tenglikda kirish tartibini saqlang.|[r[0] for r in sorted(rows,key=lambda r:-r[2])]
+Narx chegaralari|Narxi n dan 2*n gacha bo‘lgan nomlarni ikkala chegara bilan qaytaring.|[t for i,t,p in rows if n<=p<=2*n]
+Takrorsiz katalog|Nomlarni birinchi uchrash tartibida takrorsiz qaytaring.|list(dict.fromkeys(t for i,t,p in rows))
+Bitta obyekt so‘rovi|q nomli kitob yagona bo‘lsa ID, topilmasa 0, bir nechta bo‘lsa -1 qaytaring.|(lambda a:a[0] if len(a)==1 else -1 if a else 0)([i for i,t,p in rows if t==q])
+Javon o‘rtachasi|O‘rtacha narxni ikki kasrga yaxlitlang, bo‘sh bo‘lsa None.|round(sum(r[2] for r in rows)/len(rows),2) if rows else None
+Sarlavha prefiksi|Nomi q bilan boshlanuvchi kitoblar narxini jamlang, registrni saqlang.|sum(p for i,t,p in rows if t.startswith(q))
+Keyingi sahifa|Boshidan n ta yozuvni tashlab, keyingi ikki ID ni qaytaring.|[r[0] for r in rows[n:n+2]]
+Chegirmali nusxalar|Narxi n dan yuqori yozuvlardan bir birlik tushirilgan narxlar ro‘yxatini qaytaring.|[p-1 for i,t,p in rows if p>n]
+Chiqarib tashlash|Nomi q bo‘lmagan kitoblar ID sini o‘sish tartibida qaytaring.|sorted(i for i,t,p in rows if t!=q)
+Ikki ustun|Har bir yozuv uchun [nom,narx] juftligini qaytaring.|[[t,p] for i,t,p in rows]
+Nom bo‘yicha guruhlash|Har nomga tegishli yozuvlar sonini lug‘at qilib qaytaring.|{t:sum(x[1]==t for x in rows) for i,t,p in rows}
+Eng arzon nusxalar|Har nom uchun minimal narxni lug‘atda saqlang.|{t:min(x[2] for x in rows if x[1]==t) for i,t,p in rows}
+Yuqori ikki o‘rin|Ikki eng qimmat kitob ID sini qaytaring, teng narxda kichik ID oldin kelsin.|[r[0] for r in sorted(rows,key=lambda r:(-r[2],r[0]))[:2]]
+O‘rtachadan qimmat|Umumiy o‘rtacha narxdan qimmat kitoblar nomini kirish tartibida qaytaring.|[t for i,t,p in rows if p*len(rows)>sum(x[2] for x in rows)]
+Takror nomli yozuvlar|Nomi jadvalda bir necha bor kelgan barcha yozuvlar ID sini qaytaring.|[i for i,t,p in rows if sum(x[1]==t for x in rows)>1]
+Tanlangan javon qiymati|Nomi q bo‘lgan kitoblar soni va narxlari yig‘indisini juft ro‘yxat qilib qaytaring.|[sum(t==q for i,t,p in rows),sum(p for i,t,p in rows if t==q)]
+Savdo guruhlari|Har nom uchun barcha nusxalar narxi yig‘indisini hisoblang.|{t:sum(x[2] for x in rows if x[1]==t) for i,t,p in rows}
+Yagona narx pog‘onalari|Eng qimmat uchta turli narxni kamayish tartibida chiqaring.|sorted({p for i,t,p in rows},reverse=True)[:3]
+Byudjetga mos birinchi|Narxi n dan oshmagan eng qimmat kitob ID sini qaytaring, tenglikda birinchi, topilmasa None.|max((r for r in rows if r[2]<=n),key=lambda r:r[2],default=[None])[0]
+Katalogni indekslash|Har bir nomga mos ID larni kirish tartibida lug‘atga jamlang.|{t:[x[0] for x in rows if x[1]==t] for i,t,p in rows}

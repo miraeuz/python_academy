@@ -1,0 +1,30 @@
+Kvitansiya qiymati|Birinchi yozuv summasini oling; yozuv yo‘q bo‘lsa 0.|a[0].son if a else 0
+Posilka manzillari|Yozuv nomlarini kelish tartibida bering.|[r.nom for r in a]
+Jurnal nusxalari|Birinchi va oxirgi yozuv barcha maydonlari bo‘yicha tengmi? Bo‘sh jurnalda False.|bool(a) and a[0]==a[-1]
+Qabul qilingan hajm|Musbat sonli yozuvlarning son maydonlarini jamlang.|sum(r.son for r in a if r.son>0)
+Bekor talonlar|Nol sonli yozuvlarning nomlarini qaytaring.|[r.nom for r in a if r.son==0]
+Hisob kartochkalari|Har yozuvni (nom, son) juftligiga aylantiring.|[(r.nom,r.son) for r in a]
+Arxiv ko‘rinishi|Har yozuvning dataclass yaratgan repr matnini qaytaring.|[repr(r) for r in a]
+Bir xil blankalar|Birinchi yozuvga teng yozuvlar sonini toping. Jurnal bo‘sh bo‘lsa 0.|a.count(a[0]) if a else 0
+Tuzatilgan miqdorlar|Har sonni mutlaq qiymatga aylantirgan yangi Yozuv obyektlarini yarating va ularning repr ro‘yxatini qaytaring.|[repr(Yozuv(r.nom,abs(r.son))) for r in a]
+Ochilmagan kartochka|Yozuv(nom) yordamida har bir nom uchun standart miqdorli kartochka yarating va repr ro‘yxatini bering.|[repr(Yozuv(r.nom)) for r in a]
+Sarf yetakchisi|Son eng katta bo‘lgan birinchi yozuv nomini yoki None qaytaring.|max(a,key=lambda r:r.son).nom if a else None
+Buyurtma bo‘limlari|Nom bo‘yicha jami miqdorlar lug‘atini tuzing.|{r.nom:sum(q.son for q in a if q.nom==r.nom) for r in a}
+Ikki nusxadagi ariza|To‘liq teng kartochkalarning keyingi nusxalari indekslarini qaytaring.|[i for i,r in enumerate(a) if r in a[:i]]
+Bo‘sh bo‘lmagan katalog|Har bir bo‘sh bo‘lmagan nomning birinchi yozuvi miqdorini lug‘atga oling.|{r.nom:r.son for r in reversed(a) if r.nom}
+Yozuvlar navbati|Nom bo‘yicha alifbo tartibida, teng nomda miqdor kamayishi bo‘yicha saralangan juftliklarni bering.|sorted([(r.nom,r.son) for r in a],key=lambda p:(p[0],-p[1]))
+Kassa satri|Har yozuvni «nom: son» ko‘rinishidagi satrga aylantiring.|[f'{r.nom}: {r.son}' for r in a]
+Nom almashtirish jurnali|Oldingi yozuvdan nomi farq qiladigan yozuv indekslarini bering; birinchisini kiritmang.|[i for i in range(1,len(a)) if a[i].nom!=a[i-1].nom]
+Qarzdor kartalar|Manfiy miqdorli yozuvlarni qarz kattaligi kamayishi bo‘yicha nomlar ro‘yxatiga chiqaring; tenglikda kelish tartibi.|[r.nom for r in sorted(a,key=lambda r:r.son) if r.son<0]
+Dalolatnoma kesimi|Eng kichik va eng katta miqdorlar juftligini qaytaring; bo‘sh bo‘lsa None.|(min(r.son for r in a),max(r.son for r in a)) if a else None
+Tuzatish yo‘nalishi|Har yozuvni nomi bilan birga «kirim», «chiqim» yoki «nol» deb belgilang.|[(r.nom,'kirim' if r.son>0 else 'chiqim' if r.son<0 else 'nol') for r in a]
+Kartochka versiyalari|Har nom uchun o‘sha nomdagi ketma-ket yozuvlar miqdorlari orasidagi farqlar ro‘yxatini tuzing.|{n:[y-x for x,y in zip(v,v[1:])] for n in {r.nom for r in a} for v in [[r.son for r in a if r.nom==n]]}
+Hujjatdagi nomzodlar|Bir nom ostida kamida ikki xil miqdor yozilgan nomlarni saralab bering.|sorted(n for n in {r.nom for r in a} if len({r.son for r in a if r.nom==n})>1)
+Bo‘lim qoldiqlari|Har yozuvdan keyin faqat shu nomdagi yig‘ma miqdorni qaytaring.|[sum(q.son for q in a[:i+1] if q.nom==r.nom) for i,r in enumerate(a)]
+Qayta ochilgan karta|Nom oldin uchragan, lekin bevosita oldingi yozuv boshqa nomda bo‘lgan indekslarni bering.|[i for i,r in enumerate(a) if i and r.nom!=a[i-1].nom and any(q.nom==r.nom for q in a[:i])]
+Inventar yakuni|Har nomning eng oxirgi miqdorini oling; faqat yakuniy miqdori musbat nomlarni lug‘atda qaytaring.|{k:v for k,v in {r.nom:r.son for r in a}.items() if v>0}
+Bir kunlik tebranish|Har nom uchun eng katta va eng kichik miqdor farqini toping.|{n:max(v)-min(v) for n in {r.nom for r in a} for v in [[r.son for r in a if r.nom==n]]}
+Bekor qilingan juft|Nomi teng va miqdorlar yig‘indisi nol bo‘lgan i < j juft indekslarni tartib bilan bering.|[(i,j) for i,r in enumerate(a) for j,q in enumerate(a) if i<j and r.nom==q.nom and r.son+q.son==0]
+Nazorat chegarasi|Har nom bo‘yicha yig‘indi birinchi marta 5 ga yetgan yoki oshgan indeksni lug‘atda bering. Yetmagan nomlar kirmasin.|{n:min(ids) for n in {r.nom for r in a} for ids in [[i for i,r in enumerate(a) if r.nom==n and sum(q.son for q in a[:i+1] if q.nom==n)>=5]] if ids}
+Teng qiymatli bo‘limlar|Har miqdorga tegishli turli nomlarni alifbo tartibida lug‘atga joylang.|{r.son:sorted({q.nom for q in a if q.son==r.son}) for r in a}
+Jurnal o‘ramlari|Yonma-yon to‘liq teng kartochkalarni (nom, son, nusxa soni) uchliklariga siqing.|[(r.nom,r.son,next((j for j in range(i+1,len(a)) if a[j]!=r),len(a))-i) for i,r in enumerate(a) if not i or r!=a[i-1]]

@@ -1,0 +1,30 @@
+Kasrning eng kichik surati :: rat :: a/b toʻliq qisqargandan keyingi suratni qaytaring. :: return x.numerator :: 3
+Kasrning eng kichik maxraji :: rat :: Qisqartirilgan aniq kasrning musbat maxrajini qaytaring. :: return x.denominator :: 2
+Tiyinga savdocha yaxlitlash :: decimal :: Qiymatni 0.01 gacha ROUND_HALF_UP bilan yaxlitlab aynan 2 kasr xonasida matn qaytaring. :: return str(x.quantize(Decimal('0.01'),rounding=ROUND_HALF_UP)) :: '2.68'
+Kasrga butun qoʻshish :: rat :: a/b+1 natijasini Fraction ning standart matn yozuvida qaytaring. :: return str(x+1) :: '5/2'
+Kasrning butunligi :: rat :: Qisqartirilgan qiymat butun son ekanini tekshiring. :: return x.denominator==1 :: False
+Manfiy va musbat narx moduli :: decimal :: Mutlaq qiymatni ikki kasr xonasiga ROUND_HALF_UP bilan yaxlitlang, satr qaytaring. :: return str(abs(x).quantize(Decimal('.01'),rounding=ROUND_HALF_UP)) :: '2.68'
+Uchdan bir ulushni aniq qoʻshish :: rat :: a/b ga 1/3 qoʻshing va qisqartirilgan natijani standart matnda qaytaring. :: return str(x+Fraction(1,3)) :: '11/6'
+Qiymatning pastki chegarasi :: decimal :: Qiymatga teng yoki kichik eng katta butun sonni qaytaring. :: return int(x.to_integral_value(rounding=ROUND_FLOOR)) :: 2
+Narxning o‘ndan biri :: decimal :: Qiymatni 10 ga boʻlib, uch kasr xonasida ROUND_HALF_UP bilan yozing. :: return str((x/10).quantize(Decimal('.001'),rounding=ROUND_HALF_UP)) :: '0.268'
+Kasrning musbat koʻrinishi :: rat :: a/b ning mutlaq qiymatini qisqartirilgan matn shaklida chiqaring. :: return str(abs(x)) :: '3/2'
+Qaytarma nisbat :: rat :: Qiymat nol boʻlmasa unga teskari kasrni standart matnda, nol boʻlsa None qaytaring. :: return str(1/x) if x else None :: '2/3'
+Qisqartirishdagi yoʻqolgan birliklar :: rat :: Dastlabki b maxrajdan qisqartirilgan maxrajni ayiring. :: return b-x.denominator :: 2
+Oʻnlik xona soni :: decimal :: Kiritilgan satrdagi kasr xonalari sonini, oxirgi nollar bilan birga qaytaring. Butun yozuv uchun 0. Decimal eksponentidan foydalaning. :: return max(0,-x.as_tuple().exponent) :: 3
+Aniq qiymatni ikki toifaga ajratish :: rat :: a/b 1/2 dan kichik, teng, katta boʻlsa mos ravishda -1,0,1 qaytaring. :: target=Fraction(1,2)~return (x>target)-(x<target) :: 1
+Kasrning qoldiq boʻlagi :: rat :: Pastga butun yaxlitlangandan keyin qolgan manfiy boʻlmagan qismni Fraction matnida qaytaring. :: return str(x-(x//1)) :: '1/2'
+Savdo ustamasi narxi :: decimal :: Qiymatga uning 12.5 foizini qoʻshing. Faqat oxirida ROUND_HALF_UP orqali ikki kasr xonasiga keltiring. :: total=x*Decimal('1.125')~return str(total.quantize(Decimal('.01'),rounding=ROUND_HALF_UP)) :: '3.01'
+Tiyinga tushgan butun son :: decimal :: Summani 100 ga koʻpaytiring va ROUND_HALF_UP bilan eng yaqin butun tiyin miqdorini chiqaring. :: return int((x*100).to_integral_value(rounding=ROUND_HALF_UP)) :: 268
+Kasrlarni ko‘paytirish zanjiri :: rat :: a/b ni uning bir birlikka oshirilgan qiymatiga koʻpaytirib aniq matn qaytaring. :: return str(x*(x+1)) :: '15/4'
+Qisqartirish koeffitsiyenti :: rat :: b maxraji natijaviy maxrajdan necha marta katta? Butun koeffitsiyentni qaytaring. :: return b//x.denominator :: 2
+Kasrning ikki qoʻshni butuni :: rat :: Qiymatni pastga va yuqoriga butun yaxlitlab [past,yuqori] qaytaring. Suzuvchi songa oʻtmang. :: return [x//1,-((-x)//1)] :: [1,2]
+Qadamli narxga yaxlitlash :: decimal :: Eng yaqin 0.05 birlikka ROUND_HALF_UP bilan yaxlitlang. Ikki kasr xonali matn qaytaring. :: step=Decimal('.05')~units=(x/step).to_integral_value(rounding=ROUND_HALF_UP)~return f'{units*step:.2f}' :: '2.70'
+Kasr oʻnlikda tugaydimi :: rat :: Qisqartirilgan maxrajida 2 va 5 dan boshqa tub omil boʻlmasa True. :: d=x.denominator~for factor in (2,5):~    while d%factor==0: d//=factor~return d==1 :: True
+Qisqa oʻnlikning kasr ko‘rinishi :: decimal :: Decimal(s) qiymatini aniq Fraction ga aylantirib, surat va maxrajni [surat,maxraj] koʻrinishida qaytaring. :: f=Fraction(x)~return [f.numerator,f.denominator] :: [107,40]
+Ikki turdagi yaxlitlash tafovuti :: decimal :: Ikki kasr xonasida pastga yaxlitlangan qiymat bilan ROUND_HALF_UP qiymatlarini shu tartibda satrlar roʻyxatiga yozing. :: unit=Decimal('.01')~return [str(x.quantize(unit,rounding=mode)) for mode in (ROUND_FLOOR,ROUND_HALF_UP)] :: ['2.67','2.68']
+Kasr bo‘yicha toʻliq guruhlar :: rat :: a/b ichiga 2/3 birlikli nechta toʻliq guruh joylashadi? Qiymat manfiy boʻlsa 0. :: return max(0,x//Fraction(2,3)) :: 2
+Yaxlitlanganda oʻzgargan narx :: decimal :: Ikki kasrga ROUND_HALF_UP bilan yaxlitlangan narx aniq boshlangʻich qiymatdan farq qiladimi? :: return x.quantize(Decimal('.01'),rounding=ROUND_HALF_UP)!=x :: True
+Kasr oraligʻi markazi :: rat :: a/b va 1/3 orasidagi aniq oʻrta nuqtani qisqartirilgan matn sifatida qaytaring. :: return str((x+Fraction(1,3))/2) :: '11/12'
+Ikki barobar yaxlitlash xavfi :: decimal :: Avval 0.01 ga, soʻng 0.1 ga ROUND_HALF_UP qilish bevosita 0.1 ga yaxlitlashdan farq qiladimi? :: cents=x.quantize(Decimal('.01'),rounding=ROUND_HALF_UP)~tenth=Decimal('.1')~return cents.quantize(tenth,rounding=ROUND_HALF_UP)!=x.quantize(tenth,rounding=ROUND_HALF_UP) :: False
+Kasrning davriy qoldiqlari :: rat :: |a/b| ning kasr qismida birinchi takroriy qoldiqqacha yoki 0 gacha uzun boʻlishda chiqariladigan raqamlarni matn sifatida qaytaring. Boshlanishda qoldiq 0 boʻlsa boʻsh satr. :: d=x.denominator~r=abs(x.numerator)%d~seen=set()~digits=''~while r and r not in seen:~    seen.add(r)~    r*=10~    digits+=str(r//d)~    r%=d~return digits :: '5'
+Hisob-fakturada aniq ayirma :: decimal :: Uch dona mahsulot uchun har donani avval tiyinga yaxlitlab jami qilish va 3*x ni bir marta tiyinga yaxlitlash oʻrtasidagi farqni birinchi jami minus ikkinchi jami sifatida qaytaring. ROUND_HALF_UP, ikki kasrli satr. :: u=Decimal('.01')~first=3*x.quantize(u,rounding=ROUND_HALF_UP)~second=(3*x).quantize(u,rounding=ROUND_HALF_UP)~return f'{first-second:.2f}' :: '0.01'

@@ -1,0 +1,30 @@
+Sahifadagi havola manzillari|href atributli a teglarining manzillarini tartibida qaytaring.|[d['href'] for t,d in tags if t=='a' and 'href' in d]
+Rasm teglarini sanash|img teglarining sonini bering.|sum(t=='img' for t,d in tags)
+Birinchi HTML sarlavha|Birinchi h1 ning matnini qirqib bering; bo‘lmasa None.|next((s.strip() for t,d,s in els if t=='h1'),None)
+Rasmning muqobil matni|Har img uchun alt yoki None bering.|[d.get('alt') for t,d in tags if t=='img']
+HTML identifikatorlari|id atributlarini kelish tartibida bering.|[d['id'] for t,d in tags if 'id' in d]
+Teglar chastotasi|Har bir ochilgan teg nomini uchrash soniga bog‘lang.|{k:sum(t==k for t,d in tags) for k in dict(tags)}
+Havolasiz langarlar|href atributi yo‘q a teglar sonini toping.|sum(t=='a' and 'href' not in d for t,d in tags)
+HTML til belgisi|Birinchi html tegidagi lang qiymati yoki None.|next((d.get('lang') for t,d in tags if t=='html'),None)
+Paragraf matnlari|p teglarining qirqilgan matnlarini tartibida bering.|[s.strip() for t,d,s in els if t=='p']
+Katalog sarlavha darajalari|h1–h6 teglarining darajasini butun sonlarda bering.|[int(t[1]) for t,d in tags if t in headings]
+To‘liq sahifa manzillari|Bo‘sh bo‘lmagan href larni base ga nisbatan to‘liq URL ga aylantiring.|[urljoin(base,d['href']) for t,d in tags if t=='a' and d.get('href')]
+Kartochka sinfi|class atributida alohida q so‘zi bor teg nomlarini bering.|[t for t,d in tags if q in d.get('class','').split()]
+Takrorlangan HTML id|Kamida ikki marta uchragan id qiymatlarini takrorsiz saralang.|ids=[d['id'] for t,d in tags if 'id' in d]~return sorted(k for k in set(ids) if ids.count(k)>1)
+Rasmlar katalogi|Bo‘sh bo‘lmagan src li img larni (to‘liq URL,alt yoki bo‘sh satr) juftligida bering.|[(urljoin(base,d['src']),d.get('alt','')) for t,d in tags if t=='img' and d.get('src')]
+HTML ichki belgilar|# bilan boshlangan href lardan # ni olib tashlab bo‘sh bo‘lmaganlarini bering.|[d['href'][1:] for t,d in tags if t=='a' and d.get('href','').startswith('#') and len(d['href'])>1]
+Katalog meta tavsifi|name qiymati description bo‘lgan birinchi meta tegining content qiymatini yoki None qaytaring.|next((d.get('content') for t,d in tags if t=='meta' and d.get('name')=='description'),None)
+HTML sinflari lug‘ati|Barcha class atributlaridagi turli sinflarni alifbo tartibida bering.|sorted({c for t,d in tags for c in d.get('class','').split()})
+Havola matnlarini tozalash|Har a matnidagi barcha ketma-ket bo‘shliqlarni bitta probelga keltirib qaytaring.|[' '.join(s.split()) for t,d,s in els if t=='a']
+Sahifa ma’lumot teglari|Har tegda data- bilan boshlanadigan atributlar sonini qaytaring.|[sum(k.startswith('data-') for k in d) for t,d in tags]
+HTML manzil takrorlari|Bo‘sh bo‘lmagan href larni to‘liq URL ga aylantirib birinchi nusxalarini qaytaring.|list(dict.fromkeys(urljoin(base,d['href']) for t,d in tags if t=='a' and d.get('href')))
+Buzilgan ichki belgi|#nom havolasi bor, lekin nomga teng id yo‘q bo‘lgan nomlarni takrorsiz saralang.|ids={d.get('id') for t,d in tags}~return sorted({d['href'][1:] for t,d in tags if t=='a' and d.get('href','').startswith('#') and len(d['href'])>1}-ids)
+Saytlar bo‘yicha manzil indeksi|To‘liq HTTP yoki HTTPS havolalarni host nomiga ajrating. Har host uchun turli to‘liq URL larni uchrash tartibida bering.|out={}~for t,d in tags:~    if t=='a' and d.get('href'):~        u=urljoin(base,d['href']); p=urlsplit(u)~        if p.scheme in ('http','https') and p.hostname:~            v=out.setdefault(p.hostname,[])~            if u not in v: v.append(u)~return out
+HTML mundarija yozuvlari|Har sarlavha uchun (daraja,qirqilgan matn,id yoki None) ni bering.|[(int(t[1]),s.strip(),d.get('id')) for t,d,s in els if t in headings]
+Sarlavha sakrashi|Sarlavhalar ketma-ketligida daraja oldingisidan 1 dan ortiq oshgan sarlavhalarning matnlarini bering.|h=[(int(t[1]),s.strip()) for t,d,s in els if t in headings]~return [b[1] for a,b in zip(h,h[1:]) if b[0]>a[0]+1]
+O‘qiladigan rasm auditi|src bor, alt yo‘q yoki qirqilganda bo‘sh bo‘lgan rasmlarning to‘liq manzillarini bering.|[urljoin(base,d['src']) for t,d in tags if t=='img' and d.get('src') and not d.get('alt','').strip()]
+Bir manzilning nomlari|Har bir to‘liq havola manziliga shu manzilning turli qirqilgan matnlarini uchrash tartibida yozing. Bo‘sh href kirmasin.|out={}~for t,d,s in els:~    if t=='a' and d.get('href'):~        v=out.setdefault(urljoin(base,d['href']),[])~        if s.strip() not in v: v.append(s.strip())~return out
+Sahifa tili bo‘yicha yo‘nalish|hreflang va href ikkalasi bo‘sh bo‘lmagan a teglarini tilga guruhlab, to‘liq URL larni tartibida bering.|out={}~for t,d in tags:~    if t=='a' and d.get('hreflang') and d.get('href'): out.setdefault(d['hreflang'],[]).append(urljoin(base,d['href']))~return out
+Sahifa paragraf qidiruvi|q so‘zi registrga qaramay alohida so‘z sifatida uchragan paragraf raqamlarini 1 dan bering.|ps=[s for t,d,s in els if t=='p']~return [i for i,s in enumerate(ps,1) if q.lower() in s.lower().split()]
+HTML jadval kataklari|Har tr ichidagi th va td matnlarini qirqib qatorlar ro‘yxati qilib bering. Ichma-ich jadval yo‘q.|return [[s.strip() for t,d,s,parents in doc.records if t in ('td','th') and idx in parents] for idx,(tag,_,_,_) in enumerate(doc.records) if tag=='tr']
+Sahifa bo‘limlari kartasi|Har h2 dan keyin keyingi h2 gacha ochilgan p teglarini shu sarlavha bilan (sarlavha,paragraflar) juftligida bering. Birinchi h2 gacha bo‘lgan matn kirmasin.|out=[]~for t,d,s in els:~    if t=='h2': out.append((s.strip(),[]))~    elif t=='p' and out: out[-1][1].append(s.strip())~return out

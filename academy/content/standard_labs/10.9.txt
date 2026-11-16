@@ -1,0 +1,30 @@
+Qur’a kubigi|1–6 oralig‘ida bitta butun qiymat oling.|r.randint(1,6)
+Tasodifiy chipta indeksi|n>0 bo‘lsa 0 dan n-1 gacha bir indeksni randrange bilan oling, aks holda None.|r.randrange(n) if n else None
+Guruh vakilini tanlash|Berilgan a ro‘yxatidan choice bilan bitta nom oling; bo‘sh bo‘lsa None.|r.choice(a) if a else None
+Ikkita kubik yig‘indisi|Ketma-ket ikki marta 1–6 oralig‘ida randint natijasini olib jamlang.|r.randint(1,6)+r.randint(1,6)
+Tanga yozuvi|choice yordamida ['gerb','raqam'] dan n marta tanlab natijalarni bering.|[r.choice(['gerb','raqam']) for _ in range(n)]
+Tasodifiy juft raqam|0 dan 20 gacha (ikkalasi ham kiradi) juft sonni randrange bilan tanlang.|r.randrange(0,21,2)
+O‘quvchi kartalari tartibi|a nusxasini shuffle bilan aralashtirib bering; asl ro‘yxat o‘zgarmasin.|SHUFFLE
+Bonus raqamlari|n ta 10–99 oralig‘idagi butun tasodifiy raqamni ketma-ket bering.|[r.randint(10,99) for _ in range(n)]
+Nazorat guruhi qur’asi|sample yordamida a dan ko‘pi bilan ikki o‘rin tanlang, tanlash tartibini saqlang.|r.sample(a,min(2,len(a)))
+Tasodifiy ulush testi|random() bir marta chaqirilsin. Natija 0.25 dan kichik bo‘lsa True.|r.random()<0.25
+Turnir juftliklari|a nusxasini shuffle qiling va ketma-ket ikkitalik ro‘yxatlarga ajrating; oxirgi bitta ham kirsin.|PAIRS
+Chiptalar takror bilan|choices(a,k=n) orqali takror bilan nomlar tanlang; a bo‘sh bo‘lsa [].|r.choices(a,k=n) if a else []
+Tasodifiy sinov hisobi|n marta 1–6 li kubik tashlang. Nechta olti tushganini toping.|sum(r.randint(1,6)==6 for _ in range(n))
+Kublar chastotasi|n tashlashdagi har yuz (1–6) uchun uchrash sonini lug‘atda bering.|HIST
+Namuna tartibini tiklash|sample orqali min(n,len(a)) ta indeks tanlang. Tanlangan nomlarni asl ro‘yxat tartibida bering.|[a[i] for i in sorted(r.sample(range(len(a)),min(n,len(a))))]
+Qur’a pariteti|n marta randint(1,10) oling, natijalarni juft va toq sonlar ro‘yxati juftligiga ajrating.|PARITY
+Qog‘oz raqamlar kodi|choice bilan '0123456789' satridan n ta belgi tanlab satr yasang; old nollar saqlansin.|''.join(r.choice('0123456789') for _ in range(n))
+Kubikdagi eng uzun kutish|Ko‘pi bilan n marta kubik tashlang. Birinchi 6 tushgan tashlash raqamini (1 dan) yoki None qaytaring.|next((i for i in range(1,n+1) if r.randint(1,6)==6),None)
+Bo‘lingan sinf|a nusxasini shuffle qiling. Juft indeksdagilar va toq indeksdagilar ro‘yxatlarini juftlikda bering.|TEAMS
+Tasodifiy siljish|n marta choice([-1,1]) orqali siljish qiling va noldan boshlangan yakuniy nuqtani qaytaring.|sum(r.choice([-1,1]) for _ in range(n))
+Tasodifiy yo‘l chegaralari|n ta choice([-1,1]) qadamdan keyin (eng past,eng yuqori,yakuniy) nuqtalarni bering. Boshlang‘ich nol ham hisoblansin.|WALK
+Tasodifiy o‘yin duranglari|n turda har o‘yinchi bittadan kubik tashlaydi. Natijasi teng turlar raqamlarini 1 dan boshlab qaytaring.|[i for i in range(1,n+1) if r.randint(1,6)==r.randint(1,6)]
+Sinov yuklamasi cho‘qqisi|n ta randint(0,9) natijasidan ikki qo‘shnisidan qat’iy baland ichki nuqtalar indekslarini toping.|PEAK
+Chipta seriyasida takror|n ta randint(1,5) natijasida ikkinchi marta kelgan birinchi qiymat indeksini (0 dan) yoki None bering.|DUP
+O‘rinlar almashganmi|a ning indekslari ro‘yxatini shuffle qiling. Oldingi o‘rnida qolgan indekslar sonini qaytaring.|FIXED
+Qur’a bilan zaxira navbati|sample bilan min(n,len(a)) ta indeks tanlang. Tanlanganlar tanlash tartibida, qolganlar asl tartibida bo‘lgan ikki ro‘yxatni qaytaring.|RESERVE
+Qaytish nuqtalari tajribasi|n ta choice([-1,1]) qadamdan so‘ng boshlang‘ich nolga qaytish qadam raqamlarini bering.|RETURN
+Tasodifiy ombor sinovi|Boshlang‘ich zaxira 3. n marta randint(0,3) talab oling. Boricha yetkazib (qoldiq,jami yetishmagan miqdor) bering.|STOCK
+Qur’a seriyalarini siqish|n marta choice(['A','B']) tanlang. Ketma-ket teng natijalarni (belgi,son) juftlariga siqing.|RUNS
+Xavfsiz kod qurilishi|Berilgan xavfsiz tanlov funksiyasi tanla(alifbo) orqali 'ABCDEFGH23456789' dan n ta belgi olib birlashtiring. Amalda secrets.choice ishlatilishi mumkin; test tanlov funksiyasini beradi.|''.join(tanla('ABCDEFGH23456789') for _ in range(n))

@@ -1,0 +1,30 @@
+Stansiya kalibrovkasi|Har bir o‘lchovni tuzatilgan qiymatga aylantiring.|v
+Sensorning birinchi signali|Birinchi tuzatilgan qiymat yoki None.|v[0] if v else None
+Chegaradan yuqori sensorlar|Me’yordan qat’iy baland qiymatlar sonini qaytaring.|sum(x>limit for x in v)
+Qizil chiroqli nuqtalar|Me’yordan oshgan o‘lchovlarning indekslarini bering.|[i for i,x in enumerate(v) if x>limit]
+Sensorning eng past qiymati|Eng kichik tuzatilgan qiymatni yoki None qaytaring.|min(v,default=None)
+Me’yor chizig‘idan farq|Har tuzatilgan qiymatdan me’yorni ayiring.|[x-limit for x in v]
+Datchik o‘lchov tasdig‘i|Barcha tuzatilgan qiymatlar me’yordan oshmaganmi? Bo‘sh qator uchun True.|all(x<=limit for x in v)
+Masofaviy kuzatuv summasi|Tuzatilgan qiymatlarni jamlang.|sum(v)
+Nolga teng sensor|Tuzatilgandan keyin nechta o‘lchov nolga teng?|v.count(0)
+Yakundagi me’yor holati|Oxirgi o‘lchov me’yordan oshsa True, oshmasa False, yozuv yo‘q bo‘lsa None.|v[-1]>limit if v else None
+Sensor qiymatlarini qirqish|Har tuzatilgan qiymatni 0 dan me’yorgacha oraliqda cheklang.|[min(limit,max(0,x)) for x in v]
+Kontakt qaytishi|Me’yordan yuqoridan me’yorga yoki pastga qaytgan nuqtalar indekslarini bering.|[i for i in range(1,len(v)) if v[i-1]>limit>=v[i]]
+Datchikdagi ikki nuqta|Har qo‘shni juftning o‘rtacha tuzatilgan qiymatini pastga yaxlitlab bering.|[(x+y)//2 for x,y in zip(v,v[1:])]
+Ortgan issiqlik hisobi|Me’yordan oshgan qismlar yig‘indisini toping.|sum(max(0,x-limit) for x in v)
+Signalning ilk chetlashishi|Me’yorga teng bo‘lmagan birinchi qiymat indeksini yoki -1 bering.|next((i for i,x in enumerate(v) if x!=limit),-1)
+Kuzatuv diapazonlari|Qiymatlarni me’yordan past, teng, yuqori guruhlari soni uchligiga aylantiring.|(sum(x<limit for x in v),v.count(limit),sum(x>limit for x in v))
+Stansiya kundaligi|Qiymatlarni me’yorga yaqinligi bo‘yicha saralang; tenglikda asl tartib saqlansin.|sorted(v,key=lambda x:abs(x-limit))
+Kalibrlangan shovqin|O‘lchovlarning qo‘shni qiymatlari orasidagi mutlaq o‘zgarishlarni jamlang.|sum(abs(y-x) for x,y in zip(v,v[1:]))
+Ko‘rsatkichlar zinasi|Har nuqtada shu paytgacha ko‘rilgan eng yuqori tuzatilgan qiymatni qaytaring.|[max(v[:i]) for i in range(1,len(v)+1)]
+Sensor ustuvor ogohlantirishi|Me’yordan eng uzoq nuqtaning birinchi indeksini yoki None bering.|max(range(len(v)),key=lambda i:abs(v[i]-limit),default=None)
+Ogohlantirish bo‘laklari|Har uzluksiz yuqori qiymatlar bo‘lagi uchun (boshlanish indeksi, uzunlik) qaytaring.|[(i,next((j for j in range(i+1,len(v)) if v[j]<=limit),len(v))-i) for i,x in enumerate(v) if x>limit and (not i or v[i-1]<=limit)]
+Kalibrlashdan so‘ng burilish|O‘rta qiymat ikki qo‘shnisidan qat’iy katta yoki kichik bo‘lgan indekslarni bering.|[i for i in range(1,len(v)-1) if (v[i]-v[i-1])*(v[i+1]-v[i])<0]
+Avvalgi me’yorni tiklash|Har yuqori nuqtadan keyin birinchi me’yorga mos (qiymat ≤ me’yor) nuqtagacha qadamlar sonini yoki None bering.|[next((j-i for j in range(i+1,len(v)) if v[j]<=limit),None) for i,x in enumerate(v) if x>limit]
+Qizishning uchlik oynasi|Uch ketma-ket qiymatning o‘rtachasi me’yordan yuqori bo‘lgan oynalar boshlanish indekslarini bering.|[i for i in range(len(v)-2) if sum(v[i:i+3])>3*limit]
+Yig‘ma sensor xatosi|Har nuqtadan keyin barcha oldingi va joriy (qiymat minus me’yor) yig‘indisini bering.|[sum(v[:i])-i*limit for i in range(1,len(v)+1)]
+Kalibrlashdagi teng masofalar|Me’yorning ikki tomonida bir xil masofada turgan i < j indeks juftlarini bering; me’yorning o‘zi kirmasin.|[(i,j) for i in range(len(v)) for j in range(i+1,len(v)) if v[i]!=limit and v[i]+v[j]==2*limit]
+Holatni tasdiqlovchi datchik|Me’yordan yuqori uchta yoki ko‘proq uzluksiz qiymatlar qatorida uchinchi qiymat indeksini bir martadan bering.|[i for i in range(2,len(v)) if min(v[i-2:i+1])>limit and (i==2 or v[i-3]<=limit)]
+Stansiya bo‘yicha hisobot|Har xil tuzatilgan qiymat uchun birinchi va oxirgi indeksni lug‘atda bering.|{x:(v.index(x),len(v)-1-v[::-1].index(x)) for x in v}
+Eng sokin sensor jufti|Qo‘shni qiymatlari orasidagi farq eng kichik juftning birinchi boshlanish indeksini yoki None qaytaring.|min(range(len(v)-1),key=lambda i:abs(v[i+1]-v[i]),default=None)
+Datchik muvozanat nuqtalari|Boshlanishdan shu nuqtagacha tuzatilgan qiymatlar o‘rtachasi me’yorga teng bo‘lgan indekslarni bering.|[i for i in range(len(v)) if sum(v[:i+1])==(i+1)*limit]

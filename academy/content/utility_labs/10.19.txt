@@ -1,0 +1,30 @@
+UTF-8 xat dayjesti|Matn UTF-8 baytlarining SHA-256 hex dayjestini bering.|sha256(b).hexdigest()
+Bayt ko‘rinishidagi nazorat|SHA-256 dayjestning birinchi baytini butun son sifatida qaytaring.|sha256(b).digest()[0]
+Arxiv uchun uzun dayjest|Matnning SHA-512 hex dayjestini bering.|sha512(b).hexdigest()
+Qisqa ekran barmoq izi|SHA-256 hex dayjestining birinchi 8 belgisini qaytaring.|sha256(b).hexdigest()[:8]
+Dayjest oxirgi jufti|SHA-256 hex dayjestining oxirgi ikki belgisini qaytaring.|sha256(b).hexdigest()[-2:]
+Satr bo‘yicha imzo ro‘yxati|splitlines bo‘yicha har satrning SHA-256 hex dayjestini bering, satr oxiri hisoblanmasin.|[sha256(x.encode()).hexdigest() for x in s.splitlines()]
+Katta harfli nazorat kodi|Matn SHA-256 hex dayjestini katta harflarda qaytaring.|sha256(b).hexdigest().upper()
+Xabar va uzunlik tamg‘asi|UTF-8 baytlar soni va SHA-256 hex dayjestini juftlikda bering.|(len(b),sha256(b).hexdigest())
+Kichik BLAKE yorlig‘i|BLAKE2b yordamida digest_size=4 bilan matn hex dayjestini bering.|blake2b(b,digest_size=4).hexdigest()
+Ikki baytli SHAKE yorlig‘i|SHAKE-128 yordamida 2 baytli natijani hex shaklida bering.|shake_128(b).hexdigest(2)
+So‘zlar dayjest jadvali|Har alohida so‘z uchun uning SHA-256 hex dayjestini lug‘atda qaytaring.|{w:sha256(w.encode()).hexdigest() for w in s.split()}
+Bo‘lakli fayl nazorati|Faylni binar rejimda 3 baytdan o‘qib SHA-256 update qiling. Natija hex dayjest bo‘lsin.|STREAM
+Matnni normallashtirib xeshlash|Chetlarni qirqib ichki bo‘shliqlarni bitta probelga keltiring, kichik harf qiling va SHA-256 hex dayjestini bering.|sha256(' '.join(s.lower().split()).encode()).hexdigest()
+Ikki algoritmni saqlash|Ayni fayl baytlari uchun (SHA-256 hex, SHA-512 hex) juftligini bering.|(sha256(b).hexdigest(),sha512(b).hexdigest())
+Nazorat kodini solishtirish|Berilgan k satri SHA-256 hex bilan registrdan qat’i nazar tengmi?|sha256(b).hexdigest()==k.lower()
+Xeshni bloklarga ajratish|SHA-256 hex yozuvini 8 belgilik guruhlarga bo‘lib chiziqcha bilan ulang.|h=sha256(b).hexdigest()~return '-'.join(h[i:i+8] for i in range(0,len(h),8))
+Ikki yozuv chegarasi|Oldin matn baytlari, keyin bitta nol bayti, so‘ng k matni UTF-8 baytlarini SHA-256 bilan xeshlang. Hex natija qaytaring.|sha256(b+bytes([0])+k.encode()).hexdigest()
+Qayta xeshlangan baytlar|SHA-256 ning xom dayjest baytlaridan yana SHA-256 hex dayjest oling.|sha256(sha256(b).digest()).hexdigest()
+O‘zgaruvchan SHAKE uzunligi|SHAKE-256 dan k matni belgilar soniga teng bayt oling va hex qaytaring.|shake_256(b).hexdigest(len(k))
+Tartiblangan satrlar izi|Satrlarni saralab yangi satr bilan ulang, UTF-8 da SHA-256 hex oling.|sha256('\n'.join(sorted(s.splitlines())).encode()).hexdigest()
+Yig‘ma satrlar dayjesti|Har satrning UTF-8 baytlarini oldingi holatga update qiling, ajratgichsiz. Har qadamdagi SHA-256 hex ni ro‘yxatda bering.|h=sha256()~out=[]~for x in s.splitlines():~    h.update(x.encode())~    out.append(h.hexdigest())~return out
+Xesh nusxasidan ikki tarmoq|Matn baytlarini SHA-256 ga bering. Holat nusxalarini biriga A, boshqasiga B baytini qo‘shib, ikkala hex natijani juftlikda bering.|h=sha256(b)~left=h.copy()~left.update(b'A')~h.update(b'B')~return left.hexdigest(),h.hexdigest()
+Teng satrlarni dayjest bilan guruhlash|Har satrning SHA-256 hex dayjesti uchun tegishli satr raqamlarini 1 dan boshlab lug‘atga yig‘ing.|out={}~for i,x in enumerate(s.splitlines(),1):~    out.setdefault(sha256(x.encode()).hexdigest(),[]).append(i)~return out
+Binar bo‘laklar mundarijasi|Fayl baytlarini 4 baytdan bo‘lib har bo‘lak uchun (haqiqiy uzunlik, SHA-256 hex) bering. Bo‘sh faylda [].|[(len(b[i:i+4]),sha256(b[i:i+4]).hexdigest()) for i in range(0,len(b),4)]
+Xesh zanjirining yakuni|Dastlab holat bo‘sh baytlar. Har satrda holat = SHA-256(oldingi holat + satr UTF-8 baytlari) xom dayjesti. Oxirgi holatni hex sifatida bering.|state=b''~for x in s.splitlines():~    state=sha256(state+x.encode()).digest()~return state.hex()
+So‘z manifesti xeshi|Noyob so‘zlarni saralab har biridan keyin yangi satr baytini qo‘shgan holda SHA-256 update qiling. Hex qaytaring.|h=sha256()~for w in sorted(set(s.split())):~    h.update(w.encode()+b'\n')~return h.hexdigest()
+BLAKE2 shaxsiy yorlig‘i|BLAKE2b ga person sifatida k ning UTF-8 baytlaridan dastlabki 16 tasini bering. 8 baytli dayjestni hex ko‘rinishda qaytaring.|blake2b(b,person=k.encode()[:16],digest_size=8).hexdigest()
+Matn o‘lchami bilan dayjest|Avval bayt uzunligini ASCII o‘nlik son, keyin ikki nuqta, so‘ng matnning asl UTF-8 baytlarini SHA-256 ga berib hex oling.|sha256(str(len(b)).encode()+b':'+b).hexdigest()
+O‘zgargan satr dalili|Matn va k ning mos satrlarini SHA-256 bo‘yicha solishtiring. Farqli yoki bir tomonda yo‘q satr raqamlarini 1 dan bering.|a=s.splitlines()~d=k.splitlines()~return [i+1 for i in range(max(len(a),len(d))) if i>=len(a) or i>=len(d) or sha256(a[i].encode()).digest()!=sha256(d[i].encode()).digest()]
+Faylning ikki qismli nazorati|Baytlarni o‘rtadan bo‘ling (birinchi bo‘lak uzunligi pastga yaxlitlanadi). Har ikki qismning xom SHA-256 dayjestlarini qo‘shib yana SHA-256 hex qaytaring.|i=len(b)//2~return sha256(sha256(b[:i]).digest()+sha256(b[i:]).digest()).hexdigest()

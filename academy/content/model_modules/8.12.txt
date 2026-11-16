@@ -1,0 +1,30 @@
+Signal kodi|Har holatning butun sonli qiymatini bering.|[s.value for s in a]
+Dispetcher yozuvi|Har holatning Enum nomini bering.|[s.name for s in a]
+Faol kanallar|ISH holatlari sonini toping.|a.count(H.ISH)
+To‘xtash mavjudmi|STOP holati hech bo‘lmasa bir marta kelganmi?|H.STOP in a
+Oxirgi holat nomi|Yakuniy holat nomini yoki None qaytaring.|a[-1].name if a else None
+Navbatchi belgisi|Har holat uchun KUT ekanini bildiruvchi bool qaytaring.|[s==H.KUT for s in a]
+Birinchi signal o‘rni|Birinchi STOP indeksini yoki -1 bering.|a.index(H.STOP) if H.STOP in a else -1
+Aks yo‘nalish signallari|Holat nomlarini teskari tartibda qaytaring.|[s.name for s in reversed(a)]
+Ishdan tashqari kodlar|ISH dan boshqa holatlar qiymatlarini tartibida bering.|[s.value for s in a if s!=H.ISH]
+Uch rangli indikator|KUT uchun «sariq», ISH uchun «yashil», STOP uchun «qizil» rang bering.|[{H.KUT:'sariq',H.ISH:'yashil',H.STOP:'qizil'}[s] for s in a]
+Signal chastotalari|Har bir Enum nomiga uning nechta uchraganini yozing, yo‘q holatlar ham kirsin.|{s.name:a.count(s) for s in H}
+Kutilmagan almashuv|ISH dan bevosita STOP ga o‘tilgan joylarda STOP indeksini bering.|[i for i in range(1,len(a)) if a[i-1:i+1]==[H.ISH,H.STOP]]
+Birinchi ishga tushish|ISH dan oldin nechta yozuv bor? ISH yo‘q bo‘lsa barcha yozuvlar sonini bering.|a.index(H.ISH) if H.ISH in a else len(a)
+Holatlar lug‘ati|Faqat uchragan holat nomlarini birinchi uchrash tartibida qaytaring.|list(dict.fromkeys(s.name for s in a))
+Ish oynalari soni|Har bir uzluksiz ISH seriyasini bitta deb hisoblang.|sum(s==H.ISH and (not i or a[i-1]!=s) for i,s in enumerate(a))
+Holat o‘tishlari|Har qo‘shni juftni «OLD:YANGI» shaklida qaytaring.|[x.name+':'+y.name for x,y in zip(a,a[1:])]
+Uzoq tanaffus belgisi|Ikkita STOP yonma-yon uchraganmi?|any(x==y==H.STOP for x,y in zip(a,a[1:]))
+Signal jurnali siqilishi|Faqat o‘zgarishlarni qoldirib nomlarni bering; boshlang‘ich holat ham kirsin.|[s.name for i,s in enumerate(a) if not i or s!=a[i-1]]
+Kanal qamrovi|Uchramagan holatlarning nomlarini Enum e’lon tartibida bering.|[s.name for s in H if s not in a]
+Sensor ustunligi|Eng ko‘p uchragan holat nomini qaytaring, tenglikda Enum tartibidagi birinchisini oling. Bo‘sh bo‘lsa None.|max(H,key=a.count).name if a else None
+Avariya oldi holati|Har bir STOP oldidagi holat nomini oling; boshidagi STOP uchun None yozing.|[a[i-1].name if i else None for i,s in enumerate(a) if s==H.STOP]
+Signal davomiyligi|Har uzluksiz holat uchun (nom, uzunlik) bering.|[(s.name,next((j for j in range(i+1,len(a)) if a[j]!=s),len(a))-i) for i,s in enumerate(a) if not i or a[i-1]!=s]
+Holatga qaytish|Boshqa holatdan o‘tib aynan ikki qadam keyin avvalgi holatga qaytilgan indekslarni bering.|[i for i in range(2,len(a)) if a[i]==a[i-2]!=a[i-1]]
+To‘xtashgacha ish|Birinchi STOP kelguncha ISH necha marta kuzatilgan? STOP yo‘q bo‘lsa oxirigacha hisoblang.|a[:a.index(H.STOP) if H.STOP in a else len(a)].count(H.ISH)
+Tanaffusdan qaytish|Har STOP dan keyingi birinchi ISH gacha qadamlar sonini bering, keyin ISH bo‘lmasa None.|[next((j-i for j in range(i+1,len(a)) if a[j]==H.ISH),None) for i,s in enumerate(a) if s==H.STOP]
+Holat o‘tishlar jadvali|O‘zgargan har bir (old nom, yangi nom) jufti uchun o‘tish sonini qaytaring.|{(x.name,y.name):list(zip(a,a[1:])).count((x,y)) for x,y in zip(a,a[1:]) if x!=y}
+To‘liq signal oynasi|Uch xil holat qatnashgan uch yozuvli oynalarning boshlanish indekslarini bering.|[i for i in range(len(a)-2) if len(set(a[i:i+3]))==3]
+Ish foizi jurnali|Har yozuvdan so‘ng ISH ulushini butun foizda pastga yaxlitlab bering.|[100*a[:i].count(H.ISH)//i for i in range(1,len(a)+1)]
+Holatlar taqvimi|Har Enum nomi uchun uchragan birinchi va oxirgi indeksni, uchramasa None qaytaring.|{s.name:(a.index(s),len(a)-1-a[::-1].index(s)) if s in a else None for s in H}
+Tiklangan sikllar|KUT, ISH, STOP tartibi uzluksiz uchragan boshlanish indekslarini bering.|[i for i in range(len(a)-2) if a[i:i+3]==[H.KUT,H.ISH,H.STOP]]

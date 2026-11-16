@@ -1,0 +1,30 @@
+Kassa satrlarini sanash|Yozuvlar soni.|SELECT COUNT(*) FROM savdo
+SQL orqali jami tushum|Jami summa; bo‘sh jadvalda 0.|SELECT COALESCE(SUM(summa),0) FROM savdo
+Birinchi savdo bo‘limi|Eng kichik id li yozuv bo‘limi; jadval bo‘sh bo‘lsa None.|SELECT bolim FROM savdo ORDER BY id LIMIT 1
+Savdo bo‘limlari reyestri|Takrorsiz bo‘limlar alifbo tartibida.|SELECT DISTINCT bolim FROM savdo ORDER BY bolim
+Baza bo‘yicha manfiy operatsiyalar|Manfiy summali yozuv id lari o‘sish tartibida.|SELECT id FROM savdo WHERE summa<0 ORDER BY id
+Eng katta kassa yozuvi|Eng katta summa yoki None.|SELECT MAX(summa) FROM savdo
+SQL da chek raqamlari|Nol summali yozuvlar soni.|SELECT COUNT(*) FROM savdo WHERE summa=0
+Oxirgi tushum qiymati|Eng katta id li yozuv summasi yoki None.|SELECT summa FROM savdo ORDER BY id DESC LIMIT 1
+Bo‘lim bo‘yicha kassir qidiruvi|Berilgan q bo‘limidagi yozuvlar soni. Parametr bog‘lashdan foydalaning.|SELECT COUNT(*) FROM savdo WHERE bolim=?
+SQL kunlik musbat tushum|Faqat musbat summalarni jamlang; hech biri yo‘q bo‘lsa 0.|SELECT COALESCE(SUM(summa),0) FROM savdo WHERE summa>0
+Savdo bo‘limi qoldig‘i|Har bo‘lim uchun (bo‘lim, jami summa) alifbo tartibida.|SELECT bolim,SUM(summa) FROM savdo GROUP BY bolim ORDER BY bolim
+Bo‘lim operatsiyalari jurnali|q bo‘limi uchun (id,summa) juftliklari id tartibida.|SELECT id,summa FROM savdo WHERE bolim=? ORDER BY id
+Savdo top ikki|Summa kamayishi, tenglikda id o‘sishi bo‘yicha dastlabki ikki id.|SELECT id FROM savdo ORDER BY summa DESC,id LIMIT 2
+SQL bo‘yicha qaytarishlar|Har bir manfiy yozuvi bor bo‘lim uchun (bo‘lim, jami qaytarilgan musbat miqdor) alifbo tartibida.|SELECT bolim,-SUM(summa) FROM savdo WHERE summa<0 GROUP BY bolim ORDER BY bolim
+Bo‘lim qamrovi statistikasi|Har bo‘lim uchun turli summalar sonini (bo‘lim, son) shaklida alifbo tartibida bering.|SELECT bolim,COUNT(DISTINCT summa) FROM savdo GROUP BY bolim ORDER BY bolim
+O‘rtacha chekdan katta|Jadval bo‘yicha o‘rtacha summadan katta yozuvlarning id lari o‘sish tartibida.|SELECT id FROM savdo WHERE summa>(SELECT AVG(summa) FROM savdo) ORDER BY id
+SQL bo‘limda dubl summa|Bir bo‘limda takrorlangan (bo‘lim,summa) juftlarini bo‘lim va summa bo‘yicha o‘sish tartibida bering.|SELECT bolim,summa FROM savdo GROUP BY bolim,summa HAVING COUNT(*)>1 ORDER BY bolim,summa
+SQL bo‘yicha eng eski chek|Har bo‘lim va undagi eng kichik id juftliklari alifbo tartibida.|SELECT bolim,MIN(id) FROM savdo GROUP BY bolim ORDER BY bolim
+Sof musbat bo‘limlar|Jami summasi musbat bo‘lim nomlari alifbo tartibida.|SELECT bolim FROM savdo GROUP BY bolim HAVING SUM(summa)>0 ORDER BY bolim
+Narx oralig‘i bo‘yicha hisob|Har bo‘limdagi eng katta va eng kichik summa farqini (bo‘lim,farq) qilib alifbo tartibida bering.|SELECT bolim,MAX(summa)-MIN(summa) FROM savdo GROUP BY bolim ORDER BY bolim
+Kassa operatsiyasini tuzatish|q bo‘limidagi manfiy summalarni 0 ga o‘zgartiring va saqlang. O‘zgargan satrlar sonini qaytaring.|UPDATE savdo SET summa=0 WHERE bolim=? AND summa<0
+Bo‘sh cheklar tozalovi|q bo‘limidagi nol summali yozuvlarni o‘chirib saqlang. O‘chirilgan satrlar sonini qaytaring.|DELETE FROM savdo WHERE bolim=? AND summa=0
+Kassa xizmat yig‘imi|q bo‘limidagi musbat summalarga 2 qo‘shib saqlang. Yangilangan satrlar sonini qaytaring.|UPDATE savdo SET summa=summa+2 WHERE bolim=? AND summa>0
+SQL da yakuniy operatsiyalar|Har bo‘limdagi eng katta id li yozuvning (bo‘lim,summa) juftligini alifbo tartibida bering.|SELECT s.bolim,s.summa FROM savdo s WHERE s.id=(SELECT MAX(t.id) FROM savdo t WHERE t.bolim=s.bolim) ORDER BY s.bolim
+Kassa yozuvlarining yig‘ma balansi|Har bir id uchun barcha kichik yoki teng id li yozuvlar jamini (id,jami) ko‘rinishida id tartibida qaytaring.|SELECT s.id,(SELECT SUM(t.summa) FROM savdo t WHERE t.id<=s.id) FROM savdo s ORDER BY s.id
+Qaytarilgan egizak cheklar|Bir bo‘limda summalari qarama-qarshi va noldan farqli yozuvlarning (kichik id,katta id) juftliklarini id lar bo‘yicha saralang.|SELECT a.id,b.id FROM savdo a JOIN savdo b ON a.id<b.id AND a.bolim=b.bolim AND a.summa=-b.summa WHERE a.summa!=0 ORDER BY a.id,b.id
+Bo‘lim rekord cheklari|Har bo‘limda shu id gacha bo‘lgan oldingi barcha summalardan qat’iy yuqori yozuvlarning id larini tartibida bering; birinchi ham rekord.|SELECT a.id FROM savdo a WHERE NOT EXISTS(SELECT 1 FROM savdo b WHERE b.bolim=a.bolim AND b.id<a.id AND b.summa>=a.summa) ORDER BY a.id
+Ikkinchi turli savdo summasi|Eng katta qiymatdan qat’iy kichik qiymatlarning maksimumini yoki None qaytaring.|SELECT MAX(summa) FROM savdo WHERE summa<(SELECT MAX(summa) FROM savdo)
+Bo‘limlar orasida teng jami|Bir xil jami summaga ega turli bo‘lim nomlarining juftliklarini alifbo tartibida bering; har juftda kichik nom oldin.|WITH g AS (SELECT bolim,SUM(summa) t FROM savdo GROUP BY bolim) SELECT a.bolim,b.bolim FROM g a JOIN g b ON a.bolim<b.bolim AND a.t=b.t ORDER BY a.bolim,b.bolim
+Bo‘lim balansidagi uzilish|Har bo‘limda jamlanma summa manfiy bo‘lgan birinchi id ni (bo‘lim,id) shaklida alifbo tartibida bering; qolgan bo‘limlar kirmasin.|SELECT a.bolim,MIN(a.id) FROM savdo a WHERE (SELECT SUM(b.summa) FROM savdo b WHERE b.bolim=a.bolim AND b.id<=a.id)<0 GROUP BY a.bolim ORDER BY a.bolim

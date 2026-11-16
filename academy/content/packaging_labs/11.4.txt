@@ -1,0 +1,30 @@
+Talablar faylidagi mazmun|Bo‘sh va # bilan boshlanuvchi izoh satrlarini tashlab, qirqilgan mazmunli satrlarni bering.|rows
+Requirements satrlari soni|Mazmunli satrlar sonini qaytaring.|len(rows)
+Aniq talab qatorlari|== qatnashgan satrlarni asl tartibda bering.|[x for x in rows if '==' in x]
+Talabdagi paket nomlari|Mazmunli satrlardagi paket nomlarini tartibida qaytaring.|names
+Talablar indeksida nom|q mazmunli satrlardan birida paket nomi sifatida bormi?|q in names
+Requirements izohlar soni|Chetlari qirqilgandan keyin # bilan boshlangan satrlar sonini bering.|sum(x.strip().startswith('#') for x in s.splitlines())
+Versiyasiz talablar|Faqat paket nomidan iborat mazmunli satrlarni bering.|[x for x,n in zip(rows,names) if x==n]
+Talabni yozib olish|q paketining birinchi mazmunli talab satrini yoki None qaytaring.|next((x for x,n in zip(rows,names) if n==q),None)
+Bevosita bog‘liqlik sanog‘i|q ning grafdagi bevosita bog‘liqliklari sonini bering.|len(g.get(q,[]))
+Bevosita talablar navbati|q ning bevosita bog‘liqliklarini saralang.|sorted(g.get(q,[]))
+Requirements satrlari tartibi|Mazmunli satrlarni paket nomi bo‘yicha saralang, tenglikda fayldagi tartib saqlansin.|[x for n,x in sorted(zip(names,rows),key=lambda t:t[0])]
+Ikki talabli paket|Faylda bir necha marta uchragan paket nomlarini takrorsiz saralang.|sorted(n for n in set(names) if names.count(n)>1)
+Required qatorning manzili|q uchun mazmunli satrlarning asl fayldagi 1 dan boshlangan raqamlarini bering.|[i for i,x in enumerate(s.splitlines(),1) if x.strip() in [v for v,n in zip(rows,names) if n==q]]
+Yuqori quyi chegara yorliqlari|>= shartli qatorlardan (nom,minimum versiya) juftliklarini tartibida bering.|[tuple(x.split('>=')) for x in rows if '>=' in x]
+Bog‘liqlikning egasi|q ga bevosita bog‘langan paket nomlarini saralang.|sorted(k for k,v in g.items() if q in v)
+Grafning barg paketlari|Grafdagi barcha nomlardan bevosita bog‘liqligi bo‘lmaganlarini saralang. Faqat qiymatlarda kelgan nom ham hisoblanadi.|sorted(n for n in nodes if not g.get(n))
+Topilmagan pinlar|Mazmunli satrlarda bor, lekin hech qaysi satrida == qo‘llanmagan paket nomlarini saralang.|sorted(set(names).difference(n for n,x in zip(names,rows) if '==' in x))
+Bir xil talablarni qisqartirish|Aynan teng mazmunli satrlarning birinchi nusxalarini saqlab yangi satr bilan ulang.|'\n'.join(dict.fromkeys(rows))
+Bog‘liqliklar ildizi|Grafdagi nomlardan birorta paketning bevosita bog‘liqligi sifatida kelmaganlarini saralang.|sorted(nodes.difference(n for v in g.values() for n in v))
+Qotirilgan versiya auditi|Bir paket nomi uchun kamida ikki xil aniq == versiya berilgan bo‘lsa nomini saralangan ro‘yxatga kiriting.|sorted(n for n in set(names) if len({x for k,x in zip(names,rows) if k==n and '==' in x})>1)
+Bog‘liqlik zanjiri qamrovi|q dan bir yoki ko‘p qadamda erishiladigan nomlarni saralang. q natijaga kirmasin, siklda to‘xtang.|seen={q}~todo=[q]~while todo:~    for n in g.get(todo.pop(),[]):~        if n not in seen: seen.add(n); todo.append(n)~return sorted(seen-{q})
+Ikkinchi darajali talablar|q dan aynan ikki qadam bilan yetiladigan, q va uning bevosita bolalari bo‘lmagan nomlarni takrorsiz saralang.|sorted({v for n in g.get(q,[]) for v in g.get(n,[])}.difference([q]+g.get(q,[])))
+Umumiy kutubxonalar jadvali|Kamida ikkita paket bevosita ishlatgan kutubxonalarning nomi va ularga bog‘langan saralangan nomlar ro‘yxatini lug‘atda bering.|{n:ps for n in nodes for ps in [sorted(k for k,v in g.items() if n in v)] if len(ps)>=2}
+Bog‘liqlik sathi|q dan erishiladigan har nomning eng kam qadamlar sonini lug‘atda bering; q:0 ham kirsin.|dist={q:0}~queue=[q]~for parent in queue:~    for n in g.get(parent,[]):~        if n not in dist: dist[n]=dist[parent]+1; queue.append(n)~return dist
+O‘zaro paket talabi|Bir-birini bevosita talab qiladigan turli nomlarning (kichik,katta) juftliklarini saralang.|sorted((a,b) for a in g for b in g[a] if a<b and a in g.get(b,[]))
+O‘rnatish uchun tayyor bosqich|Bog‘liqliklari hammasi requirements faylida nom sifatida uchragan graf paketlarini saralang. Bog‘liqliksizlari ham kirsin.|sorted(k for k in nodes if set(g.get(k,[])).issubset(names))
+Versiya talabi tekshiruvi|q uchun berilgan barcha shartlarni v versiyasi qanoatlantiradimi? Shart yo‘q bo‘lsa True. Sonli uchliklarni solishtiring.|for x,n in zip(rows,names):~    if n!=q or x==n: continue~    op=x[len(n):len(n)+2]~    want=ver(x[len(n)+2:])~    if op=='==' and ver(v)!=want or op=='>=' and ver(v)<want: return False~return True
+Yangilanish ta’sir doirasi|q ga bevosita yoki bilvosita bog‘langan paketlarni saralang. q ning o‘zini chiqarmang.|seen={q}~queue=[q]~for child in queue:~    for n,ds in g.items():~        if child in ds and n not in seen: seen.add(n); queue.append(n)~return sorted(seen-{q})
+Qulflanmagan graf tugunlari|Grafdagi har bir paket uchun talablar faylida aniq pin bo‘lmasa nomini saralab bering.|pinned={n for x,n in zip(rows,names) if '==' in x}~return sorted(nodes-pinned)
+Qatlamli o‘rnatish|Bog‘liqliklari tugagan paketlarni har safar bitta saralangan qatlam qilib oling. Qolgan siklli yoki siklga bog‘liq nomlarni ham saralang. (qatlamlar,qolganlar) ni qaytaring.|left=set(nodes)~layers=[]~while left:~    layer=sorted(n for n in left if not left.intersection(g.get(n,[])))~    if not layer: break~    layers.append(layer)~    left.difference_update(layer)~return layers,sorted(left)

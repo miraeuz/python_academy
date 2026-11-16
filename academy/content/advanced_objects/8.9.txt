@@ -1,0 +1,30 @@
+Ovoz balandligi chegarasi|Qiymatni 0–100 oralig‘iga cheklang.|min(100,max(0,n))
+Batareya chiziqlari|Foizni 0–100 da cheklab, to‘liq 20 foizlik bo‘laklar sonini saqlang.|min(100,max(0,n))//20
+Ombor minimumi|Manfiy qoldiq o‘rniga nol saqlang.|max(0,n)
+Siferblat soati|Soatni 0–23 oralig‘ida aylantiring.|n%24
+Qavat yorlig‘i|0 uchun «kirish», boshqa qavatlar uchun sonning matnini saqlang.|str(n) if n else 'kirish'
+Kattalashtirish foizi|Zoom qiymatini 50–175 oralig‘ida saqlang.|min(175,max(50,n))
+Masofa moduli|Masofaning mutlaq qiymatini saqlang.|abs(n)
+O‘rindiq tomoni|Juft raqam uchun «oyna», toq uchun «yo‘lak» saqlang.|'oyna' if n%2==0 else 'yo‘lak'
+Kompas burchagi|Burchakni 0–359 oraliqqa aylantiring.|n%360
+Sensor tasdig‘i|Harorat -10 dan 40 gacha chegaralarda bo‘lsa True saqlang.|-10<=n<=40
+Piksel juftligi|Qiymatni eng yaqin pastki juft butun songa tushiring.|n-n%2
+Sahifa katagi|Nomanfiy indeksni 8 ustunli jadvalning satr va ustuniga ajrating (0 dan). Manfiy indeks 0 deb olinsin.|divmod(max(0,n),8)
+Uyqu taymeri|Manfiy daqiqani 0 deb olib, vaqtni yuqoriga 15 ga karrali daqiqaga yaxlitlang.|(max(0,n)+14)//15*15
+Signal chirog‘i|Manfiyda «xato», 0 da «kutish», musbatda «faol» saqlang.|'xato' if n<0 else 'kutish' if n==0 else 'faol'
+Mahsulot og‘irligi|Grammlarni nomanfiy qilib, butun kilogramm va qolgan gramm juftligini saqlang.|divmod(max(n,0),1000)
+Aylanma bekat|Bir dan boshlangan raqamni 1–7 sikliga keltiring; 0 dan oldingi bekat ham siklda.|(n-1)%7+1
+Harorat shkalasi|Butun Selsiy qiymatidan Farengeyt qiymatini hisoblab saqlang.|n*9/5+32
+Kredit oynasi|Manfiy sonni qarz miqdori, nomanfiy sonni nol qarz sifatida saqlang.|max(0,-n)
+Suv sathi diapazoni|Qiymat 20 dan past bo‘lsa «past», 80 dan yuqori bo‘lsa «yuqori», aks holda «me’yor».|'past' if n<20 else 'yuqori' if n>80 else 'me’yor'
+Shkaf koordinatasi|Raqamni 1–100 oralig‘iga cheklab, 10 ustunli shkafning 1 dan boshlangan satr va ustunini saqlang.|((min(100,max(1,n))-1)//10+1,(min(100,max(1,n))-1)%10+1)
+Sanoq oynasi|Mutlaq qiymatning o‘nlik yozuvidagi turli raqamlar sonini saqlang.|len(set(str(abs(n))))
+Pul yozuvi|Butun tiyinlarni so‘m.tiyin ko‘rinishida saqlang; manfiy summaga minus yozing.|('-' if n<0 else '')+f'{abs(n)//100}.{abs(n)%100:02}'
+Raqamli niqob|Mutlaq qiymatning oxirgi ikki raqamidan oldingi har bir raqamni * bilan almashtiring.|'*'*max(0,len(str(abs(n)))-2)+str(abs(n))[-2:]
+Qurilma baytlari|Qiymatni 0–65535 da cheklab, yuqori va pastki bayt sonlarini saqlang.|divmod(min(65535,max(0,n)),256)
+Chorak taqvimi|Oy raqamini 1–12 sikliga keltirib, tegishli chorak raqamini saqlang.|(n-1)%12//3+1
+Bosim qadamchasi|Bosimni 0–100 da cheklab eng yaqin 5 ga yaxlitlang.|(min(100,max(0,n))+2)//5*5
+Displey palindromi|Mutlaq qiymatning o‘nlik yozuvi ikki yo‘nalishda teng o‘qilishini saqlang.|str(abs(n))==str(abs(n))[::-1]
+Termostat juftligi|So‘ralgan haroratni 16–30 da cheklab, (saqlangan harorat, cheklov ishladimi) juftligini saqlang.|(min(30,max(16,n)),not 16<=n<=30)
+Lift yuk ko‘rsatkichi|Manfiy yukni 0 deb oling. (500 kg gacha qabul qilingan yuk, ortgan yuk) juftligini saqlang.|(min(500,max(0,n)),max(0,n-500))
+Sekundomer yozuvi|Sekundning ishorasini alohida saqlab, (ishora -1/0/1, butun daqiqa, qolgan sekund) uchligini bering.|((n>0)-(n<0),abs(n)//60,abs(n)%60)

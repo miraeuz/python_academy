@@ -1,0 +1,30 @@
+PDF varaq sanog‘i|Sahifalar sonini bering.|len(a)
+PDF muqova matni|Birinchi sahifa matnini yoki sahifa yo‘q bo‘lsa None bering.|a[0] if a else None
+PDF oxirgi varaq|Oxirgi sahifa matnini yoki None bering.|a[-1] if a else None
+PDF belgilar o‘lchovi|Har bir sahifaning belgilar sonini bering.|list(map(len,a))
+PDF qidiruv belgisi|q matni hech bo‘lmasa bir sahifada bormi? Registr farqlanadi.|any(q in s for s in a)
+PDF bo‘sh varaq raqamlari|Qirqilgandan keyin bo‘sh sahifalarning raqamlarini 1 dan bering.|[i for i,s in enumerate(a,1) if not s.strip()]
+PDF yakka varaq tanlash|n sahifa raqami (1 dan) yaroqli bo‘lsa matnini yoki None qaytaring.|a[n-1] if 1<=n<=len(a) else None
+PDF matnni birlashtirish|Sahifalar matnini bitta yangi satr bilan birlashtiring.|'\n'.join(a)
+PDF sahifa so‘zlari|Har sahifadagi bo‘shliq bilan ajratilgan so‘zlar sonini bering.|[len(s.split()) for s in a]
+PDF birinchi mazmunli varaq|Qirqilganda bo‘sh bo‘lmagan birinchi sahifaning raqamini yoki None bering.|next((i for i,s in enumerate(a,1) if s.strip()),None)
+PDF sahifa sarlavhalari|Har sahifada birinchi mazmunli satrni qirqib qaytaring; yo‘q bo‘lsa None.|[next((x.strip() for x in s.splitlines() if x.strip()),None) for s in a]
+PDF betlararo qidirish|q ni registrga qaramay ichiga olgan sahifa raqamlarini bering.|[i for i,s in enumerate(a,1) if q.lower() in s.lower()]
+PDF matn tozalagichi|Har sahifada barcha bo‘shliqlarni normallashtiring: so‘zlarni bitta probel bilan ulang.|[' '.join(s.split()) for s in a]
+PDF toq sahifalari|1 dan sanaganda toq raqamdagi sahifalarni yozuvchiga asl tartibda qo‘shing.|WRITE|range(0,len(a),2)
+PDF teskari nusxa|Hamma sahifalarni yozuvchiga oxiridan boshiga qo‘shing.|WRITE|reversed(range(len(a)))
+PDF qisqa ko‘chirma|Yozuvchiga dastlabki n sahifani qo‘shing. n manfiy bo‘lsa hech narsa qo‘shmang.|WRITE|range(min(len(a),max(0,n)))
+PDF mazmunli sahifalar nusxasi|Yozuvchiga faqat qirqilganda bo‘sh bo‘lmagan sahifalarni tartibida qo‘shing.|WRITE|[i for i,s in enumerate(a) if s.strip()]
+PDF nusxalarini aniqlash|Aynan teng matnli sahifaning keyingi nusxalari raqamlarini 1 dan bering.|[i for i,s in enumerate(a,1) if s in a[:i-1]]
+PDF ustun matni|Eng ko‘p so‘zli birinchi sahifa raqamini yoki hujjat bo‘sh bo‘lsa None bering.|max(range(len(a)),key=lambda i:len(a[i].split()))+1 if a else None
+PDF o‘qish tartibi|n yaroqli bo‘lsa sahifalarni n-betdan oxirigacha, keyin boshidan n gacha (n ikkinchi marta kirmasin) yozuvchiga qo‘shing. Yaroqsiz n da asl tartibni oling.|WRITE|list(range(n-1,len(a)))+list(range(n-1)) if 1<=n<=len(a) else range(len(a))
+PDF interval tanlovi|spec vergulli «2,4-6» shaklida. Yaroqli musbat raqam va o‘suvchi oraliqlardan mavjud sahifalarni birinchi uchrash tartibida takrorsiz yozuvchiga qo‘shing. Yaroqsiz qismlarni tashlang.|WRITE|selected(spec,len(a))
+PDF intervalning to‘ldiruvchisi|spec tanlagan sahifalardan boshqa barcha sahifalarni asl tartibda yozuvchiga qo‘shing. Oraliq qoidasi yuqoridagi kabi: vergul, musbat raqam yoki o‘suvchi a-b; yaroqsiz qismlar tashlanadi.|WRITE|[i for i in range(len(a)) if i not in selected(spec,len(a))]
+PDF ichki mundarija|Har sahifadagi # bilan boshlanuvchi satrlardan (sahifa raqami, birinchi # dan keyingi qirqilgan sarlavha) bering.|[(i,x[1:].strip()) for i,s in enumerate(a,1) for x in s.splitlines() if x.startswith('#')]
+PDF takroriy sarlavhani olib tashlash|Qirqilgan satrlar ichida sahifaning birinchi satri q ga teng bo‘lsa faqat uni olib tashlang. Har sahifaning qolgan qirqilgan satrlarini yangi satr bilan birlashtiring.|out=[]~for s in a:~    v=[x.strip() for x in s.splitlines()]~    out.append('\n'.join(v[1:] if v and v[0]==q else v))~return out
+PDF so‘z manzillari|Har kichik harfga o‘tkazilgan so‘z uchun tegishli sahifa raqamlarini takrorsiz o‘sish tartibida bering.|out={}~for i,s in enumerate(a,1):~    for w in dict.fromkeys(s.lower().split()): out.setdefault(w,[]).append(i)~return out
+PDF mazmun bo‘yicha nusxa|Sahifani kichik harfga o‘tkazib bo‘shliqlarni bir probelga normallashtiring. Shu natija bo‘yicha teng sahifalarning faqat birinchisini (asl sahifa) yozuvchiga qo‘shing.|WRITE|sorted({v:i for i,v in reversed(list(enumerate([" ".join(s.lower().split()) for s in a])))}.values())
+PDF so‘rov chastotasi|q so‘zi registrdan qat’i nazar alohida so‘z sifatida nechta uchraganini har sahifa uchun bering.|[s.lower().split().count(q.lower()) for s in a]
+PDF bo‘sh varaq ketma-ketligi|Bo‘sh yoki faqat probelli sahifalarning uzluksiz guruhlarini (boshlanish sahifa raqami, uzunlik) qilib bering.|[(i+1,next((j for j in range(i+1,len(a)) if a[j].strip()),len(a))-i) for i,s in enumerate(a) if not s.strip() and (not i or a[i-1].strip())]
+PDF bet oralig‘i bayoni|q ni ichiga olgan sahifalarning ketma-ket raqamlarini intervallarga siqing. (birinchi,oxirgi) juftliklarini 1 dan bering.|out=[]~for i,s in enumerate(a,1):~    if q in s:~        if out and out[-1][1]==i-1: out[-1]=(out[-1][0],i)~        else: out.append((i,i))~return out
+PDF tanlangan boblar yig‘masi|spec tanlagan sahifalardan faqat q ni ichiga olganlarini tanlov tartibida yozuvchiga qo‘shing. spec vergulli musbat raqamlar va o‘suvchi a-b oraliqlaridan iborat; yaroqsiz qismlar tashlanadi.|WRITE|[i for i in selected(spec,len(a)) if q in a[i]]

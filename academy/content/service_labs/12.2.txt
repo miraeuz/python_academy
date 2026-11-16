@@ -1,0 +1,30 @@
+Yelp natija nomlari|Biznes nomlarini API tartibida bering.|[b['name'] for b in a]
+Qidiruv sahifasi hajmi|Olingan bizneslar sonini qaytaring.|len(a)
+Birinchi kafe manzili|Birinchi biznesning shahrini yoki None qaytaring.|a[0]['location'].get('city') if a else None
+Yelp narxi ko‘rsatilmaganlar|price maydoni yo‘q yoki bo‘sh bizneslar nomlarini bering.|[b['name'] for b in a if not b.get('price')]
+To‘rt yulduzli joylar|Reytingi kamida 4 bo‘lgan nomlarni bering.|[b['name'] for b in a if b['rating']>=4]
+Yelp izohlari jami|review_count larni jamlang.|sum(b['review_count'] for b in a)
+Yelp shahar filtri|Shahri q ga teng biznes nomlarini bering.|[b['name'] for b in a if b['location'].get('city')==q]
+Masofa belgisi — dars jurnali|Har bir biznes distance qiymatini metrdan kilometrga aylantiring.|[b['distance']/1000 for b in a]
+Toifalar birinchi yorlig‘i|Har biznes uchun birinchi kategoriya title yoki None bering.|[b['categories'][0]['title'] if b['categories'] else None for b in a]
+Yelp indeksidagi ID|q ga teng id li birinchi biznes nomini yoki None bering.|next((b['name'] for b in a if b['id']==q),None)
+Eng yaqin ochiq variant|Natijadagi eng yaqin biznes nomini, tenglikda birinchisini bering; bo‘sh bo‘lsa None.|min(a,key=lambda b:b['distance'])['name'] if a else None
+Yelp reyting va fikrlar|Nomlarni reyting kamayishi, keyin sharh soni kamayishi, so‘ng nom bo‘yicha saralang.|[b['name'] for b in sorted(a,key=lambda b:(-b['rating'],-b['review_count'],b['name']))]
+Sayohat budjeti|price qiymati aynan bitta yoki ikkita dollar belgisidan iborat bizneslarni nom bo‘yicha saralang.|sorted(b['name'] for b in a if b.get('price') in ('$','$$'))
+Yelp toifa filtri|q kategoriya sarlavhasiga ega bizneslarning id larini kelish tartibida bering.|[b['id'] for b in a if any(c['title']==q for c in b['categories'])]
+Sahifalardagi dubl joylar|Takror kelgan id larning birinchi nusxasini qoldirib nomlar ro‘yxatini bering.|out={}~for b in a: out.setdefault(b['id'],b['name'])~return list(out.values())
+Shaharlar bo‘yicha topilmalar|Har bir mavjud shahar uchun biznes yozuvlari sonini bering; shaharsizlar kirmasin.|return {c:sum(b['location'].get('city')==c for b in a) for c in {b['location'].get('city') for b in a} if c}
+Masofa radiusidagi fikr|1000 metr ichidagi (chegara kiradi) bizneslarning sharh sonini jamlang.|sum(b['review_count'] for b in a if b['distance']<=1000)
+Yelp sharhlarsiz joylar|review_count nol yozuvlar uchun (id,nom) juftliklarini bering.|[(b['id'],b['name']) for b in a if b['review_count']==0]
+Katalog narx guruhlari|Har price qiymatiga nomlar ro‘yxatini kelish tartibida guruhlang; narxsizlar uchun ? kaliti.|out={}~for b in a: out.setdefault(b.get('price') or '?',[]).append(b['name'])~return out
+Yelp talabga mos juftlik|Reyting kamida 4 va izohlar soni kamida 10 bo‘lgan bizneslarni masofa o‘sishi bo‘yicha saralab id larini bering; tenglikda asl tartib.|[b['id'] for b in sorted(a,key=lambda x:x['distance']) if b['rating']>=4 and b['review_count']>=10]
+Shahar bo‘yicha eng yaqin|Har mavjud shahar uchun eng yaqin biznes id sini bering; tenglikda birinchi.|out={}~for b in sorted(a,key=lambda x:x['distance']):~    c=b['location'].get('city')~    if c: out.setdefault(c,b['id'])~return out
+Vaznli Yelp reytingi|Har reytingni review_count bilan vaznlab umumiy o‘rtachani bering; izohlar jami nol bo‘lsa None.|n=sum(b['review_count'] for b in a)~return sum(b['rating']*b['review_count'] for b in a)/n if n else None
+Toifa va shahar kesimi|Har kategoriya uchun u uchraydigan mavjud shaharlarning takrorsiz saralangan ro‘yxatini bering. Shaharsiz yozuvlarni tashlang.|out={}~for b in a:~    city=b['location'].get('city')~    if city:~        for c in b['categories']: out.setdefault(c['title'],set()).add(city)~return {k:sorted(v) for k,v in out.items()}
+Reyting farqli nusxalar|Bir id ostida turli reytinglar kelgan id larni saralang.|sorted(k for k in {b['id'] for b in a} if len({b['rating'] for b in a if b['id']==k})>1)
+Qidiruv sahifa kesimi|Avval id larni tartibida takrorsiz qiling, so‘ng offset va limit asosida sahifadagi id larni qaytaring.|list(dict.fromkeys(b['id'] for b in a))[offset:offset+limit]
+Keyingi qidiruv manzili|Server total ta natija bildirgan. Joriy offset dan a yozuv olindi. Sahifa bo‘sh yoki oxiriga yetilgan bo‘lsa None, aks holda keyingi offset.|offset+len(a) if a and offset+len(a)<total else None
+Yelp sharh bo‘yicha shahar reytingi|Shaharlarni jami izoh soni kamayishi, tenglikda nom bo‘yicha saralang. Shaharsiz yozuvlar kirmasin.|counts={}~for b in a:~    c=b['location'].get('city')~    if c: counts[c]=counts.get(c,0)+b['review_count']~return sorted(counts,key=lambda c:(-counts[c],c))
+Muqobil toifadagi joylar|q toifasidagi yozuvlarda birga uchragan boshqa toifa nomlarini takrorsiz saralang.|out=set()~for b in a:~    cats={c['title'] for c in b['categories']}~    if q in cats: out.update(cats-{q})~return sorted(out)
+Joylar bo‘yicha reyting yetakchisi|Har narx guruhiga eng yuqori reytingli nomni bering. Tenglikda ko‘p sharhli, so‘ng birinchi yozuv. Narxsiz guruh kaliti ?.|out={}~for b in sorted(a,key=lambda x:(-x['rating'],-x['review_count'])): out.setdefault(b.get('price') or '?',b['name'])~return out
+Qidiruv hisoboti tayyorlash|Har id ning oxirgi yozuvini tanlang. Qolganlardan reytingi kamida 4 bo‘lganlarini masofa va id o‘sishi bo‘yicha saralab dastlabki limit ta (id,nom) ni bering.|latest={b['id']:b for b in a}~rows=sorted((b for b in latest.values() if b['rating']>=4),key=lambda b:(b['distance'],b['id']))~return [(b['id'],b['name']) for b in rows[:limit]]

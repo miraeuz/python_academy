@@ -1,0 +1,30 @@
+Istisnoning sinf nomi|err|Berilgan istisno obyektining sinf nomini qaytaring.|return type(e).__name__
+Xabarni asl holida olish|err|Istisnoning str(e) matnini saqlab qaytaring.|return str(e)
+Hisobotning ikki maydoni|err|Xatolik turi va matnini (nom,matn) kortejiga joylang.|return type(e).__name__,str(e)
+Izoh yozilganmi|err|Istisno matni boʻsh boʻlmasa True. Boʻshliq ham belgi.|return bool(str(e))
+Qancha dalil berilgan|err|Istisno konstruktori olgan argumentlar sonini e.args orqali aniqlang.|return len(e.args)
+Birinchi dalil qiymati|err|Birinchi argumentni oʻzgartirmay qaytaring. Argument yoʻq boʻlsa None.|return e.args[0] if e.args else None
+Kalit qidiruvi uzildimi|err|Istisno KeyError oilasiga mansub boʻlsa True qaytaring.|return isinstance(e,KeyError)
+Nolga boʻlish signali|err|Istisno ZeroDivisionError boʻlsa NOL, qolganida BOSHQA yozing.|return 'NOL' if isinstance(e,ZeroDivisionError) else 'BOSHQA'
+Qiymat va tur muammosi|err|ValueError uchun QIYMAT, TypeError uchun TUR, qolganida BOSHQA yozing.|return 'QIYMAT' if isinstance(e,ValueError) else 'TUR' if isinstance(e,TypeError) else 'BOSHQA'
+Xabar uzunligi maydoni|err|Xatolik matnining belgilar sonini, boʻshliqlarni ham qoʻshib bering.|return len(str(e))
+Qidiruv xatolari oilasi|err|IndexError yoki KeyError uchun QIDIRUV, boshqa istisno uchun BOSHQA qaytaring.|return 'QIDIRUV' if isinstance(e,(IndexError,KeyError)) else 'BOSHQA'
+Arifmetik oilani tanish|err|ArithmeticError oilasiga kiruvchi istisno boʻlsa True qaytaring.|return isinstance(e,ArithmeticError)
+Kalitning oʻzini ajratish|err|KeyError ning birinchi argumentini asl turida qaytaring. Kalitsiz yoki boshqa istisnoda None.|return e.args[0] if isinstance(e,KeyError) and e.args else None
+Koʻp qatorli xabarning boshi|err|Xabar bir necha qator boʻlsa faqat birinchi qatorni, boʻsh boʻlsa boʻsh satrni qaytaring.|return str(e).partition('\n')[0]
+Koʻrsatilmagan matn oʻrniga nom|err|Istisno matni boʻsh boʻlsa sinf nomini, aks holda matnni bering.|return str(e) or type(e).__name__
+Qisqa konsol yorligʻi|err|Xabarni ikkala chetidan tozalang va katta harfdagi sinf nomiga ikki nuqta bilan boʻshliqsiz ulang. Tartib NOM:xabar.|return type(e).__name__.upper()+':'+str(e).strip()
+Dalillarni roʻyxatga olish|err|e.args dagi qiymatlarni tartibi va turi saqlangan roʻyxatda bering.|return list(e.args)
+Tracebackning yakuniy satri|trace|Matnli tracebackning soʻnggi boʻsh boʻlmagan qatorini chetlaridan tozalab qaytaring. Topilmasa None.|return next((l.strip() for l in reversed(s.splitlines()) if l.strip()),None)
+Oxirgi satrdan tur nomi|trace|Oxirgi boʻsh boʻlmagan qator tur yoki tur: xabar shaklida. Faqat turni qaytaring. Qator yoʻq boʻlsa None.|rows=[l.strip() for l in s.splitlines() if l.strip()]~return rows[-1].partition(':')[0] if rows else None
+Xabardagi ikki nuqta|trace|Oxirgi boʻsh boʻlmagan qatorning birinchi ikki nuqtasidan keyingi matnni chetlari tozalangan holda qaytaring. Ajratkich yoki qator yoʻq boʻlsa boʻsh satr.|rows=[l.strip() for l in s.splitlines() if l.strip()]~return rows[-1].partition(':')[2].strip() if rows else ''
+Kirish manzilini aniqlash|trace|Tracebackda chetlari tozalanganda File bilan boshlanuvchi qatorlardan eng oxirgisini bering. Bunday qator yoʻq boʻlsa None.|return next((l.strip() for l in reversed(s.splitlines()) if l.strip().startswith('File ')),None)
+Chaqiruv chuqurligi qaydi|trace|Chetlari tozalanganda File va boʻshliq bilan boshlanadigan qatorlar sonini bering.|return sum(l.strip().startswith('File ') for l in s.splitlines())
+Tahlil kartasi|trace|Oxirgi boʻsh boʻlmagan qatorni birinchi ikki nuqtadan (tur,xabar) juftiga ajrating. Ikki nuqta yoʻq boʻlsa xabar boʻsh, qator yoʻq boʻlsa None.|rows=[l.strip() for l in s.splitlines() if l.strip()]~if not rows: return None~name,sep,msg=rows[-1].partition(':')~return name,msg.strip()
+Sintaksis va chekinish turi|err|IndentationError oilasiga CHEKINISH, boshqa SyntaxError ga SINTAKSIS, qolganida BAJARISH qaytaring. Tartibni hisobga oling.|return 'CHEKINISH' if isinstance(e,IndentationError) else 'SINTAKSIS' if isinstance(e,SyntaxError) else 'BAJARISH'
+Aniq turmi yoki quyi turmi|err|Aynan SyntaxError uchun ASOSIY, uning quyi turi uchun QUYI, sintaksis oilasidan tashqarida BOSHQA yozing.|return 'ASOSIY' if type(e) is SyntaxError else 'QUYI' if isinstance(e,SyntaxError) else 'BOSHQA'
+Bir nechta istisno bayonnomasi|errs|Istisnolar roʻyxatida har bir sinf nomi necha marta uchraganini lugʻatda qaytaring.|d={}~for e in a:~    k=type(e).__name__~    d[k]=d.get(k,0)+1~return d
+Birinchi mazmunli istisno|errs|Matni chetlardan tozalanganda boʻsh boʻlmagan birinchi istisnoning (0 asosli indeks,sinf nomi) ni bering. Topilmasa None.|return next(((i,type(e).__name__) for i,e in enumerate(a) if str(e).strip()),None)
+Xatolik ketma-ketligi|errs|Faqat yonma-yon takrorlangan bir xil sinflarni bittaga qisqartirib, sinf nomlari roʻyxatini bering.|out=[]~for e in a:~    k=type(e).__name__~    if not out or out[-1]!=k: out.append(k)~return out
+Eng koʻp kuzatilgan xatolik|errs|Eng koʻp kelgan istisno sinfi nomini qaytaring. Tenglikda eng avval uchragan sinf, boʻsh holatda None.|names=[type(e).__name__ for e in a]~return max(names,key=names.count,default=None)
+Manba va sababni jamlash|trace|Oxirgi File qatorini va oxirgi boʻsh boʻlmagan qatordagi tur nomini (manba,tur) qilib bering. Har bir topilmagan qiymat None.|rows=[l.strip() for l in s.splitlines() if l.strip()]~file=next((l for l in reversed(rows) if l.startswith('File ')),None)~return file,rows[-1].partition(':')[0] if rows else None

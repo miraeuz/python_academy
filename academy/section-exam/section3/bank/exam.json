@@ -1,0 +1,6652 @@
+{
+  "meta": {
+    "bo_lim": 3,
+    "academy": "Mirae Academy",
+    "course": "Python Academy",
+    "bank": "exam",
+    "generated": "2026-11-15",
+    "language": "uz-Latn",
+    "verified": true
+  },
+  "topics_distribution": [
+    {
+      "topic": "3.1",
+      "title": "Arifmetik operatorlar",
+      "part": 1,
+      "questions": 31,
+      "concepts": 7
+    },
+    {
+      "topic": "3.2",
+      "title": "Qiymat berish operatorlari",
+      "part": 1,
+      "questions": 26,
+      "concepts": 6
+    },
+    {
+      "topic": "3.3",
+      "title": "Taqqoslash operatorlari",
+      "part": 1,
+      "questions": 17,
+      "concepts": 4
+    },
+    {
+      "topic": "3.4",
+      "title": "Mantiqiy operatorlar",
+      "part": 1,
+      "questions": 13,
+      "concepts": 3
+    },
+    {
+      "topic": "3.5",
+      "title": "is va in operatorlari",
+      "part": 1,
+      "questions": 13,
+      "concepts": 3
+    },
+    {
+      "topic": "3.6",
+      "title": "Bitli operatorlar",
+      "part": 2,
+      "questions": 26,
+      "concepts": 6
+    },
+    {
+      "topic": "3.7",
+      "title": "Ternar operator",
+      "part": 2,
+      "questions": 13,
+      "concepts": 3
+    },
+    {
+      "topic": "3.8",
+      "title": "Operatorlar ustuvorligi",
+      "part": 2,
+      "questions": 26,
+      "concepts": 6
+    },
+    {
+      "topic": "3.9",
+      "title": "Zanjirli taqqoslash",
+      "part": 2,
+      "questions": 22,
+      "concepts": 5
+    },
+    {
+      "topic": "3.10",
+      "title": "Qisqa tutashuv (short-circuit)",
+      "part": 2,
+      "questions": 13,
+      "concepts": 3
+    }
+  ],
+  "questions": [
+    {
+      "id": "E-1-001",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c5",
+        "3.1.c7",
+        "3.1.c8",
+        "3.1.c10",
+        "3.1.c12",
+        "3.1.c13"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b = 17, 5\nprint(a + b, a - b, a * b)\nprint(a / b, a // b, a % b)\nprint(a ** 2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "22 12 85"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "22 12 85\n3.4 3 2\n289"
+        },
+        {
+          "id": "D",
+          "text": "982\n2 3 4.3\n58 21 22"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n22 12 85\n3.4 3 2\n289",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-002",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c12"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natija quyidagiga aynan tengmi?\n196!",
+      "code": "a, b, c = 14, 4, 2\nprint(a**c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n196",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-003",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c10"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "Bir xil tezlikda harakat. Kirish qiymatlari (har biri alohida qatorda):\n7\n8\nNatija quyidagiga aynan tengmi?\n56!",
+      "code": "a=int(input())\nb=int(input())\nprint(a*b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n56",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-004",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c8",
+        "3.1.c12"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natija quyidagiga aynan tengmi?\n0!",
+      "code": "a, b, c = 3, 3, 1\nprint(a**c%b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-005",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c8"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 3, 3, 1\nprint(a%b)",
+      "options": [],
+      "answer": [
+        "0"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-006",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c5"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 7, 2, 3\nprint(a/b)",
+      "options": [],
+      "answer": [
+        "3.5"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n3.5",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-007",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c12"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(a**c)",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-008",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c7",
+        "3.1.c10"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kirish qiymatlari (har biri alohida qatorda):\n12\n8\n2\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "narx = int(input())\noy = int(input())\nfoiz = int(input())\njami = narx + narx * foiz // 100\nprint(\"Jami:\", jami)\nprint(\"Oyiga:\", jami // oy)",
+      "options": [
+        {
+          "id": "A",
+          "text": "JAMI: 12\nOYIGA: 1"
+        },
+        {
+          "id": "B",
+          "text": "1 :agiyO\n21 :imaJ"
+        },
+        {
+          "id": "C",
+          "text": "Jami: 12\nOyiga: 1"
+        },
+        {
+          "id": "D",
+          "text": "jami: 12\noyiga: 1"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\nJami: 12\nOyiga: 1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-009",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c8"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natija quyidagiga aynan tengmi?\n2",
+      "code": "a, b, c = 14, 4, 2\nprint(a%b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-010",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c5"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(a/b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.0"
+        },
+        {
+          "id": "B",
+          "text": "0.1"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1.0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-011",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c10"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(a+b*c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n11",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-012",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c10",
+        "3.1.c13"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(a-b*c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xato"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-013",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c8"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(a%b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xato"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-014",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c13"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Ombordagi kun yakuni. Kirish qiymatlari (har biri alohida qatorda):\n12\n8\n5\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nprint(a+b-c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "51"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n15",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-015",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c7"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(-a//b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "1-"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "-1"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n-1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-016",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c7",
+        "3.1.c13"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Teng yuqori toʻlov. Kirish qiymatlari (har biri alohida qatorda):\n101\n10\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint((a+b-1)//b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n11",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-017",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c12"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 1, 5, 2\nprint(a**c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: '1'."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 2 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-018",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c7",
+        "3.1.c8"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "konfet, bola = 23, 5\nprint(\"Har biriga:\", konfet // bola)\nprint(\"Ortib qoldi:\", konfet % bola)",
+      "options": [
+        {
+          "id": "A",
+          "text": "HAR BIRIGA: 4\nORTIB QOLDI: 3"
+        },
+        {
+          "id": "B",
+          "text": "har biriga: 4\nortib qoldi: 3"
+        },
+        {
+          "id": "C",
+          "text": "3 :idloq bitrO\n4 :agirib raH"
+        },
+        {
+          "id": "D",
+          "text": "Har biriga: 4\nOrtib qoldi: 3"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\nHar biriga: 4\nOrtib qoldi: 3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-019",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c7",
+        "3.1.c10",
+        "3.1.c13"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Ortib boruvchi kunlik reja. Kirish qiymatlari (har biri alohida qatorda):\n3\n2\n4\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "a=int(input())\nd=int(input())\nn=int(input())\nprint(n*(2*a+(n-1)*d)//2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: '2'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n24",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-020",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c8"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Katakning rang kodi. Kirish qiymatlari (har biri alohida qatorda):\n1\n1\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "r=int(input())\nc=int(input())\nprint((r+c)%2)",
+      "options": [],
+      "answer": [
+        "0"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-021",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c5"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Qarama-qarshi yuruvchilar. Kirish qiymatlari (har biri alohida qatorda):\n100\n3\n2\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "d=int(input())\na=int(input())\nb=int(input())\nprint(f\"{d/(a+b):.2f}\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "00.02"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "20.00"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "f-satr avval qavs ichidagi ifodani hisoblaydi, so‘ng natijani ko‘rsatilgan shaklda chiqaradi.\nNatija:\n20.00",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-022",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c7",
+        "3.1.c10",
+        "3.1.c13"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Har k-mahsulot sovgʻa. Kirish qiymatlari (har biri alohida qatorda):\n7\n10\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "n=int(input())\np=int(input())\nk=int(input())\nprint((n-n//k)*p)",
+      "options": [
+        {
+          "id": "A",
+          "text": "05"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n50",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-023",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c12"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(9 ** 0.5)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.3"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "3.0"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n3.0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-024",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c7",
+        "3.1.c8",
+        "3.1.c10"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Uch raqamni aylantirish. Kirish qiymatlari (har biri alohida qatorda):\n123\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nprint(a%10*100+a//10)",
+      "options": [],
+      "answer": [
+        "312"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n312",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-025",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c10",
+        "3.1.c13"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(a-b*c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "-9"
+        },
+        {
+          "id": "C",
+          "text": "9-"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n-9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-026",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c7"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 14, 4, 2\nprint(-a//b)",
+      "options": [],
+      "answer": [
+        "-4"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n-4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-027",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c1",
+        "3.1.c7"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint((a+b)//c)",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-028",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c10"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Qutining ichki hajmi. Kirish qiymatlari (har biri alohida qatorda):\n2\n3\n4\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nprint(a*b*c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n24",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-029",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c7"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 3, 3, 1\nprint(a//b)",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-030",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c8"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "+  -  *  /  //  %  ** va ularning amaliy qoʻllanishi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(-a%b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "Xato"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-031",
+      "topic": "3.1",
+      "concepts": [
+        "3.1.c7",
+        "3.1.c8"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Tangalar boʻyicha qaytim. Kirish qiymatlari (har biri alohida qatorda):\n347\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "a=int(input())\nprint(a//100,a%100//10,a%10)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: '3'."
+        },
+        {
+          "id": "B",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 2 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n3 4 7",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-032",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c9",
+        "3.2.c14",
+        "3.2.c16"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "hard",
+      "question": "Qadoq va ustama hisobi. Kirish qiymatlari (har biri alohida qatorda):\n7\n3\n5\nNatija quyidagiga aynan tengmi?\n22!",
+      "code": "n=int(input())\nk=int(input())\np=int(input())\nold=n\nn+=k-1\nn//=k\nn*=p\nn+=old\nprint(n)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n22",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-033",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Natijaning oxirgi qatorini yozing.",
+      "code": "x = 2\nx **= 3\nprint(x)",
+      "options": [],
+      "answer": [
+        "8"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\n8",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-034",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c9",
+        "3.2.c16"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Natija quyidagiga aynan tengmi?\n2",
+      "code": "a, b, c = 3, 3, 1\na -=a//b\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-035",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\na **=c\nprint(a)",
+      "options": [],
+      "answer": [
+        "343"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n343",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-036",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "jami = 0\nfor narx in [12000, 4500, 8000]:\n    jami += narx\nprint(\"Jami:\", jami)",
+      "options": [],
+      "answer": [
+        "Jami: 24500"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\nJami: 24500",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-037",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c16"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Topshirilgan nusxalar. Kirish qiymatlari (har biri alohida qatorda):\n7\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "reja=int(input())\nberildi=int(input())\nreja-=berildi\nprint(reja)",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\n4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-038",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "x = 17\nx %= 5\nprint(x)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-039",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c14"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\na *=b\nprint(a)",
+      "options": [],
+      "answer": [
+        "9"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-040",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c14"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "s = \"ab\"\ns *= 3\nprint(s)",
+      "options": [
+        {
+          "id": "A",
+          "text": "bababa"
+        },
+        {
+          "id": "B",
+          "text": "ababab"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "ABABAB"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\nababab",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-041",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c14"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Partiya hajmi. Kirish qiymatlari (har biri alohida qatorda):\n5\n4\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "quti=int(input())\ndona=int(input())\nquti*=dona\nprint(quti)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "02"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\n20",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-042",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c16"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\na -=c\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "-1"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n-1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-043",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\na +=b\nprint(a)",
+      "options": [],
+      "answer": [
+        "18"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n18",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-044",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c16"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Toʻlov va qaytim ketma-ketligi. Kirish qiymatlari (har biri alohida qatorda):\n2\n8\n4\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "balans=int(input())\nkirim=int(input())\nchiqim=int(input())\nbalans+=kirim\nbalans-=chiqim\nprint(balans)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: '6'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\n6",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-045",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c9"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 7, 2, 3\na //=c\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "B",
+          "text": "Birinchi chiqarilgan belgi: '2'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-046",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Kirimdan keyingi qoldiq. Kirish qiymatlari (har biri alohida qatorda):\n9\n3\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "bor=int(input())\nyuk=int(input())\nbor+=yuk\nprint(bor)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: '1'."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\n12",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-047",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c9"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "Butun oʻramlarga oʻtish. Kirish qiymatlari (har biri alohida qatorda):\n14\n4\nNatija quyidagiga aynan tengmi?\n3!",
+      "code": "n=int(input())\nsigim=int(input())\nn//=sigim\nprint(n)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-048",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c14"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Bosqichlar orasidagi nusxa. Kirish qiymatlari (har biri alohida qatorda):\n2\n-5\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\na+=b\nmid=a\na*=a\nprint(f\"{mid}/{a}\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "9/3-"
+        },
+        {
+          "id": "D",
+          "text": "-3/9"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "f-satr avval qavs ichidagi ifodani hisoblaydi, so‘ng natijani ko‘rsatilgan shaklda chiqaradi.\nNatija:\n-3/9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-049",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c9"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 1, 5, 2\na //=b+c\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: '0'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-050",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 7, 2, 3\na %=b\nprint(a)",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-051",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c14"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\na *=b+c\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n12",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-052",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\na +=b\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-053",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 3, 3, 1\na +=b\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Birinchi chiqarilgan belgi: '6'."
+        },
+        {
+          "id": "D",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n6",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-054",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\na %=b\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xato"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-055",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c9"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\na //=c\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "Xato"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-056",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c9"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "=  +=  -=  *=  /=  //=  %=  **=. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 7, 2, 3\na //=b+c\nprint(a)",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-057",
+      "topic": "3.2",
+      "concepts": [
+        "3.2.c1",
+        "3.2.c2",
+        "3.2.c3",
+        "3.2.c14",
+        "3.2.c16"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Toʻrtta qadamli yo‘l kodi. Kirish qiymatlari (har biri alohida qatorda):\n4\n2\nNatijaning oxirgi qatorini yozing.",
+      "code": "n=int(input())\nd=int(input())\nn+=d\nn*=3\nn-=1\nn%=10\nprint(n)",
+      "options": [],
+      "answer": [
+        "7"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n7",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-058",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c4",
+        "3.3.c6",
+        "3.3.c10"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "ball = 85\nprint(ball >= 60)\nprint(ball == 100)\nprint(ball != 0)",
+      "options": [
+        {
+          "id": "A",
+          "text": "true\nfalse\ntrue"
+        },
+        {
+          "id": "B",
+          "text": "TRUE\nFALSE\nTRUE"
+        },
+        {
+          "id": "C",
+          "text": "True\nFalse\nTrue"
+        },
+        {
+          "id": "D",
+          "text": "eurT\neslaF\neurT"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue\nFalse\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-059",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c7"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Kasrni aniq solishtirish. Kirish qiymatlari (har biri alohida qatorda):\n1\n3\n2\n5\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nd=int(input())\nprint(a*d<c*b)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-060",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c4"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(a+b==b+a)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-061",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c4"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(a==b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "FALSE"
+        },
+        {
+          "id": "B",
+          "text": "eslaF"
+        },
+        {
+          "id": "C",
+          "text": "false"
+        },
+        {
+          "id": "D",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-062",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c10"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "Yetishmagan chipta. Kirish qiymatlari (har biri alohida qatorda):\n6\n3\nNatija quyidagiga aynan tengmi?\nFalse",
+      "code": "n=int(input())\nk=int(input())\nprint(n%k!=0)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-063",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c4"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(\"abc\" == \"ABC\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "eslaF"
+        },
+        {
+          "id": "B",
+          "text": "false"
+        },
+        {
+          "id": "C",
+          "text": "False"
+        },
+        {
+          "id": "D",
+          "text": "FALSE"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-064",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c6"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "Quvvatning minimal darajasi. Kirish qiymatlari (har biri alohida qatorda):\n20\nNatijaning oxirgi qatorini yozing.",
+      "code": "zaryad=int(input())\nprint(zaryad>=20)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-065",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c4"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "Bir xil uzunlikdagi etiketkalar. Kirish qiymatlari (har biri alohida qatorda):\nab\nCD\nNatijaning oxirgi qatorini yozing.",
+      "code": "a=input()\nb=input()\nprint(len(a)==len(b))",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-066",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c7"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Qadoq va dona narxi. Kirish qiymatlari (har biri alohida qatorda):\n9\n3\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "paket=int(input())\ndona=int(input())\nk=int(input())\nprint(paket<dona*k)",
+      "options": [
+        {
+          "id": "A",
+          "text": "FALSE"
+        },
+        {
+          "id": "B",
+          "text": "eslaF"
+        },
+        {
+          "id": "C",
+          "text": "false"
+        },
+        {
+          "id": "D",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-067",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c10"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a//b!=c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "False"
+        },
+        {
+          "id": "B",
+          "text": "eslaF"
+        },
+        {
+          "id": "C",
+          "text": "false"
+        },
+        {
+          "id": "D",
+          "text": "FALSE"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-068",
+      "topic": "3.3",
+      "concepts": [],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Matn uchun chegaralangan joy. Kirish qiymatlari (har biri alohida qatorda):\nabc\n3\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "s=input()\nen=int(input())\nprint(len(s)>en)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: 'F'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-069",
+      "topic": "3.3",
+      "concepts": [],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Sutkaning ikkita payti. Kirish qiymatlari (har biri alohida qatorda):\n7\n60\n8\n0\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "h=int(input())\nm=int(input())\nh2=int(input())\nm2=int(input())\nprint(60*h+m>60*h2+m2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "FALSE"
+        },
+        {
+          "id": "B",
+          "text": "eslaF"
+        },
+        {
+          "id": "C",
+          "text": "False"
+        },
+        {
+          "id": "D",
+          "text": "false"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-070",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c10"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a!=c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "true"
+        },
+        {
+          "id": "B",
+          "text": "True"
+        },
+        {
+          "id": "C",
+          "text": "eurT"
+        },
+        {
+          "id": "D",
+          "text": "TRUE"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-071",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c4"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a+b==b+a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "eurT"
+        },
+        {
+          "id": "B",
+          "text": "TRUE"
+        },
+        {
+          "id": "C",
+          "text": "True"
+        },
+        {
+          "id": "D",
+          "text": "true"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-072",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c6"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Oʻrtacha oldingi chegaraga yetdimi. Kirish qiymatlari (har biri alohida qatorda):\n2\n3\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nlimit=int(input())\nprint(a+b>=2*limit)",
+      "options": [
+        {
+          "id": "A",
+          "text": "eslaF"
+        },
+        {
+          "id": "B",
+          "text": "false"
+        },
+        {
+          "id": "C",
+          "text": "FALSE"
+        },
+        {
+          "id": "D",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-073",
+      "topic": "3.3",
+      "concepts": [
+        "3.3.c7"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Qadoqlash usullarini solishtirish. Kirish qiymatlari (har biri alohida qatorda):\n8\n4\n3\nNatijaning oxirgi qatorini yozing.",
+      "code": "n=int(input())\nk=int(input())\nj=int(input())\nprint((n+k-1)//k<(n+j-1)//j)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-074",
+      "topic": "3.3",
+      "concepts": [],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "==  !=  <  >  <=  >= — sonlar va satrlarni solishtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(a>b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "true"
+        },
+        {
+          "id": "B",
+          "text": "TRUE"
+        },
+        {
+          "id": "C",
+          "text": "eurT"
+        },
+        {
+          "id": "D",
+          "text": "True"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-075",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c1",
+        "3.4.c14",
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "and, or, not — shartlarni birlashtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "yosh = 20\nguvohnoma = True\nprint(yosh >= 18 and guvohnoma)\nprint(yosh < 12 or yosh > 65)\nprint(not guvohnoma)",
+      "options": [],
+      "answer": [
+        "True\nFalse\nFalse"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue\nFalse\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-076",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c1"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "and, or, not — shartlarni birlashtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "x = 15\nprint(x > 10 and x < 20)",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "TRUE"
+        },
+        {
+          "id": "C",
+          "text": "true"
+        },
+        {
+          "id": "D",
+          "text": "eurT"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-077",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c14"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "and, or, not — shartlarni birlashtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(not 5 > 3)",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-078",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "and, or, not — shartlarni birlashtirish. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 14, 4, 2\nprint(a<b or b>c)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-079",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c1",
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "and, or, not — shartlarni birlashtirish. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "print(True or False and False)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: 'T'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "and  avval bajariladi:  False and False = False , keyin  True or False = True .",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-080",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c1",
+        "3.4.c14"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "and, or, not — shartlarni birlashtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(not (True and not False))",
+      "options": [
+        {
+          "id": "A",
+          "text": "FALSE"
+        },
+        {
+          "id": "B",
+          "text": "eslaF"
+        },
+        {
+          "id": "C",
+          "text": "false"
+        },
+        {
+          "id": "D",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "print qavs ichidagi qiymatni matn ko‘rinishida chiqaradi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-081",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "and, or, not — shartlarni birlashtirish. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 14, 4, 2\nprint(a%b==0 or a%c==0)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-082",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c1",
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Bir vaqtda yetarli ikkita zaxira. Kirish qiymatlari (har biri alohida qatorda):\n3\n4\n6\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\ntalab=int(input())\nprint(talab>0 and (a>=talab or b>=talab))",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-083",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "and, or, not — shartlarni birlashtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a<b or b>c)",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-084",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c1",
+        "3.4.c14"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "and, or, not — shartlarni birlashtirish. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 7, 2, 3\nprint(not (a<b and b<c))",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-085",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c1",
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "and, or, not — shartlarni birlashtirish. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 1, 5, 2\nprint(a and b or c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Birinchi chiqarilgan belgi: '5'."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n5",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-086",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c15"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "and, or, not — shartlarni birlashtirish. Kirish qiymatlari (har biri alohida qatorda):\n12\n8\n2\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "yosh = int(input())\ntalaba = input() == \"True\"\nchegirma = yosh < 18 or talaba\nprint(\"Chegirma bor:\", chegirma)",
+      "options": [],
+      "answer": [
+        "Chegirma bor: True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nChegirma bor: True",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-087",
+      "topic": "3.4",
+      "concepts": [
+        "3.4.c14"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "and, or, not — shartlarni birlashtirish. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(not a==b)",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-088",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c10",
+        "3.5.c15"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Bir xil obyektmi? Ichida bormi?. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(\"a\" in \"salom\")\nprint(3 in [1, 2, 3])\nprint(\"Ali\" not in [\"Vali\", \"Gani\"])",
+      "options": [
+        {
+          "id": "A",
+          "text": "eurT\neurT\neurT"
+        },
+        {
+          "id": "B",
+          "text": "TRUE\nTRUE\nTRUE"
+        },
+        {
+          "id": "C",
+          "text": "true\ntrue\ntrue"
+        },
+        {
+          "id": "D",
+          "text": "True\nTrue\nTrue"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue\nTrue\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-089",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c11"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Bir xil obyektmi? Ichida bormi?. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "natija = None\nif natija is None:\n    print(\"Hali natija yoʻq\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: 'H'."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 2 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nHali natija yoʻq",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-090",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c10"
+      ],
+      "part": 1,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Bir xil obyektmi? Ichida bormi?. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 1, 5, 2\nprint(a+b in [a,b,c])",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-091",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c10"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Bir xil obyektmi? Ichida bormi?. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 3, 3, 1\nprint(a+b in [a,b,c])",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Birinchi chiqarilgan belgi: 'F'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-092",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c15"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "Bir xil obyektmi? Ichida bormi?. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint('a' not in 'Atlas')",
+      "options": [
+        {
+          "id": "A",
+          "text": "FALSE"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        },
+        {
+          "id": "C",
+          "text": "false"
+        },
+        {
+          "id": "D",
+          "text": "eslaF"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-093",
+      "topic": "3.5",
+      "concepts": [],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "Bir xil obyektmi? Ichida bormi?. Natija quyidagiga aynan tengmi?\n[1, 2, 3]",
+      "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Metod nuqtadan oldingi qiymatga qo‘llanadi. Ketma-ket chaqiruvda keyingi metod avvalgi natija bilan ishlaydi.\nNatija:\n[1, 2, 3]",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-094",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c10"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Bir xil obyektmi? Ichida bormi?. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(a in [b,c])",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-095",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c15"
+      ],
+      "part": 1,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "Bir xil obyektmi? Ichida bormi?. Natija quyidagiga aynan tengmi?\nFalse!",
+      "code": "a, b, c = 7, 2, 3\nprint(a%b not in [0,1])",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-096",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c15"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Bir xil obyektmi? Ichida bormi?. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "print(\"A\" not in \"abc\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: 'T'."
+        },
+        {
+          "id": "B",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 2 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-097",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c10"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Bir xil obyektmi? Ichida bormi?. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a in [b,c])",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-098",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c11"
+      ],
+      "part": 1,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Bir xil obyektmi? Ichida bormi?. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint([a] is [a])",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-099",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c11"
+      ],
+      "part": 1,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Bir xil obyektmi? Ichida bormi?. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 7, 2, 3\nprint(None is None)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: 'T'."
+        },
+        {
+          "id": "B",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-1-100",
+      "topic": "3.5",
+      "concepts": [
+        "3.5.c10"
+      ],
+      "part": 1,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Bir xil obyektmi? Ichida bormi?. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(a in [b,c])",
+      "options": [
+        {
+          "id": "A",
+          "text": "false"
+        },
+        {
+          "id": "B",
+          "text": "eslaF"
+        },
+        {
+          "id": "C",
+          "text": "False"
+        },
+        {
+          "id": "D",
+          "text": "FALSE"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-001",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4",
+        "3.6.c5",
+        "3.6.c6",
+        "3.6.c13",
+        "3.6.c15",
+        "3.6.c19"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b = 12, 10      # 1100 va 1010\nprint(a & b)       # 1000\nprint(a | b)       # 1110\nprint(a ^ b)       # 0110\nprint(~a)\nprint(a << 2, a >> 2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 84\n31-\n6\n41\n8"
+        },
+        {
+          "id": "B",
+          "text": "8\n14\n6\n-13\n48 3"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n8\n14\n6\n-13\n48 3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-002",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c5",
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint((a<<1)|1)",
+      "options": [],
+      "answer": [
+        "15"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n15",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-003",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4",
+        "3.6.c19"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint((a>>c)&1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "Xato"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-004",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(a&b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "Xato"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-005",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c6",
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(a ^ (1<<c))",
+      "options": [],
+      "answer": [
+        "10"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n10",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-006",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c15",
+        "3.6.c19"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Aniqlikni qisqartirish. Kirish qiymatlari (har biri alohida qatorda):\n5\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint((a>>b)<<b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "Xato"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-007",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(a&b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-008",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c5",
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Past razryadlarni toʻldirish. Kirish qiymatlari (har biri alohida qatorda):\n5\n3\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "a=int(input())\nb=int(input())\nprint(a | ((1<<b)-1))",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Birinchi chiqarilgan belgi: '7'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n7",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-009",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c5"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Ikki pult buyruqlari. Kirish qiymatlari (har biri alohida qatorda):\n5\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint(a | b)",
+      "options": [],
+      "answer": [
+        "7"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n7",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-010",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c19"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Past aniqlikdagi namuna. Kirish qiymatlari (har biri alohida qatorda):\n5\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint(a>>b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xato"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-011",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Registrni kengaytirish. Kirish qiymatlari (har biri alohida qatorda):\n5\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint(a<<b)",
+      "options": [],
+      "answer": [
+        "40"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n40",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-012",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c19"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 7, 2, 3\nprint(a>>c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: '0'."
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-013",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c6",
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Kalit holatini almashtirish. Kirish qiymatlari (har biri alohida qatorda):\n5\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint(a ^ (1<<b))",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "31"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n13",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-014",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4",
+        "3.6.c19"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint((a>>c)&1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xato"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-015",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4",
+        "3.6.c13"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Yangilanishda qoʻshilgan bitlar. Kirish qiymatlari (har biri alohida qatorda):\n5\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint(b & ~a)",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-016",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 1, 5, 2\nprint(a<<c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Birinchi chiqarilgan belgi: '4'."
+        },
+        {
+          "id": "D",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-017",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c5"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a|b)",
+      "options": [],
+      "answer": [
+        "7"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n7",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-018",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 7, 2, 3\nprint((a&b)==b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "B",
+          "text": "Birinchi chiqarilgan belgi: 'T'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-019",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c5",
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint((a<<1)|1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-020",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c13"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(~a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "-15"
+        },
+        {
+          "id": "B",
+          "text": "51-"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n-15",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-021",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4",
+        "3.6.c19"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint((a>>c)&1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xato"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-022",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c13"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(~a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "4-"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "-4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n-4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-023",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c5",
+        "3.6.c15"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 3, 3, 1\nprint(a|1<<c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: '3'."
+        },
+        {
+          "id": "B",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-024",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c6"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Natija quyidagiga aynan tengmi?\n10!",
+      "code": "a, b, c = 14, 4, 2\nprint(a^b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n10",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-025",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c4"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(a&b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-026",
+      "topic": "3.6",
+      "concepts": [
+        "3.6.c6"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "&  |  ^  ~  <<  >> — sonlar ichidagi bitlar bilan ishlash. Natijaning oxirgi qatorini yozing.",
+      "code": "sonlar = [4, 1, 2, 1, 2]\nx = 0\nfor n in sonlar:\n    x ^= n\nprint(\"Juftsiz son:\", x)",
+      "options": [],
+      "answer": [
+        "Juftsiz son: 4"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\nJuftsiz son: 4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-027",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c5",
+        "3.7.c8",
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Oylik bonus tanlovi. Kirish qiymatlari (har biri alohida qatorda):\n5\n5\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "reja=int(input())\nhaq=int(input())\nprint(2*(haq-reja) if haq>reja else 1 if haq==reja else 0)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "Xato"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-028",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c5",
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Bir qatorli shart: A if shart else B. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(b if a%b==0 else c)",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-029",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c8",
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "hard",
+      "question": "Bir qatorli shart: A if shart else B. Natija quyidagiga aynan tengmi?\n1!",
+      "code": "a, b, c = 14, 4, 2\nprint(1 if a>0 else -1 if a<0 else 0)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-030",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Guruhdagi juftlar soni. Kirish qiymatlari (har biri alohida qatorda):\n5\n4\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint((a if a>=b else b)//2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-031",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Bir qatorli shart: A if shart else B. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 3, 3, 1\nprint(a+b if b<c else a+c)",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-032",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c5",
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "Bir qatorli shart: A if shart else B. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 3, 3, 1\nprint(b if a%b==0 else c)",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-033",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "Bir qatorli shart: A if shart else B. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 14, 4, 2\nprint((a if a<b else b)*c)",
+      "options": [],
+      "answer": [
+        "8"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n8",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-034",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "Bir qatorli shart: A if shart else B. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "s = \"\"\nprint(s if s else \"boʻsh\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "hsʻob"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "BOʻSH"
+        },
+        {
+          "id": "D",
+          "text": "boʻsh"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\nboʻsh",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-035",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c8",
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Teng kuchli ikki qurilma. Kirish qiymatlari (har biri alohida qatorda):\n4\n4\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint(\"A\" if a>b else \"B\" if b>a else \"AB\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "BA"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "ab"
+        },
+        {
+          "id": "D",
+          "text": "AB"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nAB",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-036",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Bir qatorli shart: A if shart else B. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 14, 4, 2\nprint(a+b if b<c else a+c)",
+      "options": [],
+      "answer": [
+        "16"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n16",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-037",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "Chegirmani tanlash. Kirish qiymatlari (har biri alohida qatorda):\n10\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "son=int(input())\nprint(5 if son>=10 else 0)",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\n5",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-038",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c5",
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Bir qatorli shart: A if shart else B. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(b if a%b==0 else c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-039",
+      "topic": "3.7",
+      "concepts": [
+        "3.7.c11"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "Yoʻnalishni oʻzgartirish kaliti. Kirish qiymatlari (har biri alohida qatorda):\n-2\n1\nNatijaning oxirgi qatorini yozing.",
+      "code": "x=int(input())\nt=int(input())\nprint(-x if t else x)",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\n2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-040",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14",
+        "3.8.c16",
+        "3.8.c17"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(2 + 3 * 4)\nprint((2 + 3) * 4)\nprint(10 - 4 - 3)\nprint(2 ** 3 ** 2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "14\n20\n3\n512"
+        },
+        {
+          "id": "D",
+          "text": "215\n3\n02\n41"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n14\n20\n3\n512",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-041",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c8",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(20 / 4 * 2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.01"
+        },
+        {
+          "id": "B",
+          "text": "10.0"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n10.0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-042",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c16",
+        "3.8.c19"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Manfiy kvadrat ogʻish. Kirish qiymatlari (har biri alohida qatorda):\n-3\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "x=int(input())\nprint(-(x**2))",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Birinchi chiqarilgan belgi: '-'."
+        },
+        {
+          "id": "D",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n-9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-043",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Natija quyidagiga aynan tengmi?\n6",
+      "code": "a, b, c = 3, 3, 1\nprint((a+b)*c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n6",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-044",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Guruhdagi oxirgi katak. Kirish qiymatlari (har biri alohida qatorda):\n2\n4\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "qator=int(input())\neni=int(input())\nsiljish=int(input())\nprint((qator*eni+siljish)%7)",
+      "options": [
+        {
+          "id": "A",
+          "text": "None"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n4",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-045",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 7, 2, 3\nprint(a+b*c)",
+      "options": [],
+      "answer": [
+        "13"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n13",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-046",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Boʻlingan partiyalar. Kirish qiymatlari (har biri alohida qatorda):\n3\n3\n4\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nk=int(input())\nprint(a//k+b//k)",
+      "options": [],
+      "answer": [
+        "0"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-047",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Tomon va ramka xarajati. Kirish qiymatlari (har biri alohida qatorda):\n2\n5\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nk=int(input())\nprint(2*(a+b)*k)",
+      "options": [
+        {
+          "id": "A",
+          "text": "42"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n42",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-048",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c16"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 3, 3, 1\nprint((a**c)**2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "C",
+          "text": "Birinchi chiqarilgan belgi: '9'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-049",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14",
+        "3.8.c17"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "hard",
+      "question": "Parvoz jadvali va qoldiq. Kirish qiymatlari (har biri alohida qatorda):\n7\n1\n2\nNatija quyidagiga aynan tengmi?\n11",
+      "code": "tezlik=int(input())\nmasofa=int(input())\nkutish=int(input())\nprint((masofa*60+tezlik-1)//tezlik+kutish)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n11",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-050",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(2 + 3 * 4)",
+      "options": [],
+      "answer": [
+        "14"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n14",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-051",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Toʻliq qatlam va boʻyoq. Kirish qiymatlari (har biri alohida qatorda):\n11\n4\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "n=int(input())\nk=int(input())\nnarx=int(input())\nprint((n//k)*narx)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n6",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-052",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Aralash vaqtlar. Kirish qiymatlari (har biri alohida qatorda):\n0\n0\n-1\nNatijaning oxirgi qatorini yozing.",
+      "code": "h=int(input())\nm=int(input())\nd=int(input())\nprint((h*60+m+d)%(24*60))",
+      "options": [],
+      "answer": [
+        "1439"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n1439",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-053",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Savdo ustuvorligi. Kirish qiymatlari (har biri alohida qatorda):\n2\n3\n4\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nprint(a+b*c)",
+      "options": [],
+      "answer": [
+        "14"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n14",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-054",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c16"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a**c**2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "70635304"
+        },
+        {
+          "id": "B",
+          "text": "40353607"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n40353607",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-055",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "hard",
+      "question": "Aralash sonni kasrga. Kirish qiymatlari (har biri alohida qatorda):\n2\n3\n5\nNatija quyidagiga aynan tengmi?\n13!",
+      "code": "butun=int(input())\nsurat=int(input())\nmaxraj=int(input())\nprint(butun*maxraj+surat)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n13",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-056",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c17"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(a-b+c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "-2"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "2-"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n-2",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-057",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c17"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(10 - 4 - 3)",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n3",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-058",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c8",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 14, 4, 2\nprint(a/(b*c))",
+      "options": [],
+      "answer": [
+        "1.75"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1.75",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-059",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Kesilgan foizni topish. Kirish qiymatlari (har biri alohida qatorda):\n75\n10\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "narx=int(input())\nfoiz=int(input())\nprint(narx*foiz//100)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n7",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-060",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "x = 7\nprint(x + 1 > 5 and x % 2 == 1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "eurT"
+        },
+        {
+          "id": "B",
+          "text": "TRUE"
+        },
+        {
+          "id": "C",
+          "text": "true"
+        },
+        {
+          "id": "D",
+          "text": "True"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-061",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c8",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 3, 3, 1\nprint(a/b*c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: '1'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n1.0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-062",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c14"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint((a+b)*c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n27",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-063",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c16",
+        "3.8.c17"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Farqning kvadrati. Kirish qiymatlari (har biri alohida qatorda):\n2\n5\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "a=int(input())\nb=int(input())\nprint((a-b)**2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Birinchi chiqarilgan belgi: '9'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Python avval qavs ichidagi ifodalarni, keyin amallarni ularning ustuvorligi bo‘yicha hisoblaydi.\nNatija:\n9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-064",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c16",
+        "3.8.c19"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Qaysi amal birinchi bajariladi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 1, 5, 2\nprint(-a**c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Birinchi chiqarilgan belgi: '-'."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n-1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-065",
+      "topic": "3.8",
+      "concepts": [
+        "3.8.c1",
+        "3.8.c17"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Qaysi amal birinchi bajariladi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 14, 4, 2\nprint(a-(b+c))",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n8",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-066",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c4",
+        "3.9.c7",
+        "3.9.c9"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Natijaning oxirgi qatorini yozing.",
+      "code": "a = b = c = 7\nprint(a == b == c)\nx, y, z = 1, 5, 3\nprint(x < y > z)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-067",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Narxlar barqaror oʻsishi. Kirish qiymatlari (har biri alohida qatorda):\n4\n4\n5\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nprint(a<=b<=c)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-068",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c4",
+        "3.9.c9"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 1, 5, 2\nprint(a==b<c)",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-069",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c7",
+        "3.9.c9"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Natija quyidagiga aynan tengmi?\nFalse!",
+      "code": "a, b, c = 3, 3, 1\nprint(a>b<c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-070",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c4",
+        "3.9.c9"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Natija quyidagiga aynan tengmi?\nFalse!",
+      "code": "a, b, c = 7, 2, 3\nprint(a==b<c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-071",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a!=b!=c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "TRUE"
+        },
+        {
+          "id": "C",
+          "text": "eurT"
+        },
+        {
+          "id": "D",
+          "text": "true"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-072",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c9",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "easy",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "soat = 14\nprint(\"Ish vaqti:\", 9 <= soat < 18)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ish vaqti: True"
+        },
+        {
+          "id": "B",
+          "text": "eurT :itqav hsI"
+        },
+        {
+          "id": "C",
+          "text": "ish vaqti: true"
+        },
+        {
+          "id": "D",
+          "text": "ISH VAQTI: TRUE"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nIsh vaqti: True",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-073",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c9",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Natija quyidagiga aynan tengmi?\nTrue!",
+      "code": "a, b, c = 14, 4, 2\nprint(0<=a%b<b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-074",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c9",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Yuk koʻtarish sinovi. Kirish qiymatlari (har biri alohida qatorda):\n5\n0\n5\nNatijaning oxirgi qatorini yozing.",
+      "code": "bosh=int(input())\nyuk=int(input())\neng=int(input())\nprint(bosh<bosh+yuk<=eng)",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-075",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "question": "Ikkita kesimning ichma-ichligi. Kirish qiymatlari (har biri alohida qatorda):\n1\n8\n2\n8\nNatijaning oxirgi qatorini yozing.",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nd=int(input())\nprint(a<=c<=d<=b)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-076",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c9"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "x = 5\nprint(1 < x < 10)\nprint(10 < x < 20)",
+      "options": [
+        {
+          "id": "A",
+          "text": "true\nfalse"
+        },
+        {
+          "id": "B",
+          "text": "TRUE\nFALSE"
+        },
+        {
+          "id": "C",
+          "text": "True\nFalse"
+        },
+        {
+          "id": "D",
+          "text": "eslaF\neurT"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-077",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c9",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "y = 18\nprint(18 <= y < 25)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-078",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c7",
+        "3.9.c9"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Chuqur nuqta. Kirish qiymatlari (har biri alohida qatorda):\n5\n2\n3\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nprint(a>b<c)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-079",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c4",
+        "3.9.c7"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 3, 3, 1\nprint(a>b==c)",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-080",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c9",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Poyezdni kutish oynasi. Kirish qiymatlari (har biri alohida qatorda):\n5\n10\n10\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "kelish=int(input())\nchiqish=int(input())\nhozir=int(input())\nprint(kelish<=hozir<chiqish)",
+      "options": [],
+      "answer": [
+        "False"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-081",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Yopiq saqlash oraligʻi. Kirish qiymatlari (har biri alohida qatorda):\n8\nNatijaga mos ikkita tavsifni belgilang.",
+      "code": "x=int(input())\nprint(2<=x<=8)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: 'T'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-082",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "Ikki yonma-yon almashinuv. Kirish qiymatlari (har biri alohida qatorda):\nA\nB\nA\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=input()\nb=input()\nc=input()\nprint(a!=b!=c)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-083",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c4",
+        "3.9.c7"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 7, 2, 3\nprint(a>b==c)",
+      "options": [
+        {
+          "id": "A",
+          "text": "false"
+        },
+        {
+          "id": "B",
+          "text": "eslaF"
+        },
+        {
+          "id": "C",
+          "text": "FALSE"
+        },
+        {
+          "id": "D",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-084",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c7"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(a>b>c+1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "false"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        },
+        {
+          "id": "C",
+          "text": "FALSE"
+        },
+        {
+          "id": "D",
+          "text": "eslaF"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-085",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c7",
+        "3.9.c9"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "hard",
+      "question": "Choʻqqi o‘lchovi. Kirish qiymatlari (har biri alohida qatorda):\n2\n6\n1\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nc=int(input())\nprint(a<b>c)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-086",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c7"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "medium",
+      "question": "1 < x < 10 — Pythonning chiroyli imkoniyati. Natija quyidagiga aynan tengmi?\nFalse",
+      "code": "a, b, c = 7, 2, 3\nprint(a>b>c+1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\nFalse",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-087",
+      "topic": "3.9",
+      "concepts": [
+        "3.9.c2",
+        "3.9.c9",
+        "3.9.c10"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "easy",
+      "question": "Toʻlovdan keyingi guruh. Kirish qiymatlari (har biri alohida qatorda):\n20\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "x=int(input())\nprint(10<x<=20)",
+      "options": [],
+      "answer": [
+        "True"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-088",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Xavfsiz soʻz boshi. Kirish qiymatlari (har biri alohida qatorda):\n Ali\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "s=input()\nwords=s.split()\nprint((words and words[0][0]) or \"-\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "a"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Metod nuqtadan oldingi qiymatga qo‘llanadi. Ketma-ket chaqiruvda keyingi metod avvalgi natija bilan ishlaydi.\nNatija:\nA",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-089",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4"
+      ],
+      "part": 2,
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "and / or natijani qanday tez hisoblaydi. Natija quyidagiga aynan tengmi?\n9!",
+      "code": "print(5 and 9)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rost"
+        },
+        {
+          "id": "B",
+          "text": "Yolg‘on"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "print qavs ichidagi qiymatni matn ko‘rinishida chiqaradi.\nNatija:\n9",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-090",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "and / or natijani qanday tez hisoblaydi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "print(0 or 5)\nprint(\"\" or \"Mehmon\")\nprint(3 and 7)\nprint(0 and 7)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0\n7\nnomheM\n5"
+        },
+        {
+          "id": "B",
+          "text": "5\nmehmon\n7\n0"
+        },
+        {
+          "id": "C",
+          "text": "5\nMEHMON\n7\n0"
+        },
+        {
+          "id": "D",
+          "text": "5\nMehmon\n7\n0"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "print qavs ichidagi qiymatni matn ko‘rinishida chiqaradi.\nNatija:\n5\nMehmon\n7\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-091",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "and / or natijani qanday tez hisoblaydi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 7, 2, 3\nprint(a<b or a%b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Birinchi chiqarilgan belgi: '1'."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-092",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "and / or natijani qanday tez hisoblaydi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 1, 5, 2\nprint(a<b or a%b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "B",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "C",
+          "text": "Birinchi chiqarilgan belgi: 'T'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 2 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "% bo‘lishdan qolgan qoldiqni beradi.\nNatija:\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-093",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "and / or natijani qanday tez hisoblaydi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "a, b, c = 1, 5, 2\nprint(a or a//0)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Birinchi chiqarilgan belgi: '1'."
+        },
+        {
+          "id": "C",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        },
+        {
+          "id": "D",
+          "text": "Chiqish 1 qatordan iborat."
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n1",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-094",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "and / or natijani qanday tez hisoblaydi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "def tekshir(nom, qiymat):\n    print(\"tekshirildi:\", nom)\n    return qiymat\n\nprint(tekshir(\"A\", False) and tekshir(\"B\", True))\nprint(\"---\")\nprint(tekshir(\"A\", True) or tekshir(\"B\", False))",
+      "options": [
+        {
+          "id": "A",
+          "text": "tekshirildi: A\nFalse\n---\ntekshirildi: A\nTrue"
+        },
+        {
+          "id": "B",
+          "text": "tekshirildi: a\nfalse\n---\ntekshirildi: a\ntrue"
+        },
+        {
+          "id": "C",
+          "text": "TEKSHIRILDI: A\nFALSE\n---\nTEKSHIRILDI: A\nTRUE"
+        },
+        {
+          "id": "D",
+          "text": "eurT\nA :idlirihsket\n---\neslaF\nA :idlirihsket"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Funksiya tanasi chaqirilganda bajariladi. Funksiya ichidagi lokal nom shu chaqiruvga tegishli.\nNatija:\ntekshirildi: A\nFalse\n---\ntekshirildi: A\nTrue",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-095",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "Birinchi musbat zaxira. Kirish qiymatlari (har biri alohida qatorda):\n0\n8\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "a=int(input())\nb=int(input())\nprint(a or b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Nom o‘qilganda unga shu paytgacha berilgan eng oxirgi qiymat olinadi.\nNatija:\n8",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-096",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4"
+      ],
+      "part": 2,
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "question": "and / or natijani qanday tez hisoblaydi. Natijaning oxirgi qatorini yozing.",
+      "code": "a, b, c = 1, 5, 2\nprint([] and a)",
+      "options": [],
+      "answer": [
+        "[]"
+      ],
+      "explanation": "Vergul bilan berilgan qiymatlarning tartibi saqlanadi.\nNatija:\n[]",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-097",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "and / or natijani qanday tez hisoblaydi. Natijaga mos ikkita tavsifni belgilang.",
+      "code": "print(0 or 7)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiqish 1 qatordan iborat."
+        },
+        {
+          "id": "B",
+          "text": "Birinchi chiqarilgan belgi: '7'."
+        },
+        {
+          "id": "C",
+          "text": "Chiqish 2 qatordan iborat."
+        },
+        {
+          "id": "D",
+          "text": "Oxirgi chiqarilgan belgi: 'X'."
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "print qavs ichidagi qiymatni matn ko‘rinishida chiqaradi.\nNatija:\n7",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-098",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "medium",
+      "question": "and / or natijani qanday tez hisoblaydi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 1, 5, 2\nprint(b and a//b)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "None"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "Xato"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n0",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-099",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4",
+        "3.10.c15"
+      ],
+      "part": 2,
+      "type": "single_choice",
+      "difficulty": "hard",
+      "question": "Yozuv boshidagi indeks. Kirish qiymatlari (har biri alohida qatorda):\n2ab\nKodni bajarganda ekranda nima chiqadi?",
+      "code": "s=input()\nprint((s and s[0] in \"0123456789\" and int(s[0])<len(s) and s[int(s[0])]) or \"X\")",
+      "options": [
+        {
+          "id": "A",
+          "text": "b"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Taqqoslash natijasi shart bajarilishiga qarab True yoki False bo‘ladi.\nNatija:\nb",
+      "verified_by": "exec"
+    },
+    {
+      "id": "E-2-100",
+      "topic": "3.10",
+      "concepts": [
+        "3.10.c1",
+        "3.10.c4"
+      ],
+      "part": 2,
+      "type": "output",
+      "difficulty": "medium",
+      "question": "and / or natijani qanday tez hisoblaydi. Kodni bajarganda ekranda nima chiqadi?",
+      "code": "a, b, c = 3, 3, 1\nprint(b and a//b)",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": "// bo‘linmani pastki butun qiymatgacha yaxlitlaydi.\nNatija:\n1",
+      "verified_by": "exec"
+    }
+  ],
+  "practical_problems": [
+    {
+      "id": "E-P-01",
+      "unit": 1,
+      "topics": [
+        "3.4"
+      ],
+      "title": "Ichkarida emas",
+      "statement": "Qiymat 0..10 yopiq oraliqdan tashqaridami?  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: x (butun son −100..100).",
+      "input_example": "10\n",
+      "output_example": "False\n",
+      "tests": [
+        {
+          "input": "10\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "99\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "-10\n",
+          "output": "True\n",
+          "hidden": true
+        },
+        {
+          "input": "2\n",
+          "output": "False\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "x=int(input())\nprint(x<0 or x>10)",
+      "points": 5
+    },
+    {
+      "id": "E-P-02",
+      "unit": 1,
+      "topics": [
+        "3.2"
+      ],
+      "title": "Juft bosqichli yigʻim",
+      "statement": "Avval n ni ikki baravar qiling, soʻng k birlik qoʻshing.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: n (butun son 0..100), k (butun son 0..100).",
+      "input_example": "3\n5\n",
+      "output_example": "11\n",
+      "tests": [
+        {
+          "input": "3\n5\n",
+          "output": "11\n",
+          "hidden": false
+        },
+        {
+          "input": "15\n0\n",
+          "output": "30\n",
+          "hidden": false
+        },
+        {
+          "input": "99\n60\n",
+          "output": "258\n",
+          "hidden": true
+        },
+        {
+          "input": "7\n50\n",
+          "output": "64\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "n=int(input())\nk=int(input())\nn*=2\nn+=k\nprint(n)",
+      "points": 5
+    },
+    {
+      "id": "E-P-03",
+      "unit": 1,
+      "topics": [
+        "3.2"
+      ],
+      "title": "Masofani kilometrga oʻtkazish",
+      "statement": "Metrni /= bilan kilometrga aylantiring, uch kasr xonasida chiqaring.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: m (butun son 0..100).",
+      "input_example": "24\n",
+      "output_example": "0.024\n",
+      "tests": [
+        {
+          "input": "24\n",
+          "output": "0.024\n",
+          "hidden": false
+        },
+        {
+          "input": "2\n",
+          "output": "0.002\n",
+          "hidden": false
+        },
+        {
+          "input": "12\n",
+          "output": "0.012\n",
+          "hidden": true
+        },
+        {
+          "input": "60\n",
+          "output": "0.060\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "m=int(input())\nm/=1000\nprint(f\"{m:.3f}\")",
+      "points": 5
+    },
+    {
+      "id": "E-P-04",
+      "unit": 1,
+      "topics": [
+        "3.3"
+      ],
+      "title": "Jurnalga kamida bir yozuv",
+      "statement": "Yozuvlar soni n nolga teng emasligini tekshiring.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: n (butun son 0..100).",
+      "input_example": "3\n",
+      "output_example": "True\n",
+      "tests": [
+        {
+          "input": "3\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "99\n",
+          "output": "True\n",
+          "hidden": true
+        },
+        {
+          "input": "9\n",
+          "output": "True\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "n=int(input())\nprint(n!=0)",
+      "points": 5
+    },
+    {
+      "id": "E-P-05",
+      "unit": 1,
+      "topics": [
+        "3.4"
+      ],
+      "title": "Ogohlantirish chirogʻi",
+      "statement": "Harorat 30 dan yuqori yoki namlik 80 dan yuqori boʻlsa True.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: harorat (butun son −100..100), nam (butun son 0..100).",
+      "input_example": "30\n80\n",
+      "output_example": "False\n",
+      "tests": [
+        {
+          "input": "30\n80\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n100\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "10\n25\n",
+          "output": "False\n",
+          "hidden": true
+        },
+        {
+          "input": "80\n24\n",
+          "output": "True\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "harorat=int(input())\nnam=int(input())\nprint(harorat>30 or nam>80)",
+      "points": 5
+    },
+    {
+      "id": "E-P-06",
+      "unit": 1,
+      "topics": [
+        "3.4"
+      ],
+      "title": "Bandlikni inkor etish",
+      "statement": "band — band oʻrinlar soni. Xonada band oʻrin yoʻq boʻlsa True chiqaring.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: band (butun son 0..100).",
+      "input_example": "1\n",
+      "output_example": "False\n",
+      "tests": [
+        {
+          "input": "1\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "70\n",
+          "output": "False\n",
+          "hidden": true
+        },
+        {
+          "input": "9\n",
+          "output": "False\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "band=int(input())\nprint(not band)",
+      "points": 5
+    },
+    {
+      "id": "E-P-07",
+      "unit": 1,
+      "topics": [
+        "3.2"
+      ],
+      "title": "Yoʻl haqidan oldingi ustama",
+      "statement": "Narxga yuk yigʻimini qoʻshing, keyin k ta qatnovga koʻpaytiring.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: narx (butun son 0..100), yuk (butun son 0..100), k (butun son 1..100).",
+      "input_example": "10\n2\n3\n",
+      "output_example": "36\n",
+      "tests": [
+        {
+          "input": "10\n2\n3\n",
+          "output": "36\n",
+          "hidden": false
+        },
+        {
+          "input": "20\n60\n2\n",
+          "output": "160\n",
+          "hidden": false
+        },
+        {
+          "input": "2\n7\n50\n",
+          "output": "450\n",
+          "hidden": true
+        },
+        {
+          "input": "2\n2\n20\n",
+          "output": "80\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "narx=int(input())\nyuk=int(input())\nk=int(input())\nnarx+=yuk\nnarx*=k\nprint(narx)",
+      "points": 5
+    },
+    {
+      "id": "E-P-08",
+      "unit": 1,
+      "topics": [
+        "3.2"
+      ],
+      "title": "Ishlab chiqarishdagi yaroqsizlar",
+      "statement": "n partiyaning har birida k buyum. Jami buyumning har toʻliq oʻntaligidan bittasi yaroqsiz. Yaroqlilar sonini chiqaring.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: n (butun son 0..100), k (butun son 0..100).",
+      "input_example": "5\n6\n",
+      "output_example": "27\n",
+      "tests": [
+        {
+          "input": "5\n6\n",
+          "output": "27\n",
+          "hidden": false
+        },
+        {
+          "input": "60\n9\n",
+          "output": "486\n",
+          "hidden": false
+        },
+        {
+          "input": "5\n24\n",
+          "output": "108\n",
+          "hidden": true
+        },
+        {
+          "input": "12\n100\n",
+          "output": "1080\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "n=int(input())\nk=int(input())\nn*=k\nn-=n//10\nprint(n)",
+      "points": 5
+    },
+    {
+      "id": "E-P-09",
+      "unit": 1,
+      "topics": [
+        "3.1"
+      ],
+      "title": "Eng yaqin oʻnlikka",
+      "statement": "a musbat yoki nol butun son. Eng yaqin oʻnlikka yaxlitlang; teng masofada katta oʻnlikni tanlang.   Kirish:  Har bir qiymat alohida qatorda: a. Shartda boshqa chegara aytilmasa, qiymatlar 0..10000.   Chiqish:  Bitta butun son.   Mustahkamlanadi:  arifmetik amallar. Faqat shu va oldingi darslar yetarli.",
+      "input_example": "14\n",
+      "output_example": "10\n",
+      "tests": [
+        {
+          "input": "14\n",
+          "output": "10\n",
+          "hidden": false
+        },
+        {
+          "input": "15\n",
+          "output": "20\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n",
+          "output": "0\n",
+          "hidden": true
+        },
+        {
+          "input": "999\n",
+          "output": "1000\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "a=int(input())\nprint((a+5)//10*10)",
+      "points": 5
+    },
+    {
+      "id": "E-P-10",
+      "unit": 1,
+      "topics": [
+        "3.3"
+      ],
+      "title": "Budjetdan keyin qoladigan pul",
+      "statement": "n dona mahsulot sotib olingandan keyin kamida bitta butun birlik qolsa True.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: pul (butun son 0..100), n (butun son 0..100), narx (butun son 0..100).",
+      "input_example": "12\n3\n4\n",
+      "output_example": "False\n",
+      "tests": [
+        {
+          "input": "12\n3\n4\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "7\n9\n0\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "1\n10\n1\n",
+          "output": "False\n",
+          "hidden": true
+        },
+        {
+          "input": "50\n6\n5\n",
+          "output": "True\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "pul=int(input())\nn=int(input())\nnarx=int(input())\nprint(pul>n*narx)",
+      "points": 5
+    },
+    {
+      "id": "E-P-11",
+      "unit": 2,
+      "topics": [
+        "3.6"
+      ],
+      "title": "Ruxsatlar toʻliq yetadimi",
+      "statement": "Ikki qatorda a va b butun sonlari beriladi (0..7 bit indeksini ishlatadigan mashqlarda indeks 0..7, bayt qiymati 0..255). Kichik bit indeksi 0. Natijani chiqaring. b soʻragan barcha bitlar a da bor boʻlsa True chiqaring. Boʻsh talab ham bajariladi.",
+      "input_example": "5\n3\n",
+      "output_example": "False\n",
+      "tests": [
+        {
+          "input": "5\n3\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n0\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "12\n6\n",
+          "output": "False\n",
+          "hidden": true
+        },
+        {
+          "input": "7\n1\n",
+          "output": "True\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "a=int(input())\nb=int(input())\nprint((a&b)==b)",
+      "points": 5
+    },
+    {
+      "id": "E-P-12",
+      "unit": 2,
+      "topics": [
+        "3.6"
+      ],
+      "title": "Farqli tugmalar niqobi",
+      "statement": "Ikki qatorda a va b butun sonlari beriladi (0..7 bit indeksini ishlatadigan mashqlarda indeks 0..7, bayt qiymati 0..255). Kichik bit indeksi 0. Natijani chiqaring. Aynan bitta pultda yoqilgan bitlarni chiqaring.",
+      "input_example": "5\n3\n",
+      "output_example": "6\n",
+      "tests": [
+        {
+          "input": "5\n3\n",
+          "output": "6\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n0\n",
+          "output": "0\n",
+          "hidden": false
+        },
+        {
+          "input": "12\n6\n",
+          "output": "10\n",
+          "hidden": true
+        },
+        {
+          "input": "7\n1\n",
+          "output": "6\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "a=int(input())\nb=int(input())\nprint(a ^ b)",
+      "points": 5
+    },
+    {
+      "id": "E-P-13",
+      "unit": 2,
+      "topics": [
+        "3.10"
+      ],
+      "title": "Qoldiqni tekshirishdan ozod kod",
+      "statement": "n=0 kodi har doim mos. Boshqa kod faqat k musbat va n unga karrali boʻlganda mos.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: n (butun son 0..100), k (butun son 0..100).",
+      "input_example": "0\n0\n",
+      "output_example": "True\n",
+      "tests": [
+        {
+          "input": "0\n0\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "25\n8\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "9\n9\n",
+          "output": "True\n",
+          "hidden": true
+        },
+        {
+          "input": "2\n9\n",
+          "output": "False\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "n=int(input())\nk=int(input())\nprint(n==0 or (k>0 and n%k==0))",
+      "points": 5
+    },
+    {
+      "id": "E-P-14",
+      "unit": 2,
+      "topics": [
+        "3.6"
+      ],
+      "title": "Bitta ruxsatni olib tashlash",
+      "statement": "Ikki qatorda a va b butun sonlari beriladi (0..7 bit indeksini ishlatadigan mashqlarda indeks 0..7, bayt qiymati 0..255). Kichik bit indeksi 0. Natijani chiqaring. a dagi b-indeksli bitni 0 qiling.",
+      "input_example": "5\n3\n",
+      "output_example": "5\n",
+      "tests": [
+        {
+          "input": "5\n3\n",
+          "output": "5\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n0\n",
+          "output": "0\n",
+          "hidden": false
+        },
+        {
+          "input": "12\n6\n",
+          "output": "12\n",
+          "hidden": true
+        },
+        {
+          "input": "7\n1\n",
+          "output": "5\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "a=int(input())\nb=int(input())\nprint(a & ~(1<<b))",
+      "points": 5
+    },
+    {
+      "id": "E-P-15",
+      "unit": 2,
+      "topics": [
+        "3.10"
+      ],
+      "title": "Oʻrtacha ishlab chiqarishni tekshirish",
+      "statement": "Hisobot kunlari soni 0 boʻlsa False. Aks holda bir kunlik oʻrtacha qiymat limitdan qatʼiy oshganmi?  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: jami (butun son 0..100), kun (butun son 0..100), limit (butun son 0..100).",
+      "input_example": "9\n2\n4\n",
+      "output_example": "True\n",
+      "tests": [
+        {
+          "input": "9\n2\n4\n",
+          "output": "True\n",
+          "hidden": false
+        },
+        {
+          "input": "30\n15\n24\n",
+          "output": "False\n",
+          "hidden": false
+        },
+        {
+          "input": "9\n80\n80\n",
+          "output": "False\n",
+          "hidden": true
+        },
+        {
+          "input": "100\n1\n10\n",
+          "output": "True\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "jami=int(input())\nkun=int(input())\nlimit=int(input())\nprint(kun>0 and jami/kun>limit)",
+      "points": 5
+    },
+    {
+      "id": "E-P-16",
+      "unit": 2,
+      "topics": [
+        "3.8"
+      ],
+      "title": "Issiqlik yigʻindisi kvadrati",
+      "statement": "Birinchi ikki haroratning oʻrtachasidan uchinchisini ayiring va farq kvadratini ikki kasr xonali yozing.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: a (butun son −100..100), b (butun son −100..100), c (butun son −100..100).",
+      "input_example": "2\n3\n4\n",
+      "output_example": "2.25\n",
+      "tests": [
+        {
+          "input": "2\n3\n4\n",
+          "output": "2.25\n",
+          "hidden": false
+        },
+        {
+          "input": "5\n80\n-10\n",
+          "output": "2756.25\n",
+          "hidden": false
+        },
+        {
+          "input": "24\n24\n24\n",
+          "output": "0.00\n",
+          "hidden": true
+        },
+        {
+          "input": "99\n-5\n50\n",
+          "output": "9.00\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "a=int(input())\nb=int(input())\nc=int(input())\nprint(f\"{((a+b)/2-c)**2:.2f}\")",
+      "points": 5
+    },
+    {
+      "id": "E-P-17",
+      "unit": 2,
+      "topics": [
+        "3.6"
+      ],
+      "title": "Bayt doirasida inkor",
+      "statement": "Ikki qatorda a va b butun sonlari beriladi (0..7 bit indeksini ishlatadigan mashqlarda indeks 0..7, bayt qiymati 0..255). Kichik bit indeksi 0. Natijani chiqaring. a ning barcha 8 bitini teskarilang, soʻng b niqobi ruxsat bergan bitlarni chiqaring.",
+      "input_example": "5\n3\n",
+      "output_example": "2\n",
+      "tests": [
+        {
+          "input": "5\n3\n",
+          "output": "2\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n0\n",
+          "output": "0\n",
+          "hidden": false
+        },
+        {
+          "input": "12\n6\n",
+          "output": "2\n",
+          "hidden": true
+        },
+        {
+          "input": "7\n1\n",
+          "output": "0\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "a=int(input())\nb=int(input())\nprint((255^a)&b)",
+      "points": 5
+    },
+    {
+      "id": "E-P-18",
+      "unit": 2,
+      "topics": [
+        "3.6"
+      ],
+      "title": "Qoʻshni bit juftlarini almashtirish",
+      "statement": "Ikki qatorda a va b butun sonlari beriladi (0..7 bit indeksini ishlatadigan mashqlarda indeks 0..7, bayt qiymati 0..255). Kichik bit indeksi 0. Natijani chiqaring. a va b birlashmasida har bit juftining joyini almashtiring (0↔1, 2↔3 va hokazo).",
+      "input_example": "5\n3\n",
+      "output_example": "11\n",
+      "tests": [
+        {
+          "input": "5\n3\n",
+          "output": "11\n",
+          "hidden": false
+        },
+        {
+          "input": "0\n0\n",
+          "output": "0\n",
+          "hidden": false
+        },
+        {
+          "input": "12\n6\n",
+          "output": "13\n",
+          "hidden": true
+        },
+        {
+          "input": "7\n1\n",
+          "output": "11\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "a=int(input())\nb=int(input())\nx=a|b\nprint(((x&85)<<1)|((x&170)>>1))",
+      "points": 5
+    },
+    {
+      "id": "E-P-19",
+      "unit": 2,
+      "topics": [
+        "3.8"
+      ],
+      "title": "Yukni boʻlishdan oldin qoʻshish",
+      "statement": "Ikkita joʻnatma birlashtiriladi. Umumiy donadan nechta toʻliq k lik quti chiqadi?  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: n (butun son 0..100), q (butun son 0..100), k (butun son 1..100).",
+      "input_example": "5\n3\n4\n",
+      "output_example": "2\n",
+      "tests": [
+        {
+          "input": "5\n3\n4\n",
+          "output": "2\n",
+          "hidden": false
+        },
+        {
+          "input": "60\n3\n70\n",
+          "output": "0\n",
+          "hidden": false
+        },
+        {
+          "input": "12\n50\n5\n",
+          "output": "12\n",
+          "hidden": true
+        },
+        {
+          "input": "20\n10\n4\n",
+          "output": "7\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "n=int(input())\nq=int(input())\nk=int(input())\nprint((n+q)//k)",
+      "points": 5
+    },
+    {
+      "id": "E-P-20",
+      "unit": 2,
+      "topics": [
+        "3.7"
+      ],
+      "title": "Tezkor buyurtma ustamasi",
+      "statement": "Tezkor buyurtmaga 12 birlik qoʻshing. Oddiy buyurtmada narx oʻzicha qoladi.  Har bir qiymat alohida qatorda, quyidagi tartibda beriladi: narx (butun son 0..100), tez (0 yoki 1).",
+      "input_example": "7\n1\n",
+      "output_example": "19\n",
+      "tests": [
+        {
+          "input": "7\n1\n",
+          "output": "19\n",
+          "hidden": false
+        },
+        {
+          "input": "24\n1\n",
+          "output": "36\n",
+          "hidden": false
+        },
+        {
+          "input": "70\n1\n",
+          "output": "82\n",
+          "hidden": true
+        },
+        {
+          "input": "5\n1\n",
+          "output": "17\n",
+          "hidden": true
+        }
+      ],
+      "reference_solution": "narx=int(input())\ntez=int(input())\nprint(narx+(12 if tez else 0))",
+      "points": 5
+    }
+  ]
+}

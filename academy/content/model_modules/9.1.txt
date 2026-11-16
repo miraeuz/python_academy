@@ -1,0 +1,30 @@
+Moduldan birlik narxi|Birinchi buyurtmaning hisoblangan qiymatini, bo‘sh ro‘yxatda 0 qaytaring.|v[0] if v else 0
+Hisob-kitob lentasi|Har buyurtma qiymatini tartibida qaytaring.|v
+Ombor umumiy smetasi|Buyurtma qiymatlarini jamlang.|sum(v)
+Narx chegarasi moduli|Eng katta buyurtma qiymati yoki None qaytaring.|max(v,default=None)
+Qimmat buyurtmalar|Qiymati kamida 10 bo‘lgan buyurtmalar sonini qaytaring.|sum(y>=10 for y in v)
+To‘lov tasdig‘i|Har bir qiymat noldan kattami, alohida belgilang.|[y>0 for y in v]
+Juft hisob kvitansiyasi|Juft qiymatli buyurtmalarni tartibida bering.|[y for y in v if y%2==0]
+Modulli hisob o‘rtachasi|Qiymatlarning pastga yaxlitlangan o‘rtachasini qaytaring. Kirish bo‘sh bo‘lsa None.|sum(v)//len(v) if v else None
+Birinchi bepul buyurtma|Qiymati nol bo‘lgan birinchi indeks yoki -1.|v.index(0) if 0 in v else -1
+Xulosa kvitansiyasi|Buyurtmalar soni va jami qiymatini juftlikda bering.|(len(v),sum(v))
+Hisobda eng arzon|Minimum qiymatga ega barcha buyurtma indekslarini bering.|[i for i,y in enumerate(v) if y==min(v)]
+To‘lovlar kesimi|Nol, 1–9 va 10 yoki yuqori qiymatlar sonini uchlikda bering.|(v.count(0),sum(1<=y<=9 for y in v),sum(y>=10 for y in v))
+Narx signali|Oldingi buyurtmadan qimmatroq bo‘lgan qiymatlarni qaytaring.|[y for x,y in zip(v,v[1:]) if y>x]
+Har ikkinchi buyurtma chegirmasi|Ikkinchi, to‘rtinchi va keyingi juft o‘rindagi qiymatlarni ikkiga bo‘lib pastga yaxlitlang va jami to‘lovni toping.|sum(y//2 if i%2 else y for i,y in enumerate(v))
+Modul hisobining juft daftari|Har ikki qo‘shni buyurtma uchun qiymatlar farqining modulini chiqaring.|[abs(y-x) for x,y in zip(v,v[1:])]
+Xizmat haqi bilan savat|Har noldan katta qiymatga 2 birlik xizmat haqi qo‘shib ro‘yxat qaytaring.|[y+2 if y else 0 for y in v]
+Birinchi tarif sinovi|15 birlik jamg‘armani qaysi buyurtma indeksida jami xarajat birinchi marta oshiradi? Oshmasa None.|next((i for i in range(len(v)) if sum(v[:i+1])>15),None)
+Baholar navbati|Indekslarni qiymat bo‘yicha kamayish tartibida qaytaring, tenglikda kichik indeks oldinda.|sorted(range(len(v)),key=lambda i:-v[i])
+Xarajat cheklovi|Har qiymatning 20 dan oshgan qismini jamlang.|sum(max(0,y-20) for y in v)
+Ko‘p ishlatilgan tarif|Qiymatlarning chastota lug‘atini bering.|{y:v.count(y) for y in v}
+Moliya yoyilmasi|Har buyurtmaning jami to‘lovdagi ulushini pastga yaxlitlangan foizda qaytaring. Jami nol bo‘lsa har ulush 0.|[100*y//sum(v) if sum(v) else 0 for y in v]
+Cheklar guruhlanishi|Har uch buyurtmani bir chek deb olib yig‘indilarni qaytaring, to‘liq bo‘lmagan chek ham kirsin.|[sum(v[i:i+3]) for i in range(0,len(v),3)]
+Eng tejamli juftlik|Yonma-yon ikki qiymat yig‘indisi eng kichik bo‘lgan birinchi juftlik indeksini yoki None bering.|min(range(len(v)-1),key=lambda i:v[i]+v[i+1],default=None)
+Limitdan ortgan kun|Jamlanma 10 ga yetgan birinchi buyurtmadan boshlab qolgan qiymatlarni bering. Yetmasa bo‘sh ro‘yxat.|v[next((i for i in range(len(v)) if sum(v[:i+1])>=10),len(v)):]
+Narxdagi burilish|Ikki qo‘shnisidan ham arzon buyurtmalar indekslarini toping.|[i for i in range(1,len(v)-1) if v[i-1]>v[i]<v[i+1]]
+Teng chek juftlari|Qiymati bir xil buyurtmalarning i < j indeks juftlarini bering.|[(i,j) for i in range(len(v)) for j in range(i+1,len(v)) if v[i]==v[j]]
+Ketma-ket qimmatlashish|Qiymat qat’iy o‘suvchi uzluksiz bo‘laklarning uzunliklarini qaytaring.|[next((j for j in range(i+1,len(v)) if v[j]<=v[j-1]),len(v))-i for i in range(len(v)) if not i or v[i]<=v[i-1]]
+Mahsulot chegirma indeksi|Eng qimmat bitta buyurtmani bepul deb hisoblang; yakuniy jami va bepul buyurtmaning birinchi indeksini bering. Bo‘sh bo‘lsa (0,None).|(sum(v)-max(v),v.index(max(v))) if v else (0,None)
+Qayta hisoblash farqi|Har indeks uchun shu buyurtmasiz qoladigan jami qiymatni qaytaring.|[sum(v)-y for y in v]
+Ikki tomondagi chek|Chap va o‘ng tomondagi xarajat teng bo‘lgan indekslarni qaytaring; indeksdagi buyurtma hisoblanmaydi.|[i for i in range(len(v)) if sum(v[:i])==sum(v[i+1:])]

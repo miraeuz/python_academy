@@ -1,0 +1,3666 @@
+{
+  "practice30-10.2-k01": [
+    {
+      "call": "hisob('A')",
+      "expect": "['a.csv', 'a.txt', 'x.tmp']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['readme']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['a.txt', 'x.csv']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "['a.tmp', 'z.tmp']"
+    }
+  ],
+  "practice30-10.2-k02": [
+    {
+      "call": "hisob('A')",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "1"
+    }
+  ],
+  "practice30-10.2-k03": [
+    {
+      "call": "hisob('A')",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "False"
+    }
+  ],
+  "practice30-10.2-k04": [
+    {
+      "call": "hisob('A')",
+      "expect": "['a.txt']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['a.txt']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "[]"
+    }
+  ],
+  "practice30-10.2-k05": [
+    {
+      "call": "hisob('A')",
+      "expect": "('A', 4)"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "('B', 0)"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "('C', 2)"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "('D', 3)"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "('E', 3)"
+    }
+  ],
+  "practice30-10.2-k06": [
+    {
+      "call": "hisob('A')",
+      "expect": "['hisobot']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['qavat']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['natija']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "['natija']"
+    }
+  ],
+  "practice30-10.2-k07": [
+    {
+      "call": "hisob('A')",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "False"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "True"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "True"
+    }
+  ],
+  "practice30-10.2-k08": [
+    {
+      "call": "hisob('A')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['readme']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "[]"
+    }
+  ],
+  "practice30-10.2-k09": [
+    {
+      "call": "hisob('A')",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "0"
+    }
+  ],
+  "practice30-10.2-k10": [
+    {
+      "call": "hisob('A')",
+      "expect": "'a.csv'"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "'readme'"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "'a.txt'"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "'a.tmp'"
+    }
+  ],
+  "practice30-10.2-k11": [
+    {
+      "call": "hisob('A')",
+      "expect": "['a.txt', 'hisobot/a.txt']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['qavat/a.txt', 'qavat/ich/a.txt']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['a.txt']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "['natija/a.txt']"
+    }
+  ],
+  "practice30-10.2-k12": [
+    {
+      "call": "hisob('A')",
+      "expect": "5"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "2"
+    }
+  ],
+  "practice30-10.2-k13": [
+    {
+      "call": "hisob('A')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['qavat/ich/x.csv', 'readme']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['a.txt', 'x.csv']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "[]"
+    }
+  ],
+  "practice30-10.2-k14": [
+    {
+      "call": "hisob('A')",
+      "expect": "['.csv', '.tmp', '.txt']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['', '.csv', '.tmp', '.txt']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['.csv', '.txt']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "['.tmp', '.txt']"
+    }
+  ],
+  "practice30-10.2-k15": [
+    {
+      "call": "hisob('A')",
+      "expect": "{'hisobot': 1}"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "{'qavat': 1}"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "{'natija': 0}"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "{'natija': 1}"
+    }
+  ],
+  "practice30-10.2-k16": [
+    {
+      "call": "hisob('A')",
+      "expect": "'a.txt'"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "'readme'"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "'a.txt'"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "'a.tmp'"
+    }
+  ],
+  "practice30-10.2-k17": [
+    {
+      "call": "hisob('A')",
+      "expect": "2"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "0"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "3"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "1"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "2"
+    }
+  ],
+  "practice30-10.2-k18": [
+    {
+      "call": "hisob('A')",
+      "expect": "['a.txt', 'a.csv', 'x.tmp']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['readme']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['a.txt', 'x.csv']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "['a.tmp', 'z.tmp']"
+    }
+  ],
+  "practice30-10.2-k19": [
+    {
+      "call": "(lambda p: (hisob('A'), (p/'hisobot').is_dir()))(Path('A'))",
+      "expect": "(False, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('B'), (p/'hisobot').is_dir()))(Path('B'))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('C'), (p/'hisobot').is_dir()))(Path('C'))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('D'), (p/'hisobot').is_dir()))(Path('D'))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('E'), (p/'hisobot').is_dir()))(Path('E'))",
+      "expect": "(True, True)"
+    }
+  ],
+  "practice30-10.2-k20": [
+    {
+      "call": "hisob('A')",
+      "expect": "['a']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "[]"
+    }
+  ],
+  "practice30-10.2-k21": [
+    {
+      "call": "hisob('A')",
+      "expect": "['a.txt']"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "['a.txt']"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "[]"
+    }
+  ],
+  "practice30-10.2-k22": [
+    {
+      "call": "hisob('A')",
+      "expect": "{'hisobot': 5}"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "{'qavat': 12}"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "{'natija': 0}"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "{'natija': 1}"
+    }
+  ],
+  "practice30-10.2-k23": [
+    {
+      "call": "hisob('A')",
+      "expect": "'.txt'"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "None"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "'.txt'"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "'.csv'"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "'.tmp'"
+    }
+  ],
+  "practice30-10.2-k24": [
+    {
+      "call": "(lambda p: (hisob('A'), (p/'natija'/'kun').is_dir()))(Path('A'))",
+      "expect": "(0, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('B'), (p/'natija'/'kun').is_dir()))(Path('B'))",
+      "expect": "(0, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('C'), (p/'natija'/'kun').is_dir()))(Path('C'))",
+      "expect": "(0, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('D'), (p/'natija'/'kun').is_dir()))(Path('D'))",
+      "expect": "(1, True)"
+    },
+    {
+      "call": "(lambda p: (hisob('E'), (p/'natija'/'kun').is_dir()))(Path('E'))",
+      "expect": "(2, True)"
+    }
+  ],
+  "practice30-10.2-k25": [
+    {
+      "call": "(lambda p: (hisob('A'), ((p/'nusxa.dat').read_bytes() if (p/'nusxa.dat').exists() else None,(p/'a.txt').read_bytes() if (p/'a.txt').exists() else None)))(Path('A'))",
+      "expect": "(3, (b'abc', b'abc'))"
+    },
+    {
+      "call": "(lambda p: (hisob('B'), ((p/'nusxa.dat').read_bytes() if (p/'nusxa.dat').exists() else None,(p/'a.txt').read_bytes() if (p/'a.txt').exists() else None)))(Path('B'))",
+      "expect": "(None, (None, None))"
+    },
+    {
+      "call": "(lambda p: (hisob('C'), ((p/'nusxa.dat').read_bytes() if (p/'nusxa.dat').exists() else None,(p/'a.txt').read_bytes() if (p/'a.txt').exists() else None)))(Path('C'))",
+      "expect": "(None, (None, None))"
+    },
+    {
+      "call": "(lambda p: (hisob('D'), ((p/'nusxa.dat').read_bytes() if (p/'nusxa.dat').exists() else None,(p/'a.txt').read_bytes() if (p/'a.txt').exists() else None)))(Path('D'))",
+      "expect": "(0, (b'', b''))"
+    },
+    {
+      "call": "(lambda p: (hisob('E'), ((p/'nusxa.dat').read_bytes() if (p/'nusxa.dat').exists() else None,(p/'a.txt').read_bytes() if (p/'a.txt').exists() else None)))(Path('E'))",
+      "expect": "(None, (None, None))"
+    }
+  ],
+  "practice30-10.2-k26": [
+    {
+      "call": "hisob('A')",
+      "expect": "{'.tmp': ['x.tmp'], '.csv': ['a.csv'], '.txt': ['a.txt', 'hisobot/a.txt']}"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "{'': ['readme'], '.tmp': ['qavat/ich/q.tmp'], '.txt': ['qavat/a.txt', 'qavat/ich/a.txt'], '.csv': ['qavat/ich/x.csv']}"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "{'.csv': ['x.csv'], '.txt': ['a.txt']}"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "{'.tmp': ['a.tmp', 'z.tmp'], '.txt': ['natija/a.txt']}"
+    }
+  ],
+  "practice30-10.2-k27": [
+    {
+      "call": "(lambda p: (hisob('A'), sorted(x.relative_to(p).as_posix() for x in p.rglob('*.tmp') if x.is_file())))(Path('A'))",
+      "expect": "(['x.tmp'], [])"
+    },
+    {
+      "call": "(lambda p: (hisob('B'), sorted(x.relative_to(p).as_posix() for x in p.rglob('*.tmp') if x.is_file())))(Path('B'))",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda p: (hisob('C'), sorted(x.relative_to(p).as_posix() for x in p.rglob('*.tmp') if x.is_file())))(Path('C'))",
+      "expect": "([], ['qavat/ich/q.tmp'])"
+    },
+    {
+      "call": "(lambda p: (hisob('D'), sorted(x.relative_to(p).as_posix() for x in p.rglob('*.tmp') if x.is_file())))(Path('D'))",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda p: (hisob('E'), sorted(x.relative_to(p).as_posix() for x in p.rglob('*.tmp') if x.is_file())))(Path('E'))",
+      "expect": "(['a.tmp', 'z.tmp'], [])"
+    }
+  ],
+  "practice30-10.2-k28": [
+    {
+      "call": "hisob('A')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "['natija']"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "['natija/kun']"
+    }
+  ],
+  "practice30-10.2-k29": [
+    {
+      "call": "hisob('A')",
+      "expect": "(0, 3, 1)"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "(0, 0, 0)"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "(2, 1, 2)"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "(2, 0, 0)"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "(0, 3, 0)"
+    }
+  ],
+  "practice30-10.2-k30": [
+    {
+      "call": "hisob('A')",
+      "expect": "{'a.txt': ['a.txt', 'hisobot/a.txt']}"
+    },
+    {
+      "call": "hisob('B')",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('C')",
+      "expect": "{'a.txt': ['qavat/a.txt', 'qavat/ich/a.txt']}"
+    },
+    {
+      "call": "hisob('D')",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob('E')",
+      "expect": "{}"
+    }
+  ],
+  "practice30-9.3-k01": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "18"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "4"
+    }
+  ],
+  "practice30-9.3-k02": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[2]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "[0, 2, 4, 1, 2]"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "[3, 0, 2, 6]"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "[2, 2, 4, 0]"
+    }
+  ],
+  "practice30-9.3-k03": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "['anor']"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "['behi', 'choy', 'anor', 'anor', 'choy']"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "['choy', 'anor', 'choy', 'behi']"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "['behi', 'behi', 'anor', 'anor']"
+    }
+  ],
+  "practice30-9.3-k04": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[6]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "[0, 12, 12, 3, 12]"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "[18, 0, 12, 12]"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "[4, 4, 12, 0]"
+    }
+  ],
+  "practice30-9.3-k05": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "['behi']"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "['anor']"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "['anor']"
+    }
+  ],
+  "practice30-9.3-k06": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "3"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "2"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "2"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.3-k07": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "39"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "42"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "20"
+    }
+  ],
+  "practice30-9.3-k08": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "4"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "3"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "3"
+    }
+  ],
+  "practice30-9.3-k09": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[('anor', 3)]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "[('behi', 2), ('choy', 6), ('anor', 3), ('anor', 3), ('choy', 6)]"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "[('choy', 6), ('anor', 3), ('choy', 6), ('behi', 2)]"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "[('behi', 2), ('behi', 2), ('anor', 3), ('anor', 3)]"
+    }
+  ],
+  "practice30-9.3-k10": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "('anor', 'anor')"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "('behi', 'choy')"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "('choy', 'behi')"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "('behi', 'anor')"
+    }
+  ],
+  "practice30-9.3-k11": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "{'anor': 2}"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "{'behi': 0, 'choy': 4, 'anor': 5}"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "{'choy': 5, 'anor': 0, 'behi': 6}"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "{'behi': 4, 'anor': 4}"
+    }
+  ],
+  "practice30-9.3-k12": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "45"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "48"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "22"
+    }
+  ],
+  "practice30-9.3-k13": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.3-k14": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "4"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "4"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "3"
+    }
+  ],
+  "practice30-9.3-k15": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "['choy', 'anor', 'choy']"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "['choy', 'choy', 'behi']"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "['anor']"
+    }
+  ],
+  "practice30-9.3-k16": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "['anor']"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "['behi', 'anor', 'choy']"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "['behi', 'anor', 'choy']"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "['behi', 'anor']"
+    }
+  ],
+  "practice30-9.3-k17": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "['anor', 'choy']"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "['choy']"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "['anor', 'behi']"
+    }
+  ],
+  "practice30-9.3-k18": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "36"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "34"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "17"
+    }
+  ],
+  "practice30-9.3-k19": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "14"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "20"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.3-k20": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "{'anor': [0]}"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "{'behi': [0], 'choy': [1, 4], 'anor': [2, 3]}"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "{'choy': [0, 2], 'anor': [1], 'behi': [3]}"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "{'behi': [0, 1], 'anor': [2, 3]}"
+    }
+  ],
+  "practice30-9.3-k21": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[('anor', 2)]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "[('behi', 0), ('choy', 2), ('anor', 5), ('choy', 2)]"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "[('choy', 3), ('anor', 0), ('choy', 2), ('behi', 6)]"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "[('behi', 4), ('anor', 4)]"
+    }
+  ],
+  "practice30-9.3-k22": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "[(1, 2), (2, 4)]"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "[(2, 3)]"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.3-k23": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "{'choy': 4}"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "{'choy': 0}"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "{}"
+    }
+  ],
+  "practice30-9.3-k24": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "100"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "30"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "42"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "60"
+    }
+  ],
+  "practice30-9.3-k25": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[0]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "[39, 27, 15, 12, 0]"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "[24, 24, 12, 0]"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "[16, 12, 0, 0]"
+    }
+  ],
+  "practice30-9.3-k26": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "3"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.3-k27": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "{'anor': 6}"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "{'behi': 0, 'choy': 12, 'anor': 3}"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "{'choy': 12, 'anor': 0, 'behi': 12}"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "{'behi': 4, 'anor': 0}"
+    }
+  ],
+  "practice30-9.3-k28": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "[0]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "[0, 1, 2]"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "[0, 1, 3]"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "[0, 2]"
+    }
+  ],
+  "practice30-9.3-k29": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "24"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "24"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "16"
+    }
+  ],
+  "practice30-9.3-k30": [
+    {
+      "call": "hisob([('A', 2)])",
+      "expect": "2"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([('B', 0), ('C', 2), ('A', 4), ('A', 1), ('C', 2)])",
+      "expect": "3"
+    },
+    {
+      "call": "hisob([('C', 3), ('A', 0), ('C', 2), ('B', 6)])",
+      "expect": "5"
+    },
+    {
+      "call": "hisob([('B', 2), ('B', 2), ('A', 4), ('A', 0)])",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.4-k01": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[5, 6, 4]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[-4]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[6, 7, 8, 10, 5, 4, 6, 6, 6]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[-2, 12, 5, 3, 7, 5, 3]"
+    }
+  ],
+  "practice30-9.4-k02": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "5"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "-4"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "-2"
+    }
+  ],
+  "practice30-9.4-k03": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "7"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.4-k04": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[1]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[0, 1, 2, 3, 6, 7, 8]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[1, 4]"
+    }
+  ],
+  "practice30-9.4-k05": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "4"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "-4"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "4"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "-2"
+    }
+  ],
+  "practice30-9.4-k06": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[0, 1, -1]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[-9]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[1, 2, 3, 5, 0, -1, 1, 1, 1]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[-7, 7, 0, -2, 2, 0, -2]"
+    }
+  ],
+  "practice30-9.4-k07": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "False"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "True"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "True"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "False"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "False"
+    }
+  ],
+  "practice30-9.4-k08": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "15"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "-4"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "58"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "33"
+    }
+  ],
+  "practice30-9.4-k09": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([2, 4, 2])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.4-k10": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "False"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "False"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "True"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "False"
+    }
+  ],
+  "practice30-9.4-k11": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[5, 5, 4]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[0]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[5, 5, 5, 5, 5, 4, 5, 5, 5]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[0, 5, 5, 3, 5, 5, 3]"
+    }
+  ],
+  "practice30-9.4-k12": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[2]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[4]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[2, 5]"
+    }
+  ],
+  "practice30-9.4-k13": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[5, 5]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[6, 7, 9, 7, 4, 5, 6, 6]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[5, 8, 4, 5, 6, 4]"
+    }
+  ],
+  "practice30-9.4-k14": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "14"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "9"
+    }
+  ],
+  "practice30-9.4-k15": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "-1"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.4-k16": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "(1, 1, 1)"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "(0, 0, 0)"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "(1, 0, 0)"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "(1, 1, 7)"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "(3, 2, 2)"
+    }
+  ],
+  "practice30-9.4-k17": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[5, 6, 4]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[-4]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[5, 6, 4, 6, 6, 6, 7, 8, 10]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[5, 5, 3, 7, 3, -2, 12]"
+    }
+  ],
+  "practice30-9.4-k18": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "3"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "12"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "31"
+    }
+  ],
+  "practice30-9.4-k19": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[5, 6, 6]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[-4]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[6, 7, 8, 10, 10, 10, 10, 10, 10]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[-2, 12, 12, 12, 12, 12, 12]"
+    }
+  ],
+  "practice30-9.4-k20": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "1"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "3"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.4-k21": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[(1, 1)]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[(0, 4), (6, 3)]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[(1, 1), (4, 1)]"
+    }
+  ],
+  "practice30-9.4-k22": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[1]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[3, 5]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[1, 3, 4]"
+    }
+  ],
+  "practice30-9.4-k23": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[1]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[4, 3, 2, 1, None, None, None]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[1, 1]"
+    }
+  ],
+  "practice30-9.4-k24": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[0, 1, 2, 3, 5, 6]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[1]"
+    }
+  ],
+  "practice30-9.4-k25": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[0, 1, 0]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[-9]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[1, 3, 6, 11, 11, 10, 11, 12, 13]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[-7, 0, 0, -2, 0, 0, -2]"
+    }
+  ],
+  "practice30-9.4-k26": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[(1, 2)]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[(0, 5), (5, 6), (5, 7), (5, 8)]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[(0, 1), (3, 4), (4, 6)]"
+    }
+  ],
+  "practice30-9.4-k27": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[2, 8]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.4-k28": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "{5: (0, 0), 6: (1, 1), 4: (2, 2)}"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "{-4: (0, 0)}"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "{6: (0, 8), 7: (1, 1), 8: (2, 2), 10: (3, 3), 5: (4, 4), 4: (5, 5)}"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "{-2: (0, 0), 12: (1, 1), 5: (2, 5), 3: (3, 6), 7: (4, 4)}"
+    }
+  ],
+  "practice30-9.4-k29": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "0"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "None"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "6"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.4-k30": [
+    {
+      "call": "hisob([7, 8, 6])",
+      "expect": "[0, 2]"
+    },
+    {
+      "call": "hisob([])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([-2])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([8, 9, 10, 12, 7, 6, 8, 8, 8])",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob([0, 14, 7, 5, 9, 7, 5])",
+      "expect": "[1, 2, 4, 5]"
+    }
+  ],
+  "practice30-9.5-k01": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['cfg_temp', 'count', 'level', 'name', 'start']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['cfg_name', 'level', 'mode', 'start', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "['cfg_name', 'count', 'mode', 'name', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['cfg_x', 'count', 'level', 'mode', 'name', 'start']"
+    }
+  ],
+  "practice30-9.5-k02": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "True"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "True"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "True"
+    }
+  ],
+  "practice30-9.5-k03": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "6"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "0"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "0"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "-1"
+    }
+  ],
+  "practice30-9.5-k04": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['count', 'start']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['start', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['count', 'start']"
+    }
+  ],
+  "practice30-9.5-k05": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "('Sensor', 5)"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "('Oddiy', 0)"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "('Motor', 5)"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "('Oddiy', 5)"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "('Sensor', 6)"
+    }
+  ],
+  "practice30-9.5-k06": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "1"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "0"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "1"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "0"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "0"
+    }
+  ],
+  "practice30-9.5-k07": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['cfg_temp', 'level', 'name']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['cfg_name', 'level', 'mode']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "['cfg_name', 'count', 'mode', 'name', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['cfg_x', 'level', 'mode', 'name']"
+    }
+  ],
+  "practice30-9.5-k08": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "2"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "None"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "None"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "None"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.5-k09": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "1"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "0"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "2"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "4"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "2"
+    }
+  ],
+  "practice30-9.5-k10": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "True"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "False"
+    }
+  ],
+  "practice30-9.5-k11": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "{'cfg_temp': 'int', 'level': 'int', 'name': 'str'}"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "{'cfg_name': 'str', 'level': 'bool', 'mode': 'str'}"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "{'cfg_name': 'str', 'count': 'int', 'mode': 'str', 'name': 'str', 'stop': 'str'}"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "{'cfg_x': 'int', 'level': 'int', 'mode': 'str', 'name': 'str'}"
+    }
+  ],
+  "practice30-9.5-k12": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['cfg_temp', 'level', 'name']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['cfg_name', 'level', 'mode']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "['cfg_name', 'count', 'mode', 'name', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['cfg_x', 'level', 'mode', 'name']"
+    }
+  ],
+  "practice30-9.5-k13": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['count', 'start']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['start', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['count', 'start']"
+    }
+  ],
+  "practice30-9.5-k14": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "True"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "False"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "False"
+    }
+  ],
+  "practice30-9.5-k15": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "'T1'"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "'Oddiy'"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "'Motor'"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "'Oddiy'"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "'abc'"
+    }
+  ],
+  "practice30-9.5-k16": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "12"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "0"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "0"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "7"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "3"
+    }
+  ],
+  "practice30-9.5-k17": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['temp']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['name']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "['name']"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['x']"
+    }
+  ],
+  "practice30-9.5-k18": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "[('cfg_temp', False), ('count', True), ('level', False), ('name', False), ('start', True)]"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "[('cfg_name', False), ('level', False), ('mode', False), ('start', True), ('stop', True)]"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "[('cfg_name', False), ('count', False), ('mode', False), ('name', False), ('stop', False)]"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "[('cfg_x', False), ('count', True), ('level', False), ('mode', False), ('name', False), ('start', True)]"
+    }
+  ],
+  "practice30-9.5-k19": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['mode']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "['name', 'mode', 'level']"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['name']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "['level']"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.5-k20": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "'cfg_temp'"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "None"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "'cfg_name'"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "'cfg_name'"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "'cfg_x'"
+    }
+  ],
+  "practice30-9.5-k21": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "{'count': 2, 'start': 'ok'}"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "{'start': 'ok', 'stop': 'ok'}"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "{'count': 2, 'start': 'ok'}"
+    }
+  ],
+  "practice30-9.5-k22": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "{'str': ['name'], 'int': ['cfg_temp', 'level']}"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "{'bool': ['level'], 'str': ['cfg_name', 'mode']}"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "{'str': ['cfg_name', 'mode', 'name', 'stop'], 'int': ['count']}"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "{'str': ['mode', 'name'], 'int': ['cfg_x', 'level']}"
+    }
+  ],
+  "practice30-9.5-k23": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "{'id': 3}"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "{'a': 2}"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "{}"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "{}"
+    }
+  ],
+  "practice30-9.5-k24": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['name']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['cfg_name', 'mode']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "['mode', 'name', 'cfg_name', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['mode', 'name']"
+    }
+  ],
+  "practice30-9.5-k25": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "[('cfg_temp', 'level')]"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "[('mode', 'name')]"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "[('mode', 'name')]"
+    }
+  ],
+  "practice30-9.5-k26": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "['start']"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "['start', 'stop']"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "['start']"
+    }
+  ],
+  "practice30-9.5-k27": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "'T1'"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "None"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "'tez'"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "'G'"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "'abc'"
+    }
+  ],
+  "practice30-9.5-k28": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "(3, 1, 2)"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "(0, 0, 0)"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "(3, 1, 2)"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "(5, 0, 0)"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "(4, 0, 2)"
+    }
+  ],
+  "practice30-9.5-k29": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "[('start', 'stop')]"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "[]"
+    }
+  ],
+  "practice30-9.5-k30": [
+    {
+      "call": "hisob(qurilma(0))",
+      "expect": "[('cfg_temp', 'nusxa', 'int'), ('count', 'sinf', 'metod'), ('level', 'nusxa', 'int'), ('name', 'nusxa', 'str'), ('start', 'sinf', 'metod')]"
+    },
+    {
+      "call": "hisob(qurilma(1))",
+      "expect": "[]"
+    },
+    {
+      "call": "hisob(qurilma(2))",
+      "expect": "[('cfg_name', 'nusxa', 'str'), ('level', 'nusxa', 'bool'), ('mode', 'nusxa', 'str'), ('start', 'sinf', 'metod'), ('stop', 'sinf', 'metod')]"
+    },
+    {
+      "call": "hisob(qurilma(3))",
+      "expect": "[('cfg_name', 'nusxa', 'str'), ('count', 'nusxa', 'int'), ('mode', 'nusxa', 'str'), ('name', 'nusxa', 'str'), ('stop', 'nusxa', 'str')]"
+    },
+    {
+      "call": "hisob(qurilma(4))",
+      "expect": "[('cfg_x', 'nusxa', 'int'), ('count', 'sinf', 'metod'), ('level', 'nusxa', 'int'), ('mode', 'nusxa', 'str'), ('name', 'nusxa', 'str'), ('start', 'sinf', 'metod')]"
+    }
+  ],
+  "practice30-9.6-k01": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "5\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "6\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k02": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-4\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "7\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "5\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k03": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "5\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k04": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "1\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k05": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "5\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k06": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "2\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k07": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "5\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k08": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "3\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k09": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "8\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k10": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "bor\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "bor\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "bor\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "bor\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k11": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "14\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-10\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "21\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "17\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k12": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "13\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k13": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "4\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k14": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "1\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k15": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "3,1,3\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "bo‘sh\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-2,-2,0,4,-4,0\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1,2,1,2,1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "5,3,-8,0,0,5\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k16": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "0\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k17": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "6\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-6\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "-3\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k18": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-2\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "0\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k19": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "1\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k20": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "4\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "2\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k21": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-4\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "0\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k22": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "3\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k23": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1,3\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "yo‘q\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k24": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "3,1,3\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "bo‘sh\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-2,0,4,-4,0\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1,2,1,2,1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "5,3,-8,0,5\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k25": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "8\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "11\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k26": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "yo‘q\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "-4,4\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "-8,3\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k27": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "4\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k28": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "0\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k29": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "2\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "2\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "practice30-9.6-k30": [
+    {
+      "stdin": "3 1 3\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "\n",
+      "expect": "-1\n"
+    },
+    {
+      "stdin": "0\n",
+      "expect": "0\n"
+    },
+    {
+      "stdin": "-2 -2 0 4 -4 0\n",
+      "expect": "3\n"
+    },
+    {
+      "stdin": "1 2 1 2 1\n",
+      "expect": "1\n"
+    },
+    {
+      "stdin": "5 3 -8 0 0 5\n",
+      "expect": "0\n",
+      "import_args": [
+        5,
+        3,
+        -8,
+        0,
+        0,
+        5
+      ]
+    }
+  ]
+}

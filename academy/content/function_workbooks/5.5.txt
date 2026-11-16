@@ -1,0 +1,30 @@
+Ixtiyoriy sondagi chek :: vari :: *narxlar :: Barcha narxlar yigʻindisi. Argument boʻlmasa 0. :: return sum(narxlar) :: 8
+Urinishlar miqdori :: vari :: *ballar :: Nechta pozitsion argument kelganini qaytaring. Nol qiymat ham bitta urinish. :: return len(ballar) :: 3
+Oʻzgarmas navbat :: vari :: *raqamlar :: Kelgan raqamlarni asl tartibda kortej qilib qaytaring. :: return raqamlar :: (3,1,4)
+Birinchi va oxirgi buyurtma :: vari :: *kodlar :: Kamida bitta raqam kelsa (birinchi,oxirgi), aks holda None qaytaring. :: return (kodlar[0],kodlar[-1]) if kodlar else None :: (3,4)
+Yozuv maydonlari soni :: kw :: **maydon :: Kalit orqali yuborilgan maydonlar sonini qaytaring. :: return len(maydon) :: 2
+Hisobot ustunlari roʻyxati :: kw :: **ustun :: Kalit nomlarini alifbo boʻyicha saralang. :: return sorted(ustun) :: ['a','b']
+Hisobdagi eng katta kirim :: vari :: *sonlar :: Eng katta sonni qaytaring. Kirim boʻlmasa None. :: return max(sonlar,default=None) :: 4
+Nomlangan donalar jamlanmasi :: kw :: **dona :: Har kalitga butun miqdor berilgan. Qiymatlar yigʻindisini hisoblang. :: return sum(dona.values()) :: 7
+Teskari argument navbati :: vari :: *kodlar :: Raqamlarni oxirgi argumentdan birinchigacha roʻyxat qilib qaytaring. :: return list(reversed(kodlar)) :: [4,1,3]
+Ixtiyoriy matnli boʻlaklar :: words :: *qismlar :: Kiritilgan matnlarni bitta boʻshliq bilan birlashtiring. Argument boʻlmasa boʻsh satr. :: return ' '.join(qismlar) :: 'Ali IT Ali'
+Musbat yozuvlar toʻplami :: vari :: *sonlar :: Musbat qiymatlarni asl tartibida kortej shaklida qaytaring. :: return tuple(x for x in sonlar if x>0) :: (3,1,4)
+Eng katta maydon nomi :: kw :: **ball :: Maksimal ballga ega kalitni toping. Tenglikda alifbo boʻyicha birinchisi, boʻsh holatda None. :: return min(ball,key=lambda k:(-ball[k],k),default=None) :: 'a'
+Takror soʻzlar tartibi :: words :: *sozlar :: Birinchi uchrash tartibida takrorlanmas soʻzlar roʻyxatini qaytaring. :: return list(dict.fromkeys(sozlar)) :: ['Ali','IT']
+Erkin argumentli ayirma :: first :: bosh, *xarajat :: Birinchi son boshlangʻich balans. Qolgan barcha sonlarni undan ayiring. :: return bosh-sum(xarajat) :: 3
+Hisobdagi nomli nol yozuvlar :: kw :: **qoldiq :: Qiymati nol boʻlgan kalitlarni alifbo boʻyicha roʻyxat qiling. :: return sorted(k for k,v in qoldiq.items() if v==0) :: []
+Juft argumentlar jadvali :: vari :: *sonlar :: Argumentlarni ikki-ikkitadan kortejlarga ajrating. Oxirgi juftsiz qiymat bittalik kortejda qolsin. Natija roʻyxat. :: return [sonlar[i:i+2] for i in range(0,len(sonlar),2)] :: [(3,1),(4,)]
+Birinchi qiymatdan balandlar :: first :: chegara, *ball :: Chegaradan qatʼiy yuqori ballar sonini qaytaring. :: return sum(x>chegara for x in ball) :: 0
+Hisobotdagi ikkala turdagi kirish :: mix :: *raqam, **maydon :: Pozitsion argumentlar soni va kalitli argumentlar sonini kortejda bering. :: return len(raqam),len(maydon) :: (2,2)
+Soʻzlarning ishlatilgan joyi :: words :: *soz :: Har bir soʻzga uning birinchi 0 asosli indeksini bogʻlagan lugʻat qaytaring. :: return {s:soz.index(s) for s in soz} :: {'Ali':0,'IT':1}
+Manbalar yigʻindilarini ajratish :: mix :: *tushum, **xarajat :: (jami tushum,jami xarajat) juftini qaytaring. :: return sum(tushum),sum(xarajat.values()) :: (4,7)
+Ochiq parametrli oʻrtacha :: vari :: *ball :: Eng kichik va eng katta qiymatdan bittadan tashlab qolganlar oʻrtachasini qaytaring. Uchta son yetishmasa None. :: return (sum(ball)-min(ball)-max(ball))/(len(ball)-2) if len(ball)>=3 else None :: 3
+Nomlangan ustunlarni tartiblash :: kw :: **ustun :: (kalit,qiymat) juftlarini qiymat kamayishi, tenglikda kalit oʻsishi boʻyicha roʻyxatda bering. :: return sorted(ustun.items(),key=lambda p:(-p[1],p[0])) :: [('a',5),('b',2)]
+Chiqimdan keyingi har bir qoldiq :: first :: start, *chiqim :: Har chiqimdan soʻng qolgan balanslar roʻyxatini qaytaring. Hech biri boʻlmasa boʻsh roʻyxat. :: out=[]~for n in chiqim:~    start-=n~    out.append(start)~return out :: [7,3]
+Koʻp manbali muvozanat :: mix :: *kirim, **chiqim :: Sof balans va eng katta nomli chiqimni juft qilib bering. Chiqim yoʻq boʻlsa ikkinchi qiymat None. :: return sum(kirim)-sum(chiqim.values()),max(chiqim.values(),default=None) :: (-3,5)
+Boʻsh maydonlarsiz bayonnoma :: words :: *matn :: Faqat boʻsh satrlarni olib tashlang. Qolganlarini kelish tartibida yangi qator bilan ulang. Oddiy boʻshliqdan iborat satr saqlansin. :: return '\n'.join(s for s in matn if s!='') :: 'Ali\nIT\nAli'
+Jami buyurtmani qoplash :: first :: zaxira, *buyurtma :: Buyurtmalar butunlay bajariladi yoki rad etiladi. Navbat boʻyicha yetarli zaxira boʻlsa ayiring. (qoldiq, rad etilganlar soni) qaytsin. Miqdorlar manfiy emas. :: rad=0~for n in buyurtma:~    if n<=zaxira: zaxira-=n~    else: rad+=1~return zaxira,rad :: (3,0)
+Kalitli oʻrtacha chegarasi :: kw :: **qiymat :: Qiymati barcha qiymatlarning oʻrtachasidan qatʼiy katta kalitlarni alifbo tartibida qaytaring. :: return sorted(k for k,v in qiymat.items() if v*len(qiymat)>sum(qiymat.values())) :: ['a']
+Teng qoʻshnilar guruhlari :: vari :: *oqim :: Yonma-yon teng raqamlar har bir guruhidan (raqam,uzunlik) juftini tartibda qaytaring. :: out=[]~for x in oqim:~    if out and out[-1][0]==x: out[-1]=(x,out[-1][1]+1)~    else: out.append((x,1))~return out :: [(3,1),(1,1),(4,1)]
+Ikki toifadagi eng katta qiymat :: mix :: *a, **b :: Pozitsion va nomli qiymatlar orasidagi umumiy maksimumni qaytaring. Ikkalasi boʻsh boʻlsa None. :: return max((*a,*b.values()),default=None) :: 5
+Takroriy ovozlar jadvali :: words :: *nomlar :: Har nomning ovozlarini sanang. (nom,son) juftlari son kamayishi, tenglikda nom oʻsishi boʻyicha chiqsin. :: d={}~for nom in nomlar: d[nom]=d.get(nom,0)+1~return sorted(d.items(),key=lambda p:(-p[1],p[0])) :: [('Ali',2),('IT',1)]

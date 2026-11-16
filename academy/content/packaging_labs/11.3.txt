@@ -1,0 +1,30 @@
+Pipfile ish paketlari|packages kalitlarini saralang.|sorted(p)
+Pipfile test vositalari|dev-packages kalitlarini saralang.|sorted(d)
+Pipfile bitta talab|q ning ish talabi yoki None.|p.get(q)
+Lock ichidagi nashr|default bo‘limida q ning version satrini, yo‘q bo‘lsa None qaytaring.|l.get(q,{}).get('version')
+Pipfile erkin tanlovi|Talabi aynan * bo‘lgan ish paketlarini saralang.|sorted(k for k,v in p.items() if v=='*')
+Pipenv ish muhiti buyrug‘i|q ish paketini qo‘shish uchun argumentlarni bering.|['pipenv','install',q]
+Pipenv test muhiti buyrug‘i|q test paketini qo‘shish argumentlarini bering.|['pipenv','install','--dev',q]
+Lock test nashrlari soni|develop da nechta paket qulflangan?|len(dev)
+Pipfile ikkala ro‘yxatda|q ikkala talab bo‘limida ham bormi?|q in p and q in d
+Pipenv talab egasi|q ikkala bo‘limda bo‘lsa «ikkala», faqat ishda «ish», faqat testda «test», yo‘q bo‘lsa None.|'ikkala' if q in p and q in d else 'ish' if q in p else 'test' if q in d else None
+Qulflanmagan ish talablari|packages dagi default da yo‘q nomlarni saralang.|sorted(set(p).difference(l))
+Qulflanmagan test vositalari|dev-packages dagi develop da yo‘q paketlarni saralang.|sorted(set(d).difference(dev))
+Pipfile nomlar birlashmasi|Ish va test talablaridagi barcha nomlarni takrorsiz saralang.|sorted(set(p).union(d))
+Lock faylidagi qo‘shimcha ish paketi|default da bor, lekin packages da bevosita ko‘rsatilmagan nomlarni saralang.|sorted(set(l).difference(p))
+Ish muhiti qulflangan eksporti|default yozuvlarini «nom==versiya» satrlariga aylantirib nom tartibida bering. version allaqachon == bilan boshlanadi.|[k+l[k]['version'] for k in sorted(l)]
+Lock faylida qaytarilgan qator|q ning default va develop version qiymatlarini juftlikda bering; yo‘q bo‘lsa None.|(l.get(q,{}).get('version'),dev.get(q,{}).get('version'))
+Talab bo‘limini nusxalash|Ish talablari nusxasiga q uchun * qo‘shing. Oldin bor qiymatni saqlang.|out=p.copy()~out.setdefault(q,'*')~return out
+Pipfile aniq ish talablari|Talabi == bilan boshlangan ish nomlari va prefikssiz versiyalari lug‘atini bering.|{k:v[2:] for k,v in p.items() if v.startswith('==')}
+Pipenv sinovdan ishga|q test talabi bo‘lib ishda yo‘q bo‘lsa uni testdan ishga ko‘chiring. (yangi ish, yangi test) nusxalarini qaytaring.|a=p.copy()~b=d.copy()~if q in b and q not in a: a[q]=b.pop(q)~return a,b
+Lock xesh sanog‘i|default da har paketning hashes ro‘yxati uzunligini bering. Yo‘q maydon uchun 0.|{k:len(v.get('hashes',[])) for k,v in l.items()}
+Pipfile pin og‘ishi|Aniq == ish talabi lock dagi version bilan mos bo‘lmagan yoki lock da yo‘q paketlarni saralang.|sorted(k for k,v in p.items() if v.startswith('==') and l.get(k,{}).get('version')!=v)
+Pipenv test va ish kelishmovchiligi|Ikkala lock bo‘limida bor, lekin version farqli nomlarni saralang.|sorted(k for k in set(l).intersection(dev) if l[k]['version']!=dev[k]['version'])
+Ikki rejimli qulflangan muhit|default va develop dan bitta pin lug‘ati tuzing; to‘qnashuvda default ustun.|{k:v['version'] for k,v in dict(dev,**l).items()}
+Pipfile to‘liqlik jurnali|Har ish nomini (nom,talab,qulflangan version yoki None) shaklida saralang.|[(k,p[k],l.get(k,{}).get('version')) for k in sorted(p)]
+Pipenv xesh takrorlari|default bo‘limida kamida ikkita turli paketda qayd qilingan xeshlarni saralang.|sorted({h for v in l.values() for h in v.get('hashes',[]) if sum(h in x.get('hashes',[]) for x in l.values())>=2})
+Lock xeshlar indeksi|default dagi har noyob xeshga tegishli paketlar saralangan ro‘yxatini bering.|{h:sorted(k for k,v in l.items() if h in v.get('hashes',[])) for h in {h for v in l.values() for h in v.get('hashes',[])}}
+Ishdan olib tashlash oqibati|q ni bevosita ish talablaridan olib tashlang. (qolgan talablar, shu talablar ichida default da yo‘q nomlar) ni bering.|a={k:v for k,v in p.items() if k!=q}~return a,sorted(set(a).difference(l))
+Talablar bo‘yicha lock kartasi|Har talab nomi uchun (ish bo‘limida qulflanganmi,test bo‘limida qulflanganmi) ni lug‘atda bering.|{k:(k in l,k in dev) for k in set(p).union(d)}
+Qulflangan paketning tekshiruv holati|default yozuvlarini xesh bor va xesh yo‘q guruhlariga ajrating. Har guruhda nomlarni saralab juftlikda bering.|(sorted(k for k,v in l.items() if v.get('hashes')),sorted(k for k,v in l.items() if not v.get('hashes')))
+Pipenv pinlarni mustahkamlash|Ish talablarining nusxasida faqat * talablarni, default da paket bo‘lsa, lock version bilan almashtiring.|{k:l[k]['version'] if v=='*' and k in l else v for k,v in p.items()}

@@ -1,0 +1,30 @@
+Kalit mavjudligi belgisi|Muhitda q nomi borligini qiymatni chiqarmasdan tekshiring.|q in env
+Sozlama bo‘sh emasmi|q qiymati chetlarini qirqishdan keyin bo‘sh bo‘lmasa True.|bool(env.get(q,'').strip())
+Majburiy sozlamalar soni|Talab ro‘yxatidagi turli nomlar sonini qaytaring.|len(set(req))
+Kalit uchun namuna satri|q nomi uchun qiymatsiz .env.example satrini yarating.|q+'='
+Muhitdagi kalit nomlari|Muhit lug‘atidagi nomlarni alifbo tartibida qaytaring.|sorted(env)
+Test kaliti niqobi|q mavjud bo‘lsa qiymat uzunligicha *, aks holda None bering.|'*'*len(env[q]) if q in env else None
+Sozlama xabari|q qiymati bo‘shliqlarni qirqishdan keyin mavjud bo‘lsa «tayyor», boshqa holatda «yetishmaydi».|'tayyor' if env.get(q,'').strip() else 'yetishmaydi'
+Sozlamalar satrida izoh|Chetlari qirqilganda # bilan boshlangan satrlar sonini qaytaring.|sum(x.strip().startswith('#') for x in lines)
+Konfiguratsiya oxirgi kaliti|Fayldagi oxirgi yaroqli tayinlash kalitini yoki None bering.|pairs[-1][0] if pairs else None
+Namunaviy fayl satrlari|req dagi har nom uchun asl tartibda «NOM=» satrini qaytaring.|[k+'=' for k in req]
+Muhit va fayl ustuvorligi|q muhitda bo‘lsa «muhit», aks holda faylda bor bo‘lsa «fayl», ikkalasida ham yo‘q bo‘lsa None bering.|'muhit' if q in env else 'fayl' if q in vals else None
+Yetishmagan konfiguratsiyalar|Muhit yoki faylda umuman yo‘q talab nomlarini takrorsiz saralang.|sorted(set(req).difference(env,vals))
+Keraksiz konfiguratsiya kalitlari|Faylda mavjud, req da yo‘q kalitlarni saralang.|sorted(set(vals).difference(req))
+Sozlama takror ogohlantirishi|Faylda bir necha marta tayinlangan kalit nomlarini birinchi uchrash tartibida bering.|keys=[k for k,v in pairs]~return [k for k in dict.fromkeys(keys) if keys.count(k)>1]
+Bo‘sh qiymatli qatorlar|Yaroqli tayinlashda qiymat qirqilganda bo‘sh bo‘lsa asl satr raqamini (1 dan) bering.|[i for i,k,v in rows if not v]
+Himoyalangan namuna yaratish|Fayldagi kalitlardan qiymatsiz .env.example tuzing. Nomlar takrorsiz, alifbo tartibida, satrlar yangi satr bilan ulansin.|'\n'.join(k+'=' for k in sorted(vals))
+Kalit nomini tavsiflash|_KEY yoki _TOKEN bilan tugaydigan muhit nomlarini saralang. Registr farqlanadi.|sorted(k for k in env if k.endswith(('_KEY','_TOKEN')))
+Konfiguratsiya xato satrlari|Bo‘sh va izoh satrlardan boshqa, yaroqli tayinlashga mos kelmaydigan satrlar raqamini 1 dan bering.|valid={i for i,k,v in rows}~return [i for i,s in enumerate(lines,1) if s.strip() and not s.strip().startswith('#') and i not in valid]
+Sozlama ikki manbada|Muhit va faylda bir xil nom, lekin turli qiymat berilgan kalitlarni saralang.|sorted(k for k in set(env).intersection(vals) if env[k]!=vals[k])
+Niqoblangan sozlama hisoboti|Muhitdan req dagi mavjud nomlarni lug‘atga oling. Bo‘sh satrga «bo‘sh», boshqa qiymatga «***» yozing.|{k:'***' if env[k] else 'bo‘sh' for k in req if k in env}
+Sozlama audit qatori|Har turli talab nomi uchun (nom,manba,tayyorlik) bering. Tartib req bo‘yicha. Manba env, file yoki None. Muhit ustun; tayyorlik qirqilgan qiymat bo‘sh emasligi.|return [(k,'env' if k in env else 'file' if k in vals else None,bool(env.get(k,vals.get(k,'')).strip())) for k in dict.fromkeys(req)]
+Fayldagi niqobli nusxa|Yaroqli tayinlash satrlarini «kalit=***» bilan almashtiring. Boshqa satrlarni asl ko‘rinishda qoldirib yangi satr bilan ulang.|tags={i:k+'=***' for i,k,v in rows}~return '\n'.join(tags.get(i,s) for i,s in enumerate(lines,1))
+Kalitni jurnal matnidan olib tashlash|msg ichida uchragan bo‘sh bo‘lmagan muhit qiymatlarini *** bilan almashtiring. Avval uzun qiymatlarni, tenglikda alifbo tartibida ishlang.|for v in sorted(set(env.values())-{''},key=lambda x:(-len(x),x)): msg=msg.replace(v,'***')~return msg
+Sozlamalar kelib chiqishi|Fayl yoki muhitdagi har kalit uchun (faylda bormi,muhitda bormi) juftligini bering.|{k:(k in vals,k in env) for k in set(env).union(vals)}
+Talabni ishga tushirish sharti|Barcha req kalitlari yakuniy muhitda qirqilgandan keyin bo‘sh bo‘lmagan qiymatga egami? Muhit fayldan ustun.|all(env.get(k,vals.get(k,'')).strip() for k in req)
+Kutilmagan qiymat almashishi|Faylda dastlabki va oxirgi tayinlangan qiymatlari farqli kalitlarni saralang.|first={}~for k,v in pairs: first.setdefault(k,v)~return sorted(k for k in vals if vals[k]!=first[k])
+Tayinlashlar tarix jadvali|Har kalit uchun u tayinlangan barcha satr raqamlarini lug‘atda bering. Qiymatlarni chiqarmang.|out={}~for i,k,v in rows: out.setdefault(k,[]).append(i)~return out
+Namuna sinxronlash|req nomlaridan faylda yo‘qlarini tartibida bir martadan «kalit=» ko‘rinishida yangi satr bilan ulang.|'\n'.join(k+'=' for k in dict.fromkeys(req) if k not in vals)
+Sozlama manbasi o‘zgarsa|Muhit lug‘ati olib tashlansa req dagi qaysi nomlarning yakuniy qiymati o‘zgaradi? Yo‘qlik None hisoblanadi. Takrorsiz saralang.|sorted(k for k in set(req) if env.get(k,vals.get(k))!=vals.get(k))
+Talab qilinadigan sozlama bo‘limlari|req dagi har turli kalitni birinchi _ gacha bo‘lgan prefiksga guruhlang. Har guruh uchun (tayyorlar soni,jami) bering. Muhit ustun.|out={}~for k in dict.fromkeys(req):~    group=k.split('_',1)[0]; ok=bool(env.get(k,vals.get(k,'')).strip())~    a,b=out.get(group,(0,0)); out[group]=(a+int(ok),b+1)~return out

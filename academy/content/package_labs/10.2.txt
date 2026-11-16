@@ -1,0 +1,30 @@
+Papka ichidagi fayl ro‘yxati|Bevosita ichidagi fayl nomlarini saralang.|sorted(p.name for p in root.iterdir() if p.is_file())
+Ichki papkalar sanog‘i|Bevosita ichki papkalar sonini toping.|sum(p.is_dir() for p in root.iterdir())
+Papka bo‘shmi|Ichida umuman yozuv yo‘qligini tekshiring.|not any(root.iterdir())
+Bevosita matn fayllari|Bevosita .txt bilan tugagan fayl nomlarini saralang.|sorted(p.name for p in root.glob('*.txt') if p.is_file())
+Papka nomi qaydi|Papka nomi va ichidagi bevosita yozuvlar sonini juftlikda bering.|(root.name,len(list(root.iterdir())))
+Ichki katalog nomlari|Bevosita ichki kataloglarning nomlarini saralang.|sorted(p.name for p in root.iterdir() if p.is_dir())
+Ichki katalog signali|Bevosita ichki katalog bormi?|any(p.is_dir() for p in root.iterdir())
+Kengaytmasiz yozuvlar|Bevosita ichidagi kengaytmasiz fayl nomlarini saralang.|sorted(p.name for p in root.iterdir() if p.is_file() and not p.suffix)
+CSV hujjatlari soni|Bevosita .csv bilan tugaydigan fayllar sonini toping.|sum(p.is_file() for p in root.glob('*.csv'))
+Katalogning ilk fayli|Bevosita fayl nomlaridan alifbo bo‘yicha birinchisini yoki None bering.|min((p.name for p in root.iterdir() if p.is_file()),default=None)
+Papkalardagi matn yo‘llari|Barcha chuqurlikdagi .txt fayllarning nisbiy yo‘llarini saralang.|sorted(p.relative_to(root).as_posix() for p in root.rglob('*.txt') if p.is_file())
+Hujjat hajmi jami|Bevosita fayllarning jami hajmini baytda bering.|sum(p.stat().st_size for p in root.iterdir() if p.is_file())
+Bo‘sh hujjatlar ko‘rsatkichi|Barcha nol baytli fayllarning nisbiy yo‘llarini saralang.|sorted(p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() and p.stat().st_size==0)
+Kengaytmalar katalogi|Barcha fayllar kengaytmalarini takrorsiz saralang. Kengaytmasiz fayl uchun bo‘sh satrni kiriting.|sorted({p.suffix for p in root.rglob('*') if p.is_file()})
+Ichki papka mazmuni|Har bevosita ichki papka nomi uchun bevosita ichidagi fayllar sonini lug‘atda bering.|{p.name:sum(q.is_file() for q in p.iterdir()) for p in root.iterdir() if p.is_dir()}
+Eng katta hujjat nomi|Bevosita eng katta fayl nomini bering. Tenglikda alifbo bo‘yicha birinchisi, bo‘sh bo‘lsa None.|min((p for p in root.iterdir() if p.is_file()),key=lambda p:(-p.stat().st_size,p.name)).name if any(p.is_file() for p in root.iterdir()) else None
+Ichki yo‘llar chuqurligi|Eng chuqur faylning nisbiy yo‘li nechta qismdan iborat? Fayl yo‘q bo‘lsa 0.|max((len(p.relative_to(root).parts) for p in root.rglob('*') if p.is_file()),default=0)
+Arxiv uchun nomlar|Bevosita fayllarni hajm bo‘yicha kamayish, tenglikda nom bo‘yicha saralang. Nomlarni qaytaring.|[p.name for p in sorted((p for p in root.iterdir() if p.is_file()),key=lambda p:(-p.stat().st_size,p.name))]
+Hisobot papkasi tayyorlash|Hisobot papkasini (hisobot) ichkarida yarating. Mavjud bo‘lsa saqlang. Oldin mavjud bo‘lsa False, yangi bo‘lsa True qaytaring.|CREATE
+Papkadagi juft formatlar|Bir xil asosiy nomli .txt va .csv fayllar bevosita mavjud bo‘lgan asosiy nomlarni saralang.|sorted(p.stem for p in root.glob('*.txt') if p.is_file() and p.with_suffix('.csv').is_file())
+Bir nomli hujjatlar auditi|Turli papkalarda uchragan bir xil fayl nomlarini takrorsiz saralang.|sorted(n for n in {p.name for p in files} if sum(p.name==n for p in files)>1)
+Papka daraxti hajmlari|Har bevosita ichki papka nomi uchun barcha avlod fayllari hajmini jamlang.|{p.name:sum(q.stat().st_size for q in p.rglob('*') if q.is_file()) for p in root.iterdir() if p.is_dir()}
+Katalogdagi yetakchi kengaytma|Eng ko‘p faylga tegishli kengaytmani bering (nuqtasi bilan); tenglikda alifbodagi birinchisi, fayl yo‘q bo‘lsa None.|min({p.suffix for p in files},key=lambda s:(-sum(p.suffix==s for p in files),s),default=None)
+Ichma-ich katalog tayyorlash|natija/kun papkasini oraliq kataloglar bilan yarating. Yaratishdan oldin shu ikki katalogdan nechtasi mavjud bo‘lganini qaytaring.|NEST
+Katalog nusxasi tasdig‘i|Bevosita a.txt mavjud bo‘lsa uning baytlarini nusxa.dat ga ko‘chiring (asl saqlansin) va nusxa hajmini bering. Manba yo‘q bo‘lsa None.|COPY
+Hisobotlarni guruhlash|Barcha fayllarning nisbiy yo‘llarini kengaytmasi bo‘yicha saralangan ro‘yxatlarga ajrating.|{s:sorted(p.relative_to(root).as_posix() for p in files if p.suffix==s) for s in {p.suffix for p in files}}
+Vaqtinchalik fayllarni tozalash|Bevosita .tmp fayllarni o‘chiring. O‘chirilgan nomlarni alifbo tartibida qaytaring. Ichki papkalarga kirmang.|DELETE
+Bo‘sh katalog manzillari|Barcha bo‘sh ichki papkalarning nisbiy yo‘llarini saralang. Boshlang‘ich papkani hisoblamang.|sorted(p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_dir() and not any(p.iterdir()))
+Joy bandligining taqsimoti|Barcha fayllar uchun (nol bayt, 1–3 bayt, 4 yoki ko‘proq bayt) guruhlaridagi sonlarni bering.|(sum(p.stat().st_size==0 for p in files),sum(1<=p.stat().st_size<=3 for p in files),sum(p.stat().st_size>=4 for p in files))
+Katalog daraxtidagi soyadoshlar|Har bir takrorlanadigan fayl nomi uchun uning barcha nisbiy yo‘llarini alifbo tartibida lug‘atga joylang.|{n:sorted(p.relative_to(root).as_posix() for p in files if p.name==n) for n in {p.name for p in files} if sum(p.name==n for p in files)>1}

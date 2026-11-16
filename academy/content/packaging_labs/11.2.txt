@@ -1,0 +1,30 @@
+Muhitlar ro‘yxati|Muhit nomlarini alifbo tartibida bering.|sorted(env)
+Faol venvni bilish|prefix va base_prefix teng bo‘lmasa True bering.|prefix!=base
+Muhit paketlari soni|q muhitidagi paketlar sonini bering. Noma’lum muhitda 0.|len(env.get(q,{}))
+Muhit yaratish argumentlari|q nomli muhit yaratishga python -m venv argumentlarini qaytaring.|['python','-m','venv',q]
+POSIX muhit interpreteri|q papkadagi POSIX muhit Python yo‘lini q/bin/python shaklida qaytaring.|q+'/bin/python'
+Windows muhit interpreteri|q papkadagi Windows muhit Python yo‘lini q/Scripts/python.exe ko‘rinishida bering.|q+'/Scripts/python.exe'
+Virtual muhit inventari|q muhitining o‘rnatilgan nomlarini saralang.|sorted(env.get(q,{}))
+Venv asosiy kataloglari|prefix va base_prefix ni shu tartibda juftlik qilib qaytaring.|(prefix,base)
+Muhit ichidan paket ko‘rish|q muhit mavjud bo‘lsa uning POSIX Python yo‘li bilan -m pip list argumentlarini bering. Yo‘q bo‘lsa [].|[q+'/bin/python','-m','pip','list'] if q in env else []
+Izolyatsiyalangan bo‘sh muhit|Mavjud va paketlar lug‘ati bo‘sh muhit nomlarini saralang.|sorted(k for k,v in env.items() if not v)
+Venv paketini izlash|nom paketi o‘rnatilgan muhit nomlarini saralang.|sorted(k for k,v in env.items() if nom in v)
+Tanlangan muhitdagi nashr|q muhitda nom paketi versiyasini yoki None qaytaring.|env.get(q,{}).get(nom)
+Muhitga pin yozuvi|q muhit paketlarini nom tartibida pin satrlari ro‘yxatiga aylantiring.|[k+'=='+v for k,v in sorted(env.get(q,{}).items())]
+Muhitda yagona paket|Faqat q muhitda bor, boshqa hech qaysida yo‘q paketlarni saralang.|sorted(k for k in env.get(q,{}) if all(k not in d for e,d in env.items() if e!=q))
+Eng katta muhit tanlovi|Eng ko‘p paketli muhit nomini qaytaring, tenglikda alifbo bo‘yicha birinchi. Muhit yo‘q bo‘lsa None.|min(env,key=lambda k:(-len(env[k]),k),default=None)
+Bir xil paket to‘plami|q dan boshqa, paket nomlari to‘plami q nikiga teng muhitlarni saralang; q yo‘q bo‘lsa []. Versiyalarni e’tiborga olmang.|sorted(k for k in env if k!=q and q in env and set(env[k])==set(env[q]))
+Muhitlar umumiy inventari|Barcha muhitlardagi turli paket nomlarini takrorsiz saralang.|sorted({k for d in env.values() for k in d})
+Venvni ko‘chirish ro‘yxati|q muhitni qayta yaratish uchun avval venv yaratish argumentlarini, so‘ng paket bo‘lsa aniq pinlar bilan bitta pip install argumentlar ro‘yxatini bering. Pinlarni saralang.|pins=[k+'=='+v for k,v in sorted(env.get(q,{}).items())]~return [['python','-m','venv',q]]+([[q+'/bin/python','-m','pip','install']+pins] if pins else [])
+Muhit yangilash nusxasi|q muhitidagi nom paketi qiymatini 'local' qiling. Paket yo‘q bo‘lsa qo‘shing. Faqat shu muhitning yangi paket lug‘atini bering.|dict(env.get(q,{}),**{nom:'local'})
+Venv versiyalar tarqoqligi|nom paketining turli versiyalarini oddiy matn tartibida bering.|sorted({d[nom] for d in env.values() if nom in d})
+Hammasida o‘rnatilgan paketlar|Har bir muhitda mavjud paketlarni saralang. Birorta muhit yo‘q bo‘lsa [].|sorted(set.intersection(*(set(d) for d in env.values()))) if env else []
+Muhit versiya ziddiyati|Kamida ikki xil muhitda har xil versiyada o‘rnatilgan paket nomlarini saralang.|sorted(k for k in {k for d in env.values() for k in d} if len({d[k] for d in env.values() if k in d})>1)
+Muhitlarni birlashtirish sinovi|Muhitlarni nom tartibida o‘qing. Har paketning birinchi uchragan versiyasini saqlab lug‘at qaytaring.|out={}~for e in sorted(env):~    for k,v in env[e].items(): out.setdefault(k,v)~return out
+Venv guruhi bo‘yicha hisobot|nom paketining har bir versiyasiga shu versiya ishlatilgan muhitlar saralangan ro‘yxatini bering.|{v:sorted(k for k,d in env.items() if d.get(nom)==v) for v in {d[nom] for d in env.values() if nom in d}}
+Venvlarda yo‘q paketlar|Har bir boshqa muhit uchun q muhitda mavjud, o‘sha muhitda yo‘q paketlarni saralab lug‘atda bering.|{e:sorted(set(env.get(q,{})).difference(d)) for e,d in env.items() if e!=q}
+Muhitlarni juft taqqoslash|Paket lug‘atlari aynan teng bo‘lgan muhit nomlarining barcha juftlarini alifbo tartibida bering.|[(e,f) for e in sorted(env) for f in sorted(env) if e<f and env[e]==env[f]]
+Izolyatsiyalangan paket narxi|Har muhit uchun faqat o‘sha muhitda bor paketlar sonini lug‘atda bering.|{e:sum(all(k not in xs for other,xs in env.items() if other!=e) for k in d) for e,d in env.items()}
+Venvni tekislash rejasi|q muhitni etalon deb oling. Har boshqa muhit uchun etalondan farqli yoki yo‘q paketlarning kerakli pinlarini saralab bering.|{e:[k+'=='+v for k,v in sorted(env.get(q,{}).items()) if d.get(k)!=v] for e,d in env.items() if e!=q}
+Muhitlar paket matritsasi|Har bir paket nomiga muhitlarning alifbo tartibidagi versiya ro‘yxatini yozing. O‘rnatilmagan muhit uchun None.|{k:[env[e].get(k) for e in sorted(env)] for k in {k for d in env.values() for k in d}}
+Eng yaqin sinov muhiti|q dan boshqa muhitlar ichidan q bilan eng ko‘p aynan teng (nom,versiya) juftligiga ega muhitni tanlang. Tenglikda alifbo tartibi; q yoki nomzod yo‘q bo‘lsa None.|min((e for e in env if e!=q),key=lambda e:(-len(set(env[e].items()).intersection(env[q].items())),e),default=None) if q in env else None

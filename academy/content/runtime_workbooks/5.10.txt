@@ -1,0 +1,30 @@
+Navbat chegarasi xatosi|n|1 dan n gacha sonlar yigʻindisini hisoblaydigan koddagi chegara xatosini tuzating.|return sum(range(1,n+1))|return sum(range(1,n))
+Yoʻqolgan return|v|Roʻyxatdagi eng katta qiymatni qaytaring. Boʻsh holatda None. Natija yoʻqolayotgan satrni tuzating.|return max(v,default=None)|max(v,default=None)
+Qoʻshish yoki yopishtirish|digits|Butun son matniga son sifatida 1 qoʻshing. Natija int boʻlsin.|return int(s)+1|return s+'1'
+Ism registri chalkashligi|s|Matnning uzunligini qaytaring. Identifikator katta-kichik harflarini tekshiring.|return len(s)|return len(S)
+Teskari farq belgisi|v|Kamida ikkita yozuv boʻlsa oxirgi minus birinchi qiymatni, aks holda 0 qaytaring.|return v[-1]-v[0] if len(v)>1 else 0|return v[0]-v[-1] if len(v)>1 else 0
+Eng kichik oʻrniga eng katta|v|Eng arzon qiymatni, boʻsh holatda None ni qaytaring.|return min(v,default=None)|return max(v,default=None)
+Nol indeksdagi yozuv|v|Birinchi qiymatni, boʻsh roʻyxatda None qaytaring. Boshlangʻich kod notoʻgʻri indeksni tanlaydi.|return v[0] if v else None|return v[1] if v else None
+Oxirgi belgining oʻrni|s|Boʻsh satrda boʻsh satr, qolganida oxirgi belgini bering. IndexError sababini tuzating.|return s[-1] if s else ''|return s[len(s)] if s else ''
+Hisoblagichdagi tenglik|n|5 yoki undan katta son uchun True qaytaring. Chegarani tekshiring.|return n>=5|return n>5
+Chegirma ishorasi|n|Butun narxdan 2 ni ayiring. Natija manfiy boʻlishi mumkin.|return n-2|return n+2
+Sikl ichida erta qaytish|v|Barcha elementlar yigʻindisini bering. Dastlabki kod qaysi aylanishda toʻxtashini tekshiring.|jami=0~for x in v:~    jami+=x~return jami|jami=0~for x in v:~    jami+=x~    return jami~return jami
+Hisoblagich qayta nol boʻlmoqda|v|Musbat qiymatlarning sonini qaytaring. Har aylanishda hisoblagichni yangidan boshlash xatosini toping.|n=0~for x in v:~    if x>0: n+=1~return n|n=0~for x in v:~    n=0~    if x>0: n+=1~return n
+Arxiv kodidagi nol|digits|Kodning oʻzini, boshidagi nollar va ishoralar bilan aynan qaytaring. Keraksiz aylantirishni tuzating.|return s|return str(int(s))
+Takrorni hisobga olgan minimum|v|Eng kichik qiymat necha marta uchraganini, boʻsh holatda 0 qaytaring.|return v.count(min(v)) if v else 0|return len(set(v)) if v else 0
+Juft kunlar tanlovi|v|Faqat juft qiymatlarni tartibida qaytaring. Toqlik shartini tuzating.|return [x for x in v if x%2==0]|return [x for x in v if x%2]
+Satrni joyida almashtirish|s|Har bir A belgisini X ga almashtirib qaytaring. Satr metodi yaratgan qiymatni ishlating.|return s.replace('A','X')|s.replace('A','X')~return s
+Tushumning boshlangʻich qiymati|v|Barcha qiymatlar koʻpaytmasini bering. Boʻsh holatda 1.|p=1~for x in v: p*=x~return p|p=0~for x in v: p*=x~return p
+Manfiy rekord eʼtibordan chetda|v|Maksimumni bering. Boʻsh holatda None. Faqat manfiy sonli roʻyxatni ham tekshiring.|return max(v,default=None)|return max([0]+v) if v else None
+Oʻrtachadagi butun boʻlish|v|Boʻsh holatda None, qolganida haqiqiy oʻrtacha qaytsin.|return sum(v)/len(v) if v else None|return sum(v)//len(v) if v else None
+Boʻshliq ham belgi|s|Faqat satr chetidagi boʻshliqlarni olib tashlang. Ichki boʻshliq saqlansin.|return s.strip()|return s.replace(' ','')
+Oxirgi blok yopilmayapti|v|Nollar sonini emas, ketma-ket nollardan iborat bloklar sonini bering.|return sum(x==0 and (i==0 or v[i-1]!=0) for i,x in enumerate(v))|return sum(x==0 for x in v)
+Bir yozuvli oynada farq|v|Har qoʻshni juft uchun keyingi minus oldingi farqni yozing. Bir dona yoki boʻsh kirishda boʻsh roʻyxat.|return [v[i]-v[i-1] for i in range(1,len(v))]|return [v[i]-v[i-1] for i in range(len(v))]
+Ikkinchi eng katta qiymatdagi takror|v|Turli qiymatlar orasida ikkinchi eng katta qiymatni qaytaring. Yetarli tur boʻlmasa None.|a=sorted(set(v))~return a[-2] if len(a)>1 else None|a=sorted(v)~return a[-2] if len(a)>1 else None
+Chegara kuni ham kiradi|n|0 dan n gacha (ikkala chegara ham kiradi) nechta 3 ga karrali son borligini toping.|return n//3+1|return n//3
+Kortejda vergul tushib qolgan|s|Boʻsh boʻlmagan satrni bittalik kortejda, boʻsh satrni boʻsh kortejda qaytaring.|return (s,) if s else ()|return (s) if s else ()
+Kassada manfiy balansning ilk vaqti|v|0 dan boshlangan balans manfiy boʻlgan birinchi 1 asosli indeksni, bunday holat boʻlmasa None qaytaring.|bal=0~for i,x in enumerate(v,1):~    bal+=x~    if bal<0: return i~return None|bal=0~for i,x in enumerate(v,1):~    if bal<0: return i~    bal+=x~return None
+Xabarning takrorlanmas harfi|s|Bir marta uchragan birinchi belgini, topilmasa None qaytaring.|return next((c for c in s if s.count(c)==1),None)|return next((c for c in s if s.count(c)>1),None)
+Nol summani yoʻqotmaslik|v|Roʻyxat boʻsh boʻlsa None, aks holda yigʻindi (nol ham haqiqiy natija).|return sum(v) if v else None|return sum(v) or None
+Oldingi kodni nusxada saqlash|v|Yangi roʻyxatga 0 qoʻshing. (yangi, oʻzgarmagan asl roʻyxat) juftini qaytaring.|yangi=v.copy()~yangi.append(0)~return yangi,v|yangi=v~yangi.append(0)~return yangi,v
+Notoʻgʻri tenglik tartibi|v|Maksimum bir necha marta uchrasa oxirgi indeksini, boʻsh holatda None qaytaring.|return len(v)-1-v[::-1].index(max(v)) if v else None|return v.index(max(v)) if v else None

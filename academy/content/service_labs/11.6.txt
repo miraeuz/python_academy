@@ -1,0 +1,30 @@
+Funksiya pasporti|Funksiya nomini qaytaring.|f.__name__
+Funksiya izoh matni|Docstringni o‘z holicha, mavjud bo‘lmasa None qaytaring.|f.__doc__
+Yordam qisqa sarlavhasi|Docstringning birinchi mazmunli satrini qirqib bering. Topilmasa None.|next((x.strip() for x in a if x.strip()),None)
+Yordam satrlari soni|Docstringdagi satrlar sonini splitlines qoidasida hisoblang.|len(a)
+Hujjat bormi|Kamida bitta probel bo‘lmagan belgi borligini tekshiring.|bool(s.strip())
+Yordam matni so‘zlari|Docstringni bo‘shliqlar bo‘yicha bo‘lib so‘zlar sonini bering.|len(s.split())
+Misol satrini aniqlash|Chetlari qirqilganda >>> bilan boshlanuvchi satr bormi?|any(x.strip().startswith('>>>') for x in a)
+Hujjat bo‘limlari|Ikki nuqta bilan tugagan satrlarni qirqib, ikki nuqtasiz qaytaring.|[x.strip()[:-1] for x in a if x.strip().endswith(':')]
+Yordamda so‘z qidirish|q satri docstringda registrdan qat’i nazar qatnashganmi?|q.lower() in s.lower()
+Konsol yordam buyrug‘i|Funksiya moduliga yordam ko‘rish uchun python -m pydoc argumentlarini ro‘yxatda bering.|['python','-m','pydoc',f.__module__]
+Doctest kiritish satrlari|>>> bilan boshlangan satrlardagi buyruqlarni prefikssiz, qirqilgan holda qaytaring.|[x.strip()[3:].strip() for x in a if x.strip().startswith('>>>')]
+Hujjat satr raqamlari|q qatnashgan satrlarning 1 dan boshlanuvchi raqamlarini bering. Registr farqlanadi.|[i for i,x in enumerate(a,1) if q in x]
+Docstring bo‘sh qatorlari|Ikki mazmunli satr orasida bo‘sh yoki probelli satr bo‘lsa, uning 1 dan boshlangan raqamini bering. Bevosita ikki qo‘shnisini tekshiring.|[i+1 for i in range(1,len(a)-1) if not a[i].strip() and a[i-1].strip() and a[i+1].strip()]
+Ochiq yordam kartasi|Nom va birinchi mazmunli satrni «nom — izoh» shaklida bering; izoh yo‘q bo‘lsa faqat nom.|title=next((x.strip() for x in a if x.strip()),'')~return f.__name__+' — '+title if title else f.__name__
+Parametr yozuvlari|:param nom: tavsif shaklidagi satrlardan nom va qirqilgan tavsif lug‘atini tuzing. Takrorda oxirgisi ustun.|return {x[7:].partition(':')[0].strip():x[7:].partition(':')[2].strip() for x in map(str.strip,a) if x.startswith(':param ') and ':' in x[7:]}
+Qaytish qiymati hujjati|:return: bilan boshlangan birinchi satrning qirqilgan tavsifini yoki None bering.|next((x[8:].strip() for x in map(str.strip,a) if x.startswith(':return:')),None)
+Hujjat uslublari belgisi|Args:, Returns:, Examples: sarlavhalaridan qaysilari alohida satr sifatida borligini shu tartibda bering.|[h for h in ('Args:','Returns:','Examples:') if h in [x.strip() for x in a]]
+Docstring tahrir nusxasi|Har satrning oxirgi probellarini olib tashlab, yangi satr bilan ulang.|'\n'.join(x.rstrip() for x in a)
+Izohdagi uzun satrlar|Qirqilgan uzunligi 20 dan katta satrlarni (raqam,uzunlik) shaklida bering; raqam 1 dan.|[(i,len(x.strip())) for i,x in enumerate(a,1) if len(x.strip())>20]
+Yordamdan belgi indeksi|>>> dan boshlanadigan birinchi satr raqamini yoki None qaytaring.|next((i for i,x in enumerate(a,1) if x.strip().startswith('>>>')),None)
+Doctest kutilgan javoblar|doctest.DocTestParser orqali har misolning kutilgan chiqishini yakuniy yangi satrsiz qaytaring.|[e.want.rstrip('\n') for e in doctest.DocTestParser().get_examples(s)]
+Doctest bajariladigan kod|Parser ajratgan misollar source qiymatlarini yakuniy yangi satrsiz bering.|[e.source.rstrip('\n') for e in doctest.DocTestParser().get_examples(s)]
+Misol manzillari xaritasi|DocTestParser ajratgan har misolning boshlanish satri (1 dan) va kutilgan javobi juftligini bering.|[(e.lineno+1,e.want.rstrip('\n')) for e in doctest.DocTestParser().get_examples(s)]
+Kutilmasiz misollar|Parser ajratgan, kutilgan chiqishi bo‘sh misollar kodini qirqib qaytaring.|[e.source.strip() for e in doctest.DocTestParser().get_examples(s) if not e.want]
+Bo‘lim bo‘yicha docstring|Args:, Returns:, Examples: sarlavhalaridan keyingi mazmunli satrlarni navbatdagi sarlavhagacha guruhlang; bir xil sarlavhada davom eting.|out={}~key=None~for x in map(str.strip,a):~    if x in ('Args:','Returns:','Examples:'): key=x[:-1]; out.setdefault(key,[])~    elif key and x: out[key].append(x)~return out
+Funksiya hujjatidagi istisnolar|:raises Tur: sabab shaklidagi satrlardan istisno nomlarini birinchi uchrash tartibida takrorsiz qaytaring.|list(dict.fromkeys(x[8:].split(':',1)[0].strip() for x in map(str.strip,a) if x.startswith(':raises ') and ':' in x[8:]))
+Misolning ko‘p satrli manbasi|Doctest misollaridan kodi bir nechta satrdan iborat bo‘lganlarining boshlanish raqamlarini (1 dan) bering.|[e.lineno+1 for e in doctest.DocTestParser().get_examples(s) if len(e.source.splitlines())>1]
+Hujjatdagi misollar zichligi|Har misol uchun (manba satrlari soni,kutilgan natija satrlari soni) juftligini qaytaring.|[(len(e.source.splitlines()),len(e.want.splitlines())) for e in doctest.DocTestParser().get_examples(s)]
+Hujjat misollarini sinash|Berilgan dars docstringidagi doctest misollarini bajaring. (bajarilganlar soni,xato soni) ni qaytaring. Funksiya o‘z nomi bilan misollarda ishlatilishi mumkin.|p=doctest.DocTestParser().get_doctest(s,{f.__name__:f},f.__name__,'dars',0)~runner=doctest.DocTestRunner()~r=runner.run(p,out=lambda text:None)~return r.attempted,r.failed
+Noto‘g‘ri misolni topish|Har doctest misolini mustaqil bajaring. Misollar bir-biriga bog‘liq emas. Natijasi xato bo‘lganlarining asl satr raqamlarini 1 dan bering.|out=[]~for ex in doctest.DocTestParser().get_examples(s):~    test=doctest.DocTest([ex],{f.__name__:f},f.__name__,'dars',0,s)~    if doctest.DocTestRunner().run(test,out=lambda text:None).failed: out.append(ex.lineno+1)~return out

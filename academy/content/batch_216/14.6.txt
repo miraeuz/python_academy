@@ -1,0 +1,30 @@
+Yuk yigʻindisi|arr|Butun roʻyxat yigʻindisini funksiya natijasi sifatida bering.|return sum(a)
+Soni musbat|arr|Noldan katta elementlarni sanang.|return sum(x>0 for x in a)
+Oxirgi oʻlchov|arr|Soʻnggi elementni, boʻsh roʻyxatda None qaytaring.|return a[-1] if a else None
+Daraja moduli|arr|Har bir sonning mutlaq qiymati yozilgan roʻyxatni bering.|return list(map(abs,a))
+Ikki baravar|arr|Har bir sonni ikki baravar qiladigan yordamchi funksiya bilan roʻyxat tuzing.|def ikki(x): return 2*x~return list(map(ikki,a))
+Nol bormi|arr|Roʻyxat kamida bitta nol saqlashini aniqlang.|return 0 in a
+Belgi kodi|arr|Har bir son uchun manfiyga -1, nolga 0, musbatga 1 yozing.|return [(x>0)-(x<0) for x in a]
+Juftlarni tanlash|arr|Juft sonlarni tartibini saqlab qaytaring.|return [x for x in a if x%2==0]
+Oraliq kengligi|arr|Maksimumdan minimumni ayiring. Boʻsh roʻyxat uchun 0.|return max(a)-min(a) if a else 0
+Bir xil qiymatlar|arr|Barcha elementlar tengligini tekshiring. Boʻsh roʻyxat uchun True.|return len(set(a))<=1
+Narx chegarasi|arr|Sonlarni 0 dan 10 gacha chegaralab roʻyxat shaklida bering.|return [min(10,max(0,x)) for x in a]
+Kalit boʻyicha saralash|arr|Sonlarni moduli boʻyicha oʻsish tartibida joylang. Teng modullar tartibini saqlang.|return sorted(a,key=abs)
+Boshlangʻich yigʻindilar|arr|Har bir indeksgacha boʻlgan yigʻindilarni roʻyxat qiling.|from itertools import accumulate~return list(accumulate(a))
+Yaqin qiymat|arr|Nolga eng yaqin sonni qaytaring. Tenglikda kichik sonni, boʻsh holatda None tanlang.|return min(a,key=lambda x:(abs(x),x),default=None)
+Navbatdagi farq|arr|Har bir qoʻshni juft uchun keyingi sondan oldingisini ayiring.|return [y-x for x,y in zip(a,a[1:])]
+Yuqori chorak belgisi|arr|Maksimumga teng elementlarning indekslarini 0 dan boshlab qaytaring.|return [i for i,x in enumerate(a) if x==max(a)]
+Tushum ulushi|arr|Har bir element uchun umumiy yigʻindidan foiz ulushini pastga yaxlitlang. Yigʻindi nol boʻlsa har biriga 0 bering.|total=sum(a)~return [x*100//total if total else 0 for x in a]
+Yonma-yon juftlar|arr|Har ikkita ketma-ket elementni alohida roʻyxatga joylang. Oxirgi juftsiz element ham qolsin.|return [a[i:i+2] for i in range(0,len(a),2)]
+Oʻsuvchi tekshiruv|arr|Har bir keyingi son oldingisidan qatʼiy katta ekanligini tekshiring.|return all(x<y for x,y in zip(a,a[1:]))
+Birinchi pasayish|arr|Oldingisidan kichik birinchi qiymat indeksini, topilmasa -1 qaytaring.|return next((i for i in range(1,len(a)) if a[i]<a[i-1]),-1)
+Tub qiymatlar|arr|Tub sonlarni dastlabki tartibda qaytaring.|def tub(n): return n>=2 and all(n%d for d in range(2,int(n**0.5)+1))~return [x for x in a if tub(x)]
+Ikkinchi daraja|arr|Takrorlarni hisobga olmay ikkinchi eng katta qiymatni toping. Yetarli qiymat boʻlmasa None.|v=sorted(set(a))~return v[-2] if len(v)>1 else None
+Median filtr|arr|Har bir ketma-ket uchlikning medianasini qaytaring.|return [sorted(a[i:i+3])[1] for i in range(len(a)-2)]
+Muvozanat indeksi|arr|Chap va oʻng tomondagi yigʻindilari teng birinchi indeksni, topilmasa -1 qaytaring.|return next((i for i in range(len(a)) if sum(a[:i])==sum(a[i+1:])),-1)
+Yagona tartib|arr|Eng avval uchragan tartibda takrorlanmas qiymatlarni qaytaring.|return list(dict.fromkeys(a))
+Yil rekordi|arr|Barcha oldingi sonlardan qatʼiy katta qiymatlarni ajrating. Birinchi son rekord.|return [x for i,x in enumerate(a) if not i or x>max(a[:i])]
+Amallar zanjiri|arr|Har bir toq sonni kvadratga oshirib, natijalar yigʻindisini qaytaring.|return sum(x*x for x in a if x%2)
+Maksimal yoʻlak|arr|Uzluksiz boʻlakning maksimal yigʻindisini toping. Boʻsh boʻlakka ruxsat bor.|best=run=0~for x in a:~    run=max(0,run+x)~    best=max(best,run)~return best
+Juft boʻlib qisqarish|arr|Yondosh teng sonlar juftini oʻchirib boring. Chapdan oʻngga ishlang, yangi hosil boʻlgan juftlar ham oʻchadi.|out=[]~for x in a:~    if out and out[-1]==x: out.pop()~    else: out.append(x)~return out
+Davriy andoza|arr|Butun roʻyxatga qoldiqsiz takrorlanadigan eng qisqa boshlangʻich boʻlakni bering. Boʻsh holatda boʻsh roʻyxat.|return next((a[:k] for k in range(1,len(a)+1) if a[:k]*(len(a)//k)==a),[])

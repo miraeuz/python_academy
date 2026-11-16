@@ -1,0 +1,30 @@
+Birinchi modul manzili|Nom fayli topiladigan birinchi papkani yoki None qaytaring.|hit[0] if hit else None
+Modul nusxalari soni|Qidiruv yo‘lida fayl necha papkada mavjudligini toping; yo‘ldagi takrorni alohida hisoblang.|len(hit)
+Modul kesh belgisi|Nom oldin yuklanganmi?|nom in kesh
+Yo‘ldagi modul nusxalari|Fayl topilgan papkalarni qidiruv tartibida qaytaring.|hit
+Birinchi tekshiruv papkasi|Yo‘lning birinchi papkasini yoki None qaytaring.|yol[0] if yol else None
+Manba fayli nomi|Nomga .py qo‘shib, manba fayl nomini qaytaring.|nom+'.py'
+Keshdan modul qiymati|Keshdagi qiymatni, nom bo‘lmasa None qaytaring.|kesh.get(nom)
+Import mavjudligi|Modul keshda yoki qidiruv yo‘lida mavjudmi?|nom in kesh or bool(hit)
+Oxirgi modul nusxasi|Fayl uchragan eng oxirgi papkani yoki None qaytaring.|hit[-1] if hit else None
+Qidiruvdagi bo‘sh joylar|Modul fayli yo‘q papkalarni yo‘l tartibida bering.|[p for p in yol if p not in hit]
+Import qarori|Kesh urilganda «kesh», diskdan topilsa «fayl», aks holda «yo‘q» qaytaring.|'kesh' if nom in kesh else 'fayl' if hit else 'yo‘q'
+Qidiruv urinishlari|Kesh urilsa 0, aks holda birinchi topishgacha tekshirilgan papkalar sonini, topilmasa yo‘l uzunligini bering.|0 if nom in kesh else yol.index(hit[0])+1 if hit else len(yol)
+Soyada qolgan modullar|Birinchi mos papkadan keyin shu fayl uchragan boshqa papkalarni takrorsiz tartibida bering.|list(dict.fromkeys(p for p in hit[1:] if p!=hit[0]))
+Yo‘ldagi takror papkalar|Takroriy kirish indekslarini bering.|[i for i,p in enumerate(yol) if p in yol[:i]]
+Import papkalari filtri|Qidiruv yo‘lini takrorsiz, birinchi uchrash tartibida qaytaring.|list(dict.fromkeys(yol))
+Manbani to‘liq ko‘rsatish|Birinchi mos papka va manba fayl nomini juftlikda yoki None qaytaring.|(hit[0],nom+'.py') if hit else None
+Kesh kalitlar katalogi|Keshdagi barcha nomlarni alifbo tartibida qaytaring.|sorted(kesh)
+Qidiruvdan chetda|Manba mavjud, ammo qidiruv yo‘liga kirmagan papkalarni saralang.|sorted(p for p,files in disk.items() if nom+'.py' in files and p not in yol)
+Papkalar kesishmasi|Qidiruv yo‘liga kiritilgan, disk tavsifida ham bor papkalarni takrorsiz tartibda bering.|list(dict.fromkeys(p for p in yol if p in disk))
+Baytkod fayl belgisi|Har bir qidiruv papkasida bevosita .pyc bilan tugaydigan fayllar sonini bering. Ichki kataloglar ko‘rilmaydi.|[sum(f.endswith('.pyc') for f in disk.get(p,[])) for p in yol]
+Import kuzatuv jurnali|Keshda bo‘lsa bo‘sh ro‘yxat, aks holda tekshirilgan papkalarni birinchi mos papkagacha qo‘shib qaytaring.|[] if nom in kesh else yol[:yol.index(hit[0])+1] if hit else yol[:]
+Manba nomlari ko‘rsatkichi|Yo‘ldagi har bir .py fayl nomi uchun uni birinchi taqdim etuvchi papkani lug‘atda bering.|{f:p for p in reversed(yol) for f in disk.get(p,[]) if f.endswith('.py')}
+Kesh va disk farqi|Keshdagi, ammo yo‘lda tegishli .py fayli yo‘q modul nomlarini saralang.|sorted(n for n in kesh if not any(n+'.py' in disk.get(p,[]) for p in yol))
+Diskdan yuklanadigan nomlar|Yo‘lda .py fayli bor, lekin hali keshda yo‘q nomlarni takrorsiz saralang; .py qismini olib tashlang.|sorted({f[:-3] for p in yol for f in disk.get(p,[]) if f.endswith('.py') and f[:-3] not in kesh})
+Tartib almashtirish ta’siri|Yo‘lni teskarilash tanlangan manba papkasini o‘zgartiradimi? Kesh urilsa False.|nom not in kesh and bool(hit) and hit[0]!=hit[-1]
+Papka vaqtincha chiqarilsa|Birinchi yo‘l yozuvi olib tashlangach modul qaysi papkadan topiladi? Disk qidiruvini modellashtiring; topilmasa None.|next((p for p in yol[1:] if p in hit),None)
+Keshni yangilash modeli|Kesh nusxasini qaytaring. Nom bo‘lmasa va manba topilsa yangi qiymat sifatida birinchi mos papkani yozing.|dict(kesh,**{nom:hit[0]}) if hit and nom not in kesh else dict(kesh)
+Nom to‘qnashuvlari|Kamida ikkita turli yo‘l papkasida uchragan .py fayl nomlarini saralab qaytaring.|sorted({f for p in yol for f in disk.get(p,[]) if f.endswith('.py') and sum(f in disk.get(q,[]) for q in set(yol))>1})
+Fayl turi hisoboti|Har yo‘l papkasi uchun (.py soni, .pyc soni) juftligini lug‘atda bering.|{p:(sum(f.endswith('.py') for f in disk.get(p,[])),sum(f.endswith('.pyc') for f in disk.get(p,[]))) for p in yol}
+Yo‘lni oldinga ko‘chirish|Modulni beruvchi oxirgi papkani yo‘l boshiga bir marta qo‘ying, uning boshqa nusxalarini olib tashlang. Moslik yo‘q bo‘lsa asl yo‘lni qaytaring.|[hit[-1]]+[p for p in yol if p!=hit[-1]] if hit else yol[:]

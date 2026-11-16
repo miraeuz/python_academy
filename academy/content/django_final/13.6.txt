@@ -1,0 +1,30 @@
+Kontekst qiymati|ctx dan q qiymatini, yo‘q bo‘lsa bo‘sh satrni qaytaring.|ctx.get(q,'')
+Shablon maydonlari|ctx kalitlarini alifbo tartibida qaytaring.|sorted(ctx)
+Ko‘rinadigan bandlar|items ichidagi bo‘sh satrlarni olib tashlang.|[x for x in items if x]
+Banner matni|ctx.title bo‘sh yoki yo‘q bo‘lsa q ni, aks holda sarlavhani qaytaring.|ctx.get('title') or q
+Sarlavha uzunligi|ctx.title belgilar sonini toping, yo‘q bo‘lsa 0.|len(ctx.get('title',''))
+Menyu satri|items bandlarini « / » bilan birlashtiring.|' / '.join(items)
+Tayinlangan o‘zgaruvchi|q kaliti kontekstda mavjudligini qaytaring.|q in ctx
+Katta harf filtri|q kalitidagi matnni katta harflarga o‘tkazing, yo‘q bo‘lsa bo‘sh satr.|ctx.get(q,'').upper()
+Oxirgi menyu bandi|Oxirgi bandni qaytaring, ro‘yxat bo‘sh bo‘lsa q ni ishlating.|items[-1] if items else q
+Bloklar soni|Berilgan shablondagi '{{' ochilish belgilari sonini qaytaring.|s.count('{{')
+Matnni himoyalash|s ichida avval & keyin < va > belgilarini HTML matn elementlari uchun almashtiring.|s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
+Tartib raqamli menyu|Bandlarni 1 dan raqamlab «1. nom» ko‘rinishida qaytaring.|[f'{i}. {x}' for i,x in enumerate(items,1)]
+Faol band klassi|Har band uchun q ga teng bo‘lsa active, aks holda nav-link qaytaring.|['active' if x==q else 'nav-link' for x in items]
+Shablon uchun kontekst|ctx nusxasida title qiymatini q ga almashtiring.|dict(ctx,title=q)
+Bo‘sh holat yozuvi|Bo‘sh bo‘lmagan bandlarni vergul va bo‘sh joy bilan ulang, band qolmasa «Hozircha bo‘sh» qaytaring.|', '.join(x for x in items if x) or 'Hozircha bo‘sh'
+Navigatsiya izlari|q uchragan birinchi bandgacha menyuni shu band bilan qaytaring, topilmasa [].|items[:items.index(q)+1] if q in items else []
+Grid qatorlari|Bandlarni ikki ustunli qatorlarga ajrating, oxirgi yakka bandni saqlang.|[items[i:i+2] for i in range(0,len(items),2)]
+Bitta blokni to‘ldirish|Faqat {{q}} o‘rniga ctx dagi q qiymatini qo‘ying, kalit yo‘q bo‘lsa bo‘sh satr.|s.replace('{{'+q+'}}',ctx.get(q,''))
+Qisqa annotatsiya|q kalitidagi matn 5 belgidan uzun bo‘lsa dastlabki 5 belgi va … chiqaring.|(lambda v:v[:5]+'…' if len(v)>5 else v)(ctx.get(q,''))
+Bo‘sh kontekst maydonlari|Qiymati bo‘sh satr bo‘lgan kalitlarni alifbo tartibida chiqaring.|sorted(k for k,v in ctx.items() if not v)
+Slotlar ro‘yxati|s dagi {{nom}} slot nomlarini takrorlari bilan tartibda qaytaring. Nomlar harf va pastki chiziqdan iborat.|__import__('re').findall(r'\{\{([A-Za-z_]+)\}\}',s)
+Yetishmagan slotlar|Shablon so‘ragan, ctx da yo‘q {{nom}} nomlarini alifbo tartibida takrorsiz qaytaring.|sorted(set(__import__('re').findall(r'\{\{(\w+)\}\}',s))-set(ctx))
+Bir o‘tishda joylash|{{nom}} slotlarini ctx qiymati bilan bir marta almashtiring, noma’lum slot bo‘sh qoladi.|__import__('re').sub(r'\{\{(\w+)\}\}',lambda m:ctx.get(m[1],''),s)
+Ishlatilmagan kontekst|Shablonda {{kalit}} shaklida ishlatilmagan ctx kalitlarini alifbo tartibida qaytaring.|sorted(k for k in ctx if '{{'+k+'}}' not in s)
+Takroriy menyuni yig‘ish|Bandlarni bosh-oxiridan tozalab, bo‘shlarini tashlang va birinchi uchrash tartibida takrorsiz qaytaring.|list(dict.fromkeys(x.strip() for x in items if x.strip()))
+Ichki layout merosi|title va footer bloklarini lug‘atda qaytaring. Qiymat faqat kalit yo‘q bo‘lsa q dan olinsin.|{k:ctx.get(k,q) for k in ('title','footer')}
+Kartochka ustunlari|Menyu bandlarini uzunligi bo‘yicha qisqadan uzunga tering va tenglikda dastlabki tartibni saqlang.|sorted(items,key=len)
+Kontekstni cheklash|Faqat shablonda {{kalit}} ko‘rinishida so‘ralgan qiymatlarni lug‘atda qaytaring.|{k:v for k,v in ctx.items() if '{{'+k+'}}' in s}
+Ro‘yxatni ekranlash|Har bir bandni HTML matniga xavfsiz qilib, li tegi ichiga oling va oraliqsiz ulang.|''.join('<li>'+__import__('html').escape(x,quote=False)+'</li>' for x in items)
+Xavfsiz mini-render|{{nom}} o‘rniga HTML matni uchun ekranlangan qiymatni qo‘ying. Noma’lum kalit bo‘sh, shablonning o‘zi o‘zgarishsiz qolsin.|__import__('re').sub(r'\{\{(\w+)\}\}',lambda m:__import__('html').escape(ctx.get(m[1],''),quote=False),s)

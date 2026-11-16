@@ -1,0 +1,30 @@
+Bosh sahifa manzili|path aynan / ekanini qaytaring.|path=='/'
+URL yakuni|path qiya chiziq bilan tugaydimi?|path.endswith('/')
+Yo‘l segmentlari|path ni / bo‘yicha bo‘lib, bo‘sh qismlarni tashlang.|[x for x in path.split('/') if x]
+URL chuqurligi|Bo‘sh bo‘lmagan segmentlar sonini toping.|sum(bool(x) for x in path.split('/'))
+Birinchi segment|Birinchi bo‘sh bo‘lmagan segmentni qaytaring, yo‘q bo‘lsa bo‘sh satr.|next((x for x in path.split('/') if x),'')
+Obyekt mavjudligi|n ID obyektlar ro‘yxatida bormi?|n in ids
+Tafsilot havolasi|n uchun /post/N/ satrini yasang.|f'/post/{n}/'
+Yakuniy segment|Yo‘lning oxirgi bo‘sh bo‘lmagan qismini yoki bo‘sh satrni qaytaring.|path.rstrip('/').split('/')[-1]
+Qaytish kodi|ID topilsa 200, aks holda 404 qaytaring.|200 if n in ids else 404
+Havolalar menyusi|ids dagi har bir ID uchun /post/N/ havolalarini tartibda yarating.|[f'/post/{i}/' for i in ids]
+Raqamli parametr|Oxirgi segment ASCII raqamlardan iborat bo‘lsa songa aylantiring, aks holda None.|(lambda v:int(v) if v.isascii() and v.isdigit() else None)(path.rstrip('/').split('/')[-1])
+Bitta yakuniy chiziq|Yo‘l oxiridagi barcha / ni olib, aynan bitta / qo‘ying.|path.rstrip('/')+'/'
+Ota sahifa|Oxirgi segmentni olib tashlab, ota yo‘lni / bilan tugating. Ildizning otasi /.|path.rstrip('/').rpartition('/')[0]+'/'
+Keyingi maqola|n dan katta eng kichik mavjud ID ni yoki None ni qaytaring.|min((i for i in ids if i>n),default=None)
+Oldingi maqola|n dan kichik eng katta ID ni yoki None ni qaytaring.|max((i for i in ids if i<n),default=None)
+Eski yo‘lni ko‘chirish|Aynan /old/ prefiksini /post/ ga almashtiring, boshqa yo‘llarni saqlang.|'/post/'+path[5:] if path.startswith('/old/') else path
+Havola xaritasi|Har bir ID ning satr ko‘rinishini kalit, detail havolasini qiymat qilib qaytaring.|{str(i):f'/post/{i}/' for i in ids}
+Segmentni tekshirish|Yo‘lda alohida post segmenti borligini qaytaring.|'post' in path.split('/')
+Ro‘yxatga qaytish|n mavjud bo‘lsa detail manzili, topilmasa /post/ qaytaring.|f'/post/{n}/' if n in ids else '/post/'
+Mos keluvchi yo‘llar|ids dan aynan path ga teng /post/N/ manzili hosil qiladigan ID larni toping.|[i for i in ids if f'/post/{i}/'==path]
+Int marshruti|Faqat /post/ASCII-raqamlar/ andozasiga mos yo‘ldan butun ID ni oling, aks holda None.|(lambda m:int(m[1]) if m else None)(__import__('re').fullmatch(r'/post/([0-9]+)/',path))
+Obyektli marshrut|path mavjud obyekt kanonik manzili bo‘lsa ID ni, aks holda None qaytaring.|next((i for i in ids if path==f'/post/{i}/'),None)
+Bosh sahifa yo‘naltirgichi|Ildiz uchun eng kichik ID havolasi yoki /empty/ qaytaring. Boshqa yo‘lni saqlang.|(f'/post/{min(ids)}/' if ids else '/empty/') if path=='/' else path
+URL zanjiri|Segmentlarni ketma-ket qo‘shib barcha oraliq yo‘llarni qaytaring, ildiz kiritilmasin.|(lambda a:['/'+ '/'.join(a[:i])+'/' for i in range(1,len(a)+1)])([x for x in path.split('/') if x])
+Yo‘nalish tasnifi|Ildiz uchun home, mavjud obyektning aniq manzili uchun detail, qolganida missing qaytaring.|'home' if path=='/' else 'detail' if path in [f'/post/{i}/' for i in ids] else 'missing'
+Yonma-yon havolalar|n ga eng yaqin kichik va katta mavjud ID larni [oldingi,keyingi] qilib qaytaring, yo‘q joyda None.|[max((i for i in ids if i<n),default=None),min((i for i in ids if i>n),default=None)]
+Dublikat yo‘nalishlar|ids da takrorlangan ID lar uchun havolalarni raqam tartibida bir martadan qaytaring.|[f'/post/{i}/' for i in sorted(set(ids)) if ids.count(i)>1]
+Kanonik manzil holati|Mavjud detail manzili uchun 200, faqat yakuniy / yetishmagan bo‘lsa 301, qolganida 404 qaytaring.|(lambda a:200 if path in a else 301 if path+'/' in a else 404)([f'/post/{i}/' for i in ids])
+Bo‘limga qaytish zinasi|Eng chuqur yo‘ldan ildizgacha barcha ota manzillarni, joriy yo‘lni ham qo‘shib qaytaring.|(lambda a:['/'+ '/'.join(a[:i])+'/' for i in range(len(a),0,-1)]+['/'])([x for x in path.split('/') if x])
+Marshrut javobi|Ildizda [200,home], aniq mavjud detail yo‘lida [200,ID], boshqa joyda [404,None] qaytaring.|[200,'home'] if path=='/' else next(([200,i] for i in ids if path==f'/post/{i}/'),[404,None])

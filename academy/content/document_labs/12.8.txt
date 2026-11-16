@@ -1,0 +1,30 @@
+Jadvalning qatorlar soni|Jadvaldagi qatorlar sonini bering.|len(a)
+Jadvalning eng keng qatori|Eng ko‘p ustunli qatordagi kataklar sonini yoki 0 bering.|max(map(len,a),default=0)
+A1 katagi qiymati|Birinchi qatorning birinchi qiymatini yoki None bering.|a[0][0] if a and a[0] else None
+Excel sarlavha qatori|Birinchi qatorni qaytaring, bo‘sh jadvalda [].|a[0] if a else []
+Excel katak nomi|n musbat ustun raqamini A, Z, AA shakliga aylantiring; n musbat bo‘lmasa None.|col(n)
+Excel raqamli kataklar|Aynan int yoki float bo‘lgan kataklar sonini hisoblang; bool kirmasin.|sum(type(x) in (int,float) for row in a for x in row)
+Excel bo‘sh kataklar|Mavjud kataklardan qiymati None bo‘lganlar sonini toping.|sum(x is None for row in a for x in row)
+Jadval birinchi ustuni|Har qatorning birinchi qiymatini bering; qator bo‘sh bo‘lsa None.|[r[0] if r else None for r in a]
+Excel qator jami|Har qatorda faqat sonli kataklar yig‘indisini bering; bool kirmasin.|[sum(x for x in r if type(x) in (int,float)) for r in a]
+Excel matn kataklari|Barcha satr qiymatlarini qator bo‘ylab ketma-ket bering.|[x for r in a for x in r if isinstance(x,str)]
+Excel n-ustun kesimi|n-ustun (1 dan) qiymatlarini barcha qatorlarga bering. Yetishmagan yoki yaroqsiz indeksga None.|[r[n-1] if 1<=n<=len(r) else None for r in a]
+Excel manzilni ajratish|q katta ASCII harflari va 1 dan boshlanuvchi qator raqamidan iborat A1 manzil bo‘lsa (qator,ustun) sonlarini yoki None bering. Old nollar mumkin emas.|address(q)
+Excel manzil bo‘yicha o‘qish|q to‘g‘ri A1 manzil bo‘lsa katak qiymatini oling. Yaroqsiz yoki jadval chegarasidan tashqarida None.|pos=address(q)~if not pos: return None~r,c=pos~return a[r-1][c-1] if r<=len(a) and c<=len(a[r-1]) else None
+Jadval ustun sarlavhasini topish|Birinchi qatorda qiymati q bo‘lgan barcha ustunlarning harf nomlarini bering.|[col(i) for i,x in enumerate(a[0] if a else [],1) if x==q]
+Excel formula manzillari|= bilan boshlanadigan satr qiymatli kataklarning A1 manzillarini qator tartibida bering.|[col(j)+str(i) for i,r in enumerate(a,1) for j,x in enumerate(r,1) if isinstance(x,str) and x.startswith('=')]
+Excel bo‘sh qatorlarni tashlash|Har bir qiymati None yoki bo‘sh satr bo‘lgan qatorlarni tashlab, qolgan qatorlarni bering.|[r for r in a if any(x is not None and x!='' for x in r)]
+Excel matnga o‘tish|Har qatorni CSV formatida yozing. Vergul va qo‘shtirnoq standart csv.writer bo‘yicha himoyalansin, har qator oxirida bitta yangi satr bo‘lsin.|buf=io.StringIO(); w=csv.writer(buf,lineterminator='\n'); w.writerows(a)~return buf.getvalue()
+Excel ustun yig‘indilari|Mavjud eng katta kenglik bo‘yicha har ustunda sonli kataklarni jamlang. Bool kirmasin.|[sum(r[j] for r in a if j<len(r) and type(r[j]) in (int,float)) for j in range(max(map(len,a),default=0))]
+Jadval transpozitsiyasi|Jadvalni qator-ustun almashib ro‘yxatlarga aylantiring. Qisqa qatorlarda None qo‘ying.|[[r[j] if j<len(r) else None for r in a] for j in range(max(map(len,a),default=0))]
+Excel tanlangan qatorlar|Birinchi ustuni q ga teng satrlarni sarlavhadan keyingi qatorlardan oling.|[r for r in a[1:] if r and r[0]==q]
+Excel raqamli cho‘qqi|Eng katta sonli katak manzilini bering. Tenglikda qator bo‘yicha birinchi, son yo‘q bo‘lsa None; bool son emas.|vals=[(x,col(j)+str(i)) for i,r in enumerate(a,1) for j,x in enumerate(r,1) if type(x) in (int,float)]~return max(vals,key=lambda p:p[0])[1] if vals else None
+Excel qaydlar lug‘ati|Sarlavha kataklari matn bo‘lgan ustunlarni kalit qilib keyingi har qatorni lug‘atga aylantiring. Yetishmagan katak None; takror nomda o‘ngdagisi ustun.|return [{k:(r[j] if j<len(r) else None) for j,k in enumerate(a[0]) if isinstance(k,str)} for r in a[1:]]
+Excel manzilga yangilash|Jadval nusxasida q manzildagi mavjud katakka n yozing. Yaroqsiz yoki mavjud bo‘lmagan manzilda nusxa o‘z holida qolsin.|b=[r[:] for r in a]; p=address(q)~if p:~    i,j=p~    if i<=len(b) and j<=len(b[i-1]): b[i-1][j-1]=n~return b
+Excel satrlari bo‘yicha guruh|Sarlavhadan keyin birinchi qiymati satr bo‘lgan qatorlarni shu qiymat bo‘yicha guruhlang. Ikkinchi katak son bo‘lsa yig‘indiga qo‘shing, boshqa holatda 0.|out={}~for r in a[1:]:~    if r and isinstance(r[0],str): out[r[0]]=out.get(r[0],0)+(r[1] if len(r)>1 and type(r[1]) in (int,float) else 0)~return out
+Excel ma’lumot chegarasi|None yoki bo‘sh satr bo‘lmagan kataklarni qoplaydigan eng kichik to‘rtburchakning yuqori chap va pastki o‘ng A1 manzillarini juftlikda bering. Mazmun yo‘q bo‘lsa None.|p=[(i,j) for i,r in enumerate(a,1) for j,x in enumerate(r,1) if x is not None and x!='']~return (col(min(j for i,j in p))+str(min(i for i,j in p)),col(max(j for i,j in p))+str(max(i for i,j in p))) if p else None
+Excel takroriy qator auditi|Sarlavhadan keyin aynan teng qator oldin ham kelgan bo‘lsa uning Excel qator raqamini bering.|[i+1 for i in range(1,len(a)) if a[i] in a[1:i]]
+Ustun turini aniqlash|Har ustunda sarlavhadan keyingi None bo‘lmagan qiymatlarning Python tur nomlarini takrorsiz saralab ro‘yxatlarda bering.|[sorted({type(r[j]).__name__ for r in a[1:] if j<len(r) and r[j] is not None}) for j in range(max(map(len,a),default=0))]
+Jadvalda matn takrorlari|Har xil katakda kamida ikki marta kelgan bo‘sh bo‘lmagan matnlarni A1 manzillari ro‘yxatiga bog‘lang.|out={}~for i,r in enumerate(a,1):~    for j,x in enumerate(r,1):~        if isinstance(x,str) and x: out.setdefault(x,[]).append(col(j)+str(i))~return {k:v for k,v in out.items() if len(v)>1}
+Excel katak yo‘li|q manzildan boshlab n ta mavjud katakni o‘ngga qarab o‘qing. Yaroqsiz manzil yoki n musbat bo‘lmasa [].|p=address(q)~return a[p[0]-1][p[1]-1:p[1]-1+n] if p and p[0]<=len(a) and n>0 else []
+Kurs natijalari jadvali|Sarlavhadan keyin (ism,ball) ko‘rinishidagi qatorlarda ism satr, ball son bo‘lsa har ismning eng katta ballini oling. Ball kamayishi va ism o‘sishi tartibida (ism,ball) bering.|best={}~for r in a[1:]:~    if len(r)>=2 and isinstance(r[0],str) and type(r[1]) in (int,float): best[r[0]]=max(best.get(r[0],r[1]),r[1])~return sorted(best.items(),key=lambda x:(-x[1],x[0]))

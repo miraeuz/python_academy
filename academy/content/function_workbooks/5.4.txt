@@ -1,0 +1,30 @@
+Darsga salomnoma :: dtext :: ism, murojaat="Salom" :: Murojaat, vergul, boʻshliq va ismni ulang. Murojaat berilmasa Salom. :: return murojaat+', '+ism :: 'Salom, Ali'
+Asosiy valyuta yozuvi :: dlabel :: son, birlik="soʻm" :: Son va birlikni bir boʻshliq bilan yozing. :: return f'{son} {birlik}' :: '8 soʻm'
+Keyingi sahifa qadami :: dn :: sahifa, qadam=1 :: Sahifa raqamiga qadamni qoʻshing. Qadam berilmasa 1. :: return sahifa+qadam :: 9
+Standart chipta nusxasi :: dn :: narx, dona=1 :: Har biri narx turadigan dona chiptaning jami haqini bering. :: return narx*dona :: 8
+Paket hajmini tanlash :: dn :: son, hajm=5 :: Toʻliq paketlar sonini bering. Hajm musbat. :: return son//hajm :: 1
+Matnga yakun qoʻshish :: dtext :: matn, yakun="." :: Matnga yakun belgisini ulang. Yakun boʻsh satr ham boʻlishi mumkin. :: return matn+yakun :: 'Ali.'
+Oʻlchov birligini qavsga olish :: dlabel :: son, birlik="kg" :: Natijani son [birlik] shaklida yozing. :: return f'{son} [{birlik}]' :: '8 [kg]'
+Standart soatbay ish :: dn :: soat, tarif=10 :: soat*tarif asosida haqni qaytaring. Tarif 0 ham haqiqiy qiymat. :: return soat*tarif :: 80
+Kurs nomining sarlavhasi :: dtext :: nom, bolim="Python" :: Boʻlim va nomni / bilan ulang. :: return bolim+'/'+nom :: 'Python/Ali'
+Birlamchi sanoq boshi :: dn :: n, bosh=0 :: Bosh qiymatdan boshlab ketma-ket n ta butun sonni roʻyxat qiling. n manfiy emas. :: return list(range(bosh,bosh+n)) :: [0,1,2,3,4,5,6,7]
+Ikki xil ustama turi :: dthree :: narx, ustama=2, xizmat=1 :: Yakuniy summa narx+ustama+xizmat. Ikkala ixtiyoriy qiymat mustaqil. :: return narx+ustama+xizmat :: 11
+Kassa satridagi aniqlik :: dn :: son, xona=2 :: Sonni aynan xona ta kasr xonasi bilan satr qilib yozing. xona 0..5. :: return f'{son:.{xona}f}' :: '8.00'
+Standart qiymatda kesish :: dn :: son, limit=5 :: son qiymati va limitdan kichigini qaytaring. Nol limit ham ishlasin. :: return min(son,limit) :: 5
+Tartiblangan nusxa rejimi :: dseq :: v, teskari=False :: Qiymatlarni oʻsish tartibida, teskari True boʻlsa kamayish tartibida bering. :: return sorted(v,reverse=teskari) :: [1,3,3]
+Qabul uchun eng kam ball :: dn :: ball, chegara=6 :: Ball chegaraga yetganligini bool sifatida qaytaring. :: return ball>=chegara :: True
+Birinchi maydon zaxirasi :: dtext :: matn, zaxira="Nomsiz" :: Matn boʻsh boʻlsa zaxira, qolganida matnning oʻzini bering. :: return matn if matn else zaxira :: 'Ali'
+Satrli takrorlar oraligʻi :: dtext :: matn, ajratkich="-" :: Matnni ikki marta ajratkich bilan yozing. Ajratkich boʻsh boʻlsa tutashtiring. :: return ajratkich.join((matn,matn)) :: 'Ali-Ali'
+Yigʻindiga boshlangʻich ball :: dn :: dona, bosh=10 :: Har dona uchun 3 ballni bosh qiymatga qoʻshing. :: return bosh+3*dona :: 34
+Kunlarni soatlarga aylantirish :: dthree :: kun, soat=0, minut=0 :: Davomiylikni toʻliq daqiqalarda qaytaring. :: return (24*kun+soat)*60+minut :: 11520
+Oynaning standart chetlari :: dthree :: eni, chap=1, ong=1 :: Eni dan ikki chetni ayiring. Qolgan yozuv maydoni kamida nol. :: return max(0,eni-chap-ong) :: 6
+Qayta chaqiriladigan tashrif daftari :: fresh :: nom, daftar=None :: Daftar berilmasa yangi roʻyxat yarating. Nomni qoʻshib roʻyxatni qaytaring. Har mustaqil chaqiruv toza boshlansin. :: if daftar is None: daftar=[]~daftar.append(nom)~return daftar :: ['Ali']
+Bayroqli qiymat filtri :: dseq :: v, nolni_ol=False :: Odatda nollarni chiqaring. nolni_ol True boʻlsa nollarni ham qoldiring. Tartib saqlansin. :: return [x for x in v if x!=0 or nolni_ol] :: [3,1,3]
+Yigʻiladigan noyob teglar :: fresh :: nom, teglar=None :: Roʻyxat berilmaganida yangisini oching. Nom oldin boʻlmasa qoʻshing va roʻyxatni qaytaring. :: if teglar is None: teglar=[]~if nom not in teglar: teglar.append(nom)~return teglar :: ['Ali']
+Kafolatli eng katta baho :: dseq :: v, faqat_musbat=False :: Boʻsh tanlovga None. Odatda maksimumni oling, faqat_musbat True boʻlsa faqat noldan kattalar orasidan tanlang. :: tanlov=[x for x in v if not faqat_musbat or x>0]~return max(tanlov,default=None) :: 3
+Yukning tarif pogʻonasi :: dthree :: yuk, bepul=2, tarif=3 :: Bepul miqdordan ortgan har birlik uchun tarif undiring. Barchasi manfiy emas. :: return max(0,yuk-bepul)*tarif :: 18
+Vaqtli uchrashuv sanogʻi :: dthree :: bosh, oraliq=5, son=3 :: Birinchi vaqt bosh. oraliq qadam bilan son ta uchrashuv vaqtini qaytaring. Son nol boʻlsa boʻsh roʻyxat. :: return [bosh+i*oraliq for i in range(son)] :: [8,13,18]
+Navbat boshiga yozish :: fresh :: nom, navbat=None :: Roʻyxat berilmasa yangisini yarating. Nomni navbat boshiga kiriting va navbatni qaytaring. :: if navbat is None: navbat=[]~navbat.insert(0,nom)~return navbat :: ['Ali']
+Natija juftini tanlash :: dseq :: v, oxirgi=False :: Boʻsh roʻyxatga None. Maksimum va uning indeksini kortej qilib bering. Tenglikda odatda birinchi, oxirgi True boʻlsa oxirgi indeks olinadi. :: if not v: return None~m=max(v)~i=len(v)-1-v[::-1].index(m) if oxirgi else v.index(m)~return m,i :: (3,0)
+Qadoq va mahsulot xarajatlari :: dthree :: narx, dona=1, qadoq=0 :: Har bir donaga qadoq haqi qoʻshiladi. (mahsulotlar summasi, qadoq bilan jami) qaytaring. :: return narx*dona,(narx+qadoq)*dona :: (8,8)
+Oʻrinlar orasidagi barcha chegaralar :: dthree :: jami, qadam=3, bosh=0 :: Bosh qiymatdan jami gacha (jami ham kiradi) qadam bilan belgilar roʻyxatini tuzing. Qadam 0 boʻlsa boʻsh roʻyxat. Kirishlar manfiy emas. :: return list(range(bosh,jami+1,qadam)) if qadam else [] :: [0,3,6]

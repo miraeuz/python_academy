@@ -1,0 +1,30 @@
+HTTP javob raqamlari|Har yozuv status kodini tartibida bering.|codes
+HTTP muvaffaqiyatli javoblar|2xx javoblar sonini toping.|sum(200<=c<300 for c in codes)
+HTTP birinchi resurs|Birinchi so‘rov yo‘li yoki None.|a[0]['path'] if a else None
+HTTP o‘qish so‘rovlari|GET so‘rovlarining yo‘llarini tartibida bering.|[r['path'] for r in a if r['method']=='GET']
+HTTP so‘nggi natija|Oxirgi javobning body qiymatini yoki None qaytaring.|a[-1]['body'] if a else None
+HTTP topilmagan manzillar|404 bo‘lgan so‘rov yo‘llarini bering.|[r['path'] for r in a if r['status']==404]
+HTTP yozuv yaratish|POST va 201 birga kelgan yozuvlarning sonini toping.|sum(r['method']=='POST' and r['status']==201 for r in a)
+HTTP server xatosi bormi|Kamida bitta 5xx javob mavjudmi?|any(500<=c<600 for c in codes)
+HTTP turli metodlar|Ishlatilgan metodlarni birinchi uchrash tartibida takrorsiz bering.|list(dict.fromkeys(r['method'] for r in a))
+HTTP manzil hisoblagichi|q yo‘liga tegishli so‘rovlar sonini toping.|sum(r['path']==q for r in a)
+HTTP status oilalari|Har statusning yuzlik oilasini «2xx» kabi qaytaring.|[str(c//100)+'xx' for c in codes]
+HTTP mijoz xatolari jurnali|4xx yozuvlarni (metod,yo‘l,status) shaklida bering.|[(r['method'],r['path'],r['status']) for r in a if 400<=r['status']<500]
+HTTP metodlar chastotasi|Har metod qancha ishlatilganini lug‘atda bering.|{m:sum(r['method']==m for r in a) for m in {r['method'] for r in a}}
+HTTP yo‘l kesimi|Har yo‘l uchun oxirgi status qiymatini lug‘atda bering.|{r['path']:r['status'] for r in a}
+HTTP yo‘naltirish manzili|3xx yozuvlar uchun Location sarlavhasini bering; yo‘q bo‘lsa None. Berilgan sarlavha nomlari aniq shu registrda.|[r['headers'].get('Location') for r in a if 300<=r['status']<400]
+HTTP javob tili|Har yozuvda Content-Type dan birinchi nuqtali vergulgacha bo‘lgan qirqilgan kichik harfli qiymatni yoki bo‘sh satr bering.|[r['headers'].get('Content-Type','').partition(';')[0].strip().lower() for r in a]
+HTTP tanlangan ma’lumot|q yo‘lidagi birinchi 2xx yozuv tanasini yoki None bering.|next((r['body'] for r in a if r['path']==q and 200<=r['status']<300),None)
+HTTP ketma-ket xatolar|Ikki qo‘shni javobning ikkalasi ham 4xx yoki 5xx bo‘lsa, ikkinchisining indeksini bering.|[i for i in range(1,len(a)) if 400<=codes[i-1]<600 and 400<=codes[i]<600]
+HTTP limitdan kutish|429 yozuvlar uchun Retry-After sarlavhasi faqat ASCII raqamlardan iborat bo‘lsa sonni, aks holda None qaytaring.|[int(x) if x.isascii() and x.isdecimal() else None for r in a if r['status']==429 for x in [r['headers'].get('Retry-After','')]]
+HTTP muvaffaqiyat foizi|2xx javoblar foizini pastga yaxlitlang; yozuv bo‘lmasa 0.|100*sum(200<=c<300 for c in codes)//len(a) if a else 0
+HTTP yo‘l tiklanishi|q yo‘lida 4xx yoki 5xx dan keyingi shu yo‘lga tegishli navbatdagi javob 2xx bo‘lsa, o‘sha javobning asl indeksini bering.|ids=[i for i,r in enumerate(a) if r['path']==q]~return [j for i,j in zip(ids,ids[1:]) if codes[i]>=400 and 200<=codes[j]<300]
+HTTP birinchi muvaffaqiyat|Har yo‘lning birinchi 2xx javobi indeksini lug‘atda bering; muvaffaqiyatsiz yo‘llarni kiritmang.|out={}~for i,r in enumerate(a):~    if 200<=r['status']<300: out.setdefault(r['path'],i)~return out
+HTTP sahifalar bo‘yicha metod|Har metodga u murojaat qilgan turli yo‘llarni alifbo tartibida bering.|{m:sorted({r['path'] for r in a if r['method']==m}) for m in {r['method'] for r in a}}
+HTTP takroriy o‘qish|GET va aynan teng yo‘l oldin ham GET bilan so‘ralgan bo‘lsa joriy indeksni bering.|seen=set()~out=[]~for i,r in enumerate(a):~    if r['method']=='GET':~        if r['path'] in seen: out.append(i)~        seen.add(r['path'])~return out
+HTTP qayta urinish nomzodlari|Faqat GET so‘rovlaridan statusi 429, 502, 503 yoki 504 bo‘lgan yo‘llarni birinchi uchrash tartibida takrorsiz bering.|list(dict.fromkeys(r['path'] for r in a if r['method']=='GET' and r['status'] in (429,502,503,504)))
+HTTP o‘zgargan statuslar|Har yo‘l uchun uning oldingi statusidan farqli status kelgan indekslarni lug‘atda bering. Birinchi javob o‘zgarish emas; barcha yo‘llar kirsin.|out={}~last={}~for i,r in enumerate(a):~    p=r['path']; c=r['status']; out.setdefault(p,[])~    if p in last and last[p]!=c: out[p].append(i)~    last[p]=c~return out
+HTTP javob tanasi hajmi|Har yo‘l uchun body satrlarining UTF-8 bayt uzunligini jamlang; None uchun 0.|{p:sum(len((r['body'] or '').encode()) for r in a if r['path']==p) for p in {r['path'] for r in a}}
+HTTP xatolik davri|Ketma-ket statusi 400 yoki yuqori javoblar guruhlarini (boshlanish indeksi,uzunlik) qilib bering.|[(i,next((j for j in range(i+1,len(a)) if codes[j]<400),len(a))-i) for i,c in enumerate(codes) if c>=400 and (not i or codes[i-1]<400)]
+HTTP resursning yakuniy nusxasi|Muvaffaqiyatli 2xx yozuvlarni ketma-ket ishlang. DELETE yo‘lni natijadan olib tashlaydi, boshqa metod yo‘lning body qiymatini o‘rnatadi. Yakuniy lug‘atni bering.|out={}~for r in a:~    if 200<=r['status']<300:~        if r['method']=='DELETE': out.pop(r['path'],None)~        else: out[r['path']]=r['body']~return out
+HTTP xizmat xulosasi|Har yo‘l uchun (jami so‘rovlar,2xx soni,oxirgi status) ni qaytaring.|return {p:(len(cs),sum(200<=c<300 for c in cs),cs[-1]) for p in {r['path'] for r in a} for cs in [[r['status'] for r in a if r['path']==p]]}

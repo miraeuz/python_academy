@@ -1,0 +1,30 @@
+Hisobot prefiksi|Matn oldiga «ID-» qo‘shing.|'ID-'+s
+Satr eni|Matn uzunligini qaytaring.|len(s)
+Ombor tegi|Matnni bosh va oxirgi bo‘shliqlarsiz katta harflarda bering.|s.strip().upper()
+Qisqa nusxa|Dastlabki 4 belgini oling.|s[:4]
+Bo‘sh maydon bayrog‘i|Faqat bo‘shliqli yoki bo‘sh satr uchun True bering.|not s.strip()
+Ko‘p so‘zli satr|Kamida ikki so‘z mavjudligini qaytaring.|len(s.split())>=2
+Fayl kengaytma belgisi|Nuqtadan keyingi so‘nggi qismni qaytaring, nuqta bo‘lmasa bo‘sh satr.|s.rsplit('.',1)[1] if '.' in s else ''
+Chekka belgilar kodi|Birinchi va oxirgi belgi juftligini qaytaring. Bo‘sh satrda ikkalasi ham bo‘sh.|(s[:1],s[-1:])
+Toza inventar raqami|Matndan raqam belgilarini saqlab qoling.|''.join(c for c in s if c.isdecimal())
+Xodim initsiallari|Har so‘zning birinchi harfini katta qilib birlashtiring.|''.join(w[0].upper() for w in s.split())
+Yashirilgan telefon|Oxirgi ikki belgidan oldingi barcha belgilarni * bilan yoping.|'*'*max(0,len(s)-2)+s[-2:]
+Javon katagi tegi|Bo‘shliq bilan ajratilgan so‘zlarni kichik harfda chiziqcha bilan ulang.|'-'.join(s.lower().split())
+Xat bosh harflari|Matndagi katta harflar indekslarini chiqaring.|[i for i,c in enumerate(s) if c.isupper()]
+Tahrirlangan yorliq|Yonma-yon teng belgilarni bir martadan qoldiring.|''.join(c for i,c in enumerate(s) if not i or c!=s[i-1])
+Hisobot hoshiyasi|Matnni eng kam uzunligi 8 bo‘lguncha o‘ngdan nuqta bilan to‘ldiring.|s.ljust(8,'.')
+Maydonlar hisoboti|Vergulda ajratib, chet bo‘shliqlarini qirqing va bo‘sh bo‘lmagan maydonlar sonini oling.|sum(bool(v.strip()) for v in s.split(','))
+Avtomatik sarlavha|Birinchi so‘zni katta, qolganlarini kichik harfda bitta bo‘shliq bilan ulang.|' '.join(w.upper() if i==0 else w.lower() for i,w in enumerate(s.split()))
+Identifikator tekshiruvi|Matn faqat lotin ASCII harflari va raqamlardan iborat, birinchi belgisi harf bo‘lsa True bering.|bool(s) and s.isascii() and s.isalnum() and s[0].isalpha()
+Ustun shabloni|Matnda har bir tab belgisini to‘rtta probelga almashtiring.|s.replace('\t','    ')
+Juft maydon ajratgichi|Birinchi = bo‘yicha kalit va qiymatga ajrating. = yo‘q bo‘lsa qiymat bo‘sh. Chet bo‘shliqlarini olib tashlang.|(s.partition('=')[0].strip(),s.partition('=')[2].strip())
+Ixcham belgilar statistikasi|Belgilar chastotalari lug‘atini qaytaring; probellar ham hisoblansin.|{c:s.count(c) for c in s}
+Ombor diapazoni tegi|Matndagi birinchi va oxirgi raqam indekslarini yoki raqam yo‘q bo‘lsa None qaytaring.|(min(v),max(v)) if (v:=[i for i,c in enumerate(s) if c.isdecimal()]) else None
+Birinchi noyob tamg‘a|Bir marta kelgan birinchi belgini yoki None qaytaring.|next((c for c in s if s.count(c)==1),None)
+Buyurtma satrini guruhlash|Matnni uchtadan belgi guruhlariga ajratib bitta probel bilan ulang.|' '.join(s[i:i+3] for i in range(0,len(s),3))
+Dubl so‘zlar auditi|Registrga qaramay takrorlangan so‘zlarni kichik harfda saralab qaytaring.|sorted({w for w in s.lower().split() if s.lower().split().count(w)>1})
+Yorliq oralig‘i auditi|Har uzluksiz probellar guruhining boshlanish indeksini bering; tabni hisoblamang.|[i for i,c in enumerate(s) if c==' ' and (not i or s[i-1]!=' ')]
+Marshrut belgilar zanjiri|Ketma-ket har bir ikki belgidan tuzilgan satrlarning noyoblarini birinchi uchrash tartibida bering.|list(dict.fromkeys(s[i:i+2] for i in range(len(s)-1)))
+Kataklar uzunligi|Verguldagi maydonlar uzunligini qaytaring; probellarni qirqing, bo‘sh maydon ham hisoblansin.|[len(w.strip()) for w in s.split(',')]
+Familiya indeksi|Har so‘zning oxirgi belgisiga tegishli so‘zlarni kelish tartibida lug‘atga guruhlang.|{w[-1]:[v for v in s.split() if v[-1]==w[-1]] for w in s.split()}
+Toza simmetriya|Harf va raqamlarnigina kichik harfda qoldirib, ikki tomondan bir xil o‘qilishini aniqlang. Bo‘sh natija simmetrik.|(v:=''.join(c.lower() for c in s if c.isalnum()))==v[::-1]

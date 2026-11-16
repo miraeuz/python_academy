@@ -1,0 +1,30 @@
+Xat mavzusi sarlavhasi|Mavzu satrini bering; mavzu yo‘q bo‘lsa None.|m.get('Subject')
+Xat jo‘natuvchi maydoni|From sarlavhasini satr qilib bering; yo‘q bo‘lsa bo‘sh satr.|str(m.get('From',''))
+Xatga ilova bormi|Hech bo‘lmasa bitta ilova bormi?|bool(parts)
+Xat fayllari nomlari|Barcha ilova nomlarini tartibida bering.|[p.get_filename() for p in parts]
+Elektron xat hajmlari|Har bir ilovaning dekodlangan hajmini baytda bering.|[len(p.get_payload(decode=True)) for p in parts]
+Xat turini tanish|Xabar ko‘p qismli (multipart) ekanini qaytaring.|m.is_multipart()
+Xat matnini o‘qish|Oddiy matnli tananing mazmunini bering. Oxiridagi yangi satrlar olib tashlansin.|m.get_body(preferencelist=('plain',)).get_content().rstrip('\n')
+Xatdagi bo‘sh fayl|Nol baytli ilovalar sonini qaytaring.|sum(not p.get_payload(decode=True) for p in parts)
+Birinchi ilova turi|Birinchi ilovaning MIME turini yoki None bering.|parts[0].get_content_type() if parts else None
+Xat qabul qiluvchisi|To sarlavhasidagi manzillar sonini bering; yo‘q bo‘lsa 0.|len(m['To'].addresses) if 'To' in m else 0
+Javob mavzusini yaratish|Subject boshida Re: bo‘lsa (registrdan qat’i nazar) saqlang. Aks holda «Re: » qo‘shing. Yo‘q mavzu bo‘sh satr.|str(m.get('Subject','')) if str(m.get('Subject','')).lower().startswith('re:') else 'Re: '+str(m.get('Subject',''))
+Ilovalar jami hajmi|Xatdagi barcha ilova hajmlarini jamlang.|sum(len(p.get_payload(decode=True)) for p in parts)
+Xatdagi oddiy manzillar|To ichidan faqat email manzillarini kelish tartibida bering.|[x.addr_spec for x in m['To'].addresses] if 'To' in m else []
+Xat fayllarini turlash|MIME turlarini takrorsiz saralab bering.|sorted({p.get_content_type() for p in parts})
+Eng katta ilova yorlig‘i|Eng katta ilova nomini bering; tenglikda birinchi, ilova yo‘q bo‘lsa None.|max(parts,key=lambda p:len(p.get_payload(decode=True))).get_filename() if parts else None
+Xatning muhim satrlari|Oddiy matn tanasida ! bilan tugagan satrlarni tartibida bering; oxirgi probellarni qirqing.|[x.rstrip() for x in m.get_body(preferencelist=('plain',)).get_content().splitlines() if x.rstrip().endswith('!')]
+Manzil domenlarini jamlash|To dagi turli domenlarni kichik harfda saralang.|sorted({x.domain.lower() for x in m['To'].addresses}) if 'To' in m else []
+Fayl nomi takrorlari|Bir xatda bir necha marta berilgan aynan teng ilova nomlarini takrorsiz saralang.|sorted({p.get_filename() for p in parts if sum(q.get_filename()==p.get_filename() for q in parts)>1})
+Matnli ilova mazmuni|Nomi .txt bilan tugagan ilova baytlarini UTF-8 da ochib, satrlar ro‘yxatida bering; har ilova bitta element.|[p.get_payload(decode=True).decode() for p in parts if p.get_filename().endswith('.txt')]
+Qabul qiluvchi yorliqlari|To dagi har bir manzil uchun ko‘rinadigan ismni, ism yo‘q bo‘lsa manzilning o‘zini bering.|[x.display_name or x.addr_spec for x in m['To'].addresses] if 'To' in m else []
+Xat hajmi bo‘yicha tartib|Ilova nomlarini hajm kamayishi, tenglikda nom o‘sishi tartibida bering.|[p.get_filename() for p in sorted(parts,key=lambda p:(-len(p.get_payload(decode=True)),p.get_filename()))]
+Xat ilovalari mundarijasi|Har MIME turi uchun (ilovalar soni,jami bayt) juftligini lug‘atda bering.|{t:(len(v),sum(len(p.get_payload(decode=True)) for p in v)) for t in {p.get_content_type() for p in parts} for v in [[p for p in parts if p.get_content_type()==t]]}
+Xat mazmunidagi egizaklar|Baytlari bir xil barcha ilova indeks juftliklarini i < j tartibida bering.|[(i,j) for i,p in enumerate(parts) for j in range(i+1,len(parts)) if p.get_payload(decode=True)==parts[j].get_payload(decode=True)]
+Xatga nusxa qo‘shish|Cc ichidagi, To ichida yo‘q manzillarni kichik harfda takrorsiz kelish tartibida bering.|list(dict.fromkeys(x.addr_spec.lower() for x in (m['Cc'].addresses if 'Cc' in m else []) if x.addr_spec.lower() not in [y.addr_spec.lower() for y in (m['To'].addresses if 'To' in m else [])]))
+Xat yuborish sinovi|To mavjud bo‘lsa berilgan yubor(m) funksiyasini bir marta chaqirib True, yo‘q bo‘lsa False qaytaring.|SEND
+Xat yuborish uchun hajm limiti|To mavjud va jami ilovalar hajmi 5 baytdan oshmasa yubor(m) ni bir marta chaqirib True qaytaring; aks holda False.|LIMIT
+Brauzerda birinchi havola|Oddiy matn tanasidagi bo‘shliq bilan ajratilgan birinchi https:// bilan boshlangan so‘zni och(url) ga uzating va uning natijasini qaytaring. Havola yo‘q bo‘lsa None.|FIRST
+Brauzerda takrorsiz havolalar|Tana so‘zlari ichida https:// bilan boshlanganlarini bir martadan kelish tartibida och(url) ga bering, chaqiruvlar sonini qaytaring.|LINKS
+Yuborishga tayyor xat nusxasi|Yangi EmailMessage yarating: manbada mavjud From va To ni ko‘chiring, Subject ga «Hisobot: » va asl mavzuni yozing (yo‘q bo‘lsa bo‘sh). Oddiy matn tanasini o‘tkazing, ilova qo‘shmang. Yangi xatni yubor(yangi) ga uzatib None qaytaring.|DRAFT
+Ilovali jo‘natmani tekshirish|To mavjud, kamida bitta ilova bor va barcha ilova nomlari har xil bo‘lsagina yubor(m) ni bir marta chaqiring. Yuborilsa True, aks holda False qaytaring.|UNIQUE

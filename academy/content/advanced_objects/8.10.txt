@@ -1,0 +1,30 @@
+Reys bosh bekati|Birinchi qiymat yoki bo‘sh jadvalda None.|a[0] if a else None
+Kassa oxirgi jufti|Oxirgi ikki yozuvni tartibida qaytaring.|a[-2:]
+Qator belgilari|Toq qiymatlarni kelish tartibida ajrating.|[x for x in a if x%2]
+Tahlil nusxasi|Qiymatlarning mutlaq qiymatlari ro‘yxatini bering.|list(map(abs,a))
+Navbat almashtirish|Birinchi qiymatni oxirga ko‘chirgan ro‘yxatni qaytaring.|a[1:]+a[:1]
+Ustun namunalari|0-indeksdan boshlab har ikkinchi qiymatni oling.|a[::2]
+Ikki baravar zahira|Har qiymatdan ikkita ketma-ket nusxa qaytaring.|[x for x in a for _ in range(2)]
+Teskari parvoz tekshiruvi|Marshrut teskari o‘qilganda o‘zi bilan tengmi?|a==a[::-1]
+Sotuv cheklovi|Har qiymatni 0–10 oralig‘iga cheklab qaytaring.|[min(10,max(0,x)) for x in a]
+Musbat indekslar|Musbat qiymatlar indekslarini qaytaring.|[i for i,x in enumerate(a) if x>0]
+Yagona tashriflar|Faqat bir martadan uchragan qiymatlarni tartibida bering.|[x for x in a if a.count(x)==1]
+Taqsimot juftligi|Juft va toq qiymatlarni ikkita ro‘yxatga ajratib juftlik qaytaring.|([x for x in a if x%2==0],[x for x in a if x%2])
+Javon bo‘linmalari|Qiymatlarni uchtadan ro‘yxatlarga ajrating, oxirgi bo‘lak qisqa bo‘lishi mumkin.|[a[i:i+3] for i in range(0,len(a),3)]
+Oraliq ko‘rsatkichlar|Ikki qo‘shni qiymatning kichigini har juftlik uchun bering.|[min(x,y) for x,y in zip(a,a[1:])]
+Istisno yozuvlar|Minimumga teng barcha qiymatlarni olib tashlangan nusxani bering.|[x for x in a if x!=min(a)]
+Ikkinchi navbat|Har juftlikdagi ikkita qiymatning o‘rnini almashtiring, oxirgi yolg‘iz qiymat o‘z joyida qolsin.|[a[i+1] if i%2==0 and i+1<len(a) else a[i-1] if i%2 else a[i] for i in range(len(a))]
+Yetkazish ustuvorligi|Qiymatlarni mutlaq kattaligi bo‘yicha saralang; tenglikda asl tartib saqlansin.|sorted(a,key=abs)
+Bir xil yakun|Oxirgi qiymatning jami uchrash sonini toping. Bo‘sh ro‘yxatda 0.|a.count(a[-1]) if a else 0
+Hisobot o‘rtasi|Birinchi va oxirgi yozuvsiz qolgan qismini qaytaring.|a[1:-1]
+Pog‘ona nazorati|Qiymatlar qat’iy o‘suvchi tartibdami? 0 yoki 1 yozuvda True.|all(x<y for x,y in zip(a,a[1:]))
+Marshrut segmentlari|Har qadamning mutlaq masofasini qo‘shib jami masofani qaytaring.|sum(abs(y-x) for x,y in zip(a,a[1:]))
+Burilish indekslari|Ichki nuqta ikki qo‘shnisidan ham katta yoki ikkalasidan ham kichik bo‘lgan indekslarni bering.|[i for i in range(1,len(a)-1) if (a[i]-a[i-1])*(a[i+1]-a[i])<0]
+Balans nuqtalari|Chap tomondagi yig‘indi o‘ng tomondagi yig‘indiga teng indekslarni bering. Nuqtaning o‘zi hisoblanmaydi.|[i for i in range(len(a)) if sum(a[:i])==sum(a[i+1:])]
+Orqaga qarab rekord|O‘ngidagi barcha qiymatlardan katta yozuvlarni asl tartibida qaytaring. Oxirgi yozuv ham kirsin.|[x for i,x in enumerate(a) if i==len(a)-1 or x>max(a[i+1:])]
+Mijozning oxirgi tashrifi|Har kodning faqat oxirgi uchrashini qoldirib ro‘yxat bering.|[x for i,x in enumerate(a) if x not in a[i+1:]]
+Tezkor juft qidirish|Yig‘indisi nol bo‘lgan barcha i < j indeks juftliklarini i, keyin j bo‘yicha bering.|[(i,j) for i in range(len(a)) for j in range(i+1,len(a)) if a[i]+a[j]==0]
+Qoplangan raqamlar|Minimum va maksimum orasida ro‘yxatda yo‘q butun sonlarni o‘sish tartibida bering. Bo‘sh kirishda [].|[x for x in range(min(a,default=0),max(a,default=0)) if x not in a]
+Mahalliy reyting|Har qiymat uchun undan qat’iy katta turli qiymatlar soniga bir qo‘shib o‘rnini qaytaring.|[1+sum(v>x for v in set(a)) for x in a]
+Band bo‘lak|Ketma-ket ikkita qiymat yig‘indisi eng katta bo‘lgan birinchi juftning bosh indeksini yoki -1 qaytaring.|max(range(len(a)-1),key=lambda i:a[i]+a[i+1],default=-1)
+Smena bo‘yicha o‘sish|Qiymatlarni qat’iy o‘suvchi uzluksiz bo‘laklarga ajrating; tenglik yoki pasayish yangi bo‘lak boshlaydi.|[a[i:next((j for j in range(i+1,len(a)) if a[j]<=a[j-1]),len(a))] for i in range(len(a)) if i==0 or a[i]<=a[i-1]]

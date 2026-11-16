@@ -1,0 +1,30 @@
+Xabarlarni olish|Manbalardan matnlarni kelish tartibida yig‘ing.|a
+Kanal imzolari|Har xabarning birinchi belgisini bering, bo‘sh xabar uchun bo‘sh satr.|[s[:1] for s in a]
+Uzunlik telemetriyasi|Har matnning belgilar sonini qaytaring.|list(map(len,a))
+Bildirishnoma tasmasi|Matnlarni bitta bo‘shliq bilan ulang.|' '.join(a)
+Ariza tozalagichi|Har xabarning ikki chetidagi bo‘sh joylarni o‘chiring.|[s.strip() for s in a]
+Bo‘sh javoblar|Faqat bo‘shliqdan iborat yoki butunlay bo‘sh xabarlar sonini toping.|sum(not s.strip() for s in a)
+Baland ovoz|Matnlarni katta harflarga o‘tkazing.|[s.upper() for s in a]
+Raqamli kanal|Faqat raqamlardan iborat xabarlarni ajrating.|[s for s in a if s.isdecimal()]
+So‘zli paket|Har xabardagi so‘zlar sonini alohida qaytaring.|[len(s.split()) for s in a]
+Yakuniy xabar|Oxirgi bo‘sh bo‘lmagan satrni qaytaring. Topilmasa None. Bo‘sh joyli satr bo‘sh emas.|next((s for s in reversed(a) if s),None)
+Xabar dubllari|Katta-kichik harfni farqlamay, birinchi yozilish shaklini saqlab noyob matnlarni bering.|[s for i,s in enumerate(a) if s.lower() not in [v.lower() for v in a[:i]]]
+Qisqa e’lon|3 belgidan uzun xabarda dastlabki uch belgi va … belgisini bering. Qisqalar o‘zgarishsiz qolsin.|[s[:3]+'…' if len(s)>3 else s for s in a]
+Ustuvor murojaat|Undov bilan tugaydigan matnlarni boshiga o‘tkazing, guruh ichidagi tartib saqlansin.|sorted(a,key=lambda s:not s.endswith('!'))
+Murojaat kodi|Har bir xabardan barcha raqam belgilarini ajratib bitta satr hosil qiling; natijalarni ro‘yxatda bering.|[''.join(c for c in s if c.isdecimal()) for s in a]
+Eng uzun e’lon|Eng uzun matnni qaytaring, tenglikda birinchisini, manba yo‘q bo‘lsa None.|max(a,key=len,default=None)
+Kanal qidiruvi|Ichida katta-kichik harfdan qat’i nazar «ok» bor xabarlarning indekslarini bering.|[i for i,s in enumerate(a) if 'ok' in s.lower()]
+Jurnal satrlari|Xabarlarni 1 dan raqamlab «1. matn» ko‘rinishidagi ro‘yxat qaytaring.|[f'{i}. {s}' for i,s in enumerate(a,1)]
+Yo‘nalish kodi|Har satrning so‘zlaridan bosh harflarni olib katta harfli qisqartma yasang.|[''.join(w[0].upper() for w in s.split()) for s in a]
+Bitta oqim|Barcha xabarlardagi so‘zlarni bitta ro‘yxatga birlashtiring.|[w for s in a for w in s.split()]
+Toza mavzular|Bo‘sh joylarni qirqib, bo‘shlarini tashlang va noyob satrlarni alifbo tartibida bering.|sorted({s.strip() for s in a if s.strip()})
+Kanal holati|Har satr uchun oldingi satr bilan aynan tenglik belgisini qaytaring. Birinchi belgi False.|[i>0 and s==a[i-1] for i,s in enumerate(a)]
+Xabar izlari|Har bir matn qaysi indekslarda kelganini lug‘atda bering.|{s:[i for i,v in enumerate(a) if v==s] for s in a}
+Sukut davrlari|Bo‘sh yoki faqat probelli xabarlar ketma-ketligining boshlanish indekslarini bering.|[i for i,s in enumerate(a) if not s.strip() and (i==0 or a[i-1].strip())]
+Ko‘p kanalli lug‘at|Kichik harfga o‘tkazib, barcha so‘zlarning chastotasini lug‘atda bering. Tinish belgilari so‘zda qoladi.|{w:(' '.join(a).lower().split()).count(w) for w in ' '.join(a).lower().split()}
+Qabul kvotasi|Jami uzunligi 8 belgidan oshmaydigan eng uzun boshlang‘ich xabarlar ketma-ketligini qaytaring.|[s for i,s in enumerate(a) if sum(map(len,a[:i+1]))<=8]
+Birinchi farq|Birinchi xabardan farqli birinchi xabar indeksini yoki -1 qaytaring.|next((i for i,s in enumerate(a) if s!=a[0]),-1)
+Kengayib boruvchi xabar|Oldingi xabardan uzunroq kelgan satrlarni qaytaring, birinchi satrni tashlang.|[y for x,y in zip(a,a[1:]) if len(y)>len(x)]
+Xabar oynalari|Har ikki qo‘shni matnning umumiy so‘zlarini alifbo tartibida bering. Natija ro‘yxatlar ro‘yxati.|[sorted(set(x.split()).intersection(y.split())) for x,y in zip(a,a[1:])]
+Saralangan xabar jildi|Matnlarni avval so‘z soni, keyin kichik harfga o‘tkazilgan matn bo‘yicha saralang.|sorted(a,key=lambda s:(len(s.split()),s.lower()))
+Kanal imlo tekshiruvi|Ichida ketma-ket bir xil harf bor xabarlarni bering; harf registri farqlanadi.|[s for s in a if any(x==y and x.isalpha() for x,y in zip(s,s[1:]))]

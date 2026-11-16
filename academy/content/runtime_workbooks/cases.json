@@ -1,0 +1,5818 @@
+{
+ "practice30-5.10-r01": [
+  {
+   "call": "yechim(3)",
+   "expect": "6"
+  },
+  {
+   "call": "yechim(0)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(1)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(6)",
+   "expect": "21"
+  },
+  {
+   "call": "yechim(8)",
+   "expect": "36"
+  },
+  {
+   "call": "yechim(10)",
+   "expect": "55"
+  },
+  {
+   "call": "yechim(5)",
+   "expect": "15"
+  },
+  {
+   "call": "yechim(12)",
+   "expect": "78"
+  },
+  {
+   "call": "yechim(16)",
+   "expect": "136"
+  }
+ ],
+ "practice30-5.10-r02": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "4"
+  }
+ ],
+ "practice30-5.10-r03": [
+  {
+   "call": "yechim('007')",
+   "expect": "8"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "1"
+  },
+  {
+   "call": "yechim('-2')",
+   "expect": "-1"
+  },
+  {
+   "call": "yechim(' +4 ')",
+   "expect": "5"
+  }
+ ],
+ "practice30-5.10-r04": [
+  {
+   "call": "yechim('A A')",
+   "expect": "3"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "0"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "4"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "1"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "1"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "3"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "4"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "3"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "4"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "5"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "2"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "2"
+  }
+ ],
+ "practice30-5.10-r05": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "-4"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "0"
+  }
+ ],
+ "practice30-5.10-r06": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-3"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "0"
+  }
+ ],
+ "practice30-5.10-r07": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-3"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "4"
+  }
+ ],
+ "practice30-5.10-r08": [
+  {
+   "call": "yechim('A A')",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "'5'"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "' '"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'?'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'4'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "'b'"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "'5'"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'y'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'3'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "'4'"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "'A'"
+  }
+ ],
+ "practice30-5.10-r09": [
+  {
+   "call": "yechim(3)",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(0)",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(1)",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(6)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(8)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(10)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(5)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(12)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(16)",
+   "expect": "True"
+  }
+ ],
+ "practice30-5.10-r10": [
+  {
+   "call": "yechim(3)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(0)",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim(1)",
+   "expect": "-1"
+  },
+  {
+   "call": "yechim(6)",
+   "expect": "4"
+  },
+  {
+   "call": "yechim(8)",
+   "expect": "6"
+  },
+  {
+   "call": "yechim(10)",
+   "expect": "8"
+  },
+  {
+   "call": "yechim(5)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(12)",
+   "expect": "10"
+  },
+  {
+   "call": "yechim(16)",
+   "expect": "14"
+  }
+ ],
+ "practice30-5.10-r11": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "7"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-8"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "4"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "18"
+  }
+ ],
+ "practice30-5.10-r12": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "4"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "6"
+  }
+ ],
+ "practice30-5.10-r13": [
+  {
+   "call": "yechim('007')",
+   "expect": "'007'"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim('-2')",
+   "expect": "'-2'"
+  },
+  {
+   "call": "yechim(' +4 ')",
+   "expect": "' +4 '"
+  }
+ ],
+ "practice30-5.10-r14": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "4"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "2"
+  }
+ ],
+ "practice30-5.10-r15": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "[0]"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "[-2]"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "[-2, 0, 0, 0]"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "[2, -2]"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "[4, 0, 0, 4]"
+  }
+ ],
+ "practice30-5.10-r16": [
+  {
+   "call": "yechim('A A')",
+   "expect": "'X X'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "'5'"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "' 12 '"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'?'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'2,4'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "'XXbb'"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "'1.5'"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'12xy'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'X2 03'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "'-4'"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "'XX'"
+  }
+ ],
+ "practice30-5.10-r17": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "9"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-18"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "-4"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "0"
+  }
+ ],
+ "practice30-5.10-r18": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "4"
+  }
+ ],
+ "practice30-5.10-r19": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "2.3333333333333335"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0.0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-2.6666666666666665"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "-0.3333333333333333"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "0.0"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1.0"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "2.25"
+  }
+ ],
+ "practice30-5.10-r20": [
+  {
+   "call": "yechim('A A')",
+   "expect": "'A A'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "'5'"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "'12'"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'?'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'2,4'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "'AAbb'"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "'1.5'"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'12xy'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'A2 03'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "'-4'"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "'AA'"
+  }
+ ],
+ "practice30-5.10-r21": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "2"
+  }
+ ],
+ "practice30-5.10-r22": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "[-2, 2]"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "[0, 1]"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "[2, 1, -1, 0, -1]"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "[-4]"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "[-4, 3, -2, 2, 0, -3, 4]"
+  }
+ ],
+ "practice30-5.10-r23": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-3"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "3"
+  }
+ ],
+ "practice30-5.10-r24": [
+  {
+   "call": "yechim(3)",
+   "expect": "2"
+  },
+  {
+   "call": "yechim(0)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(1)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(6)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(8)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(10)",
+   "expect": "4"
+  },
+  {
+   "call": "yechim(5)",
+   "expect": "2"
+  },
+  {
+   "call": "yechim(12)",
+   "expect": "5"
+  },
+  {
+   "call": "yechim(16)",
+   "expect": "6"
+  }
+ ],
+ "practice30-5.10-r25": [
+  {
+   "call": "yechim('A A')",
+   "expect": "('A A',)"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "()"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "('5',)"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "(' 12 ',)"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "('0',)"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "('?',)"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "('2,4',)"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "('AAbb',)"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "('1.5',)"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "('12xy',)"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "('A2 03',)"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "('-4',)"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "('AA',)"
+  }
+ ],
+ "practice30-5.10-r26": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "None"
+  }
+ ],
+ "practice30-5.10-r27": [
+  {
+   "call": "yechim('A A')",
+   "expect": "' '"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "'5'"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "'1'"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'?'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'2'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "'1'"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'1'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "'-'"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "None"
+  }
+ ],
+ "practice30-5.10-r28": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "7"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-8"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "4"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "18"
+  }
+ ],
+ "practice30-5.10-r29": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "([3, 1, 3, 0], [3, 1, 3])"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "([0], [])"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "([0, 0], [0])"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "([-3, -3, -2, 0], [-3, -3, -2])"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "([-2, 0, 1, 0, 0, -1, 0], [-2, 0, 1, 0, 0, -1])"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "([2, -2, 0], [2, -2])"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "([1, 1, 1, 1, 0], [1, 1, 1, 1])"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "([4, 0, 3, 1, 3, 3, 0, 4, 0], [4, 0, 3, 1, 3, 3, 0, 4])"
+  }
+ ],
+ "practice30-5.10-r30": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "7"
+  }
+ ],
+ "practice30-5.11-r01": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "'# Hi '"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "'#'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "'#AB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "'#A\\nB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "'#LONGER'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "'# '"
+  }
+ ],
+ "practice30-5.11-r02": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "'[ Hi ]'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "'[]'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "'[AB]'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "'[A\\nB]'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "'[LONGER]'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "'[ ]'"
+  }
+ ],
+ "practice30-5.11-r03": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "6"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "-4"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "24"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "-4"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "6"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[2, 4, 4, -2, 4]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[-6, 2, -4, 8]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[2, 8, 4]"
+  }
+ ],
+ "practice30-5.11-r04": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "12"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 2, 1, 2]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[3, 1, 2, 4]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 4, 2]"
+  }
+ ],
+ "practice30-5.11-r05": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "'Hi'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "'AB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "'A\\nB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "'LONGER'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "''"
+  }
+ ],
+ "practice30-5.11-r06": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "' hi '"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "'ab'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "'a\\nb'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "'longer'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "' '"
+  }
+ ],
+ "practice30-5.11-r07": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[True, True, True, True, True]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[False, False, False]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[True, True, True, True]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[True, True, True]"
+  }
+ ],
+ "practice30-5.11-r08": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "(' Hi ', 4)"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "('', 0)"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "('AB', 2)"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "('A\\nB', 3)"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "('LONGER', 6)"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "(' ', 1)"
+  }
+ ],
+ "practice30-5.11-r09": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "True"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[True, True, True, False, True]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[False, False, False]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[False, True, False, True]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[True, True, True]"
+  }
+ ],
+ "practice30-5.11-r10": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "[' Hi ']"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "['AB']"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "['A', 'B']"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "['LONGER']"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "[' ']"
+  }
+ ],
+ "practice30-5.11-r11": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "10"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 2, 0, 2]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 1, 0, 4]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 4, 2]"
+  }
+ ],
+ "practice30-5.11-r12": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "' Hi '"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "'BOSH'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "'AB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "'A\\nB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "'LONGER'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "' '"
+  }
+ ],
+ "practice30-5.11-r13": [
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,1,3])",
+   "expect": "[1, 3, 3]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))(x=[])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([0],q=[-1,2])",
+   "expect": "[-1, 0, 2]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([-3,-1])",
+   "expect": "[-3, -1]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,3])",
+   "expect": "[3, 3]"
+  }
+ ],
+ "practice30-5.11-r14": [
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,1,3])",
+   "expect": "[3, 1]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))(x=[])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([0],q=[-1,2])",
+   "expect": "[0, -1, 2]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([-3,-1])",
+   "expect": "[-3, -1]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,3])",
+   "expect": "[3]"
+  }
+ ],
+ "practice30-5.11-r15": [
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,1,3])",
+   "expect": "[3, 3]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))(x=[])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([0],q=[-1,2])",
+   "expect": "[2, 0]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([-3,-1])",
+   "expect": "[-1, -3]"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,3])",
+   "expect": "[3, 3]"
+  }
+ ],
+ "practice30-5.11-r16": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "(3, 1, 0)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "(-2, 0, 1)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "(0, 1, 1)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "(12, 1, 1)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "(-2, 1, 0)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "(3, 1, 1)"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, 1, 0), (2, 1, 0), (2, 1, 0), (-1, 1, 0), (2, 1, 0)]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(0, 1, 0), (0, 1, 0), (0, 1, 0)]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(-3, 1, 0), (1, 1, 0), (-2, 1, 0), (4, 1, 0)]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, 1, 0), (4, 1, 0), (2, 1, 0)]"
+  }
+ ],
+ "practice30-5.11-r17": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "('int', 3)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "('int', -2)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "('int', 0)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "('int', 12)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "('int', -2)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "('int', 3)"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[('int', 1), ('int', 2), ('int', 2), ('int', -1), ('int', 2)]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[('int', 0), ('int', 0), ('int', 0)]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[('int', -3), ('int', 1), ('int', -2), ('int', 4)]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[('int', 1), ('int', 4), ('int', 2)]"
+  }
+ ],
+ "practice30-5.11-r18": [
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' Hi ')",
+   "expect": "' Hi '"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(x='')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A',q='B')",
+   "expect": "'AB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('A\\nB')",
+   "expect": "'A\\nB'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)('LONGER')",
+   "expect": "'LONG...'"
+  },
+  {
+   "call": "yechim(lambda x, q=\"\": x+q)(' ')",
+   "expect": "' '"
+  }
+ ],
+ "practice30-5.11-r19": [
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,1,3])",
+   "expect": "(3, 7)"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))(x=[])",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([0],q=[-1,2])",
+   "expect": "(3, 1)"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([-3,-1])",
+   "expect": "(2, -4)"
+  },
+  {
+   "call": "yechim(lambda x, q=(): list(x)+list(q))([3,3])",
+   "expect": "(2, 6)"
+  }
+ ],
+ "practice30-5.11-r20": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "12"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 2, -1, 2]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[None, None, None]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[-3, 1, -2, 4]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 4, 2]"
+  }
+ ],
+ "practice30-5.11-r21": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "(1, 3)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "(1, -2)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "(1, 0)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "(1, 12)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "(1, -2)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "(1, 3)"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, 1), (2, 2), (3, 2), (4, -1), (5, 2)]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, 0), (2, 0), (3, 0)]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, -3), (2, 1), (3, -2), (4, 4)]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, 1), (1, 4), (2, 2)]"
+  }
+ ],
+ "practice30-5.11-r22": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "(None, 3)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "(None, -2)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "(None, 0)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "(None, 12)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "(None, -2)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "(None, 3)"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(None, 1), (1, 2), (2, 2), (2, -1), (-1, 2)]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(None, 0), (0, 0), (0, 0)]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(None, -3), (-3, 1), (1, -2), (-2, 4)]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[(None, 1), (None, 4), (1, 2)]"
+  }
+ ],
+ "practice30-5.11-r23": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "12"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 3, 5, 4, 6]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[-3, -2, -4, 0]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 4, 3]"
+  }
+ ],
+ "practice30-5.11-r24": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "(3, None)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "(-2, None)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "(0, None)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "(12, None)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "(-2, None)"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "(3, None)"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, None), (2, True), (2, False), (-1, True), (2, True)]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(0, None), (0, False), (0, False)]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[(-3, None), (1, True), (-2, True), (4, True)]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[(1, None), (4, None), (2, True)]"
+  }
+ ],
+ "practice30-5.11-r25": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "12"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "3"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 2, 2, 2]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[-3, 1, 1, 4]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 4, 2]"
+  }
+ ],
+ "practice30-5.11-r26": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "[3]"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "[-2]"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "[0]"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "[12]"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "[-2]"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "[3]"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[[1], [1, 2], [2, 2], [2, -1], [-1, 2]]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[[0], [0, 0], [0, 0]]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[[-3], [-3, 1], [1, -2], [-2, 4]]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[[1], [4], [1, 2]]"
+  }
+ ],
+ "practice30-5.11-r27": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 1, 2, 1, 1]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 3]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 1, 1, 1]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 1, 1]"
+  }
+ ],
+ "practice30-5.11-r28": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "3.0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "-2.0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "0.0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "12.0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "-2.0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "3.0"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1.0, 1.5, 1.6666666666666667, 1.0, 1.2]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0.0, 0.0, 0.0]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[-3.0, -1.0, -1.3333333333333333, 0.0]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1.0, 4.0, 1.5]"
+  }
+ ],
+ "practice30-5.11-r29": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 3, 3, 3]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[0, 1, 1, 1]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 1, 2]"
+  }
+ ],
+ "practice30-5.11-r30": [
+  {
+   "call": "yechim(lambda x, q=0: x+q)(3)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(x=-2)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(0,q=0)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(5,q=7)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(-2)",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(lambda x, q=0: x+q)(1,q=2)",
+   "expect": "1"
+  },
+  {
+   "call": "(lambda g: [g(1), g(2), g(2), g(-1), g(2)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 2, 4, 2]"
+  },
+  {
+   "call": "(lambda g: [g(0), g(0), g(0)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 1, 1]"
+  },
+  {
+   "call": "(lambda g: [g(-3), g(1), g(-2), g(4)])(yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 2, 3, 4]"
+  },
+  {
+   "call": "(lambda a,b: [a(1),b(4),a(2)])(yechim(lambda x, q=0: x+q),yechim(lambda x, q=0: x+q))",
+   "expect": "[1, 1, 2]"
+  }
+ ],
+ "practice30-5.9-r01": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[1, 2, 3]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[1, 2, 3, 4, 5, 6]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[1, 2, 3, 4, 5, 6, 7, 8]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[1, 2, 3, 4, 5]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "(1, [2, 3])"
+  }
+ ],
+ "practice30-5.9-r02": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[3, 2, 1]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[6, 5, 4, 3, 2, 1]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[8, 7, 6, 5, 4, 3, 2, 1]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[10, 9, 8, 7, 6, 5, 4, 3, 2, 1]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[5, 4, 3, 2, 1]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "(3, [2, 1])"
+  }
+ ],
+ "practice30-5.9-r03": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[0, 2]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[0, 2, 4, 6]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[0, 2, 4, 6, 8]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[0, 2, 4, 6, 8, 10]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[0, 2, 4]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[0, 2, 4, 6, 8, 10, 12]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[0, 2, 4, 6, 8, 10, 12, 14, 16]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "(0, [2])"
+  }
+ ],
+ "practice30-5.9-r04": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "['A1', 'A2', 'A3']"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "['A1']"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "['A1', 'A2', 'A3', 'A4', 'A5', 'A6']"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8']"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10']"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "['A1', 'A2', 'A3', 'A4', 'A5']"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12']"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'A13', 'A14', 'A15', 'A16']"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "('A1', ['A2', 'A3'])"
+  }
+ ],
+ "practice30-5.9-r05": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[1, 4, 9]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[1, 4, 9, 16, 25, 36]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[1, 4, 9, 16, 25, 36, 49, 64]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[1, 4, 9, 16, 25]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "(1, [4, 9])"
+  }
+ ],
+ "practice30-5.9-r06": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 1, 3]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[2]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1, 1, 1, 1]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 3, 1, 3, 3, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [1, 3])"
+  }
+ ],
+ "practice30-5.9-r07": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 1, 3]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-2, -3, -3]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-1, 0, 0, 1, 0, -2]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[-2, 2]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1, 1, 1, 1]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 0, 3, 3, 1, 3, 0, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [1, 3])"
+  }
+ ],
+ "practice30-5.9-r08": [
+  {
+   "call": "list(yechim('A A'))",
+   "expect": "['A', 'A']"
+  },
+  {
+   "call": "list(yechim(''))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim('5'))",
+   "expect": "['5']"
+  },
+  {
+   "call": "list(yechim(' 12 '))",
+   "expect": "['1', '2']"
+  },
+  {
+   "call": "list(yechim('0'))",
+   "expect": "['0']"
+  },
+  {
+   "call": "list(yechim('?'))",
+   "expect": "['?']"
+  },
+  {
+   "call": "list(yechim('2,4'))",
+   "expect": "['2', ',', '4']"
+  },
+  {
+   "call": "list(yechim('AAbb'))",
+   "expect": "['A', 'A', 'b', 'b']"
+  },
+  {
+   "call": "list(yechim('1.5'))",
+   "expect": "['1', '.', '5']"
+  },
+  {
+   "call": "list(yechim('12xy'))",
+   "expect": "['1', '2', 'x', 'y']"
+  },
+  {
+   "call": "list(yechim('A2 03'))",
+   "expect": "['A', '2', '0', '3']"
+  },
+  {
+   "call": "list(yechim('-4'))",
+   "expect": "['-', '4']"
+  },
+  {
+   "call": "list(yechim('AA'))",
+   "expect": "['A', 'A']"
+  },
+  {
+   "call": "type(yechim('A A')).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim('A A'))",
+   "expect": "('A', ['A'])"
+  }
+ ],
+ "practice30-5.9-r09": [
+  {
+   "call": "list(yechim('A A'))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(''))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim('5'))",
+   "expect": "[5]"
+  },
+  {
+   "call": "list(yechim(' 12 '))",
+   "expect": "[1, 2]"
+  },
+  {
+   "call": "list(yechim('0'))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim('?'))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim('2,4'))",
+   "expect": "[2, 4]"
+  },
+  {
+   "call": "list(yechim('AAbb'))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim('1.5'))",
+   "expect": "[1, 5]"
+  },
+  {
+   "call": "list(yechim('12xy'))",
+   "expect": "[1, 2]"
+  },
+  {
+   "call": "list(yechim('A2 03'))",
+   "expect": "[2, 0, 3]"
+  },
+  {
+   "call": "list(yechim('-4'))",
+   "expect": "[4]"
+  },
+  {
+   "call": "list(yechim('AA'))",
+   "expect": "[]"
+  },
+  {
+   "call": "type(yechim('A A')).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim('A A'))",
+   "expect": "(None, [])"
+  }
+ ],
+ "practice30-5.9-r10": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 3, 1, 1, 3, 3]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[0, 0]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-3, -3, -3, -3, -2, -2]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-2, -2, 0, 0, 1, 1, 0, 0, 0, 0, -1, -1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[2, 2, -2, -2]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1, 1, 1, 1, 1, 1, 1, 1]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 4, 0, 0, 3, 3, 1, 1, 3, 3, 3, 3, 0, 0, 4, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [3, 1, 1, 3, 3])"
+  }
+ ],
+ "practice30-5.9-r11": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 4, 7]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-3, -6, -8]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-2, -2, -1, -1, -1, -2]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[2, 0]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1, 2, 3, 4]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 4, 7, 8, 11, 14, 14, 18]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [4, 7])"
+  }
+ ],
+ "practice30-5.9-r12": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[-2, 2]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[0, 1]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[2, 1, -1, 0, -1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[-4]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[0, 0, 0]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[-4, 3, -2, 2, 0, -3, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(-2, [2])"
+  }
+ ],
+ "practice30-5.9-r13": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 3, 3]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-3, -3, -2]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-2, 0, 1, 1, 1, 1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[2, 2]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1, 1, 1, 1]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 4, 4, 4, 4, 4, 4, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [3, 3])"
+  }
+ ],
+ "practice30-5.9-r14": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 1, 3]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-3, -2]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-2, 0, 1, 0, -1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[2, -2]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 0, 3, 1, 3, 0, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [1, 3])"
+  }
+ ],
+ "practice30-5.9-r15": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 1, 3]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[2]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1, 1, 1, 1]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 0, 3, 1, 3, 3, 0, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [1, 3])"
+  }
+ ],
+ "practice30-5.9-r16": [
+  {
+   "call": "list(yechim('A A'))",
+   "expect": "[('A', 1), ('A', 1)]"
+  },
+  {
+   "call": "list(yechim(''))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim('5'))",
+   "expect": "[('5', 1)]"
+  },
+  {
+   "call": "list(yechim(' 12 '))",
+   "expect": "[('12', 2)]"
+  },
+  {
+   "call": "list(yechim('0'))",
+   "expect": "[('0', 1)]"
+  },
+  {
+   "call": "list(yechim('?'))",
+   "expect": "[('?', 1)]"
+  },
+  {
+   "call": "list(yechim('2,4'))",
+   "expect": "[('2,4', 3)]"
+  },
+  {
+   "call": "list(yechim('AAbb'))",
+   "expect": "[('AAbb', 4)]"
+  },
+  {
+   "call": "list(yechim('1.5'))",
+   "expect": "[('1.5', 3)]"
+  },
+  {
+   "call": "list(yechim('12xy'))",
+   "expect": "[('12xy', 4)]"
+  },
+  {
+   "call": "list(yechim('A2 03'))",
+   "expect": "[('A2', 2), ('03', 2)]"
+  },
+  {
+   "call": "list(yechim('-4'))",
+   "expect": "[('-4', 2)]"
+  },
+  {
+   "call": "list(yechim('AA'))",
+   "expect": "[('AA', 2)]"
+  },
+  {
+   "call": "type(yechim('A A')).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim('A A'))",
+   "expect": "(('A', 1), [('A', 1)])"
+  }
+ ],
+ "practice30-5.9-r17": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[(0, 3), (2, 3)]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[(0, 0)]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[(0, -3), (2, -2)]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[(0, -2), (2, 1), (4, 0)]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[(0, 2)]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[(0, 1), (2, 1)]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[(0, 4), (2, 3), (4, 3), (6, 0)]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "((0, 3), [(2, 3)])"
+  }
+ ],
+ "practice30-5.9-r18": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[3, 1]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-3, -2]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-2, 0, 1, -1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[2, -2]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 0, 3, 1]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(3, [1])"
+  }
+ ],
+ "practice30-5.9-r19": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[(1, 3)]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[(1, 1)]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[(1, 6)]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[(1, 7), (8, 8)]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[(1, 7), (8, 10)]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[(1, 5)]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[(1, 7), (8, 12)]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[(1, 7), (8, 14), (15, 16)]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "((1, 3), [])"
+  }
+ ],
+ "practice30-5.9-r20": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[(3, 2), (1, 1), (3, 0)]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[(0, 0)]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[(-3, 2), (-3, 1), (-2, 0)]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[(-2, 5), (0, 4), (1, 3), (0, 2), (0, 1), (-1, 0)]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[(2, 1), (-2, 0)]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[(1, 3), (1, 2), (1, 1), (1, 0)]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[(4, 7), (0, 6), (3, 5), (1, 4), (3, 3), (3, 2), (0, 1), (4, 0)]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "((3, 2), [(1, 1), (3, 0)])"
+  }
+ ],
+ "practice30-5.9-r21": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[7]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-8]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-1, 1, 1, -1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[3, 3]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[7, 4, 7, 7, 6, 7]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(7, [])"
+  }
+ ],
+ "practice30-5.9-r22": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[(1, 3)]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[(1, 0)]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[(1, -3), (3, -2)]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[(1, -2), (2, 0), (3, 1)]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[(1, 2)]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[(1, 1)]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[(1, 4)]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "((1, 3), [])"
+  }
+ ],
+ "practice30-5.9-r23": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[(3, 1), (1, 1), (3, 1)]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[(0, 1)]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[(-3, 2), (-2, 1)]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[(-2, 1), (0, 1), (1, 1), (0, 2), (-1, 1)]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[(2, 1), (-2, 1)]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[(1, 4)]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[(4, 1), (0, 1), (3, 1), (1, 1), (3, 2), (0, 1), (4, 1)]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "((3, 1), [(1, 1), (3, 1)])"
+  }
+ ],
+ "practice30-5.9-r24": [
+  {
+   "call": "list(yechim('A A'))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim(''))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim('5'))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim(' 12 '))",
+   "expect": "[1, 2]"
+  },
+  {
+   "call": "list(yechim('0'))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim('?'))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim('2,4'))",
+   "expect": "[0, 1, 2]"
+  },
+  {
+   "call": "list(yechim('AAbb'))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim('1.5'))",
+   "expect": "[0, 1, 2]"
+  },
+  {
+   "call": "list(yechim('12xy'))",
+   "expect": "[0, 1, 2, 3]"
+  },
+  {
+   "call": "list(yechim('A2 03'))",
+   "expect": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "call": "list(yechim('-4'))",
+   "expect": "[0, 1]"
+  },
+  {
+   "call": "list(yechim('AA'))",
+   "expect": "[]"
+  },
+  {
+   "call": "type(yechim('A A')).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim('A A'))",
+   "expect": "(1, [])"
+  }
+ ],
+ "practice30-5.9-r25": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(None, [])"
+  }
+ ],
+ "practice30-5.9-r26": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[1, 3]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[1, 3, 6]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[1, 3, 6]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[1, 3, 6, 10]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[1, 3]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[1, 3, 6, 10]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[1, 3, 6, 10, 15]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "(1, [3])"
+  }
+ ],
+ "practice30-5.9-r27": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[7]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[-8]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[-2, 1, -1]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[4]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[4, 10, 4]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "(7, [])"
+  }
+ ],
+ "practice30-5.9-r28": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[1, 3]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[1]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[1, 2, 3, 6]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[1, 2, 4, 8]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[1, 2, 5, 10]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[1, 5]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[1, 2, 3, 4, 6, 12]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[1, 2, 4, 8, 16]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "(1, [3])"
+  }
+ ],
+ "practice30-5.9-r29": [
+  {
+   "call": "list(yechim(3))",
+   "expect": "[0, 1, 1]"
+  },
+  {
+   "call": "list(yechim(0))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim(1))",
+   "expect": "[0]"
+  },
+  {
+   "call": "list(yechim(6))",
+   "expect": "[0, 1, 1, 2, 3, 5]"
+  },
+  {
+   "call": "list(yechim(8))",
+   "expect": "[0, 1, 1, 2, 3, 5, 8, 13]"
+  },
+  {
+   "call": "list(yechim(10))",
+   "expect": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]"
+  },
+  {
+   "call": "list(yechim(5))",
+   "expect": "[0, 1, 1, 2, 3]"
+  },
+  {
+   "call": "list(yechim(12))",
+   "expect": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]"
+  },
+  {
+   "call": "list(yechim(16))",
+   "expect": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610]"
+  },
+  {
+   "call": "type(yechim(3)).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim(3))",
+   "expect": "(0, [1, 1])"
+  }
+ ],
+ "practice30-5.9-r30": [
+  {
+   "call": "list(yechim([3, 1, 3]))",
+   "expect": "[(3, 1), (3,)]"
+  },
+  {
+   "call": "list(yechim([]))",
+   "expect": "[]"
+  },
+  {
+   "call": "list(yechim([0]))",
+   "expect": "[(0,)]"
+  },
+  {
+   "call": "list(yechim([-3, -3, -2]))",
+   "expect": "[(-3, -3), (-2,)]"
+  },
+  {
+   "call": "list(yechim([-2, 0, 1, 0, 0, -1]))",
+   "expect": "[(-2, 0), (1, 0), (0, -1)]"
+  },
+  {
+   "call": "list(yechim([2, -2]))",
+   "expect": "[(2, -2)]"
+  },
+  {
+   "call": "list(yechim([1, 1, 1, 1]))",
+   "expect": "[(1, 1), (1, 1)]"
+  },
+  {
+   "call": "list(yechim([4, 0, 3, 1, 3, 3, 0, 4]))",
+   "expect": "[(4, 0), (3, 1), (3, 3), (0, 4)]"
+  },
+  {
+   "call": "type(yechim([3, 1, 3])).__name__",
+   "expect": "'generator'"
+  },
+  {
+   "call": "(lambda g: (next(g,None),list(g)))(yechim([3, 1, 3]))",
+   "expect": "((3, 1), [(3,)])"
+  }
+ ],
+ "practice30-7.1-r01": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'KeyError'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'TypeError'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'ZeroDivisionError'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'IndexError'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'SyntaxError'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'IndentationError'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'OverflowError'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'KeyError'"
+  }
+ ],
+ "practice30-7.1-r02": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'kod'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "\"'A'\""
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "''"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'nol'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "\"('A', 'B')\""
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'syntax'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'indent'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'katta'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'  a\\nb '"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "''"
+  }
+ ],
+ "practice30-7.1-r03": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "('ValueError', 'kod')"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "('KeyError', \"'A'\")"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "('TypeError', '')"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "('ZeroDivisionError', 'nol')"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "('ValueError', \"('A', 'B')\")"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "('IndexError', '0')"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "('SyntaxError', 'syntax')"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "('IndentationError', 'indent')"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "('OverflowError', 'katta')"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "('ValueError', '  a\\nb ')"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "('KeyError', '')"
+  }
+ ],
+ "practice30-7.1-r04": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "False"
+  }
+ ],
+ "practice30-7.1-r05": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "2"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "0"
+  }
+ ],
+ "practice30-7.1-r06": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'kod'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'nol'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'syntax'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'indent'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'katta'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'  a\\nb '"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.1-r07": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "True"
+  }
+ ],
+ "practice30-7.1-r08": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'NOL'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'BOSHQA'"
+  }
+ ],
+ "practice30-7.1-r09": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'QIYMAT'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'TUR'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "'QIYMAT'"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'QIYMAT'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'BOSHQA'"
+  }
+ ],
+ "practice30-7.1-r10": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "10"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "6"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "6"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "5"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "6"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "0"
+  }
+ ],
+ "practice30-7.1-r11": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'QIDIRUV'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'QIDIRUV'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'QIDIRUV'"
+  }
+ ],
+ "practice30-7.1-r12": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "False"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "False"
+  }
+ ],
+ "practice30-7.1-r13": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.1-r14": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'kod'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "\"'A'\""
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "''"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'nol'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "\"('A', 'B')\""
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'syntax'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'indent'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'katta'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'  a'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "''"
+  }
+ ],
+ "practice30-7.1-r15": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'kod'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "\"'A'\""
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'TypeError'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'nol'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "\"('A', 'B')\""
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'syntax'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'indent'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'katta'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'  a\\nb '"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'KeyError'"
+  }
+ ],
+ "practice30-7.1-r16": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'VALUEERROR:kod'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "\"KEYERROR:'A'\""
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'TYPEERROR:'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'ZERODIVISIONERROR:nol'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "\"VALUEERROR:('A', 'B')\""
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'INDEXERROR:0'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'SYNTAXERROR:syntax'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'INDENTATIONERROR:indent'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'OVERFLOWERROR:katta'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'VALUEERROR:a\\nb'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'KEYERROR:'"
+  }
+ ],
+ "practice30-7.1-r17": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "['kod']"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "['A']"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "['nol']"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "['A', 'B']"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "[0]"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "['syntax']"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "['indent']"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "['katta']"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "['  a\\nb ']"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "[]"
+  }
+ ],
+ "practice30-7.1-r18": [
+  {
+   "call": "yechim('File app, line 3\\nValueError: kod: 01')",
+   "expect": "'ValueError: kod: 01'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('KeyError')",
+   "expect": "'KeyError'"
+  },
+  {
+   "call": "yechim('  File run, line 1\\n  File sub, line 7\\nTypeError: x\\n')",
+   "expect": "'TypeError: x'"
+  },
+  {
+   "call": "yechim('  \\n')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('IndexError: 0')",
+   "expect": "'IndexError: 0'"
+  }
+ ],
+ "practice30-7.1-r19": [
+  {
+   "call": "yechim('File app, line 3\\nValueError: kod: 01')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('KeyError')",
+   "expect": "'KeyError'"
+  },
+  {
+   "call": "yechim('  File run, line 1\\n  File sub, line 7\\nTypeError: x\\n')",
+   "expect": "'TypeError'"
+  },
+  {
+   "call": "yechim('  \\n')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('IndexError: 0')",
+   "expect": "'IndexError'"
+  }
+ ],
+ "practice30-7.1-r20": [
+  {
+   "call": "yechim('File app, line 3\\nValueError: kod: 01')",
+   "expect": "'kod: 01'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim('KeyError')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim('  File run, line 1\\n  File sub, line 7\\nTypeError: x\\n')",
+   "expect": "'x'"
+  },
+  {
+   "call": "yechim('  \\n')",
+   "expect": "''"
+  },
+  {
+   "call": "yechim('IndexError: 0')",
+   "expect": "'0'"
+  }
+ ],
+ "practice30-7.1-r21": [
+  {
+   "call": "yechim('File app, line 3\\nValueError: kod: 01')",
+   "expect": "'File app, line 3'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('KeyError')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('  File run, line 1\\n  File sub, line 7\\nTypeError: x\\n')",
+   "expect": "'File sub, line 7'"
+  },
+  {
+   "call": "yechim('  \\n')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('IndexError: 0')",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.1-r22": [
+  {
+   "call": "yechim('File app, line 3\\nValueError: kod: 01')",
+   "expect": "1"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "0"
+  },
+  {
+   "call": "yechim('KeyError')",
+   "expect": "0"
+  },
+  {
+   "call": "yechim('  File run, line 1\\n  File sub, line 7\\nTypeError: x\\n')",
+   "expect": "2"
+  },
+  {
+   "call": "yechim('  \\n')",
+   "expect": "0"
+  },
+  {
+   "call": "yechim('IndexError: 0')",
+   "expect": "0"
+  }
+ ],
+ "practice30-7.1-r23": [
+  {
+   "call": "yechim('File app, line 3\\nValueError: kod: 01')",
+   "expect": "('ValueError', 'kod: 01')"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('KeyError')",
+   "expect": "('KeyError', '')"
+  },
+  {
+   "call": "yechim('  File run, line 1\\n  File sub, line 7\\nTypeError: x\\n')",
+   "expect": "('TypeError', 'x')"
+  },
+  {
+   "call": "yechim('  \\n')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('IndexError: 0')",
+   "expect": "('IndexError', '0')"
+  }
+ ],
+ "practice30-7.1-r24": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'SINTAKSIS'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'CHEKINISH'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'BAJARISH'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'BAJARISH'"
+  }
+ ],
+ "practice30-7.1-r25": [
+  {
+   "call": "yechim(ValueError('kod'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(KeyError('A'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(TypeError())",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ZeroDivisionError('nol'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ValueError('A','B'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(IndexError(0))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(SyntaxError('syntax'))",
+   "expect": "'ASOSIY'"
+  },
+  {
+   "call": "yechim(IndentationError('indent'))",
+   "expect": "'QUYI'"
+  },
+  {
+   "call": "yechim(OverflowError('katta'))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(ValueError('  a\\nb '))",
+   "expect": "'BOSHQA'"
+  },
+  {
+   "call": "yechim(KeyError())",
+   "expect": "'BOSHQA'"
+  }
+ ],
+ "practice30-7.1-r26": [
+  {
+   "call": "yechim([KeyError('A'),KeyError('B'),TypeError()])",
+   "expect": "{'KeyError': 2, 'TypeError': 1}"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "{}"
+  },
+  {
+   "call": "yechim([TypeError(),ValueError('ok')])",
+   "expect": "{'TypeError': 1, 'ValueError': 1}"
+  },
+  {
+   "call": "yechim([IndexError(),ValueError(),IndexError()])",
+   "expect": "{'IndexError': 2, 'ValueError': 1}"
+  },
+  {
+   "call": "yechim([ValueError(' ')])",
+   "expect": "{'ValueError': 1}"
+  }
+ ],
+ "practice30-7.1-r27": [
+  {
+   "call": "yechim([KeyError('A'),KeyError('B'),TypeError()])",
+   "expect": "(0, 'KeyError')"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([TypeError(),ValueError('ok')])",
+   "expect": "(1, 'ValueError')"
+  },
+  {
+   "call": "yechim([IndexError(),ValueError(),IndexError()])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([ValueError(' ')])",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.1-r28": [
+  {
+   "call": "yechim([KeyError('A'),KeyError('B'),TypeError()])",
+   "expect": "['KeyError', 'TypeError']"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim([TypeError(),ValueError('ok')])",
+   "expect": "['TypeError', 'ValueError']"
+  },
+  {
+   "call": "yechim([IndexError(),ValueError(),IndexError()])",
+   "expect": "['IndexError', 'ValueError', 'IndexError']"
+  },
+  {
+   "call": "yechim([ValueError(' ')])",
+   "expect": "['ValueError']"
+  }
+ ],
+ "practice30-7.1-r29": [
+  {
+   "call": "yechim([KeyError('A'),KeyError('B'),TypeError()])",
+   "expect": "'KeyError'"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([TypeError(),ValueError('ok')])",
+   "expect": "'TypeError'"
+  },
+  {
+   "call": "yechim([IndexError(),ValueError(),IndexError()])",
+   "expect": "'IndexError'"
+  },
+  {
+   "call": "yechim([ValueError(' ')])",
+   "expect": "'ValueError'"
+  }
+ ],
+ "practice30-7.1-r30": [
+  {
+   "call": "yechim('File app, line 3\\nValueError: kod: 01')",
+   "expect": "('File app, line 3', 'ValueError')"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "yechim('KeyError')",
+   "expect": "(None, 'KeyError')"
+  },
+  {
+   "call": "yechim('  File run, line 1\\n  File sub, line 7\\nTypeError: x\\n')",
+   "expect": "('File sub, line 7', 'TypeError')"
+  },
+  {
+   "call": "yechim('  \\n')",
+   "expect": "(None, None)"
+  },
+  {
+   "call": "yechim('IndexError: 0')",
+   "expect": "(None, 'IndexError')"
+  }
+ ],
+ "practice30-7.2-r01": [
+  {
+   "call": "yechim('A A')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "5"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "12"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "0"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "-4"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.2-r02": [
+  {
+   "call": "yechim('A A')",
+   "expect": "'XATO'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "'XATO'"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "10.0"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "24.0"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "0.0"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'XATO'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'XATO'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "'XATO'"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "3.0"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'XATO'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'XATO'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "-8.0"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "'XATO'"
+  }
+ ],
+ "practice30-7.2-r03": [
+  {
+   "call": "yechim(8, 2)",
+   "expect": "4.0"
+  },
+  {
+   "call": "yechim(0, 0)",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(2, 1)",
+   "expect": "2.0"
+  },
+  {
+   "call": "yechim(1, 3)",
+   "expect": "0.3333333333333333"
+  },
+  {
+   "call": "yechim(3, 4)",
+   "expect": "0.75"
+  },
+  {
+   "call": "yechim(3, 3)",
+   "expect": "1.0"
+  }
+ ],
+ "practice30-7.2-r04": [
+  {
+   "call": "yechim('A A')",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "'BOSH'"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "'5'"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "' '"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "'0'"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'?'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'2'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "'1'"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'1'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'A'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "'-'"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "'A'"
+  }
+ ],
+ "practice30-7.2-r05": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "'YOQ'"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "-1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "4"
+  }
+ ],
+ "practice30-7.2-r06": [
+  {
+   "call": "yechim('A A')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "True"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "True"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "True"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "False"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "True"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "False"
+  }
+ ],
+ "practice30-7.2-r07": [
+  {
+   "call": "yechim({'a': 0, 'b': 3})",
+   "expect": "'UZS'"
+  },
+  {
+   "call": "yechim({})",
+   "expect": "'UZS'"
+  },
+  {
+   "call": "yechim({'val': ''})",
+   "expect": "''"
+  },
+  {
+   "call": "yechim({'b': 0})",
+   "expect": "'UZS'"
+  },
+  {
+   "call": "yechim({'a': 1, 'b': 2, 'c': 3})",
+   "expect": "'UZS'"
+  },
+  {
+   "call": "yechim({'val': 'USD'})",
+   "expect": "'USD'"
+  },
+  {
+   "call": "yechim({'c': None})",
+   "expect": "'UZS'"
+  }
+ ],
+ "practice30-7.2-r08": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "3"
+  }
+ ],
+ "practice30-7.2-r09": [
+  {
+   "call": "yechim('A A')",
+   "expect": "'FORMAT'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "'FORMAT'"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "5"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "18"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "0"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'FORMAT'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'FORMAT'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "43707"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "'FORMAT'"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'FORMAT'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'FORMAT'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "-4"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "170"
+  }
+ ],
+ "practice30-7.2-r10": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "'BOSH'"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "-3"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "0"
+  }
+ ],
+ "practice30-7.2-r11": [
+  {
+   "call": "yechim(8, 2)",
+   "expect": "400.0"
+  },
+  {
+   "call": "yechim(0, 0)",
+   "expect": "'HISOBLANMAYDI'"
+  },
+  {
+   "call": "yechim(2, 1)",
+   "expect": "200.0"
+  },
+  {
+   "call": "yechim(1, 3)",
+   "expect": "33.333333333333336"
+  },
+  {
+   "call": "yechim(3, 4)",
+   "expect": "75.0"
+  },
+  {
+   "call": "yechim(3, 3)",
+   "expect": "100.0"
+  }
+ ],
+ "practice30-7.2-r12": [
+  {
+   "call": "yechim({'a': 0, 'b': 3})",
+   "expect": "(0, 3)"
+  },
+  {
+   "call": "yechim({})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'val': ''})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'b': 0})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'a': 1, 'b': 2, 'c': 3})",
+   "expect": "(1, 2)"
+  },
+  {
+   "call": "yechim({'val': 'USD'})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'c': None})",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.2-r13": [
+  {
+   "call": "yechim(8, 2)",
+   "expect": "'CHEGARA'"
+  },
+  {
+   "call": "yechim(0, 0)",
+   "expect": "10"
+  },
+  {
+   "call": "yechim(2, 1)",
+   "expect": "20"
+  },
+  {
+   "call": "yechim(1, 3)",
+   "expect": "20"
+  },
+  {
+   "call": "yechim(3, 4)",
+   "expect": "30"
+  },
+  {
+   "call": "yechim(3, 3)",
+   "expect": "10"
+  }
+ ],
+ "practice30-7.2-r14": [
+  {
+   "call": "yechim('A A')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "-2"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "None"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.2-r15": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "4"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "2"
+  }
+ ],
+ "practice30-7.2-r16": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "2"
+  }
+ ],
+ "practice30-7.2-r17": [
+  {
+   "call": "yechim({'a': 0, 'b': 3})",
+   "expect": "'c'"
+  },
+  {
+   "call": "yechim({})",
+   "expect": "'a'"
+  },
+  {
+   "call": "yechim({'val': ''})",
+   "expect": "'a'"
+  },
+  {
+   "call": "yechim({'b': 0})",
+   "expect": "'a'"
+  },
+  {
+   "call": "yechim({'a': 1, 'b': 2, 'c': 3})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'val': 'USD'})",
+   "expect": "'a'"
+  },
+  {
+   "call": "yechim({'c': None})",
+   "expect": "'a'"
+  }
+ ],
+ "practice30-7.2-r18": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "[2, 2, 'x', 0]"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "['x']"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "['', 1, '?', -3]"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "['a', 'b', 'c', 4]"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "[2, 3, 1]"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "[0]"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "['a', 'b', 2, 5]"
+  }
+ ],
+ "practice30-7.2-r19": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "(4, 3)"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "(0, 0)"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "(-2, 2)"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "(4, 1)"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "(6, 3)"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "(0, 1)"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "(7, 2)"
+  }
+ ],
+ "practice30-7.2-r20": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "[2, 2]"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "[2, 3, 1]"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "[0]"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "[]"
+  }
+ ],
+ "practice30-7.2-r21": [
+  {
+   "call": "yechim([3, 1, 3])",
+   "expect": "[4.0, 12.0, 4.0]"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim([0])",
+   "expect": "[None]"
+  },
+  {
+   "call": "yechim([-3, -3, -2])",
+   "expect": "[-4.0, -4.0, -6.0]"
+  },
+  {
+   "call": "yechim([-2, 0, 1, 0, 0, -1])",
+   "expect": "[-6.0, None, 12.0, None, None, -12.0]"
+  },
+  {
+   "call": "yechim([2, -2])",
+   "expect": "[6.0, -6.0]"
+  },
+  {
+   "call": "yechim([1, 1, 1, 1])",
+   "expect": "[12.0, 12.0, 12.0, 12.0]"
+  },
+  {
+   "call": "yechim([4, 0, 3, 1, 3, 3, 0, 4])",
+   "expect": "[3.0, None, 4.0, 12.0, 4.0, 4.0, None, 3.0]"
+  }
+ ],
+ "practice30-7.2-r22": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "[2, 2, 2, 0]"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "[None]"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "[None, 1, 1, -3]"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "[None, None, None, 4]"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "[2, 3, 1]"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "[0]"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "[None, None, 2, 5]"
+  }
+ ],
+ "practice30-7.2-r23": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "[(3, 'x')]"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "[(1, 'x')]"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "[(1, ''), (3, '?')]"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "[(1, 'a'), (2, 'b'), (3, 'c')]"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "[(1, 'a'), (2, 'b')]"
+  }
+ ],
+ "practice30-7.2-r24": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "2"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "0"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "3"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "1"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "2"
+  }
+ ],
+ "practice30-7.2-r25": [
+  {
+   "call": "yechim({'a': 0, 'b': 3})",
+   "expect": "('a', 0)"
+  },
+  {
+   "call": "yechim({})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'val': ''})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'b': 0})",
+   "expect": "('b', 0)"
+  },
+  {
+   "call": "yechim({'a': 1, 'b': 2, 'c': 3})",
+   "expect": "('a', 1)"
+  },
+  {
+   "call": "yechim({'val': 'USD'})",
+   "expect": "None"
+  },
+  {
+   "call": "yechim({'c': None})",
+   "expect": "('c', None)"
+  }
+ ],
+ "practice30-7.2-r26": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "[]"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "[2, 3, 1]"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "[0]"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "None"
+  }
+ ],
+ "practice30-7.2-r27": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "(1, 2)"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "(2, 1)"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "(1, 2)"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "(1, 0)"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "(3, 2)"
+  }
+ ],
+ "practice30-7.2-r28": [
+  {
+   "call": "yechim('A A')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('5')",
+   "expect": "4"
+  },
+  {
+   "call": "yechim(' 12 ')",
+   "expect": "2"
+  },
+  {
+   "call": "yechim('0')",
+   "expect": "'ZeroDivisionError'"
+  },
+  {
+   "call": "yechim('?')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('2,4')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('AAbb')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('1.5')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('12xy')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('A2 03')",
+   "expect": "'ValueError'"
+  },
+  {
+   "call": "yechim('-4')",
+   "expect": "-6"
+  },
+  {
+   "call": "yechim('AA')",
+   "expect": "'ValueError'"
+  }
+ ],
+ "practice30-7.2-r29": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "1.3333333333333333"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "None"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "-1.0"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "4.0"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "2.0"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "0.0"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "3.5"
+  }
+ ],
+ "practice30-7.2-r30": [
+  {
+   "call": "yechim(['2', '02', 'x', '0'])",
+   "expect": "([2, 0], 1, 1)"
+  },
+  {
+   "call": "yechim([])",
+   "expect": "([], 0, 0)"
+  },
+  {
+   "call": "yechim(['x'])",
+   "expect": "([], 1, 0)"
+  },
+  {
+   "call": "yechim(['', '1', '?', '-3'])",
+   "expect": "([1, -3], 2, 0)"
+  },
+  {
+   "call": "yechim(['a', 'b', 'c', '4'])",
+   "expect": "([4], 3, 0)"
+  },
+  {
+   "call": "yechim(['2', '3', '1'])",
+   "expect": "([2, 3, 1], 0, 0)"
+  },
+  {
+   "call": "yechim(['0'])",
+   "expect": "([0], 0, 0)"
+  },
+  {
+   "call": "yechim(['a', 'b', '2', '5'])",
+   "expect": "([2, 5], 2, 0)"
+  }
+ ]
+}

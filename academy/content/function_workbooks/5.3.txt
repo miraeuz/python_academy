@@ -1,0 +1,30 @@
+Reysning ikki manzili :: text :: bosh, oxir :: Kalit orqali berilgan bekatlarni bosh → oxir shaklida yozing. :: return bosh+' → '+oxir :: 'Ali → IT'
+Oʻquvchi papkasi :: text :: ism, guruh :: Guruh va ismni guruh/ism tartibida qaytaring. :: return guruh+'/'+ism :: 'IT/Ali'
+Signalning siljishi :: num :: oldin, keyin :: Keyingi oʻlchovdan oldingisini ayiring. Nomlarning chaqiruvdagi tartibi oʻzgarishi mumkin. :: return keyin-oldin :: -5
+Javonning qator belgisi :: text :: xona, javon :: Xona va javon nomlarini (javon,xona) kortejida qaytaring. :: return javon,xona :: ('IT','Ali')
+Qalam uchun xarajat :: num :: narx, dona :: Jami xarajat va dona sonini shu tartibda qaytaring. :: return narx*dona,dona :: (24,3)
+Koʻrsatkich limitdan yuqorimi :: num :: qiymat, limit :: Faqat qiymat limitdan qatʼiy katta boʻlsa True qaytaring. :: return qiymat>limit :: True
+Tuman indeksi yorligʻi :: text :: kod, hudud :: Hudud nomidan keyin qavs ichida kodni yozing, qavsdan avval bitta boʻshliq qoʻying. :: return f'{hudud} ({kod})' :: 'IT (Ali)'
+Boʻsh joylar balansi :: num :: jami, band :: jami−band ishorali qiymatini qaytaring. Manfiy natija ortiqcha bandlovni bildiradi. :: return jami-band :: 5
+Vaqtni kalit orqali yigʻish :: num :: soat, minut :: Soat va daqiqa orqali jami daqiqani qaytaring. :: return soat*60+minut :: 483
+Ovoz darajasi kodi :: num :: asos, qadam :: Asosga ikki qadam qoʻshib yakuniy darajani hisoblang. :: return asos+2*qadam :: 14
+Nomlangan son oraligʻi :: three :: qiymat, past, yuqori :: Ikkala chegarani ham qoʻshib qiymat oraliqda ekanini aniqlang. Past yuqoridan katta boʻlsa False. :: return past<=qiymat<=yuqori :: False
+Ombor varagʻining uch ustuni :: three :: qoldiq, keldi, ketdi :: Yakuniy qoldiq va sof harakatni (qoldiq+keldi−ketdi,keldi−ketdi) shaklida bering. :: return qoldiq+keldi-ketdi,keldi-ketdi :: (9,1)
+Faqat nomli chegirma :: num :: narx, *, chegirma :: chegirma faqat nomi bilan beriladi. Yakuniy narxni qaytaring, eng kichik narx nol. :: return max(0,narx-chegirma) :: 5
+Saralash tugmasi :: seqflag :: sonlar, *, teskari :: sorted ning reverse kalitidan foydalanib yangi roʻyxat qaytaring. :: return sorted(sonlar,reverse=teskari) :: [1,3,3]
+Ikki tomonli andoza :: text :: matn, *, belgi :: Matnni ikkala tomondan belgi satri bilan oʻrang. belgi faqat kalit bilan uzatiladi. :: return belgi+matn+belgi :: 'ITAliIT'
+Ikki bosqichli toʻlov :: three :: narx, dona, *, yetkazish :: Mahsulotlarga narx*dona va butun buyurtmaga bir marta yetkazish haqini qoʻshing. :: return narx*dona+yetkazish :: 26
+Oʻrin raqamini moslash :: num :: raqam, *, boshlanish :: Raqamdan boshlanishni ayirib nol asosli indeks toping. Natija manfiy boʻlsa None. :: return raqam-boshlanish if raqam>=boshlanish else None :: 5
+Baho chegarasida tenglik :: seqflag :: sonlar, *, tenglik :: 3 dan katta qiymatlarni sanang. tenglik True boʻlsa 3 ni ham sanang. :: return sum(x>3 or (tenglik and x==3) for x in sonlar) :: 0
+Tarif jadvalidagi yonma-yon ustunlar :: three :: asos, ustama, soliq :: (asos, ustama qoʻshilgan summa, soliq ham qoʻshilgan summa) chiqaring. Ikkala qoʻshimcha ham pul miqdori. :: return asos,asos+ustama,asos+ustama+soliq :: (8,11,13)
+Zaxiradan ortgan miqdor :: three :: mavjud, buyurtma, zaxira :: Zaxiraga tegmasdan buyurtmadan nechta dona berish mumkin? Miqdorlar manfiy emas. :: return min(buyurtma,max(0,mavjud-zaxira)) :: 3
+Vaqt oynasiga sigʻish :: three :: boshlanish, *, davom, muddat :: Bir kunda boshlanish va muddat daqiqalarda berilgan. Ish muddatdan kech tugamasa True. :: return boshlanish+davom<=muddat :: False
+Qiymatni chegarada ushlash :: three :: qiymat, *, chap, ong :: Chegaralar almashgan boʻlishi mumkin. Ularni tartiblab, qiymatni shu yopiq oraliqqa keltiring. :: low,high=sorted((chap,ong))~return max(low,min(qiymat,high)) :: 3
+Kvotali sotuv hisoboti :: three :: ombor, *, sorov, limit :: (berilgan,berilmagan) ni qaytaring. Berilgan miqdor ombor, soʻrov va limitdan oshmasin. :: berildi=min(ombor,sorov,limit)~return berildi,sorov-berildi :: (2,1)
+Takrorlar boʻyicha koʻrsatish :: seqflag :: sonlar, *, noyob :: noyob True boʻlsa takrorlarni birinchi uchrash boʻyicha olib tashlang, aks holda yangi roʻyxatda hammasini qaytaring. :: return list(dict.fromkeys(sonlar)) if noyob else list(sonlar) :: [3,1,3]
+Oʻlchov jadvalini siljitish :: three :: x, *, masshtab, siljish :: Avval x ga siljishni qoʻshib, soʻng masshtabga koʻpaytiring. Shuningdek siljishsiz natijani ham qaytaring: (yakuniy,siljishsiz). :: return (x+siljish)*masshtab,x*masshtab :: (30,24)
+Ikki muddat uchun hisob :: three :: daqiqa, *, qisqa, uzun :: Qisqa va uzun tariflar bir daqiqaga belgilangan. Dastlabki 5 daqiqaga qisqa, qolganiga uzun tarif qoʻllang. :: return min(5,daqiqa)*qisqa+max(0,daqiqa-5)*uzun :: 21
+Nazorat raqamini hisoblash :: three :: kod, *, vazn, modul :: (kod*vazn) ning modulga qoldigʻini bering. Modul 0 boʻlsa None. :: return kod*vazn%modul if modul else None :: 0
+Natija satrlariga tartib berish :: seqflag :: sonlar, *, oxirdan :: Eng katta qiymat indeksini bering. Tenglikda oxirdan True boʻlsa oxirgi, aks holda birinchi indeks. Boʻsh roʻyxatda None. :: if not sonlar: return None~m=max(sonlar)~return len(sonlar)-1-sonlar[::-1].index(m) if oxirdan else sonlar.index(m) :: 0
+Bosma maydonni joylash :: num :: eni, *, belgi_soni :: Yozuv sigʻsa (chap boʻshliq,oʻng boʻshliq) qaytaring. Ortiqcha bitta joy oʻngga tushsin. Sigʻmasa None. :: d=eni-belgi_soni~return (d//2,d-d//2) if d>=0 else None :: (2,3)
+Aralash argumentli smeta :: three :: summa, *, chegirma, xizmat :: Chegirmani summadan ayiring (narx 0 dan pastga tushmasin), soʻng xizmat haqini qoʻshing. (yakuniy,amalda ayirilgan chegirma) qaytsin. :: ayirma=min(summa,chegirma)~return summa-ayirma+xizmat,ayirma :: (7,3)

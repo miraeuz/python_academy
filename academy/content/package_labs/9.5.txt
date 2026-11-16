@@ -1,0 +1,30 @@
+Qurilmaning ochiq atributlari|Ochiq nomlarni alifbo tartibida bering.|names
+Sozlama mavjudligini aniqlash|mode atributi mavjudmi?|hasattr(obj,'mode')
+Quvvat sozlamasi zaxirasi|level atributini, yo‘q bo‘lsa 0 ni qaytaring.|getattr(obj,'level',0)
+Inspektordagi metodlar|Chaqiriladigan ochiq atribut nomlarini bering.|[n for n in names if callable(getattr(obj,n))]
+Qurilma sinfi yorlig‘i|Sinf nomi va ochiq nomlar sonini juftlikda bering.|(type(obj).__name__,len(names))
+Ichki belgilarning sanog‘i|Obyekt nusxasida saqlangan pastki chiziq bilan boshlangan atributlar sonini bering.|sum(n.startswith('_') for n in vars(obj))
+Ma’lumot maydonlari|Ochiq, chaqirilmaydigan nomlarni bering.|[n for n in names if not callable(getattr(obj,n))]
+Qurilma hisoblagichi qiymati|count atributi chaqiriladigan bo‘lsa parametrsiz chaqirib natijani, aks holda None bering.|obj.count() if callable(getattr(obj,'count',None)) else None
+Ochiq matnlar soni|Ochiq satr qiymatli atributlar sonini bering.|sum(isinstance(getattr(obj,n),str) for n in names)
+Inspektor bo‘sh obyektimi|Nusxaning o‘zida saqlangan atributlar lug‘ati bo‘shmi?|not vars(obj)
+Sozlama turlari lug‘ati|Ochiq ma’lumot maydonlarining nomidan tur nomiga lug‘at tuzing.|{n:type(getattr(obj,n)).__name__ for n in names if not callable(getattr(obj,n))}
+O‘ziga tegishli maydonlar|Faqat nusxaning o‘zida saqlangan ochiq nomlarni saralang.|sorted(n for n in vars(obj) if not n.startswith('_'))
+Sinfdan kelgan imkoniyatlar|Ochiq, lekin nusxaning lug‘atida yo‘q nomlarni bering.|[n for n in names if n not in vars(obj)]
+Maydon bo‘yicha ogohlantirish|level mavjud va aynan int bo‘lib 5 dan katta bo‘lsa True qaytaring.|type(getattr(obj,'level',None)) is int and obj.level>5
+Qurilma nomi ko‘rsatkichi|name ochiq satri mavjud va bo‘sh bo‘lmasa uni, aks holda sinf nomini qaytaring.|getattr(obj,'name',None) if isinstance(getattr(obj,'name',None),str) and obj.name else type(obj).__name__
+Ochiq raqamlar yig‘indisi|Aynan int turidagi ochiq atributlarni jamlang; bool kirmasin.|sum(getattr(obj,n) for n in names if type(getattr(obj,n)) is int)
+Inspektor prefiksi|cfg_ bilan boshlanuvchi ochiq nomlarni prefikssiz bering.|[n[4:] for n in names if n.startswith('cfg_')]
+Funksiya belgisi jurnali|Har ochiq nomni (nom, chaqiriladimi) juftligiga aylantiring.|[(n,callable(getattr(obj,n))) for n in names]
+Yo‘q sozlamalar|name, mode, level tartibida mavjud bo‘lmagan atributlar nomini bering.|[n for n in ('name','mode','level') if not hasattr(obj,n)]
+Eng uzun ochiq nom|Eng uzun ochiq nomni qaytaring; tenglikda alifbodagi birinchi, ochiq nom yo‘q bo‘lsa None.|max(names,key=len,default=None)
+Qurilma metodlari natijasi|Ochiq metodlarni parametrsiz chaqirib, nomdan natijaga lug‘at tuzing. Berilgan barcha metodlar parametrsiz.|{n:getattr(obj,n)() for n in names if callable(getattr(obj,n))}
+Sozlama tur guruhlari|Ochiq ma’lumot nomlarini tur nomiga ko‘ra lug‘atdagi saralangan ro‘yxatlarga ajrating.|{t:[n for n in names if type(getattr(obj,n)).__name__==t and not callable(getattr(obj,n))] for t in {type(getattr(obj,n)).__name__ for n in names if not callable(getattr(obj,n))}}
+Nusxadagi yashirin sozlamalar|Nusxa lug‘atidagi yashirin atributlarni pastki chiziqlarni olib tashlab lug‘atga o‘tkazing. Nomlar to‘qnashmaydi.|{n.lstrip('_'):v for n,v in vars(obj).items() if n.startswith('_')}
+Ochiq matnlar tartibi|Satr qiymatli ochiq nomlarni qiymat uzunligi, tenglikda nom bo‘yicha saralang.|sorted((n for n in names if isinstance(getattr(obj,n),str)),key=lambda n:(len(getattr(obj,n)),n))
+Qurilma maydonlar juftligi|Bir xil tur va teng qiymatli ochiq ma’lumot maydonlarining nom juftlarini alifbo tartibida bering.|[(n,m) for n in names for m in names if n<m and not callable(getattr(obj,n)) and type(getattr(obj,n)) is type(getattr(obj,m)) and getattr(obj,n)==getattr(obj,m)]
+Tekshiruv protokoli|start va stop metodlaridan qaysilari chaqiriladigan ekanini shu tartibda nomlar bilan qaytaring.|[n for n in ('start','stop') if callable(getattr(obj,n,None))]
+Sozlama bo‘yicha afzallik|name, mode, cfg_name tartibida birinchi bo‘sh bo‘lmagan satr qiymatini yoki None bering.|next((getattr(obj,n) for n in ('name','mode','cfg_name') if isinstance(getattr(obj,n,None),str) and getattr(obj,n)),None)
+Atributlar kesimi hisoboti|Nusxaning ochiq, nusxaning yashirin va faqat sinfdan kelgan ochiq nomlari sonini uchlikda bering.|(sum(not n.startswith('_') for n in vars(obj)),sum(n.startswith('_') for n in vars(obj)),sum(n not in vars(obj) for n in names))
+Interfeysdagi teng javoblar|Bir xil natija qaytaruvchi ochiq metod nomlarining alifbo bo‘yicha tartiblangan juftlarini bering.|[(n,m) for n in names for m in names if n<m and callable(getattr(obj,n)) and callable(getattr(obj,m)) and getattr(obj,n)()==getattr(obj,m)()]
+Maydonlar audit jadvali|Har ochiq nom uchun (nom, manba, tur) bering. Manba «nusxa» yoki «sinf», metodlar turi «metod», qolganida Python tur nomi.|[(n,'nusxa' if n in vars(obj) else 'sinf','metod' if callable(getattr(obj,n)) else type(getattr(obj,n)).__name__) for n in names]

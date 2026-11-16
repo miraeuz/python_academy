@@ -1,0 +1,30 @@
+Manzilning oxirgi nomi :: path :: Fayl yoki oxirgi papkaning nomini ajrating. :: return p.name :: 'dars.tar.gz'
+Faylning oxirgi kengaytmasi :: path :: Oxirgi kengaytmani nuqtasi bilan qaytaring. Mavjud boʻlmasa boʻsh satr. :: return p.suffix :: '.gz'
+Oxirgi tur belgisiz nom :: path :: Faqat oxirgi kengaytmani olib tashlagan nomni qaytaring. :: return p.stem :: 'dars.tar'
+Saqlovchi papka manzili :: path :: Bevosita ota papkaning POSIX matnini qaytaring. :: return str(p.parent) :: 'kurs/1'
+Mutlaq manzil tekshiruvi :: path :: Yoʻl / ildizidan boshlanganligini True yoki False orqali qaytaring. :: return p.is_absolute() :: False
+Yoʻl boʻlaklari roʻyxati :: path :: Path.parts dagi komponentlarni roʻyxat sifatida qaytaring. :: return list(p.parts) :: ['kurs','1','dars.tar.gz']
+Kengaytma zanjiri :: path :: Barcha kengaytmalarni nuqtasi bilan kelish tartibida roʻyxat qiling. :: return p.suffixes :: ['.tar','.gz']
+Tahrirlangan fayl formati :: path :: Oxirgi kengaytmani .bak ga almashtiring. Kengaytma yoʻq boʻlsa qoʻshing. :: return str(p.with_suffix('.bak')) :: 'kurs/1/dars.tar.bak'
+Qisqa bayroq fayli :: path :: Berilgan yoʻlning ota papkasidagi READY nomli fayl manzilini chiqaring. :: return str(p.parent/'READY') :: 'kurs/1/READY'
+Yashirin fayl belgisi :: path :: Oxirgi nom nuqta bilan boshlanadimi? :: return p.name.startswith('.') :: False
+Bir daraja yuqoridagi papka :: path :: Ota papka nomini, uning nomi boʻlmasa boʻsh satrni qaytaring. :: return p.parent.name :: '1'
+Path qismlarining soni :: path :: Ildiz belgisi / dan tashqari barcha komponentlar sonini toping. :: return sum(part!='/' for part in p.parts) :: 3
+Roʻyxatga olish kodi :: path :: Oxirgi kengaytmani nuqtasiz katta registrda qaytaring. Kengaytmasiz fayl uchun NONE. :: return p.suffix[1:].upper() or 'NONE' :: 'GZ'
+Katta harfli nusxa manzili :: path :: Faqat oxirgi nomni katta registrga oʻtkazing. Ota papka oʻzgarmasin. :: return str(p.with_name(p.name.upper())) :: 'kurs/1/DARS.TAR.GZ'
+Ichki arxiv papkasi :: path :: Faylni oʻz ota papkasidagi archive kichik papkasiga koʻchirish uchun yangi yoʻlni hisoblang. :: return str(p.parent/'archive'/p.name) :: 'kurs/1/archive/dars.tar.gz'
+Koʻp kengaytmali paketmi :: path :: Oxirgi nomda kamida ikki haqiqiy kengaytma borligini tekshiring. :: return len(p.suffixes)>=2 :: True
+Katalog ichida raqamli qavat :: path :: Fayl nomidan avval kelgan komponentlardan faqat ASCII raqamlardan iborat boʻlganlarini roʻyxat qilib qaytaring. :: return [x for x in p.parts[:-1] if x.isascii() and x.isdigit()] :: ['1']
+Qisqa zaxira belgisi :: path :: Asl nomning oxiriga .old qoʻshing. Uning mavjud kengaytmalari ham saqlansin. :: return str(p.with_name(p.name+'.old')) :: 'kurs/1/dars.tar.gz.old'
+Papka darajalari xaritasi :: path :: Barcha ota manzillarni yaqinidan uzoqqa POSIX satrlari roʻyxatida qaytaring. :: return [str(q) for q in p.parents] :: ['kurs/1','kurs','.']
+Chuqurlik cheklovi :: path :: Kamida ikki nomlangan ota papka komponenti borligini tekshiring. / hisoblanmaydi, .. alohida komponent. :: return len([x for x in p.parts[:-1] if x!='/'])>=2 :: True
+Faylning toza bazaviy nomi :: path :: Oxirgi nomdan barcha suffixes kengaytmalarini olib tashlang. .env kabi kengaytmasiz nom saqlansin. :: suffix=''.join(p.suffixes)~return p.name[:-len(suffix)] if suffix else p.name :: 'dars'
+Qayta tiklash manzili :: path :: Barcha kengaytmalarni .restore bilan almashtiring. Ota manzil saqlansin. :: suffix=''.join(p.suffixes)~base=p.name[:-len(suffix)] if suffix else p.name~return str(p.with_name(base+'.restore')) :: 'kurs/1/dars.restore'
+Papka nomlarini qisqartirish :: path :: Har ota papkaning birinchi belgisi bilan uning oʻrnini almashtiring. / va .. komponentlarini saqlang. Fayl nomi oʻzgarmasin. :: parts=[v if v in ('/','..') else v[:1] for v in p.parts[:-1]]~return str(Path(*parts,p.name)) :: 'k/1/dars.tar.gz'
+Boʻlakdan qayta yigʻilgan kalit :: path :: / dan tashqari komponentlarni kichik registrda ikkita ikki nuqta bilan ulang. :: return ':'.join(x.lower() for x in p.parts if x!='/').replace(':','::') :: 'kurs::1::dars.tar.gz'
+Takrorlangan papka sanogʻi :: path :: Ota komponentlarda / dan tashqari birinchi nusxadan ortiq takrorlar sonini qaytaring. :: parts=[x for x in p.parts[:-1] if x!='/']~return len(parts)-len(set(parts)) :: 0
+Oxirgi ikkita komponentli nisbiy yoʻl :: path :: / ni hisobga olmay oxirgi ikki komponentni nisbiy yoʻlga yigʻing. Bitta boʻlsa oʻzini qaytaring. :: parts=[x for x in p.parts if x!='/']~return str(Path(*parts[-2:])) :: '1/dars.tar.gz'
+Hisobot uchun yoʻl yozuvi :: path :: Nom, oxirgi kengaytma va mutlaq yoki nisbiyligini [name,suffix,boolean] roʻyxatda qaytaring. :: return [p.name,p.suffix,p.is_absolute()] :: ['dars.tar.gz','.gz',False]
+Paket uchun qoʻshni manifest :: path :: Faylning barcha kengaytmalarisiz bazaviy nomiga .manifest.json qoʻshib, yonidagi manifest yoʻlini qaytaring. :: suffix=''.join(p.suffixes)~base=p.name[:-len(suffix)] if suffix else p.name~return str(p.parent/(base+'.manifest.json')) :: 'kurs/1/dars.manifest.json'
+Arxiv ostidagi nisbiy manzil :: path :: Komponentlardan / va .. ni tashlab, qolganlarining oldiga backup papkasi qoʻshing. Bu faqat manzil tuzish mashqi. :: return str(Path('backup',*[x for x in p.parts if x not in ('/','..')])) :: 'backup/kurs/1/dars.tar.gz'
+Ota komponentlarning tartib indeksi :: path :: / dan tashqari ota komponentlar uchun nom → birinchi 0-asosli indeks lugʻatini tuzing. :: result={}~for i,x in enumerate(v for v in p.parts[:-1] if v!='/'): result.setdefault(x,i)~return result :: {'kurs':0,'1':1}

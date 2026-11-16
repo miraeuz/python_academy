@@ -1,0 +1,30 @@
+Ism yorligʻi|str|Ismning ikki chetidagi boʻsh joylarni olib tashlang.|return s.strip()
+Eʼlon sarlavhasi|str|Sarlavhani katta harflarga oʻtkazing.|return s.upper()
+Fayl oxiri|str|Oxirgi nuqtadan keyingi kengaytmani qaytaring. Nuqta boʻlmasa boʻsh satr.|return s.rpartition('.')[2] if '.' in s else ''
+Xabar uzunligi|str|Boʻshliqlarni ham sanab belgilar sonini toping.|return len(s)
+Qisqa imzo|str|Soʻzlarning bosh harflarini katta qilib birlashtiring.|return ''.join(w[0].upper() for w in s.split())
+Telefon raqamlari|str|Matndagi ASCII raqamlarni ketma-ket ajrating.|return ''.join(c for c in s if c in '0123456789')
+Jumla yakuni|str|Oʻngdagi boʻshliqlarni hisobga olmay jumla savol belgisi bilan tugashini aniqlang.|return s.rstrip().endswith('?')
+Chipta boʻlagi|str|Birinchi tiregacha boʻlgan qismni qaytaring.|return s.partition('-')[0]
+Xabardagi soʻzlar|str|Ketma-ket boʻshliq belgilarini ajratgich deb olib soʻzlarni sanang.|return len(s.split())
+Teskari yozuv|str|Belgilarni teskari tartibda yozing.|return s[::-1]
+Qidiruv manzili|str|Soʻzlarni kichik harflarga oʻtkazib tire bilan ulang.|return '-'.join(s.lower().split())
+Palindrom belgisi|str|Faqat harflarni olib kichiklashtiring. Kamida bitta harfli natija palindrommi?|t=''.join(c.lower() for c in s if c.isalpha())~return bool(t) and t==t[::-1]
+Takroriy bo‘shliqlar|str|Soʻzlarni yagona boʻshliq bilan ajrating.|return ' '.join(s.split())
+Birinchi takror|str|Chapdan yurib avval koʻrilgan birinchi belgini qaytaring. Topilmasa boʻsh satr.|return next((c for i,c in enumerate(s) if c in s[:i]),'')
+Eng uzun soʻz|str|Boʻshliq bilan ajratilgan eng uzun soʻzni tanlang. Tenglikda birinchisini, soʻzsiz satrda boʻsh satrni qaytaring.|return max(s.split(),key=len,default='')
+Hisobotdagi qavslar|str|Ochiluvchi va yopiluvchi yumaloq qavslar sonini shu tartibda roʻyxatda bering.|return [s.count('('),s.count(')')]
+Niqoblangan karta|str|Oxirgi toʻrtta belgidan oldingi har bir belgini yulduzchaga almashtiring.|return '*'*max(0,len(s)-4)+s[-4:]
+Satr oʻrtasi|str|Toq uzunlikda oʻrtadagi bir belgini, juft uzunlikda oʻrtadagi ikki belgini qaytaring.|return s[max(0,(len(s)-1)//2):len(s)//2+1]
+Izohni kesish|str|Birinchi panjara belgisidan boshlab izohni olib tashlang va oʻng chetni tozalang.|return s.partition('#')[0].rstrip()
+Yagona belgilar|str|Faqat bir marta uchragan belgilarni dastlabki tartibda qaytaring.|return ''.join(c for c in s if s.count(c)==1)
+Juft qavs nazorati|str|Faqat yumaloq qavslarni tekshiring. Yopuvchi qavs erta kelmasa va yakunda hammasi yopilsa True.|bal=0~for c in s:~    bal+=(c=='(')-(c==')')~    if bal<0: return False~return bal==0
+Raqam bloklari|str|Ketma-ket ASCII raqamlarini alohida satrlar roʻyxati shaklida ajrating.|out=[]~for i,c in enumerate(s):~    if c in '0123456789':~        if i==0 or s[i-1] not in '0123456789': out.append('')~        out[-1]+=c~return out
+Ixcham kod|str|Ketma-ket takrorlangan har bir belgidan bittasini qoldiring.|return ''.join(c for i,c in enumerate(s) if not i or c!=s[i-1])
+Eng uzun ketma-ketlik|str|Bir xil belgi ketma-ket kelgan eng uzun blok uzunligini qaytaring.|best=run=0~for i,c in enumerate(s):~    run=run+1 if i and c==s[i-1] else 1~    best=max(best,run)~return best
+Xabar boʻlaklari|str|Belgilarni boshidan uchta-uchtadan guruhlab satrlar roʻyxatini qaytaring.|return [s[i:i+3] for i in range(0,len(s),3)]
+Qatorlarni raqamlash|str|splitlines bilan ajratilgan satrlarning har biriga 1 dan boshlab tartib raqami va nuqta-boʻshliq qoʻshib roʻyxat bering.|return [f'{i}. {v}' for i,v in enumerate(s.splitlines(),1)]
+Takror soʻzlar|str|Kichik harfga oʻtkazilganda takrorlanadigan soʻzlarni bittadan alifbo tartibida qaytaring.|w=s.lower().split()~return sorted({x for x in w if w.count(x)>1})
+Ichki maydon|str|Birinchi ochuvchi kvadrat qavsdan keyingi birinchi yopuvchi kvadrat qavsgacha boʻlgan matnni qaytaring. Juftlik topilmasa boʻsh satr.|a,sep,b=s.partition('[')~return b.partition(']')[0] if sep and ']' in b else ''
+Bir qadam aylantirish|str|Boʻshliq bilan ajratilgan soʻzlardan oxirgisini boshiga koʻchirib yagona boʻshliq bilan ulang.|w=s.split()~return ' '.join(w[-1:]+w[:-1])
+Eng uzun noyob boʻlak|str|Takroriy belgisiz eng uzun uzluksiz satr boʻlagining uzunligini toping.|start=best=0~last={}~for i,c in enumerate(s):~    start=max(start,last.get(c,-1)+1)~    best=max(best,i-start+1)~    last[c]=i~return best

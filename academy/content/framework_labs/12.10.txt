@@ -1,0 +1,30 @@
+Vektorning o‘lcham yorlig‘i|Bir o‘lchamli a vektorining shape qiymatini bitta elementli kortejda bering.|(len(a),)
+O‘lchovlarni masshtablash|a ning har qiymatini k ga ko‘paytiring.|[x*k for x in a]
+Haroratni siljitish|Har bir o‘lchovga k qo‘shilgan vektorni bering.|[x+k for x in a]
+Sensorning kvadrat signali|Har elementning kvadratini qaytaring.|[x*x for x in a]
+Vektorning chegara maskasi|Har bir element k dan katta ekanini bool ro‘yxatida bering.|[x>k for x in a]
+Nolga teng koordinatalar|Nol qiymatli elementlar indekslarini o‘sish tartibida bering.|[i for i,x in enumerate(a) if x==0]
+Absolyut signal vektori|Elementlarning mutlaq qiymatini bering.|list(map(abs,a))
+Har ikkinchi o‘lchov|0-indeksdan boshlab har ikkinchi elementni tanlang.|a[::2]
+Vektor bo‘yicha maksimum|Eng katta elementni, bo‘sh vektorda None qaytaring.|max(a,default=None)
+Maskadan qiymat olish|k ga teng yoki undan katta elementlarni asl tartibda bering.|[x for x in a if x>=k]
+Elementli farq vektori|a va b uzunliklari teng bo‘lsa elementma-element a-b ro‘yxatini, aks holda None bering.|[x-y for x,y in zip(a,b)] if len(a)==len(b) else None
+Ikki vektorning ichki ko‘paytmasi|Uzunliklar teng bo‘lsa mos elementlar ko‘paytmalari yig‘indisini, aks holda None bering.|sum(x*y for x,y in zip(a,b)) if len(a)==len(b) else None
+Chegaralangan sensor amplitudasi|Elementlarni -abs(k) dan abs(k) gacha cheklang.|[max(-abs(k),min(abs(k),x)) for x in a]
+Markazlashtirilgan o‘lchovlar|Har elementdan a ning arifmetik o‘rtachasini ayiring; bo‘sh vektorda [].|[x-sum(a)/len(a) for x in a]
+Mantiqiy maskalar kesishmasi|Juft va k dan katta qiymatlar uchun True, qolganiga False bering.|[x%2==0 and x>k for x in a]
+Vektorni satrlarga joylash|k musbat va uzunlik k ga bo‘linsa, k ustunli matritsa tuzing. Boshqa holatda None.|[a[i:i+k] for i in range(0,len(a),k)] if k>0 and len(a)%k==0 else None
+Yassi jadval ko‘rinishi|m matritsasini satr tartibida bitta vektorga yoying.|[x for r in m for x in r]
+Matritsaning ikki o‘lchami|To‘g‘ri to‘rtburchak m ning (satrlar,ustunlar) juftligini bering. Satr yo‘q bo‘lsa ustunlar soni 0.|(len(m),len(m[0]) if m else 0)
+Satr bo‘yicha reduksiya|m ning har satri yig‘indisini ro‘yxatda bering.|[sum(r) for r in m]
+Ustun bo‘yicha reduksiya|m ning har ustuni yig‘indisini bering; ustun bo‘lmasa [].|[sum(col) for col in zip(*m)]
+Vektorli tanlov operatori|Uzunliklar teng bo‘lsa, har indeksda a qiymati k dan katta bo‘lganda a ni, aks holda b ni tanlang. Teng bo‘lmasa None.|[x if x>k else y for x,y in zip(a,b)] if len(a)==len(b) else None
+Ustun vektorini uzatish|b uzunligi m ustunlari soniga teng bo‘lsa har satrga b ni elementma-element qo‘shing. Mos kelmasa None.|[[x+y for x,y in zip(r,b)] for r in m] if len(b)==(len(m[0]) if m else 0) else None
+Matritsa bo‘yicha argmax|Eng katta qiymatning birinchi (satr,ustun) indeksini satr tartibida bering. Katak yo‘q bo‘lsa None.|max(((i,j) for i,r in enumerate(m) for j,x in enumerate(r)),key=lambda p:m[p[0]][p[1]],default=None)
+Ikki o‘lchamli maskadan tanlash|m ichida k dan katta kataklarni (satr,ustun,qiymat) ko‘rinishida satr tartibida bering.|[(i,j,x) for i,r in enumerate(m) for j,x in enumerate(r) if x>k]
+Matritsani transponirlash|Ustunlarni alohida ro‘yxatlarga aylantirib transponirlangan matritsani bering.|[list(c) for c in zip(*m)]
+Satr ichida normallashtirish|Har satrda qiymatni satrning mutlaq qiymatlar yig‘indisiga bo‘ling. Maxraj nol bo‘lsa nol qiymatlar bering.|[[x/d if d else 0 for x in r] for r in m for d in [sum(map(abs,r))]]
+Ustunlarning qamrovi|Har ustun uchun maksimum va minimum farqini bering.|[max(c)-min(c) for c in zip(*m)]
+Vektordagi ketma-ket farqlar|Har qadamda keyingi elementdan avvalgisini ayirib yangi vektor yasang. Aynan ikki qadamdan keyingi vektorni bering.|first=[y-x for x,y in zip(a,a[1:])]~return [y-x for x,y in zip(first,first[1:])]
+Vektor va matritsa ko‘paytmasi|m ning har satri bilan b ning ichki ko‘paytmasini qaytaring. b uzunligi ustun soniga mos bo‘lmasa None.|[sum(x*y for x,y in zip(r,b)) for r in m] if len(b)==(len(m[0]) if m else 0) else None
+Ustunlar bo‘yicha markazlash|Har bir katakdan o‘z ustunining arifmetik o‘rtachasini ayiring. Satr va ustun tartibini saqlang.|means=[sum(c)/len(c) for c in zip(*m)]~return [[x-means[j] for j,x in enumerate(r)] for r in m]

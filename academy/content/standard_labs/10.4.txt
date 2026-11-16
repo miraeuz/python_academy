@@ -1,0 +1,30 @@
+Arxiv fayl ro‘yxati|Katalog yozuvlaridan tashqari fayl yo‘llarini arxiv tartibida qaytaring.|names
+Arxiv ichki kataloglari|Katalog yozuvlari nomlarini arxiv tartibida bering; oxirgi / saqlansin.|[x.filename for x in z.infolist() if x.is_dir()]
+Arxiv fayllari soni|Faqat fayl yozuvlari sonini qaytaring.|len(names)
+Arxivdagi bo‘sh fayllar|Hajmi nol bo‘lgan fayl yo‘llarini saralang.|sorted(n for n in names if z.getinfo(n).file_size==0)
+Siqilmagan yuk hajmi|Barcha fayllarning asl hajmlarini baytda jamlang.|sum(z.getinfo(n).file_size for n in names)
+Birinchi arxiv xati|Birinchi faylni UTF-8 da o‘qing, fayl bo‘lmasa None.|z.read(names[0]).decode() if names else None
+Arxivda jadval bormi|.csv bilan tugaydigan fayl bormi?|any(n.endswith('.csv') for n in names)
+Arxivning ildiz fayllari|Ichki papkaga kirmaydigan fayl yo‘llarini bering.|[n for n in names if '/' not in n]
+Arxivdagi eng uzun yo‘l|Eng uzun fayl yo‘lini oling; tenglikda arxiv tartibidagi birinchisi. Fayl yo‘q bo‘lsa None.|max(names,key=len,default=None)
+Arxiv hujjat yorliqlari|Har fayl yo‘lining faqat oxirgi nom qismini bering.|[n.split('/')[-1] for n in names]
+Yig‘ma arxiv matni|.txt fayllarni arxiv tartibida UTF-8 da o‘qib bitta yangi satr bilan ulang.|'\n'.join(z.read(n).decode() for n in names if n.endswith('.txt'))
+Arxiv xaritasi|Har fayl yo‘lidan asl hajmiga lug‘at tuzing.|{n:z.getinfo(n).file_size for n in names}
+Nusxadosh arxiv nomlari|Turli yo‘llarda bir xil yakuniy nomdagi fayllarning yakuniy nomlarini takrorsiz saralang.|sorted({k for k in [n.split('/')[-1] for n in names] if sum(n.split('/')[-1]==k for n in names)>1})
+Arxivdagi alohida formatlar|Fayllarning oxirgi kengaytmalarini nuqtasi bilan takrorsiz saralang. Kengaytmasiz nom uchun bo‘sh satr.|sorted({Path(n).suffix for n in names})
+Arxivning vaznli hujjati|Eng katta fayl yo‘lini bering; tenglikda alifbo tartibidagi birinchisi. Fayl yo‘q bo‘lsa None.|min(names,key=lambda n:(-z.getinfo(n).file_size,n),default=None)
+Arxiv ichida qidirish|UTF-8 matnida «OK» qatori qism sifatida qatnashgan fayllar yo‘llarini saralang.|sorted(n for n in names if 'OK' in z.read(n).decode())
+Arxivdagi satrlar hisoboti|Har .txt faylda splitlines bo‘yicha satrlar sonini lug‘atda bering.|{n:len(z.read(n).decode().splitlines()) for n in names if n.endswith('.txt')}
+Arxiv papka chuqurligi|Har fayl nechta ichki papkadan o‘tishini arxiv tartibida bering.|[n.count('/') for n in names]
+Arxivdagi bo‘sh katalog yozuvlari|Ichida hech qanday avlod fayli bo‘lmagan aniq katalog yozuvlarini saralang.|sorted(x.filename for x in z.infolist() if x.is_dir() and not any(n.startswith(x.filename) for n in names))
+Arxiv nazorat juftligi|Fayllar soni va UTF-8 matnli fayllardagi jami belgilar sonini juftlikda bering.|(len(names),sum(len(z.read(n).decode()) for n in names))
+Arxivni matn bilan cheklash|Faqat .txt fayllarni o‘sha yo‘l va aynan o‘sha baytlar bilan yangi arxivga yozing.|[(n,z.read(n)) for n in names if n.endswith('.txt')]
+Arxivdagi faylni tozalash|Bo‘sh fayllarni tashlab, qolgan fayllarni asl yo‘l va baytlari bilan yangi arxivga yozing.|[(n,z.read(n)) for n in names if z.getinfo(n).file_size]
+Arxivga nashr prefiksi|Har fayl yo‘lining boshiga nashr/ qo‘shib, asl baytlarni yangi arxivga yozing.|[('nashr/'+n,z.read(n)) for n in names]
+Arxiv matnini yangilash|Har .txt faylda «eski» ni «yangi» ga almashtiring. Boshqa fayllarni aynan ko‘chirib yangi arxivga yozing.|[(n,z.read(n).decode().replace('eski','yangi').encode() if n.endswith('.txt') else z.read(n)) for n in names]
+Arxiv tarkibini tekislash|Yangi arxivda har faylning faqat yakuniy nomini ishlating. Nom to‘qnashuvida birinchi fayl saqlansin.|[(n.split('/')[-1],z.read(n)) for i,n in enumerate(names) if n.split('/')[-1] not in [p.split('/')[-1] for p in names[:i]]]
+Arxivdagi hisobot nusxasi|Faqat ichki papkadagi fayllarni birinchi papka qismi olib tashlangan holda yangi arxivga yozing. Natija yo‘li takrorlansa birinchisi saqlansin.|[(n.split('/',1)[1],z.read(n)) for i,n in enumerate(names) if '/' in n and n.split('/',1)[1] not in [p.split('/',1)[1] for p in names[:i] if '/' in p]]
+Arxivda teng mazmun|Baytlari bir xil bo‘lgan fayl yo‘llarining barcha juftlarini bering; juftlar arxiv indekslarining o‘sish tartibida.|[(n,m) for i,n in enumerate(names) for m in names[i+1:] if z.read(n)==z.read(m)]
+Arxiv guruhlarining hajmi|Har bir bevosita ota papka yo‘li uchun fayllar hajmini jamlang; ildiz uchun bo‘sh satr ishlating.|{k:sum(z.getinfo(n).file_size for n in names if n.rpartition('/')[0]==k) for k in {n.rpartition('/')[0] for n in names}}
+Arxiv formatlar indeksi|Har kengaytma uchun fayl yo‘llarining saralangan ro‘yxatini bering; kengaytmasiz faylda bo‘sh satr.|{k:sorted(n for n in names if Path(n).suffix==k) for k in {Path(n).suffix for n in names}}
+Arxiv manifesti fayli|Yangi arxivda faqat mundarija.txt bo‘lsin. Har manba fayl uchun «yo‘l=hajm» satrini arxiv tartibida yozing. Yakunda yangi satr yo‘q.|[('mundarija.txt','\n'.join(f'{n}={z.getinfo(n).file_size}' for n in names).encode())]

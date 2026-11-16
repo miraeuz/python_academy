@@ -1,0 +1,4502 @@
+{
+  "practice30-8.6-p01": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 12)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 13)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 16)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 22)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 27)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 34)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 52)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 62)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 92)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 112)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 3673)"
+    }
+  ],
+  "practice30-8.6-p02": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 7)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 11)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 20)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 25)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 40)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 50)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 1830)"
+    }
+  ],
+  "practice30-8.6-p03": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 7)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 12)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 19)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 37)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 47)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 77)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 97)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 3658)"
+    }
+  ],
+  "practice30-8.6-p04": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 11)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 20)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 25)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 40)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 50)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 1831)"
+    }
+  ],
+  "practice30-8.6-p05": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, True)"
+    }
+  ],
+  "practice30-8.6-p06": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, (0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, (0, 1))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, (0, 4))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, (0, 10))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, (0, 15))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, (0, 22))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, (0, 40))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, (0, 50))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, (1, 20))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, (1, 40))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, (61, 1))"
+    }
+  ],
+  "practice30-8.6-p07": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 22)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 40)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 50)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 80)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 100)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 3661)"
+    }
+  ],
+  "practice30-8.6-p08": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 10)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 22)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 40)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 50)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 80)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 100)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 100)"
+    }
+  ],
+  "practice30-8.6-p09": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, '0000')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, '0001')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, '0004')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, '0010')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, '0015')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, '0022')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, '0040')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, '0050')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, '0080')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, '0100')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, '3661')"
+    }
+  ],
+  "practice30-8.6-p10": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 10)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 22)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 40)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 50)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 80)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 61)"
+    }
+  ],
+  "practice30-8.6-p11": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 30)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 51)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 105)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 135)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 225)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 285)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 10968)"
+    }
+  ],
+  "practice30-8.6-p12": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 3)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 10)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 16)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 20)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 733)"
+    }
+  ],
+  "practice30-8.6-p13": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, (0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, (0, 1))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, (0, 4))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, (0, 10))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, (0, 15))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, (1, 2))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, (2, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, (2, 10))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, (4, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, (5, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, (183, 1))"
+    }
+  ],
+  "practice30-8.6-p14": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 20)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 45)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 80)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 170)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 220)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 370)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 470)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 18275)"
+    }
+  ],
+  "practice30-8.6-p15": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 3)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 3)"
+    }
+  ],
+  "practice30-8.6-p16": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 22)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 23)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 13)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 20)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 14)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 6)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 11)"
+    }
+  ],
+  "practice30-8.6-p17": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 10)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 22)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 40)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 45)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 72)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 90)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 3295)"
+    }
+  ],
+  "practice30-8.6-p18": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 'bronza')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 'bronza')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 'bronza')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 'bronza')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 'bronza')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 'bronza')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 'kumush')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 'kumush')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 'oltin')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 'oltin')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 'oltin')"
+    }
+  ],
+  "practice30-8.6-p19": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, (0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, (0, 1))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, (0, 4))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, (0, 10))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, (0, 15))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, (0, 22))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, (1, 15))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, (2, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, (3, 5))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, (4, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, (146, 11))"
+    }
+  ],
+  "practice30-8.6-p20": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 10)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 25)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 40)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 50)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 80)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 100)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 3665)"
+    }
+  ],
+  "practice30-8.6-p21": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 6)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 11)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 14)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 22)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 28)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 1046)"
+    }
+  ],
+  "practice30-8.6-p22": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, (0, 0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, (0, 0, 1))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, (0, 0, 4))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, (1, 0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, (1, 1, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, (2, 0, 2))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, (4, 0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, (5, 0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, (8, 0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, (10, 0, 0))"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, (366, 0, 1))"
+    }
+  ],
+  "practice30-8.6-p23": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 6)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 45)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 105)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 231)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 780)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 1225)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 3160)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 4950)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 6699630)"
+    }
+  ],
+  "practice30-8.6-p24": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 6)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 16)"
+    }
+  ],
+  "practice30-8.6-p25": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 11)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 26)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 36)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 53)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 95)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 121)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 190)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 239)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 8696)"
+    }
+  ],
+  "practice30-8.6-p26": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, '00:00:00')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, '00:00:01')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, '00:00:04')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, '00:00:10')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, '00:00:15')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, '00:00:22')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, '00:00:40')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, '00:00:50')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, '00:01:20')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, '00:01:40')"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, '01:01:01')"
+    }
+  ],
+  "practice30-8.6-p27": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 13)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 14)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 15)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 18)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 21)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 2137)"
+    }
+  ],
+  "practice30-8.6-p28": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 10)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 20)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 48)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 120)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 160)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 280)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 360)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 14604)"
+    }
+  ],
+  "practice30-8.6-p29": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 3)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 4)"
+    }
+  ],
+  "practice30-8.6-p30": [
+    {
+      "call": "(issubclass(Model, Asos), Model(0).hisob())",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(1).hisob())",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(4).hisob())",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(10).hisob())",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(15).hisob())",
+      "expect": "(True, 11)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(22).hisob())",
+      "expect": "(True, 16)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(40).hisob())",
+      "expect": "(True, 30)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(50).hisob())",
+      "expect": "(True, 36)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(80).hisob())",
+      "expect": "(True, 58)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(100).hisob())",
+      "expect": "(True, 72)"
+    },
+    {
+      "call": "(issubclass(Model, Asos), Model(3661).hisob())",
+      "expect": "(True, 2615)"
+    }
+  ],
+  "practice30-8.7-p01": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 6)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p02": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 9)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 13)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, -3)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p03": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, None)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p04": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p05": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, None)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 5)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 4)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p06": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [3, 0, 5, 5])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 0, 2])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p07": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-1, 1, 0, -1, 1, 1])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 1, 1, 1, 1])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [1, -1, 0, -1, 1])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p08": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [5, 5, -1, 0, 3, -3])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [4, 2, 3, 1, 3])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [2, -2, 0, -8, 5])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p09": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, -1)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, -1)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, -1)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p10": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, False)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, True)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p11": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 8)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 3)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 13)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p12": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 3, 0, -1, 5])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 1, 2, 4])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, -8, 0, -2, 2])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p13": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [6, -3, -1, 6, 0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [-2, 2, -1, 2])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-13, 8, -2, 4])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p14": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [3, 5, 5])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 3, 4])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 0, 2])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p15": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [5, 3])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [4, 3])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 2])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p16": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [5])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p17": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p18": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [0, -1, 10])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [4, 5, 4])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-3, -2, 2])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p19": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, None)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 3)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p20": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 13)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 13)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 7)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p21": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [1])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [2])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [2])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p22": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 0, 0, -1, 4, 9])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 4, 7, 9, 13])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, -3, -3, -5, -3])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p23": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, -3)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, -5)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p24": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 3, 0, -1, 5])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, -8, 0, -2, 2])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p25": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [0])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 3, 5])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 4])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p26": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, {})"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, {0: 1})"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, {0: 1, 3: 1, 5: 2, -3: 1, -1: 1})"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, {1: 1, 2: 1, 3: 2, 4: 1})"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, {0: 1, 2: 1, 5: 1, -8: 1, -2: 1})"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p27": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p28": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, None)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, None)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 9)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 9)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p29": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, [1])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [2, 3])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, [])"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.7-p30": [
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([0]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 1)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([3, 1, 3, 2, 4]))",
+      "expect": "(True, 2)"
+    },
+    {
+      "call": "(isinstance(Model(), Hisobot), Model().hisob([5, -8, 0, -2, 2]))",
+      "expect": "(True, 0)"
+    },
+    {
+      "call": "Hisobot()",
+      "raises": "TypeError"
+    }
+  ],
+  "practice30-8.8-p01": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'ok', 'ok', 'ook!', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['  ', '24A', '24', 'OK now!', 'OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir ikki', 'ikki uch', 'uch', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', 'aa', '', '  '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p02": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['O', 'o', 'o', 'o', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([' ', '2', '2', 'O', 'O'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['b', 'i', 'u', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['A', 'a', '', ' '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p03": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([0], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "([2, 2, 2, 4, 0], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([2, 3, 2, 7, 2], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([8, 8, 3, 0], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "([2, 2, 0, 2], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p04": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "('', [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "('', [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "('OK ok ok ook! ', [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "('   24A 24 OK now! OK', [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "('bir ikki ikki uch uch ', [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "('Aa aa    ', [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p05": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'ok', 'ok', 'ook!', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['', '24A', '24', 'OK now!', 'OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir ikki', 'ikki uch', 'uch', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', 'aa', '', ''], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p06": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "(0, [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "(1, [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(1, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(1, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(1, [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(2, [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p07": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'OK', 'OK', 'OOK!', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['  ', '24A', '24', 'OK NOW!', 'OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['BIR IKKI', 'IKKI UCH', 'UCH', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['AA', 'AA', '', '  '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p08": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "([], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['24'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "([], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p09": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([0], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "([1, 1, 1, 1, 0], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([0, 1, 1, 2, 1], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([2, 2, 1, 0], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "([1, 1, 0, 0], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p10": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "(None, [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "(None, [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "('ook!', [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "('OK', [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "('uch', [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "('  ', [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p11": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'ook!', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['  ', '24A', '24', 'OK now!', 'OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir ikki', 'ikki uch', 'uch', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', '', '  '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p12": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'ok', 'ok', 'ook…', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['  ', '24A', '24', 'OK …', 'OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir…', 'ikk…', 'uch', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', 'aa', '', '  '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p13": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['ook!', 'OK', 'ok', 'ok', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['OK now!', '  ', '24A', '24', 'OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir ikki', 'ikki uch', 'uch', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', 'aa', '', '  '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p14": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['', '', '', '', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['', '24', '24', '', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['', '', '', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['', '', '', ''], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p15": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "(None, [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "('', [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "('ook!', [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "('OK now!', [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "('bir ikki', [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "('Aa', [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p16": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "([0, 1, 2, 3], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([3, 4], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "([], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p17": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "(['1. '], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['1. OK', '2. ok', '3. ok', '4. ook!', '5. '], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['1.   ', '2. 24A', '3. 24', '4. OK now!', '5. OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['1. bir ikki', '2. ikki uch', '3. uch', '4. '], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['1. Aa', '2. aa', '3. ', '4.   '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p18": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['O', 'O', 'O', 'O', ''], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['', '2', '2', 'ON', 'O'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['BI', 'IU', 'U', ''], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['A', 'A', '', ''], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p19": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'ok', 'ok', 'ook!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['24A', '24', 'OK', 'now!', 'OK'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir', 'ikki', 'ikki', 'uch', 'uch'], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', 'aa'], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p20": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'ok', 'ook!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['24', '24A', 'OK', 'OK now!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir ikki', 'ikki uch', 'uch'], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', 'aa'], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p21": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([False], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "([False, False, True, False, False], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([False, False, False, False, False], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([False, False, False, False], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "([False, False, False, False], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p22": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "({}, [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "({'': [0]}, [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "({'OK': [0], 'ok': [1, 2], 'ook!': [3], '': [4]}, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "({'  ': [0], '24A': [1], '24': [2], 'OK now!': [3], 'OK': [4]}, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "({'bir ikki': [0], 'ikki uch': [1], 'uch': [2], '': [3]}, [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "({'Aa': [0], 'aa': [1], '': [2], '  ': [3]}, [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p23": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([0], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "([4], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([0], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([3], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "([2], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p24": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "({}, [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "({}, [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "({'ok': 3, 'ook!': 1}, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "({'24a': 1, '24': 1, 'ok': 2, 'now!': 1}, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "({'bir': 1, 'ikki': 2, 'uch': 2}, [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "({'aa': 2}, [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p25": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['OK', 'ok', 'ok'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['  ', '24A', '24'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir ikki'], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['Aa', 'aa', '', '  '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p26": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "(-1, [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "(-1, [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(1, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(1, [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(1, [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(1, [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p27": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['ook!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['24A', 'OK now!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['  '], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p28": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "([[], ['ok'], [], []], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([[], [], [], ['OK']], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "([['ikki'], ['uch'], []], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "([[], [], []], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p29": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([''], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['', 'OK', 'ok', 'ok', 'ook!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "(['  ', '24', '24A', 'OK', 'OK now!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['', 'uch', 'bir ikki', 'ikki uch'], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['', '  ', 'Aa', 'aa'], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.8-p30": [
+    {
+      "call": "(lambda seen: (yig([]), seen))([])",
+      "expect": "([], [])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '')[1]})()]), seen))([])",
+      "expect": "([], [0])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'OK')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ok')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'ok')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'ook!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), '')[1]})()]), seen))([])",
+      "expect": "(['ook!'], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), '  ')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), '24A')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '24')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), 'OK now!')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(4), 'OK')[1]})()]), seen))([])",
+      "expect": "([], [0, 1, 2, 3, 4])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'bir ikki')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'ikki uch')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), 'uch')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '')[1]})()]), seen))([])",
+      "expect": "(['bir ikki', 'ikki uch'], [0, 1, 2, 3])"
+    },
+    {
+      "call": "(lambda seen: (yig([type('Radio', (), {'matn': lambda self: (seen.append(0), 'Aa')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(1), 'aa')[1]})(),type('Radio', (), {'matn': lambda self: (seen.append(2), '')[1]})(),type('Arxiv', (), {'matn': lambda self: (seen.append(3), '  ')[1]})()]), seen))([])",
+      "expect": "(['aa'], [0, 1, 2, 3])"
+    }
+  ],
+  "practice30-8.9-p01": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 24)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 100, None, 100)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 100, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 100, None, 18)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 100, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 40, None, 80)"
+    }
+  ],
+  "practice30-8.9-p02": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 0, None, 1)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 5, None, 5)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 5, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 5, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 5, None, 1)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 2, None, 4)"
+    }
+  ],
+  "practice30-8.9-p03": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 24)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 100, None, 175)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 12321, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 65536, None, 18)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 505, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 40, None, 80)"
+    }
+  ],
+  "practice30-8.9-p04": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 12, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 4, None, 7)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 9, None, 8)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 16, None, 18)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 1, None, 6)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 16, None, 8)"
+    }
+  ],
+  "practice30-8.9-p05": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, '-12', None, 'kirish')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, '1', None, '24')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, '100', None, '175')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, '12321', None, '-2536')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, '65536', None, '18')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, '505', None, '30')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, '40', None, '80')"
+    }
+  ],
+  "practice30-8.9-p06": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 50, None, 50)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 50, None, 50)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 100, None, 175)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 175, None, 50)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 175, None, 50)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 175, None, 50)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 50, None, 80)"
+    }
+  ],
+  "practice30-8.9-p07": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 12, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 24)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 100, None, 175)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 12321, None, 2536)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 65536, None, 18)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 505, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 40, None, 80)"
+    }
+  ],
+  "practice30-8.9-p08": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 'oyna', None, 'oyna')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 'yo‘lak', None, 'oyna')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 'oyna', None, 'yo‘lak')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 'yo‘lak', None, 'oyna')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 'oyna', None, 'oyna')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 'yo‘lak', None, 'oyna')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 'oyna', None, 'oyna')"
+    }
+  ],
+  "practice30-8.9-p09": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 348, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 24)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 100, None, 175)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 81, None, 344)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 16, None, 18)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 145, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 40, None, 80)"
+    }
+  ],
+  "practice30-8.9-p10": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, False, None, True)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, True, None, True)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, False, None, False)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, False, None, False)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, False, None, True)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, False, None, True)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, True, None, False)"
+    }
+  ],
+  "practice30-8.9-p11": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, -12, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 0, None, 24)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 100, None, 174)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 12320, None, -2536)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 65536, None, 18)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 504, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 40, None, 80)"
+    }
+  ],
+  "practice30-8.9-p12": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, (0, 0), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, (0, 1), None, (3, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, (12, 4), None, (21, 7))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, (1540, 1), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, (8192, 0), None, (2, 2))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, (63, 1), None, (3, 6))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, (5, 0), None, (10, 0))"
+    }
+  ],
+  "practice30-8.9-p13": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 15, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 105, None, 180)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 12330, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 65550, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 510, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 45, None, 90)"
+    }
+  ],
+  "practice30-8.9-p14": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 'xato', None, 'kutish')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 'faol', None, 'faol')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 'faol', None, 'faol')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 'faol', None, 'xato')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 'faol', None, 'faol')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 'faol', None, 'faol')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 'faol', None, 'faol')"
+    }
+  ],
+  "practice30-8.9-p15": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, (0, 0), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, (0, 1), None, (0, 24))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, (0, 100), None, (0, 175))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, (12, 321), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, (65, 536), None, (0, 18))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, (0, 505), None, (0, 30))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, (0, 40), None, (0, 80))"
+    }
+  ],
+  "practice30-8.9-p16": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 2, None, 7)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 3)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 2, None, 7)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 1, None, 5)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 2, None, 4)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 1, None, 2)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 5, None, 3)"
+    }
+  ],
+  "practice30-8.9-p17": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 10.399999999999999, None, 32.0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 33.8, None, 75.2)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 212.0, None, 347.0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 22209.8, None, -4532.8)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 117996.8, None, 64.4)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 941.0, None, 86.0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 104.0, None, 176.0)"
+    }
+  ],
+  "practice30-8.9-p18": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 12, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 0, None, 2536)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 0, None, 0)"
+    }
+  ],
+  "practice30-8.9-p19": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 'past', None, 'past')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 'past', None, 'me’yor')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 'yuqori', None, 'yuqori')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 'yuqori', None, 'past')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 'yuqori', None, 'past')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 'yuqori', None, 'me’yor')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 'me’yor', None, 'me’yor')"
+    }
+  ],
+  "practice30-8.9-p20": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, (1, 1), None, (1, 1))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, (1, 1), None, (3, 4))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, (10, 10), None, (10, 10))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, (10, 10), None, (1, 1))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, (10, 10), None, (2, 8))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, (10, 10), None, (3, 10))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, (4, 10), None, (8, 10))"
+    }
+  ],
+  "practice30-8.9-p21": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 2, None, 1)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 2)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 2, None, 3)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 3, None, 4)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 3, None, 2)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 2, None, 2)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 2, None, 2)"
+    }
+  ],
+  "practice30-8.9-p22": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, '-0.12', None, '0.00')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, '0.01', None, '0.24')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, '1.00', None, '1.75')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, '123.21', None, '-25.36')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, '655.36', None, '0.18')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, '5.05', None, '0.30')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, '0.40', None, '0.80')"
+    }
+  ],
+  "practice30-8.9-p23": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, '12', None, '0')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, '1', None, '24')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, '*00', None, '*75')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, '***21', None, '**36')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, '***36', None, '18')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, '*05', None, '30')"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, '40', None, '80')"
+    }
+  ],
+  "practice30-8.9-p24": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, (0, 0), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, (0, 1), None, (0, 24))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, (0, 100), None, (0, 175))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, (48, 33), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, (255, 255), None, (0, 18))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, (1, 249), None, (0, 30))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, (0, 40), None, (0, 80))"
+    }
+  ],
+  "practice30-8.9-p25": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 4, None, 4)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 1, None, 4)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 2, None, 3)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 3, None, 3)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 2, None, 2)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 1, None, 2)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 2, None, 3)"
+    }
+  ],
+  "practice30-8.9-p26": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, 0, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, 0, None, 25)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, 100, None, 100)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, 100, None, 0)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, 100, None, 20)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, 100, None, 30)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, 40, None, 80)"
+    }
+  ],
+  "practice30-8.9-p27": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, False, None, True)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, True, None, False)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, False, None, False)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, True, None, False)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, False, None, False)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, True, None, False)"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, False, None, False)"
+    }
+  ],
+  "practice30-8.9-p28": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, (16, True), None, (16, True))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, (16, True), None, (24, False))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, (30, True), None, (30, True))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, (30, True), None, (16, True))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, (30, True), None, (18, False))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, (30, True), None, (30, False))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, (30, True), None, (30, True))"
+    }
+  ],
+  "practice30-8.9-p29": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, (0, 0), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, (1, 0), None, (24, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, (100, 0), None, (175, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, (500, 11821), None, (0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, (500, 65036), None, (18, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, (500, 5), None, (30, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, (40, 0), None, (80, 0))"
+    }
+  ],
+  "practice30-8.9-p30": [
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",0), m.qiymat))(Model(-12))",
+      "expect": "(True, (-1, 0, 12), None, (0, 0, 0))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",24), m.qiymat))(Model(1))",
+      "expect": "(True, (1, 0, 1), None, (1, 0, 24))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",175), m.qiymat))(Model(100))",
+      "expect": "(True, (1, 1, 40), None, (1, 2, 55))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",-2536), m.qiymat))(Model(12321))",
+      "expect": "(True, (1, 205, 21), None, (-1, 42, 16))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",18), m.qiymat))(Model(65536))",
+      "expect": "(True, (1, 1092, 16), None, (1, 0, 18))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",30), m.qiymat))(Model(505))",
+      "expect": "(True, (1, 8, 25), None, (1, 0, 30))"
+    },
+    {
+      "call": "(lambda m: (isinstance(Model.qiymat, property), m.qiymat, setattr(m,\"qiymat\",80), m.qiymat))(Model(40))",
+      "expect": "(True, (1, 0, 40), None, (1, 1, 20))"
+    }
+  ],
+  "practice30-8.10-p01": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, None, [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, 0, [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, -3, [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, 3, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, 5, [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p02": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [2, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-2, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p03": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 3, -1, 5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 1, 3], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p04": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [3, 3, 0, 1, 5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 1, 3, 2, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 8, 0, 2, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p05": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [3, 0, -1, 5, 5, -3], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 3, 2, 4, 3], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-8, 0, -2, 2, 5], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p06": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 0, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 3, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 0, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p07": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0, 0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, -3, 3, 3, 0, 0, -1, -1, 5, 5, 5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 3, 1, 1, 3, 3, 2, 2, 4, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 5, -8, -8, 0, 0, -2, -2, 2, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p08": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, True, [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, True, [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, False, [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, False, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, False, [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p09": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [0, 3, 0, 0, 5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 1, 3, 2, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 0, 0, 0, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p10": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [1, 4, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [0, 1, 2, 3, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [0, 4], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p11": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 3, 0, -1], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 2, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, -8, 0, -2, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p12": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, ([], []), [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, ([0], []), [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, ([0], [-3, 3, -1, 5, 5]), [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, ([2, 4], [3, 1, 3]), [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, ([-8, 0, -2, 2], [5]), [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p13": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [[0]], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [[-3, 3, 0], [-1, 5, 5]], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [[3, 1, 3], [2, 4]], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [[5, -8, 0], [-2, 2]], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p14": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 0, -1, -1, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 1, 2, 2], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-8, -8, -2, -2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p15": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [3, 0, -1, 5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [3, 3, 2, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 0, -2, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p16": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [3, -3, -1, 0, 5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 3, 2, 3, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-8, 5, -2, 0, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p17": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [0, -1, -3, 3, 5, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 2, 3, 3, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [0, -2, 2, 5, -8], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p18": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, 0, [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, 1, [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 2, [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, 1, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, 1, [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p19": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [3, 0, -1, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 3, 2], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-8, 0, -2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p20": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, True, [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, True, [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, False, [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, False, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, False, [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p21": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, 0, [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, 0, [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 16, [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, 7, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, 27, [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p22": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [1, 3], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 2, 3], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [1, 2, 3], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p23": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p24": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p25": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [0], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-3, 3, 0, -1, 5], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [1, 3, 2, 4], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [5, -8, 0, -2, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p26": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [(0, 1)], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [(3, 4)], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p27": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [-2, 1, 2, 4], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [-7, -6, -5, -4, -3, -1, 1, 3, 4], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p28": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [1], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [5, 2, 3, 4, 1, 1], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [2, 4, 2, 3, 1], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [1, 5, 3, 4, 2], [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p29": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, -1, [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, -1, [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, 4, [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, 3, [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, 3, [5, -8, 0, -2, 2])"
+    }
+  ],
+  "practice30-8.10-p30": [
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([]))",
+      "expect": "(True, [], [])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([0]))",
+      "expect": "(True, [[0]], [0])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([-3, 3, 0, -1, 5, 5]))",
+      "expect": "(True, [[-3, 3], [0], [-1, 5], [5]], [-3, 3, 0, -1, 5, 5])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([3, 1, 3, 2, 4]))",
+      "expect": "(True, [[3], [1, 3], [2, 4]], [3, 1, 3, 2, 4])"
+    },
+    {
+      "call": "(lambda m: (isinstance(m,list), m.hisob(), list(m)))(Model([5, -8, 0, -2, 2]))",
+      "expect": "(True, [[5], [-8, 0], [-2, 2]], [5, -8, 0, -2, 2])"
+    }
+  ]
+}
