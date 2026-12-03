@@ -1,0 +1,229 @@
+diff --git a/academy/src/components/BookReader.svelte b/academy/src/components/BookReader.svelte
+index eb943df..dbf15ce 100644
+--- a/academy/src/components/BookReader.svelte
++++ b/academy/src/components/BookReader.svelte
+@@ -44,12 +44,4 @@ function navigate(n:number){if(!Number.isFinite(n))return;page=Math.max(1,Math.m
+ </div>
+ <style>
+ .reader{padding:1.25rem;display:grid;grid-template-rows:auto auto minmax(0,1fr);height:100%;gap:1rem;min-width:0}.reader-top{display:flex;align-items:center;gap:1rem}.reader-top h1{font-size:1.15rem;margin:0}.reader-top p{font-size:.8rem;color:var(--text-2);margin:.4rem 0}.reader-offline{margin-left:auto;font-size:.75rem;color:var(--turq)}.reader-controls{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem;padding:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:1rem}.reader-controls form{display:flex;align-items:center;gap:.5rem}.reader-controls label{font-size:.8rem}.reader-controls input{width:4.5rem}.reader-controls input,.reader-controls select{background:var(--bg);border:1px solid var(--line);padding:.5rem;border-radius:.5rem;color:var(--text)}.reader-layout{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:1rem;min-height:0}.reader-layout aside{overflow:auto;background:var(--surface);padding:1rem;border-radius:1rem;border:1px solid var(--line)}aside h2{font-size:.95rem}aside button{display:flex;justify-content:space-between;gap:.7rem;width:100%;text-align:left;padding:.65rem;border:0;border-radius:.5rem;background:none;color:var(--text-2)}aside button:hover,aside button.active{background:var(--surface-2);color:var(--lapis)}aside p{font-size:.75rem;line-height:1.6;color:var(--text-3)}.pdf-area{overflow:auto;padding:20px;background:#bfc0ca;border-radius:1rem;position:relative}.pdf-area canvas{display:block;margin:auto;background:white;box-shadow:0 4px 24px #0003}.hidden{display:none!important}.reader-status{position:sticky;top:0;background:var(--surface);color:var(--text);padding:.7rem;border-radius:.5rem;z-index:1}.pdf-text{white-space:pre-wrap;overflow-wrap:anywhere;font:1rem/1.8 var(--body);background:var(--surface);color:var(--text);padding:1.5rem;border-radius:.7rem;margin:0}@media(max-width:1000px){.reader-layout{grid-template-columns:minmax(0,1fr)}.reader-layout aside{display:none}.reader-offline{display:none}}
+-
+-.reader{min-height:100%;height:auto;grid-template-rows:auto auto minmax(16rem,1fr)}
+-.reader-top{flex-wrap:wrap}.reader-top>div{flex:1 1 12rem;min-width:0;overflow-wrap:anywhere}
+-.reader-controls>*{min-width:0;max-width:100%}.reader-controls form{flex-wrap:wrap}
+-.reader-controls label{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;min-width:0}
+-.reader-controls input,.reader-controls select{max-width:100%}
+-.reader-layout{min-height:16rem;height:65vh}.pdf-area{min-width:0}
+-@container(max-width:40rem){.pdf-text{padding:.75rem}.pdf-area{padding:.5rem}.reader-layout{grid-template-columns:minmax(0,1fr)}.reader-layout aside{display:none}}
+ </style>
+diff --git a/academy/src/components/Library.svelte b/academy/src/components/Library.svelte
+index 079d834..6ca2564 100644
+--- a/academy/src/components/Library.svelte
++++ b/academy/src/components/Library.svelte
+@@ -17,7 +17,4 @@ const match=(s:string)=>s.toLocaleLowerCase().includes(query.toLocaleLowerCase()
+ {:else}{#each groups as group}{@const list=lessons.filter(t=>t.group===group&&match(`${t.title} ${t.group}`))}{#if list.length}<section><h2>{group}</h2><div class="chapter-grid">{#each list as t}<button class="insight-card chapter" onclick={()=>lessonId=t.id}><span class="overline">NAZARIY DARS</span><h3>{t.title}</h3><p>{t.prereq}</p><span>Darsni oʻqish →</span></button>{/each}</div></section>{/if}{/each}{#if !lessons.some(t=>match(`${t.title} ${t.group}`))}<p>Mavzu topilmadi.</p>{/if}{/if}</div>{/if}
+ <style>
+ .library-page{padding:clamp(1rem,2vw,2rem);display:grid;gap:1.5rem;width:100%;min-width:0}.library-page header h1{margin:.4rem 0;font-size:2rem}.library-page p{color:var(--text-2);line-height:1.65}.library-tabs{display:flex;gap:.5rem;border-bottom:1px solid var(--line)}.library-tabs button{padding:.8rem 1rem;background:none;border:0;border-bottom:3px solid transparent;color:var(--text-2)}.library-tabs button.active{border-color:var(--lapis);color:var(--lapis)}.book-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.4rem}.book-card{padding:1.2rem;display:grid;grid-template-columns:8rem minmax(0,1fr);gap:1.3rem;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:1.1rem;color:var(--text);transition:box-shadow .2s}.book-card:hover{box-shadow:0 12px 32px #39285b20}.book-cover{min-height:13rem;padding:1.1rem .9rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;border-radius:.2rem .7rem .7rem .2rem;background:linear-gradient(140deg,#361759,#9665ca);color:white;box-shadow:inset 5px 0 #ffffff22,5px 5px 0 #0001}.cover-1{background:linear-gradient(140deg,#164a56,#3e8d91)}.cover-2{background:linear-gradient(140deg,#38295b,#716198)}.book-cover small{font-size:.55rem;letter-spacing:.1em}.book-cover strong{font-size:1.05rem}.book-cover>span{font-family:var(--mono);font-size:.8rem}.book-meta{display:flex;flex-direction:column;gap:.6rem}.book-meta small{color:var(--text-3);line-height:1.5}.book-meta p{font-size:.85rem;margin:0}.book-meta>span{font-size:.75rem;color:var(--text-3)}.book-meta>strong{margin-top:auto;color:var(--lapis);font-size:.85rem}.chapter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1rem}.chapter{text-align:left;color:var(--text)}.chapter h3{line-height:1.4}.chapter>span:last-child{font-size:.85rem;color:var(--lapis)}.supplement-grid{display:grid;grid-template-columns:minmax(0,1fr) 18rem;gap:2rem}.supplement-grid aside{align-self:start;position:sticky;top:1rem}.supplement-grid h2{font-size:1rem}.chapter-link{width:100%;padding:.7rem;text-align:left;border:0;background:none;color:var(--text-2);border-radius:.5rem}.chapter-link.active{background:var(--surface-2);color:var(--lapis)}@media(max-width:1100px){.supplement-grid{grid-template-columns:1fr}.supplement-grid aside{position:static}}@media(prefers-reduced-motion:reduce){.book-card{transition:none}}
+-
+-.library-tabs{flex-wrap:wrap}.book-card,.book-cover,.book-meta{min-width:0;overflow-wrap:anywhere}
+-@container (max-width: 30rem){.book-card{grid-template-columns:minmax(0,1fr)}.book-cover{min-height:8rem}.library-page header h1{overflow-wrap:anywhere}}
+ </style>
+diff --git a/academy/src/components/Progress.svelte b/academy/src/components/Progress.svelte
+index 7b24200..55fa516 100644
+--- a/academy/src/components/Progress.svelte
++++ b/academy/src/components/Progress.svelte
+@@ -14,15 +14,3 @@ const rows=$derived(sections.map(s=>{const ex=s.topics.flatMap(t=>t.ex.filter(e=
+ <section class="insight-card"><h2>Oxirgi 14 kun</h2><p>Kunlik olingan XP. Bu vaqt yoki yechilgan masalalar soni emas.</p><div class="activity-grid">{#each days as d}<div class:active={!!app.saved.activity[d.key]}><b>{app.saved.activity[d.key]||0}</b><small>{d.label}</small></div>{/each}</div></section>
+ <section class="insight-card"><h2>Boʻlimlar boʻyicha amaliyot</h2>{#each rows as row}<button class="progress-row" onclick={()=>openTopic(row.s.topics.find(t=>t.ex.some(e=>(e.kind==='func'||e.kind==='prog')&&!app.saved.solved[e.id]))?.id||row.s.topics[0].id,'mashq')}><span>{row.s.title}</span><progress max={row.total||1} value={row.done} aria-label={row.s.title}></progress><b>{row.done}/{row.total}</b><span aria-hidden="true">→</span></button>{/each}</section>
+ </div>
+-
+-<style>
+-  .insight-page, .insight-card, .metric-grid article { min-width: 0; }
+-  .activity-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 3.75rem), 1fr)); }
+-  .activity-grid b, .metric-grid strong { overflow-wrap: anywhere; }
+-  .progress-row > span, .progress-row > b { min-width: 0; overflow-wrap: anywhere; }
+-  @container (max-width: 40rem) {
+-    .progress-row { grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; }
+-    .progress-row progress { grid-row: 2; grid-column: 1 / -1; }
+-    .progress-row > span:last-child { display: none; }
+-  }
+-</style>
+diff --git a/academy/src/components/SearchPalette.svelte b/academy/src/components/SearchPalette.svelte
+index 79284da..1f8d027 100644
+--- a/academy/src/components/SearchPalette.svelte
++++ b/academy/src/components/SearchPalette.svelte
+@@ -1,5 +1,4 @@
+ <script lang="ts">
+-  import { onMount } from 'svelte';
+   import { allTopics, sectionOf, plain, exTitle, KIND_LABEL } from '../lib/course';
+   import { topicProgress } from '../lib/store.svelte';
+   import { openTopic, go } from '../lib/nav.svelte';
+@@ -8,21 +7,7 @@
+   let q = $state('');
+   let sel = $state(0);
+   let input: HTMLInputElement;
+-  let dialog: HTMLDialogElement;
+-  onMount(() => {
+-    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+-    dialog.showModal(); // Native modal semantics make the rest of the app inert.
+-    input.focus();
+-    return () => { dialog.close(); if (opener?.isConnected) opener.focus(); };
+-  });
+-
+-  function containFocus(e: KeyboardEvent) {
+-    if (e.key !== 'Tab') return;
+-    const controls = Array.from(dialog.querySelectorAll<HTMLElement>('input, button:not(:disabled), [tabindex="0"]'));
+-    const first = controls[0], last = controls[controls.length - 1];
+-    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last?.focus(); }
+-    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
+-  }
++  $effect(() => { input?.focus(); });
+ 
+   const norm = (s: string) => s.toLowerCase().replace(/[ʻʼ'`‘’]/g, '');
+   // Search titles, summaries and the lesson text (headings and paragraphs).
+@@ -75,7 +60,8 @@
+   }
+ 
+   function onKey(e: KeyboardEvent) {
+-    if (e.key === 'ArrowDown') { sel = Math.min(results.length - 1, sel + 1); e.preventDefault(); }
++    if (e.key === 'Escape') onClose();
++    else if (e.key === 'ArrowDown') { sel = Math.min(results.length - 1, sel + 1); e.preventDefault(); }
+     else if (e.key === 'ArrowUp') { sel = Math.max(0, sel - 1); e.preventDefault(); }
+     else if (e.key === 'Enter') choose(sel);
+   }
+@@ -83,12 +69,12 @@
+ 
+ <!-- svelte-ignore a11y_click_events_have_key_events -->
+ <!-- svelte-ignore a11y_no_static_element_interactions -->
+-<dialog class="scrim" bind:this={dialog} aria-label="Qidiruv" onkeydown={containFocus} oncancel={(e) => { e.preventDefault(); onClose(); }} onclick={(e) => e.target === e.currentTarget && onClose()}>
+-  <div class="pal">
++<div class="scrim" onclick={(e) => e.target === e.currentTarget && onClose()}>
++  <div class="pal" role="dialog" aria-modal="true" aria-label="Qidiruv">
+     <div class="in">
+       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+-      <input bind:this={input} bind:value={q} aria-label="Mavzu yoki mashqni qidirish" onkeydown={onKey} placeholder="Mavzu, tushuncha yoki mashq: lugʻat, try, slugify, JSON…" />
+-      <button class="close" aria-label="Qidiruvni yopish" onclick={onClose}>Esc</button>
++      <input bind:this={input} bind:value={q} onkeydown={onKey} placeholder="Mavzu, tushuncha yoki mashq: lugʻat, try, slugify, JSON…" />
++      <kbd>Esc</kbd>
+     </div>
+     {#if !q.trim()}
+       <div class="pages">{#each pages as p}<button onclick={() => { onClose(); p.run(); }}>{p.label}</button>{/each}</div>
+@@ -115,34 +101,29 @@
+       {/each}
+     </ul>
+   </div>
+-</dialog>
++</div>
+ 
+ <style>
+-  .scrim { position: fixed; inset: 0; margin: 0; border: 0; width: 100%; max-width: none; height: 100%; max-height: none; color: var(--text); background: transparent; padding: min(12vh, 4rem) 0 1rem; overflow-y: auto; }
+-  .scrim[open] { display: grid; justify-items: center; align-items: start; }
+-  .scrim::backdrop { background: var(--scrim); backdrop-filter: blur(6px); }
+-  .close { flex-shrink: 0; min-width: 24px; min-height: 24px; padding: .3rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--bg); color: var(--text-2); }
+-
++  .scrim { position: fixed; inset: 0; z-index: 60; background: var(--scrim); backdrop-filter: blur(6px); display: grid; justify-items: center; align-items: start; padding-top: 12vh; animation: fade 0.15s; }
+   @keyframes fade { from { opacity: 0; } }
+-  .pal { width: min(40rem, 92vw); border-radius: var(--r-l); background: var(--surface); border: 1px solid var(--line-2); box-shadow: 0 2rem 5rem rgb(0 0 0 / 0.5); max-height: calc(100dvh - min(12vh, 4rem) - 1rem); display: flex; flex-direction: column; overflow: hidden; animation: drop 0.2s cubic-bezier(0.2, 1, 0.3, 1); }
++  .pal { width: min(40rem, 92vw); border-radius: var(--r-l); background: var(--surface); border: 1px solid var(--line-2); box-shadow: 0 2rem 5rem rgb(0 0 0 / 0.5); overflow: hidden; animation: drop 0.2s cubic-bezier(0.2, 1, 0.3, 1); }
+   @keyframes drop { from { transform: translateY(-0.8rem); opacity: 0; } }
+   .in { display: flex; align-items: center; gap: 0.7rem; padding: 0.9rem 1.1rem; border-bottom: 1px solid var(--line); }
+-  .in svg { flex-shrink: 0; width: 1.2rem; height: 1.2rem; fill: none; stroke: var(--text-3); stroke-width: 2; stroke-linecap: round; }
+-  .in input { flex: 1; min-width: 0; border: 0; background: none; font-size: 1.08rem; }
++  .in svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: var(--text-3); stroke-width: 2; stroke-linecap: round; }
++  .in input { flex: 1; border: 0; background: none; font-size: 1.08rem; }
+   .in input:focus { outline: none; }
+   .pages { display: flex; gap: 0.4rem; padding: 0.7rem 1rem 0; flex-wrap: wrap; }
+   .pages button { padding: 0.35rem 0.75rem; border-radius: 2rem; border: 1px solid var(--line); background: var(--bg-2); font-size: 0.85rem; color: var(--text-2); }
+   .pages button:hover { border-color: var(--lapis); color: var(--text); }
+-  ul { list-style: none; margin: 0; padding: 0.5rem; min-height: 0; overflow: auto; overscroll-behavior: contain; }
++  ul { list-style: none; margin: 0; padding: 0.5rem; max-height: 55vh; overflow: auto; }
+   li button { width: 100%; display: flex; align-items: center; gap: 0.9rem; padding: 0.6rem 0.8rem; border-radius: var(--r-s); border: 0; background: none; text-align: left; }
+   li button.on { background: rgb(74 116 255 / 0.16); }
+-  .id { flex-shrink: 0; font: 0.8rem var(--mono); color: var(--text-3); width: 2.6rem; }
+-  .tx { flex: 1; min-width: 0; display: grid; overflow-wrap: anywhere; }
++  .id { font: 0.8rem var(--mono); color: var(--text-3); width: 2.6rem; }
++  .tx { flex: 1; display: grid; }
+   .tx b { font-weight: 600; }
+   .tx small { color: var(--text-3); font-size: 0.8rem; }
+   .pr { font-size: 0.78rem; color: var(--text-3); font-variant-numeric: tabular-nums; }
+   .id.ex { color: var(--gold); }
+   .pr.tag { padding: 0.1rem 0.5rem; border-radius: 1rem; background: rgb(247 189 70 / 0.12); color: var(--gold); }
+   .none { padding: 1.5rem; text-align: center; color: var(--text-3); }
+-  @media(prefers-reduced-motion:reduce) { .pal { animation: none; } }
+ </style>
+diff --git a/academy/tests/focus-layout-ui.cjs b/academy/tests/focus-layout-ui.cjs
+deleted file mode 100644
+index bbb869f..0000000
+--- a/academy/tests/focus-layout-ui.cjs
++++ /dev/null
+@@ -1,71 +0,0 @@
+-/* npm run build first; requires Playwright/Chromium (same setup as quiz-ui.cjs). */
+-const { chromium } = require('playwright');
+-const assert = require('node:assert/strict');
+-const fs = require('node:fs'), path = require('node:path'), http = require('node:http');
+-const root = path.resolve(__dirname, '..');
+-const course = require('../src/data/course.json');
+-const mime = {'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.wasm':'application/wasm','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.pdf':'application/pdf','.woff':'font/woff','.woff2':'font/woff2'};
+-const server = http.createServer((req,res) => {
+-  const file = path.join(root,'dist',decodeURIComponent(req.url.split('?')[0]) === '/' ? 'index.html' : decodeURIComponent(req.url.split('?')[0]));
+-  if (!file.startsWith(path.join(root,'dist') + path.sep)) { res.writeHead(403).end(); return; }
+-  fs.readFile(file,(err,data) => { res.writeHead(err ? 404 : 200, {'Content-Type':mime[path.extname(file)] || 'application/octet-stream'});res.end(data); });
+-});
+-let assertions = 0;
+-const check = (condition, label) => { assert(condition,label);assertions++; };
+-const url = 'http://127.0.0.1:4201';
+-async function menu(p,name) {
+-  if (await p.locator('.reopen').count()) await p.locator('.reopen').click();
+-  await p.getByRole('button',{name:'Menyu',exact:true}).click();
+-  await p.locator('.main-nav').getByRole('button',{name,exact:true}).click();
+-}
+-(async () => {
+-  await new Promise(resolve => server.listen(4201,'127.0.0.1',resolve));
+-  const browser = await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH ? {executablePath:process.env.CHROMIUM_PATH,args:JSON.parse(process.env.CHROMIUM_ARGS_JSON || '[]')} : {})});
+-  try {
+-    const errors=[];
+-    for (const theme of ['light','dark']) for (const width of [360,768,1280,1920]) for (const zoom of [50,100,175]) {
+-      const label=`${width}px/${zoom}%/${theme}`;
+-      const context=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'}),p=await context.newPage();
+-      p.on('pageerror',e=>errors.push(e.message));
+-      // Layout tests do not need a runtime; actual startup is covered by runtime-ui.cjs.
+-      await p.route('**/py-worker.js',r=>r.fulfill({contentType:'text/javascript',body:'postMessage({type:"ready",version:"layout-fixture"})'}));
+-      await p.addInitScript(state=>localStorage.setItem('mirae-academy:v1',JSON.stringify(state)),{v:1,name:'Madina',theme,zoom});
+-      await p.goto(url);await p.locator('.shell').waitFor();await p.evaluate(()=>document.fonts.ready);
+-      if(await p.locator('.reopen').count())await p.locator('.reopen').click();
+-      await p.locator('.academy-sidebar .search').click();
+-      await p.locator('dialog[open] input').waitFor();
+-      check(await p.locator('dialog input').evaluate(e=>e===document.activeElement),'initial focus '+label);
+-      check(await p.locator('.pal').evaluate(e=>e.scrollWidth<=e.clientWidth+1&&e.getBoundingClientRect().bottom<=innerHeight),'dialog fits '+label);
+-      check(await p.locator('.pal').evaluate(e=>getComputedStyle(e).animationName==='none'),'reduced motion '+label);
+-      for (const key of ['Shift+Tab',...Array(18).fill('Tab')]) {
+-        await p.keyboard.press(key);
+-        check(await p.evaluate(()=>!!document.activeElement?.closest('dialog')),'focus contained '+key+' '+label);
+-      }
+-      await p.keyboard.press('Escape');
+-      check(await p.locator('dialog').count()===0,'Escape from result closes '+label);
+-      check(await p.locator('.academy-sidebar .search').evaluate(e=>e===document.activeElement),'focus restored '+label);
+-      await p.keyboard.press('Control+k');await p.locator('dialog input').fill('zzzz-no-such-topic');
+-      await p.keyboard.press('Shift+Tab');check(await p.getByRole('button',{name:'Qidiruvni yopish'}).evaluate(e=>e===document.activeElement),'empty results wrap '+label);
+-      await p.keyboard.press('Escape');
+-      await menu(p,'Natijalarim');
+-      for (const page of ['Progress','Library','BookReader']) {
+-        if(page==='Library')await menu(p,'Kutubxona');
+-        if(page==='BookReader') {await p.locator('.book-card').first().click();await p.locator('.pdf-area[aria-busy=false]').waitFor({timeout:30000});}
+-        const sizes=await p.locator('main').evaluate(main=>({scroll:main.scrollWidth,client:main.clientWidth,off:[...main.querySelectorAll('button,input,select,textarea,h1,h2,p,small')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&r.height&&(r.right>innerWidth+2||r.left< -2)}).map(e=>e.textContent?.slice(0,60))}));
+-        check(sizes.scroll<=sizes.client+1,`${page} main overflow ${label}: ${JSON.stringify(sizes)}`);
+-        check(!sizes.off.length,`${page} clipped controls ${label}: ${JSON.stringify(sizes)}`);
+-        if(page==='Progress')check(await p.locator('.activity-grid>div').evaluateAll(es=>es.every(e=>e.scrollWidth<=e.clientWidth+1)),'activity date cells fit '+label);
+-        if(page==='BookReader') {
+-          const next=p.getByRole('button',{name:'Keyingi sahifa',exact:true});await next.click();
+-          check(await p.getByRole('spinbutton',{name:'Sahifa raqami'}).inputValue()==='2','PDF navigation remains available '+label);
+-          await p.getByRole('button',{name:'Matn koʻrinishi',exact:true}).click();
+-          check(await p.locator('.pdf-text').isVisible(),'PDF text alternative available '+label);
+-        }
+-        if(process.env.SCREENSHOT_DIR && ((width===360 && zoom===175)||(width===1280 && zoom===100))) {fs.mkdirSync(process.env.SCREENSHOT_DIR,{recursive:true});await p.locator('main').evaluate(e=>e.scrollTop=0);await p.screenshot({path:path.join(process.env.SCREENSHOT_DIR,`${page}-${width}-${zoom}-${theme}.png`)});}
+-      }
+-      await context.close();console.log('PASS focus/reflow',label);
+-    }
+-    check(!errors.length,'no browser errors: '+errors.join('; '));
+-    console.log(`${assertions} focus/layout UI assertions passed`);
+-  } finally { await browser.close();server.close(); }
+-})().catch(error=>{console.error(error);server.close();process.exitCode=1;});

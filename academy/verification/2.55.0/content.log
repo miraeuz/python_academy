@@ -1,0 +1,30 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> mirae-academy@2.55.0 content
+> python3 content/build.py && python3 content/practical.py && python3 scripts/test-practical.py && python3 scripts/audit-bank.py && python3 scripts/audit-quiz-modes.py && node scripts/test-quiz-engine.mjs && python3 content/book_lessons.py
+
+course.json OK: {"topics": 143, "ex": 3044, "quiz": 1406, "func": 845, "prog": 254, "link": 539, "lessonCode": 717}
+  2. Python asoslari: 16 topics
+  3. Operatorlar: 10 topics
+  4. Boshqaruv oqimi: 8 topics
+  5. Funksiyalar: 11 topics
+  6. Maʼlumotlar tuzilmalari: 14 topics
+  7. Istisnolar (xatolar): 7 topics
+  8. Obyektga yoʻnaltirilgan dasturlash: 13 topics
+  9. Modullar va paketlar: 6 topics
+  10. Standart kutubxona: 20 topics
+  11. PyPI va virtual muhitlar: 6 topics
+  12. Mashhur paketlar (amaliy): 10 topics
+  13. Django bilan veb-ilovalar: 9 topics
+  14. Amaliy mashgʻulotlar: 13 topics
+4419 coding tasks, 30 quizzes, 22440 reference cases PASS
+Application judge: 22440 cases PASS
+New topic sets: 4290 tasks, 22072 distinct-input cases; first-example-only answers rejected
+1436 questions checked, 949 predicted outputs reproduced
+10 independent lesson examples passed
+Formats: {'single': 540, 'true_false': 273, 'output': 374, 'multiple': 143, 'order': 41, 'input': 35}
+1406 question keys checked; 146 order permutations executed
+ALL QUIZ FORMAT CHECKS PASSED
+11372 grading, malformed draft, whitespace, exact-match and ordering assertions passed (1406 questions)
+3 terminal blank-line regression assertions passed
+12 supplementary lessons; code syntax checked; GUI examples require local Python

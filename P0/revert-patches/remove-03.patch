@@ -1,0 +1,52 @@
+diff --git a/academy/P0/03-targets.md b/academy/P0/03-targets.md
+deleted file mode 100644
+index 582d038..0000000
+--- a/academy/P0/03-targets.md
++++ /dev/null
+@@ -1,7 +0,0 @@
+-# P0-03 — usable small controls
+-
+-Copy, reset and sidebar toggle buttons have a 24 CSS px floor; lesson Run has a 32 px height floor and wraps if needed. Rem sizing still follows interface zoom. This is a minimum desktop target, not a claim of 44 px touch targets everywhere.
+-
+-Check: a lesson and code exercise at 360/1280 px, 50/100/175% zoom, light/dark. Tab through copy, run, reset, collapse/reopen; labels must fit and controls remain clickable.
+-
+-Validation: build passed; 157 browser assertions passed for lesson/sidebar targets across 12 configurations. Reset shares the same dimensions; its keyboard behavior is unchanged.
+diff --git a/academy/src/App.svelte b/academy/src/App.svelte
+index 982638d..905ad29 100644
+--- a/academy/src/App.svelte
++++ b/academy/src/App.svelte
+@@ -150,3 +150,3 @@
+   .reopen {
+-    position: fixed; z-index: 20; top: 0.9rem; left: 0.9rem; width: max(24px, 2.5rem); height: max(24px, 2.5rem); display: grid; place-items: center;
++    position: fixed; z-index: 20; top: 0.9rem; left: 0.9rem; width: 2.5rem; height: 2.5rem; display: grid; place-items: center;
+     border-radius: 0.75rem; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 88%, transparent);
+diff --git a/academy/src/components/ExCode.svelte b/academy/src/components/ExCode.svelte
+index 8bd9cef..3a4ab2c 100644
+--- a/academy/src/components/ExCode.svelte
++++ b/academy/src/components/ExCode.svelte
+@@ -288,3 +288,3 @@
+   .sp { flex: 1; }
+-  .ic { width: max(24px, 2rem); height: max(24px, 2rem); flex: none; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1.05rem; }
++  .ic { width: 2rem; height: 2rem; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1.05rem; }
+   .ic:hover { background: rgb(255 255 255 / 0.06); color: #edf1ff; }
+diff --git a/academy/src/components/LessonCode.svelte b/academy/src/components/LessonCode.svelte
+index 822e889..16c573a 100644
+--- a/academy/src/components/LessonCode.svelte
++++ b/academy/src/components/LessonCode.svelte
+@@ -106,5 +106,5 @@
+   .sp { flex: 1; }
+-  .ic { width: max(24px, 2rem); height: max(24px, 2rem); flex: none; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1rem; }
++  .ic { width: 2rem; height: 2rem; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1rem; }
+   .ic:hover { background: rgb(255 255 255 / 0.06); color: #edf1ff; }
+-  .run { display: flex; align-items: center; gap: 0.4rem; height: auto; min-height: max(32px, 2rem); padding: .35rem 0.8rem; flex-wrap: wrap; border: 0; border-radius: 0.5rem; background: rgb(57 220 200 / 0.14); color: #39dcc8; font-size: max(12px, 0.82rem); font-weight: 600; }
++  .run { display: flex; align-items: center; gap: 0.4rem; height: 2rem; padding: 0 0.8rem; border: 0; border-radius: 0.5rem; background: rgb(57 220 200 / 0.14); color: #39dcc8; font-size: 0.82rem; font-weight: 600; }
+   .run:hover { background: rgb(57 220 200 / 0.24); }
+diff --git a/academy/src/components/Sidebar.svelte b/academy/src/components/Sidebar.svelte
+index 1338693..a4c4a59 100644
+--- a/academy/src/components/Sidebar.svelte
++++ b/academy/src/components/Sidebar.svelte
+@@ -151,3 +151,3 @@
+   .brand { display: flex; align-items: center; gap: 0.7rem; padding: 0.2rem 0.5rem 0.5rem; }
+-  .collapse { width: max(24px, 2rem); height: max(24px, 2rem); flex: none; margin-bottom: 0.3rem; display: grid; place-items: center; border: 0; border-radius: 0.55rem; background: none; color: var(--text-3); opacity: 0.7; transition: opacity 0.15s, background 0.15s; }
++  .collapse { width: 2rem; height: 2rem; margin-bottom: 0.3rem; display: grid; place-items: center; border: 0; border-radius: 0.55rem; background: none; color: var(--text-3); opacity: 0.7; transition: opacity 0.15s, background 0.15s; }
+   .collapse:hover { opacity: 1; background: var(--bg-2); color: var(--text); }

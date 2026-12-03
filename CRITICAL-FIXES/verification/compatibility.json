@@ -1,0 +1,21 @@
+{
+  "baseline": "cf48f031523b2b2c8d0361228e5a188228c45db1",
+  "byte_identical_files": {
+    "academy/public/harness.py": "7790daa975eb489ddc895fe198a9b75b4b3ba535709bab7e7d08805c14cb05f4",
+    "academy/src/lib/quiz-engine.ts": "a64bd72c81f8489c5e20c4c8d101242f17e3878b17b14819aecc553372fa5674",
+    "academy/src/lib/quiz-format.ts": "44aa38f77775de10252547c65e96aab229ce6681608c03d5dca3cc9a8faec11e",
+    "academy/src/lib/course.ts": "3ccf44eda6097a652f3c490cca43109350fc9535da77c186a64135d68df53cba",
+    "academy/src/lib/nav.svelte.ts": "ffcc4509b1bd8930221ec55d39e9bbc5a721860af4ff2759492a3bd97c9db023",
+    "academy/src/components/ExQuiz.svelte": "5571edebc14fa0c5c8b46ca6aaf4385b05e39091253a3845c47f2af629ba7766",
+    "academy/src/data/practical.json": "400e225cacef87b39b463aaa92a83818869735e708c8deb7e5bb6f77f695a2f8",
+    "academy/src/data/book-lessons.json": "9efa953e4929b4e8d28103db0793d47e1b0865a94c62ce1bcb9cb9aa2d1f31d4",
+    "academy/package.json": "2f60f5700ef344b0710673178be06d0b0df3194b56793402999382cb6436a49e",
+    "academy/package-lock.json": "0f9133c45ef2b46aa703cee5d52812ac3aba47382ddc8eee8ddc564636eaafb1"
+  },
+  "unchanged_exercise_definitions": 7493,
+  "changed_teaching_topics": [
+    "13.2"
+  ],
+  "storage_keys_and_schema": "unchanged",
+  "grading_and_whitespace_policies": "unchanged"
+}

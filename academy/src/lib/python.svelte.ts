@@ -12,39 +12,69 @@ let seq = 0;
 const pending = new Map<number, { resolve: (v: any) => void }>();
 let readyPromise: Promise<void> | null = null;
 
+export const STARTUP_TIMEOUT_MS = 30_000;
+const STARTUP_TIMEOUT_TEXT = 'Python 30 soniyada yuklanmadi. Kodingiz muharrirda qoladi. Qayta urinib koʻring; muammo davom etsa, ilovani qayta oching.';
+
 function spawn(): Promise<void> {
   py.status = 'loading';
-  worker = new Worker(new URL('./py-worker.js', document.baseURI), { type: 'module' });
+  py.message = '';
+  py.version = '';
   readyPromise = new Promise((resolve, reject) => {
-    worker!.onmessage = (ev) => {
+    let current: Worker;
+    let startupTimer: ReturnType<typeof setTimeout> | undefined;
+    function fail(message: string) {
+      if (worker !== current) return;
+      clearTimeout(startupTimer);
+      current.onmessage = null;
+      current.onerror = null;
+      current.terminate();
+      worker = null;
+      py.status = 'error';
+      py.message = message;
+      for (const p of pending.values()) p.resolve({ stdout: '', results: [], error: { type: 'RuntimeStartup', msg: message, line: null } });
+      pending.clear();
+      reject(new Error(message));
+    }
+    try {
+      current = new Worker(new URL('./py-worker.js', document.baseURI), { type: 'module' });
+      worker = current;
+    } catch {
+      py.status = 'error';
+      py.message = 'Python ishga tushmadi. Qayta urinib koʻring yoki ilovani qayta oching.';
+      reject(new Error(py.message));
+      return;
+    }
+    startupTimer = setTimeout(() => fail(STARTUP_TIMEOUT_TEXT), STARTUP_TIMEOUT_MS);
+    current.onmessage = (ev) => {
+      if (worker !== current) return;
       const m = ev.data;
       if (m.type === 'ready') {
+        clearTimeout(startupTimer);
         py.status = 'ready';
         py.version = m.version;
         resolve();
       } else if (m.type === 'fatal') {
-        py.status = 'error';
-        py.message = m.message;
-        reject(new Error(m.message));
+        fail('Python fayllarini yuklab boʻlmadi. Qayta urinib koʻring; muammo davom etsa, ilovani qayta oʻrnating.');
       } else if (m.type === 'result') {
         pending.get(m.id)?.resolve(m.data);
         pending.delete(m.id);
       }
     };
-    worker!.onerror = (e) => {
-      py.status = 'error';
-      py.message = e.message || 'Python yuklanmadi';
-      for (const p of pending.values()) p.resolve({ stdout: '', results: [], error: { type: 'RuntimeError', msg: py.message, line: null } });
-      pending.clear();
-      reject(new Error(py.message));
-    };
+    current.onerror = () => fail('Python bilan aloqa uzildi. Kodingiz muharrirda qoladi. Pythonni qayta yuklang.');
   });
   return readyPromise;
 }
 
 export function warmUp(): Promise<void> {
+  if (py.status === 'error') return Promise.reject(new Error(py.message));
   if (!worker) return spawn();
   return readyPromise!;
+}
+
+/** Only an explicit retry leaves the error state; double clicks share one startup. */
+export function retryPython(): Promise<void> {
+  if (worker) return readyPromise!;
+  return spawn();
 }
 
 function restart() {
@@ -57,8 +87,7 @@ function restart() {
 
 async function call<T>(op: string, payload: Record<string, unknown>, timeoutMs: number): Promise<T & { ms: number; timedOut?: boolean }> {
   try { await warmUp(); } catch (error) {
-    worker?.terminate(); worker = null; readyPromise = null;
-    return { stdout: '', results: [], ms: 0, error: { type: 'RuntimeError', msg: String(error), line: null } } as any;
+    return { stdout: '', results: [], ms: 0, error: { type: 'RuntimeStartup', msg: error instanceof Error ? error.message : String(error), line: null } } as any;
   }
   const id = ++seq;
   const t0 = performance.now();

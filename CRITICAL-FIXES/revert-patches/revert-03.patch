@@ -1,0 +1,126 @@
+diff --git a/academy/license-server/README.md b/academy/license-server/README.md
+index 2a4a7b2..eeb4ad6 100644
+--- a/academy/license-server/README.md
++++ b/academy/license-server/README.md
+@@ -23,18 +23,3 @@ Dockerfile runs as the node user (UID 1000). Mount a writable persistent databas
+ The service uses the socket IP, not untrusted forwarding headers. Behind a proxy, clients may share an IP rate-limit bucket. Configure edge rate limits and review expected classroom traffic before production. CORS is for browser clients; desktop requests originate from Electron main. The default permitted browser origins are Capacitor localhost origins and can be changed with ALLOWED_ORIGINS.
+ 
+ Run `npm test`. Test delivery, expiry, renewal and persistence against a staging deployment before distributing installers. Never commit private.pem, .env, bot credentials or SQLite data.
+-
+-## Classroom rate limits
+-
+-A single socket IP permits **120 delivered-code reservations and 1,200 API calls per hour**.
+-This supports 100 students requesting and verifying a code together, with 20 extra
+-code requests for retries. Each installation still has a 60-second resend cooldown,
+-a maximum of 5 code requests per hour, a 10-minute expiry, and 5 wrong code attempts.
+-Rejected per-installation code requests do not consume the shared code quota.
+-Cooldown responses carry the actual bucket expiry (`retryAt`), not a fresh hour.
+-
+-These are bounded limits, not unlimited classroom capacity. A proxy aggregates its
+-clients into one bucket: plan simultaneous cohorts around these limits and keep
+-edge abuse controls. Do not trust arbitrary X-Forwarded-For headers to bypass them.
+-This change requires updating the running activation service. A Telegram bot alone
+-cannot provide this service's signed receipts or server-side rate limits.
+diff --git a/academy/license-server/classroom.test.mjs b/academy/license-server/classroom.test.mjs
+deleted file mode 100644
+index 1f0b5c3..0000000
+--- a/academy/license-server/classroom.test.mjs
++++ /dev/null
+@@ -1,35 +0,0 @@
+-import {test} from 'node:test';
+-import assert from 'node:assert/strict';
+-import {generateKeyPairSync,randomUUID} from 'node:crypto';
+-import {createService} from './service.mjs';
+-const {privateKey}=generateKeyPairSync('ec',{namedCurve:'prime256v1'});
+-function setup(t) {let time=1800000000000;const sent=new Map();const service=createService({privateKey,now:()=>time,sendCode:async ({name,code})=>sent.set(name,code)});t.after(()=>service.close());return {service,sent,advance:n=>time+=n,time:()=>time};}
+-const student=i=>({installationId:randomUUID(),name:`Oʻquvchi ${i}`});
+-test('100 simultaneous students request and activate behind one classroom IP',async t=>{
+- const f=setup(t),students=Array.from({length:100},(_,i)=>student(i));
+- const requests=await Promise.all(students.map(s=>f.service.handle('/request',s,'school')));
+- assert(requests.every(r=>r.ok));assert.equal(f.sent.size,100);
+- const grants=await Promise.all(students.map(s=>f.service.handle('/verify',{...s,code:f.sent.get(s.name)},'school')));
+- assert(grants.every(r=>r.ok));assert.equal(new Set(grants.map(g=>g.receipt.payload)).size,100);
+-});
+-test('device quota survives IP changes and reports its real expiry',async t=>{
+- const f=setup(t),s=student(1),until=f.time()+3600000;
+- for(let i=0;i<5;i++){assert((await f.service.handle('/request',s,`ip${i}`)).ok);f.advance(61000);}
+- const blocked=await f.service.handle('/request',s,'another-ip');assert.equal(blocked.error,'cooldown');assert.equal(blocked.retryAt,until);
+- f.advance(until-f.time());assert((await f.service.handle('/request',s,'another-ip')).ok);
+-});
+-test('shared code cap does not block verification and device rejection does not drain it',async t=>{
+- const f=setup(t),s=student(1),until=f.time()+3600000;
+- for(let i=0;i<5;i++){assert((await f.service.handle('/request',s,'school')).ok);f.advance(61000);}
+- for(let i=0;i<20;i++)assert.equal((await f.service.handle('/request',s,'school')).error,'cooldown');
+- let last;
+- for(let i=0;i<115;i++){last=student(i+2);assert((await f.service.handle('/request',last,'school')).ok);}
+- const blocked=await f.service.handle('/request',student(999),'school');assert.equal(blocked.error,'cooldown');assert.equal(blocked.retryAt,until);
+- assert((await f.service.handle('/verify',{...last,code:f.sent.get(last.name)},'school')).ok);
+-});
+-test('coarse IP abuse cap remains bounded and resets at the original deadline',async t=>{
+- const f=setup(t),until=f.time()+3600000;
+- for(let i=0;i<1200;i++)assert.equal((await f.service.handle('/request',{},'abuse')).error,'format');
+- f.advance(5000);const blocked=await f.service.handle('/request',student(1),'abuse');assert.equal(blocked.error,'cooldown');assert.equal(blocked.retryAt,until);
+- f.advance(until-f.time());assert((await f.service.handle('/request',student(1),'abuse')).ok);
+-});
+diff --git a/academy/license-server/service.mjs b/academy/license-server/service.mjs
+index 0a123ad..93f99ef 100644
+--- a/academy/license-server/service.mjs
++++ b/academy/license-server/service.mjs
+@@ -7,19 +7,11 @@ export function createService({ database = ':memory:', privateKey, sendCode, now
+  db.exec(`PRAGMA journal_mode=WAL;
+  CREATE TABLE IF NOT EXISTS installs (id TEXT PRIMARY KEY, name TEXT, code TEXT, expires INTEGER, resend INTEGER, attempts INTEGER DEFAULT 0, used INTEGER DEFAULT 0, receipt TEXT, validUntil INTEGER DEFAULT 0);
+  CREATE TABLE IF NOT EXISTS limits (id TEXT PRIMARY KEY, count INTEGER, until INTEGER);`);
+- // A shared classroom/proxy IP is a coarse abuse boundary, not a student quota.
+- // Check all buckets before consuming any, so a blocked device cannot drain
+- // the shared code allowance. Callers wrap multi-bucket changes in a transaction.
+- function rate(buckets, duration=3600000) {
+-  const time=now();
+-  const rows=buckets.map(([id,limit]) => ({id,limit,old:db.prepare('SELECT * FROM limits WHERE id=?').get(id)}));
+-  const blocked=rows.filter(({old,limit}) => old && old.until>time && old.count>=limit);
+-  if(blocked.length) return Math.max(...blocked.map(({old})=>old.until));
+-  for(const {id,old} of rows) {
+-   if(!old || old.until<=time) db.prepare('INSERT OR REPLACE INTO limits VALUES (?,1,?)').run(id,time+duration);
+-   else db.prepare('UPDATE limits SET count=count+1 WHERE id=?').run(id);
+-  }
+-  return 0;
++ function rate(id, limit, duration) {
++  const old = db.prepare('SELECT * FROM limits WHERE id=?').get(id);
++  if (!old || old.until <= now()) { db.prepare('INSERT OR REPLACE INTO limits VALUES (?,1,?)').run(id, now()+duration); return true; }
++  if(old.count >= limit) return false;
++  db.prepare('UPDATE limits SET count=count+1 WHERE id=?').run(id); return true;
+  }
+  function transaction(fn) { db.exec('BEGIN IMMEDIATE'); try { const result=fn(); db.exec('COMMIT'); return result; } catch(e) { db.exec('ROLLBACK'); throw e; } }
+  return {
+@@ -28,8 +20,7 @@ export function createService({ database = ':memory:', privateKey, sendCode, now
+    // Hash IPs before persistence; do not trust caller-supplied forwarded headers.
+    const ipKey=hash(ip);
+    db.prepare('DELETE FROM limits WHERE until < ?').run(now());
+-   const ipRetryAt=rate([['ip:'+ipKey,1200]]);
+-   if(ipRetryAt) return {ok:false,error:'cooldown',retryAt:ipRetryAt};
++   if(!rate('ip:'+ipKey,100,3600000)) return {ok:false,error:'cooldown'};
+    const { installationId, name, code } = body;
+    if(typeof installationId!=='string' || !/^[a-f0-9-]{36}$/.test(installationId)) return {ok:false,error:'format'};
+    const id=hash(installationId);
+@@ -39,8 +30,7 @@ export function createService({ database = ':memory:', privateKey, sendCode, now
+     const reservation=transaction(() => {
+      const old=db.prepare('SELECT * FROM installs WHERE id=?').get(id);
+      if(old?.resend>now()) return {ok:false,error:'cooldown',retryAt:old.resend};
+-     const retryAt=rate([['request:'+id,5],['request-ip:'+ipKey,120]]);
+-     if(retryAt) return {ok:false,error:'cooldown',retryAt};
++     if(!rate('request-ip:'+ipKey,10,3600000) || !rate('request:'+id,5,3600000)) return {ok:false,error:'cooldown',retryAt:now()+3600000};
+      const expiresAt=now()+600000,resendAt=now()+60000;
+      db.prepare(`INSERT INTO installs(id,name,code,expires,resend,attempts,used) VALUES(?,?,?,?,?,0,0)
+       ON CONFLICT(id) DO UPDATE SET name=excluded.name,code=excluded.code,expires=excluded.expires,resend=excluded.resend,attempts=0,used=0`).run(id,name.trim(),hash(id+pin),expiresAt,resendAt);
+diff --git a/academy/src/lib/license.ts b/academy/src/lib/license.ts
+index 9fddf45..ad1e3e8 100644
+--- a/academy/src/lib/license.ts
++++ b/academy/src/lib/license.ts
+@@ -61,7 +61,7 @@ export function errorText(e: LicenseError | undefined, extra: { left?: number; d
+   switch (e) {
+     case 'name': return 'Ismingizni kiriting (kamida 2 ta harf).';
+     case 'not_configured': return 'Bu nusxada faollashtirish sozlanmagan. Ilovani Mirae Academy bergan oʻrnatuvchidan oʻrnating.';
+-    case 'cooldown': return 'Soʻrovlar chegarasiga yetildi. Koʻrsatilgan kutish vaqti tugagach, yana urinib koʻring.';
++    case 'cooldown': return 'Yangi kodni bir daqiqadan keyin soʻrash mumkin.';
+     case 'network': return 'Faollashtirish serveriga ulanib boʻlmadi. Internetni tekshirib, qayta urinib koʻring.';
+     case 'telegram': return `Telegram kodni qabul qilmadi${extra.detail ? ` (${extra.detail})` : ''}. Ustozingizga xabar bering.`;
+     case 'no_code': return 'Avval "Kod yuborish" tugmasini bosing.';

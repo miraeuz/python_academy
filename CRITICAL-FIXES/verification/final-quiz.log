@@ -1,0 +1,10 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> mirae-academy@2.55.0 test:quiz
+> python3 scripts/audit-quiz-modes.py && node scripts/test-quiz-engine.mjs
+
+Formats: {'single': 540, 'true_false': 273, 'output': 374, 'multiple': 143, 'order': 41, 'input': 35}
+1406 question keys checked; 146 order permutations executed
+ALL QUIZ FORMAT CHECKS PASSED
+11522 grading, malformed draft, whitespace, exact-match and ordering assertions passed (1436 questions)
+3 terminal blank-line regression assertions passed

@@ -1,0 +1,7 @@
+PASS single grading, reload, layout, retry
+PASS true_false grading, reload, layout, retry
+PASS input grading, reload, layout, retry
+PASS output grading, reload, layout, retry
+PASS multiple grading, reload, layout, retry
+PASS order grading, reload, layout, retry
+279 browser assertions passed

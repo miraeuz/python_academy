@@ -1,0 +1,36 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> mirae-academy@2.55.0 test:activation
+> node scripts/test-license.cjs && node --test license-server/test.mjs
+
+✔ signed activation, expiry, copied receipt and tampering (5.218322ms)
+✔ wrong signing key rejected (0.746125ms)
+✔ bad code format and unconfigured installation fail closed (0.664959ms)
+✔ clock rollback rejected (1.246355ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14.704686
+✔ signed activation and identical retry grant (8.429396ms)
+✔ code cannot activate another installation (0.770371ms)
+✔ five failures lock the code (0.98426ms)
+✔ expires after ten minutes (0.563685ms)
+✔ concurrent requests reserve cooldown before sending (1.980523ms)
+✔ renewal preserves remaining days (1.409697ms)
+✔ delivery failure does not leave a redeemable code (0.698636ms)
+✔ invalid names and malformed codes rejected (0.560116ms)
+✔ replacement code invalidates old code (0.824031ms)
+✔ mobile verifier accepts server signature and rejects edited expiry or installation (12.667772ms)
+✔ mobile verifier rejects another signing key (2.73119ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 178.909041

@@ -1,0 +1,118 @@
+diff --git a/academy/src/components/ExCode.svelte b/academy/src/components/ExCode.svelte
+index fb2ccec..8bd9cef 100644
+--- a/academy/src/components/ExCode.svelte
++++ b/academy/src/components/ExCode.svelte
+@@ -1,8 +1,8 @@
+ <script lang="ts">
+-  import { untrack, tick, onMount, onDestroy } from 'svelte';
++  import { untrack, tick, onDestroy } from 'svelte';
+   import type { CodeEx } from '../lib/course';
+   import { xpFor, langOfFile } from '../lib/course';
+-  import { app, markSolved, addAttempt, markRevealed, setDraft, flushSave, toast } from '../lib/store.svelte';
++  import { app, markSolved, addAttempt, markRevealed, setDraft, toast } from '../lib/store.svelte';
+   import { runCode, checkFunction, checkProgram, py, type PyError, type TestResult } from '../lib/python.svelte';
+   import CodeEditor from './CodeEditor.svelte';
+   import Output from './Output.svelte';
+@@ -36,20 +36,6 @@
+   let revision = 0;
+   $effect(() => { code; untrack(() => revision++); results = null; justSolved = false; });
+   let draftTimer: ReturnType<typeof setTimeout>;
+-  function flushDraft() {
+-    clearTimeout(draftTimer);
+-    setDraft(ex.id, code);
+-    // Persist after copying the editor-local draft, regardless of listener order.
+-    flushSave();
+-  }
+-  onMount(() => {
+-    window.addEventListener('pagehide', flushDraft);
+-    window.addEventListener('beforeunload', flushDraft);
+-    return () => {
+-      window.removeEventListener('pagehide', flushDraft);
+-      window.removeEventListener('beforeunload', flushDraft);
+-    };
+-  });
+   onDestroy(() => { disposed = true; clearTimeout(draftTimer); setDraft(ex.id, code); });
+   $effect(() => {
+     const c = code;
+diff --git a/academy/src/lib/store.svelte.ts b/academy/src/lib/store.svelte.ts
+index 809ac0f..d2eb116 100644
+--- a/academy/src/lib/store.svelte.ts
++++ b/academy/src/lib/store.svelte.ts
+@@ -76,17 +76,14 @@ export const app = $state({ saved: load(), toast: null as null | { text: string;
+ let timer: ReturnType<typeof setTimeout> | null = null;
+ export function save() {
+   if (timer) clearTimeout(timer);
+-  timer = setTimeout(flushSave, 250);
++  timer = setTimeout(() => {
++    try { localStorage.setItem(KEY, JSON.stringify(app.saved)); } catch { toast('Saqlash uchun joy yetarli emas. Sozlamalardan zaxira nusxa oling.', { tone: 'info', ms: 6000 }); }
++  }, 250);
+ }
+ 
+-export function flushSave() {
+-  if (timer) clearTimeout(timer);
+-  timer = null;
+-  try { localStorage.setItem(KEY, JSON.stringify(app.saved)); } catch { toast('Saqlash uchun joy yetarli emas. Sozlamalardan zaxira nusxa oling.', { tone: 'info', ms: 6000 }); }
+-}
+-
+-window.addEventListener('pagehide', flushSave);
+-window.addEventListener('beforeunload', flushSave);
++window.addEventListener('pagehide', () => {
++  try { localStorage.setItem(KEY, JSON.stringify(app.saved)); } catch { /* unavailable storage */ }
++});
+ 
+ const UZ_MONTHS = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+ const UZ_DAYS = ['yakshanba', 'dushanba', 'seshanba', 'chorshanba', 'payshanba', 'juma', 'shanba'];
+diff --git a/academy/tests/critical-ui.cjs b/academy/tests/critical-ui.cjs
+deleted file mode 100644
+index 5f7e441..0000000
+--- a/academy/tests/critical-ui.cjs
++++ /dev/null
+@@ -1,48 +0,0 @@
+-/* npm run build first; requires Playwright/Chromium (same setup as quiz-ui.cjs). */
+-const { chromium } = require('playwright');
+-const assert = require('node:assert/strict');
+-const fs = require('node:fs'), path = require('node:path'), http = require('node:http');
+-const root = path.resolve(__dirname, '..');
+-const course = require('../src/data/course.json');
+-const mime = {'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.wasm':'application/wasm','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.pdf':'application/pdf','.woff':'font/woff','.woff2':'font/woff2'};
+-const server = http.createServer((req,res) => {
+-  const file = path.join(root,'dist',decodeURIComponent(req.url.split('?')[0]) === '/' ? 'index.html' : decodeURIComponent(req.url.split('?')[0]));
+-  if (!file.startsWith(path.join(root,'dist') + path.sep)) { res.writeHead(403).end(); return; }
+-  fs.readFile(file,(err,data) => { res.writeHead(err ? 404 : 200, {'Content-Type':mime[path.extname(file)] || 'application/octet-stream'});res.end(data); });
+-});
+-let assertions = 0;
+-const check = (condition, label) => { assert(condition,label);assertions++; };
+-const url = 'http://127.0.0.1:4201';
+-async function menu(p,name) {
+-  if (await p.locator('.reopen').count()) await p.locator('.reopen').click();
+-  await p.getByRole('button',{name:'Menyu',exact:true}).click();
+-  await p.locator('.main-nav').getByRole('button',{name,exact:true}).click();
+-}
+-(async () => {
+-  await new Promise(resolve => server.listen(4201,'127.0.0.1',resolve));
+-  const browser = await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH ? {executablePath:process.env.CHROMIUM_PATH,args:JSON.parse(process.env.CHROMIUM_ARGS_JSON || '[]')} : {})});
+-  try {
+-    const topic = course.sections.flatMap(s=>s.topics).find(t=>t.ex.some(e=>e.kind==='prog'));
+-    const index = topic.ex.findIndex(e=>e.kind==='prog');
+-    for (const [width,zoom,theme] of [[360,175,'dark'],[1280,100,'light'],[1920,50,'light']]) {
+-      const context = await browser.newContext({viewport:{width,height:900}}), p = await context.newPage();
+-      await p.addInitScript(state=>{if (!localStorage.getItem('mirae-academy:v1')) localStorage.setItem('mirae-academy:v1',JSON.stringify(state));}, {v:1,name:'Madina',theme,zoom,last:{topic:topic.id,tab:'mashq',ex:index}});
+-      await p.goto(url);
+-      for (const delay of [0,100,399]) {
+-        const code = `# reload ${width} ${delay}\nprint("oʻzgaruvchi, gʻoya, toʻplam, maʼlumot")\n`;
+-        await p.locator('.cm-content').first().fill(code);
+-        if (delay) await p.waitForTimeout(delay);
+-        await p.reload();
+-        await p.locator('.cm-content').first().waitFor();
+-        check(await p.evaluate(id=>JSON.parse(localStorage.getItem('mirae-academy:v1')).drafts[id],topic.ex[index].id) === code, `draft survives ${delay}ms reload at ${width}/${zoom}/${theme}`);
+-      }
+-      await p.locator('.cm-content').first().fill('# pagehide only');
+-      await p.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide')));
+-      check(await p.evaluate(id=>JSON.parse(localStorage.getItem('mirae-academy:v1')).drafts[id],topic.ex[index].id)==='# pagehide only','pagehide flush without beforeunload');
+-      await context.close();
+-    }
+-    console.log(`PASS draft flush: ${assertions} assertions`);
+-    // Additional regressions are appended here, one per audited fix.
+-    console.log(`${assertions} critical UI assertions passed`);
+-  } finally { await browser.close();server.close(); }
+-})().catch(error=>{console.error(error);server.close();process.exitCode=1;});

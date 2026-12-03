@@ -1,0 +1,3222 @@
+{
+  "checks": 229,
+  "observations": [
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 50,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 50,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 100,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 100,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 175,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 175,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 50,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 50,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 100,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 100,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 175,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 175,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 50,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 50,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 100,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 100,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 175,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 175,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 50,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 50,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            6,
+            6,
+            6,
+            6.015625,
+            6.015625,
+            6.015625,
+            6.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 100,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 100,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            12,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625,
+            12.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 175,
+      "weight": 400,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 175,
+      "weight": 700,
+      "widths": [
+        {
+          "word": "oʻzgaruvchi",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "gʻoya",
+          "widths": [
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "toʻplam",
+          "widths": [
+            21.015625,
+            21.015625,
+            21,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        },
+        {
+          "word": "maʼlumot",
+          "widths": [
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625,
+            21.015625
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "#font-probe-0",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 10
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-1",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 4
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-2",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            },
+            {
+              "familyName": "Mirae Uzbek Mono",
+              "postScriptName": "MiraeUzbekMono-Bold",
+              "isCustomFont": true,
+              "glyphCount": 1
+            }
+          ]
+        },
+        {
+          "selector": "#font-probe-3",
+          "fonts": [
+            {
+              "familyName": "JetBrains Mono",
+              "postScriptName": "JetBrainsMono-Regular",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        {
+          "selector": "#ui-font-probe",
+          "fonts": [
+            {
+              "familyName": "Onest",
+              "postScriptName": "Onest-Regular",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

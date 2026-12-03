@@ -1,0 +1,32 @@
+[
+  {
+    "suite": "activation",
+    "exit": 0,
+    "seconds": 0.54
+  },
+  {
+    "suite": "quiz",
+    "exit": 0,
+    "seconds": 1.39
+  },
+  {
+    "suite": "practical",
+    "exit": 0,
+    "seconds": 8.54
+  },
+  {
+    "suite": "bank",
+    "exit": 0,
+    "seconds": 0.41
+  },
+  {
+    "suite": "runtime-unit",
+    "exit": 0,
+    "seconds": 1.02
+  },
+  {
+    "suite": "classroom",
+    "exit": 0,
+    "seconds": 0.4
+  }
+]

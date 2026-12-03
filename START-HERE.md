@@ -1,3 +1,10 @@
+# Yangilanish: Python Academy 2.55.0
+
+Mavzu savollari va dizayn yangilandi. Oltita savol formati, javoblarni tiklash va tartiblash topshiriqlari qo‘shildi.
+
+- [2.55.0 yangiliklari va yig‘ish](academy/RELEASE-2.55.0.md)
+- [Tekshiruv hisoboti](academy/TEST_REPORT-2.55.0.md)
+
 # Python Academy — Mirae Academy
 
 This update targets the **desktop application in `academy/`**. The root Flutter project and `desktop/` are retained legacy projects; they are not this redesigned application. No new Android APK or iOS IPA is supplied in this archive.

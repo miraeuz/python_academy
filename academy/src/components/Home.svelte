@@ -75,8 +75,8 @@
 
   <section class="hero">
     <div class="cont">
-      <img class="hero-mascot" src="./mascots/coder.png" alt="Mirae bilan kod yozing" />
       <div class="glow"></div>
+      <div class="hero-copy">
       <p class="eyebrow">{fresh ? 'Birinchi qadam' : 'Davom eting'} · {ntSec.num}-boʻlim · {ntSec.title}</p>
       <h2>{nt.title}</h2>
       <p class="short">{nt.short}</p>
@@ -92,6 +92,8 @@
         </button>
         {#if !fresh}<button class="btn-ghost" onclick={() => openTopic(nt.id, 'dars')}>Darsni takrorlash</button>{/if}
       </div>
+      </div>
+      <img class="hero-mascot" src="./mascots/coder.png" alt="Mirae bilan kod yozing" />
     </div>
 
     <div class="stats">
@@ -126,7 +128,6 @@
     {#each sections as s, i}
       {@const ss = secStats(s.num)}
       {@const band = bandOf(s.num)}
-      {@const ex = app.saved.exams['section-'+s.num]}
       <article class="sec">
         <button class="sec-main" onclick={() => openTopic(s.topics.find((t) => topicProgress(t.id).pct < 1)?.id ?? s.topics[0].id)}>
           <div class="sec-top">
@@ -142,18 +143,14 @@
             <b>{Math.round(ss.pct * 100)}%</b>
           </div>
         </button>
-        {#if s.num === 2 || s.num === 3}
-        <button class="exam" class:passed={ex?.passed} onclick={() => go({ name: 'exams', section: s.num === 3 ? 3 : 2 })}>
-          {#if ex?.passed}🏆 Imtihon topshirildi · {ex.best}%{:else if ex}📝 Imtihon · eng yaxshi {ex.best}%{:else}📝 Boʻlim imtihoni{/if}
-        </button>
-        {/if}
+
       </article>
     {/each}
   </section>
 </div>
 
 <style>
-  .hero-mascot { float: right; width: clamp(7rem, 16vw, 13rem); margin: 0 0 1rem 1rem; filter: drop-shadow(0 18px 18px #654da322); }
+  .hero-mascot { width: clamp(6rem, 9vw, 8rem); margin: 0; filter: drop-shadow(0 18px 18px #654da322); }
 
   .page { display: grid; gap: 1.5rem; padding: 2rem clamp(1rem, 2vw, 2rem) 3rem; width: 100%; max-width: none; margin: 0; }
   .top { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; }
@@ -169,7 +166,7 @@
 
   .hero { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(19rem, 1fr); gap: 1.2rem; }
   .cont {
-    position: relative; overflow: hidden; display: grid; gap: 0.75rem; align-content: start;
+    position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: center; align-content: start;
     padding: 2rem; border-radius: var(--r-l);
     background: linear-gradient(135deg, #1d3aa8 0%, #142a7e 45%, #0c1a52 100%);
     border: 1px solid rgb(120 150 255 / 0.3);
@@ -191,7 +188,8 @@
   .cont .btn-ghost { color: #fff; border-color: rgb(255 255 255 / 0.3); }
   .cont .btn-ghost:hover { background: rgb(255 255 255 / 0.1); }
 
-  .stats { display: grid; gap: 0.8rem; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; }
+  .hero-copy { display: grid; gap: .75rem; min-width: 0; position: relative; }
+  .stats { align-content: start; display: grid; gap: 0.8rem; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto; }
   .stat { display: grid; gap: 0.3rem; align-content: center; padding: 1.1rem 1.2rem; border-radius: var(--r-l); background: var(--surface); border: 1px solid var(--line); }
   .stat small { color: var(--text-3); font-size: 0.82rem; }
   .stat b { font-family: var(--display); font-size: 1.6rem; font-weight: 700; }
@@ -226,7 +224,7 @@
   .sh { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-top: 0.4rem; }
   .sh h3 { margin: 0; font-family: var(--display); font-size: 1.3rem; font-weight: 600; }
   .sh span { color: var(--text-3); font-size: 0.9rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); gap: 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: 1rem; }
   .sec { display: grid; grid-template-rows: 1fr auto; border-radius: var(--r-l); background: var(--surface); border: 1px solid var(--line); overflow: hidden; transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; }
   .sec:hover { transform: translateY(-3px); border-color: var(--line-2); box-shadow: var(--glow); }
   .sec button { border: 0; background: none; text-align: left; }
@@ -250,6 +248,15 @@
   .exam:hover { background: var(--surface-2) !important; color: var(--text); }
   .exam.passed { color: var(--gold); }
 
+  .page > *, .cont > *, .stats > *, .stat.level > div, .panel, .sec-main { min-width: 0; }
+  .stat.level, .ph, .chips, .sec-meta { flex-wrap: wrap; }
+  .acts > button { max-width: 100%; overflow-wrap: anywhere; }
+  @container (max-width: 40rem) {
+    .cont, .stats { grid-template-columns: minmax(0, 1fr); }
+    .hero-mascot { display: none; }
+    .cont { padding: 1.25rem; }
+    .stat.level { grid-column: auto; }
+  }
   @media (max-width: 70em) {
     .hero, .row2 { grid-template-columns: 1fr; }
   }

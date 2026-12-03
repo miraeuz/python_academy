@@ -1,0 +1,246 @@
+diff --git a/academy/src/components/Output.svelte b/academy/src/components/Output.svelte
+index 2c580df..1a3b710 100644
+--- a/academy/src/components/Output.svelte
++++ b/academy/src/components/Output.svelte
+@@ -1,5 +1,5 @@
+ <script lang="ts">
+-  import { explainError, py, retryPython, type PyError } from '../lib/python.svelte';
++  import { explainError, type PyError } from '../lib/python.svelte';
+ 
+   let { stdout = '', error = null, ms = null, label = 'Natija', live = true, empty = 'Kod hech narsa chiqarmadi' }: {
+     stdout?: string; error?: PyError | null; ms?: number | null; label?: string; live?: boolean; empty?: string;
+@@ -18,12 +18,6 @@
+       <b>{error.type}{error.line ? ` · ${error.line}-qator` : ''}</b>
+       <code>{error.msg}</code>
+       {#if why}<p>💡 {why}</p>{/if}
+-      {#if error.type === 'RuntimeStartup'}
+-        <p role="status">{py.status === 'ready' ? 'Python tayyor. Kodingizni qayta ishga tushiring.' : py.status === 'loading' ? 'Python qayta yuklanmoqda…' : py.message}</p>
+-        {#if py.status !== 'ready'}
+-          <button class="btn-ghost retry" disabled={py.status === 'loading'} onclick={() => retryPython().catch(() => {})}>Pythonni qayta yuklash</button>
+-        {/if}
+-      {/if}
+     </div>
+   {/if}
+ </div>
+@@ -39,7 +33,6 @@
+   pre { margin: 0; padding: 0.75rem 0.9rem; font: 0.92rem/1.55 var(--mono); white-space: pre-wrap; word-break: break-word; max-height: 22rem; overflow: auto; }
+   .empty { margin: 0; padding: 0.75rem 0.9rem; font-size: 0.85rem; color: var(--code-muted); font-style: italic; }
+   .error { margin: 0.6rem 0.8rem 0.8rem; padding: 0.7rem 0.85rem; border-radius: 0.6rem; background: rgb(255 122 138 / 0.1); border: 1px solid rgb(255 122 138 / 0.3); display: grid; gap: 0.3rem; }
+-  .retry { justify-self: start; max-width: 100%; min-height: 24px; white-space: normal; color: #dfe6ff; border: 1px solid #a9b4dd; }
+   .error b { color: #ff9aa6; font-size: 0.88rem; }
+   .error code { font-size: 0.86rem; color: #ffd0d6; white-space: pre-wrap; }
+   .error p { margin: 0.15rem 0 0; color: #c9d1f0; font-size: 0.86rem; line-height: 1.45; }
+diff --git a/academy/src/lib/python.svelte.ts b/academy/src/lib/python.svelte.ts
+index 063f0de..b0935e7 100644
+--- a/academy/src/lib/python.svelte.ts
++++ b/academy/src/lib/python.svelte.ts
+@@ -12,71 +12,41 @@ let seq = 0;
+ const pending = new Map<number, { resolve: (v: any) => void }>();
+ let readyPromise: Promise<void> | null = null;
+ 
+-export const STARTUP_TIMEOUT_MS = 30_000;
+-const STARTUP_TIMEOUT_TEXT = 'Python 30 soniyada yuklanmadi. Kodingiz muharrirda qoladi. Qayta urinib koʻring; muammo davom etsa, ilovani qayta oching.';
+-
+ function spawn(): Promise<void> {
+   py.status = 'loading';
+-  py.message = '';
+-  py.version = '';
++  worker = new Worker(new URL('./py-worker.js', document.baseURI), { type: 'module' });
+   readyPromise = new Promise((resolve, reject) => {
+-    let current: Worker;
+-    let startupTimer: ReturnType<typeof setTimeout> | undefined;
+-    function fail(message: string) {
+-      if (worker !== current) return;
+-      clearTimeout(startupTimer);
+-      current.onmessage = null;
+-      current.onerror = null;
+-      current.terminate();
+-      worker = null;
+-      py.status = 'error';
+-      py.message = message;
+-      for (const p of pending.values()) p.resolve({ stdout: '', results: [], error: { type: 'RuntimeStartup', msg: message, line: null } });
+-      pending.clear();
+-      reject(new Error(message));
+-    }
+-    try {
+-      current = new Worker(new URL('./py-worker.js', document.baseURI), { type: 'module' });
+-      worker = current;
+-    } catch {
+-      py.status = 'error';
+-      py.message = 'Python ishga tushmadi. Qayta urinib koʻring yoki ilovani qayta oching.';
+-      reject(new Error(py.message));
+-      return;
+-    }
+-    startupTimer = setTimeout(() => fail(STARTUP_TIMEOUT_TEXT), STARTUP_TIMEOUT_MS);
+-    current.onmessage = (ev) => {
+-      if (worker !== current) return;
++    worker!.onmessage = (ev) => {
+       const m = ev.data;
+       if (m.type === 'ready') {
+-        clearTimeout(startupTimer);
+         py.status = 'ready';
+         py.version = m.version;
+         resolve();
+       } else if (m.type === 'fatal') {
+-        fail('Python fayllarini yuklab boʻlmadi. Qayta urinib koʻring; muammo davom etsa, ilovani qayta oʻrnating.');
++        py.status = 'error';
++        py.message = m.message;
++        reject(new Error(m.message));
+       } else if (m.type === 'result') {
+         pending.get(m.id)?.resolve(m.data);
+         pending.delete(m.id);
+       }
+     };
+-    current.onerror = () => fail('Python bilan aloqa uzildi. Kodingiz muharrirda qoladi. Pythonni qayta yuklang.');
++    worker!.onerror = (e) => {
++      py.status = 'error';
++      py.message = e.message || 'Python yuklanmadi';
++      for (const p of pending.values()) p.resolve({ stdout: '', results: [], error: { type: 'RuntimeError', msg: py.message, line: null } });
++      pending.clear();
++      reject(new Error(py.message));
++    };
+   });
+   return readyPromise;
+ }
+ 
+ export function warmUp(): Promise<void> {
+-  if (py.status === 'error') return Promise.reject(new Error(py.message));
+   if (!worker) return spawn();
+   return readyPromise!;
+ }
+ 
+-/** Only an explicit retry leaves the error state; double clicks share one startup. */
+-export function retryPython(): Promise<void> {
+-  if (worker) return readyPromise!;
+-  return spawn();
+-}
+-
+ function restart() {
+   worker?.terminate();
+   worker = null;
+@@ -87,7 +57,8 @@ function restart() {
+ 
+ async function call<T>(op: string, payload: Record<string, unknown>, timeoutMs: number): Promise<T & { ms: number; timedOut?: boolean }> {
+   try { await warmUp(); } catch (error) {
+-    return { stdout: '', results: [], ms: 0, error: { type: 'RuntimeStartup', msg: error instanceof Error ? error.message : String(error), line: null } } as any;
++    worker?.terminate(); worker = null; readyPromise = null;
++    return { stdout: '', results: [], ms: 0, error: { type: 'RuntimeError', msg: String(error), line: null } } as any;
+   }
+   const id = ++seq;
+   const t0 = performance.now();
+diff --git a/academy/tests/runtime-startup.mjs b/academy/tests/runtime-startup.mjs
+deleted file mode 100644
+index ce0fd86..0000000
+--- a/academy/tests/runtime-startup.mjs
++++ /dev/null
+@@ -1,58 +0,0 @@
+-// Compile the real rune module, then drive its Worker boundary with deterministic timers.
+-import {test} from 'node:test';
+-import assert from 'node:assert/strict';
+-import {readFile,writeFile,unlink} from 'node:fs/promises';
+-import ts from 'typescript';
+-import {compileModule} from 'svelte/compiler';
+-const source = await readFile(new URL('../src/lib/python.svelte.ts',import.meta.url),'utf8');
+-const js = ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ESNext,module:ts.ModuleKind.ESNext}}).outputText;
+-const generated = new URL('./.runtime-under-test.mjs',import.meta.url);
+-await writeFile(generated,compileModule(js,{filename:'python.svelte.js',generate:'client'}).js.code);
+-let serial=0;
+-async function fixture(t) {
+-  const old={Worker:globalThis.Worker,document:globalThis.document};
+-  const workers=[];
+-  class FakeWorker {
+-    constructor(){workers.push(this);}
+-    terminate(){this.terminated=true;}
+-    emit(data){this.onmessage?.({data});}
+-    postMessage(data){this.last=data;}
+-  }
+-  globalThis.Worker=FakeWorker;globalThis.document={baseURI:'https://example.invalid/'};
+-  t.mock.timers.enable({apis:['setTimeout']});
+-  t.after(()=>{globalThis.Worker=old.Worker;globalThis.document=old.document;t.mock.timers.reset();});
+-  return {py:await import(generated.href+'?test='+serial++),workers};
+-}
+-try {
+-await test('startup times out at 30 seconds and resolves the waiting run',async t=>{
+-  const {py,workers}=await fixture(t);const running=py.runCode('print(1)');
+-  t.mock.timers.tick(29999);assert.equal(py.py.status,'loading');
+-  t.mock.timers.tick(1);const result=await running;
+-  assert.equal(result.error.type,'RuntimeStartup');assert.match(result.error.msg,/30 soniyada/);assert.equal(py.py.status,'error');assert.equal(workers[0].terminated,true);
+-});
+-await test('retry is idempotent, ignores a late old worker, and runs code',async t=>{
+-  const {py,workers}=await fixture(t);const initial=py.warmUp();const late=workers[0].onmessage;
+-  const rejected=assert.rejects(initial);t.mock.timers.tick(30000);await rejected;
+-  const one=py.retryPython(),two=py.retryPython();assert.equal(one,two);assert.equal(workers.length,2);
+-  late({data:{type:'ready',version:'stale'}});assert.equal(py.py.status,'loading');
+-  workers[1].emit({type:'ready',version:'current'});await one;
+-  t.mock.timers.tick(30000);assert.equal(py.py.status,'ready');
+-  const running=py.runCode('print(1)');await Promise.resolve();
+-  workers[1].emit({type:'result',id:workers[1].last.id,data:{stdout:'1\n',error:null}});
+-  assert.equal((await running).stdout,'1\n');
+-});
+-await test('fatal startup is recoverable without an automatic retry loop',async t=>{
+-  const {py,workers}=await fixture(t);const first=py.warmUp(),rejected=assert.rejects(first);
+-  workers[0].emit({type:'fatal',message:'load failed'});await rejected;
+-  await assert.rejects(py.warmUp());assert.equal(workers.length,1);
+-  const retry=py.retryPython();workers[1].emit({type:'ready',version:'ok'});await retry;
+-  assert.equal(py.py.status,'ready');
+-});
+-await test('ready worker crash ends a waiting run and permits retry',async t=>{
+-  const {py,workers}=await fixture(t);const first=py.warmUp();workers[0].emit({type:'ready',version:'ok'});await first;
+-  const running=py.runCode('print(1)');await Promise.resolve();workers[0].onerror({message:'crash'});
+-  assert.equal((await running).error.type,'RuntimeStartup');
+-  const retry=py.retryPython();workers[1].emit({type:'ready',version:'ok'});await retry;
+-  assert.equal(py.py.status,'ready');
+-});
+-} finally {await unlink(generated);}
+diff --git a/academy/tests/runtime-ui.cjs b/academy/tests/runtime-ui.cjs
+deleted file mode 100644
+index 9039235..0000000
+--- a/academy/tests/runtime-ui.cjs
++++ /dev/null
+@@ -1,46 +0,0 @@
+-/* npm run build first; requires Playwright/Chromium (same setup as quiz-ui.cjs). */
+-const { chromium } = require('playwright');
+-const assert = require('node:assert/strict');
+-const fs = require('node:fs'), path = require('node:path'), http = require('node:http');
+-const root = path.resolve(__dirname, '..');
+-const course = require('../src/data/course.json');
+-const mime = {'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.wasm':'application/wasm','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.pdf':'application/pdf','.woff':'font/woff','.woff2':'font/woff2'};
+-const server = http.createServer((req,res) => {
+-  const file = path.join(root,'dist',decodeURIComponent(req.url.split('?')[0]) === '/' ? 'index.html' : decodeURIComponent(req.url.split('?')[0]));
+-  if (!file.startsWith(path.join(root,'dist') + path.sep)) { res.writeHead(403).end(); return; }
+-  fs.readFile(file,(err,data) => { res.writeHead(err ? 404 : 200, {'Content-Type':mime[path.extname(file)] || 'application/octet-stream'});res.end(data); });
+-});
+-let assertions = 0;
+-const check = (condition, label) => { assert(condition,label);assertions++; };
+-const url = 'http://127.0.0.1:4201';
+-async function menu(p,name) {
+-  if (await p.locator('.reopen').count()) await p.locator('.reopen').click();
+-  await p.getByRole('button',{name:'Menyu',exact:true}).click();
+-  await p.locator('.main-nav').getByRole('button',{name,exact:true}).click();
+-}
+-(async () => {
+-  await new Promise(resolve => server.listen(4201,'127.0.0.1',resolve));
+-  const browser = await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH ? {executablePath:process.env.CHROMIUM_PATH,args:JSON.parse(process.env.CHROMIUM_ARGS_JSON || '[]')} : {})});
+-  try {
+-    const context = await browser.newContext({viewport:{width:390,height:844}}), p = await context.newPage();
+-    await p.addInitScript(()=>localStorage.setItem('mirae-academy:v1',JSON.stringify({v:1,name:'Madina',theme:'dark',zoom:175})));
+-    await p.route('**/py-worker.js',()=>{});
+-    await p.clock.install();
+-    await p.goto(url);await menu(p,'Kod maydoni');
+-    await p.locator('.cm-content').fill('print(1)');
+-    await p.locator('.ed-head button').click();
+-    await p.clock.runFor(30001);
+-    await p.getByRole('button',{name:'Pythonni qayta yuklash',exact:true}).waitFor();
+-    check(await p.locator('.ed-head button').isEnabled(),'startup timeout releases Run');
+-    check((await p.locator('.out').first().innerText()).includes('30 soniyada'),'clear Uzbek startup deadline');
+-    check((await p.locator('.cm-content').innerText()).includes('print(1)'),'failed startup preserves editor');
+-    await p.unrouteAll({behavior:'ignoreErrors'});
+-    await p.getByRole('button',{name:'Pythonni qayta yuklash',exact:true}).click();
+-    await p.getByText('Python tayyor. Kodingizni qayta ishga tushiring.',{exact:true}).waitFor({timeout:45000});
+-    await p.locator('.ed-head button').click();
+-    await p.waitForFunction(()=>document.querySelector('.out pre')?.textContent==='1\n',{},{timeout:15000});
+-    check(await p.locator('.out pre').innerText()==='1\n','real Python runs after retry');
+-    await context.close();
+-    console.log(`${assertions} runtime UI assertions passed`);
+-  } finally { await browser.close();server.close(); }
+-})().catch(error=>{console.error(error);server.close();process.exitCode=1;});

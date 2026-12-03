@@ -13,7 +13,6 @@
   import Home from './components/Home.svelte';
   import Topic from './components/Topic.svelte';
   import Playground from './components/Playground.svelte';
-  import Exams from './components/Exams.svelte';
   import Settings from './components/Settings.svelte';
   import SearchPalette from './components/SearchPalette.svelte';
   import Toast from './components/Toast.svelte';
@@ -26,6 +25,7 @@
   let search = $state(false);
 
   onMount(() => {
+    if (matchMedia('(max-width: 48rem)').matches) app.saved.sideCollapsed = true;
     boot();
     const media = matchMedia('(prefers-color-scheme: dark)');
     const updateTheme = () => { if (app.saved.theme === 'system') setTheme('system'); };
@@ -96,8 +96,6 @@
         <Topic id={nav.route.id} tab={nav.route.tab} ex={nav.route.ex} />
       {:else if nav.route.name === 'playground'}
         <Playground />
-      {:else if nav.route.name === 'exams'}
-        <Exams section={nav.route.section ?? 2} />
       {:else if nav.route.name === 'settings'}
         <Settings />
       {/if}
@@ -112,8 +110,10 @@
   @keyframes breathe { 50% { opacity: 0.6; transform: scale(0.97); } }
   .shell { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); height: 100vh; }
   .shell.collapsed { grid-template-columns: minmax(0, 1fr); }
+  .shell.collapsed main {padding-top:3.5rem;box-sizing:border-box}
+  @media(max-width:48rem){.shell:not(.collapsed){grid-template-columns:minmax(0,1fr)}.shell:not(.collapsed) main{display:none}}
   .reopen {
-    position: fixed; z-index: 20; top: 0.9rem; left: 0.9rem; width: 2.5rem; height: 2.5rem; display: grid; place-items: center;
+    position: fixed; z-index: 20; top: 0.9rem; left: 0.9rem; width: max(24px, 2.5rem); height: max(24px, 2.5rem); display: grid; place-items: center;
     border-radius: 0.75rem; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 88%, transparent);
     backdrop-filter: blur(8px); color: var(--text-2); box-shadow: 0 0.5rem 1.4rem rgb(0 0 0 / 0.2);
   }

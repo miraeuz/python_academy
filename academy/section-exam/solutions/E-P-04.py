@@ -1,5 +1,0 @@
-a = input()
-b = input()
-print(a)
-# print("Ertaga tekshiraman")
-print(b)

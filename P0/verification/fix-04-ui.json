@@ -1,0 +1,90 @@
+{
+  "checks": 25,
+  "observations": [
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 50,
+      "hintContrast": 8.649873991473184,
+      "gutterContrast": 8.649873991473184
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 100,
+      "hintContrast": 8.649873991473184,
+      "gutterContrast": 8.649873991473184
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 175,
+      "hintContrast": 8.649873991473184,
+      "gutterContrast": 8.649873991473184
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 50,
+      "hintContrast": 8.649873991473184,
+      "gutterContrast": 8.649873991473184
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 100,
+      "hintContrast": 8.649873991473184,
+      "gutterContrast": 8.649873991473184
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 175,
+      "hintContrast": 8.649873991473184,
+      "gutterContrast": 8.649873991473184
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 50,
+      "hintContrast": 9.064169248375293,
+      "gutterContrast": 9.064169248375293
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 100,
+      "hintContrast": 9.064169248375293,
+      "gutterContrast": 9.064169248375293
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 175,
+      "hintContrast": 9.064169248375293,
+      "gutterContrast": 9.064169248375293
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 50,
+      "hintContrast": 9.064169248375293,
+      "gutterContrast": 9.064169248375293
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 100,
+      "hintContrast": 9.064169248375293,
+      "gutterContrast": 9.064169248375293
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 175,
+      "hintContrast": 9.064169248375293,
+      "gutterContrast": 9.064169248375293
+    }
+  ],
+  "errors": []
+}

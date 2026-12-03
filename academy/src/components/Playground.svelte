@@ -61,7 +61,7 @@
       </div>
       <CodeEditor bind:value={code} minLines={20} maxHeight="calc(100vh - 17rem)" errorLine={res?.error?.line ?? null} onRun={run} />
     </div>
-    <div class="side">
+    <div class="playground-output">
       <div class="box">
         <div class="bh">Kirish (input)</div>
         <textarea bind:value={stdin} rows="5" spellcheck="false" placeholder="Har bir input() uchun alohida qator"></textarea>
@@ -89,17 +89,20 @@
   .snip:hover { border-color: var(--lapis); color: var(--text); }
   .grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(18rem, 1fr); gap: 1.1rem; align-items: start; }
   .ed { border-radius: var(--r-l); overflow: hidden; border: 1px solid var(--code-line); background: var(--code-bg); }
-  .ed-head { display: flex; align-items: center; padding: 0.45rem 0.5rem 0.45rem 1rem; border-bottom: 1px solid var(--code-line); }
+  .ed-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: 0.45rem 0.5rem 0.45rem 1rem; border-bottom: 1px solid var(--code-line); }
   .file { font: 0.8rem var(--mono); color: #8fa0d8; }
   .sp { flex: 1; }
-  .side { display: grid; gap: 1rem; }
+  .playground-output { display: grid; gap: 1rem; }
   .box { border-radius: var(--r-l); overflow: hidden; border: 1px solid var(--code-line); background: var(--code-bg); }
-  .bh { padding: 0.5rem 0.9rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7381b4; border-bottom: 1px solid var(--code-line); }
+  .bh { padding: 0.5rem 0.9rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--code-muted); border-bottom: 1px solid var(--code-line); }
   textarea { display: block; width: 100%; border: 0; resize: vertical; padding: 0.7rem 0.9rem; background: transparent; color: #f7bd46; font: 0.9rem/1.55 var(--mono); }
   textarea:focus { outline: none; }
-  .ph { display: grid; place-items: center; gap: 0.5rem; padding: 3rem 1rem; text-align: center; color: #4a5a92; }
+  .ph { display: grid; place-items: center; gap: 0.5rem; padding: 3rem 1rem; text-align: center; color: var(--code-muted); }
   .ph span { font-size: 2rem; }
   .ph p { margin: 0; line-height: 1.8; font-size: 0.9rem; }
-  .ph kbd { background: #0f1a42; border-color: #22346f; color: #7381b4; }
-  @media (max-width: 70em) { .grid { grid-template-columns: 1fr; } }
+  .ph kbd { background: #0f1a42; border-color: #22346f; color: var(--code-muted); }
+  @media (max-width: 70em) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  .page, .page > *, .grid > *, .ed-head > * { min-width: 0; }
+  .ed-head > *, .snip { max-width: 100%; overflow-wrap: anywhere; }
+  @container (max-width: 50rem) { .grid { grid-template-columns: minmax(0, 1fr); } }
 </style>

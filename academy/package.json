@@ -1,7 +1,7 @@
 {
   "name": "mirae-academy",
   "productName": "Mirae Academy",
-  "version": "2.52.0",
+  "version": "2.55.0",
   "description": "Mirae Academy — Python dasturlashni oʻzbek tilida oʻrganish",
   "author": "Mirae Academy",
   "license": "MIT",
@@ -9,14 +9,15 @@
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {
-    "content": "python3 content/build.py && python3 content/practical.py && python3 scripts/test-practical.py && python3 scripts/audit-bank.py && python3 content/book_lessons.py",
+    "content": "python3 content/build.py && python3 content/practical.py && python3 scripts/test-practical.py && python3 scripts/audit-bank.py && python3 scripts/audit-quiz-modes.py && node scripts/test-quiz-engine.mjs && python3 content/book_lessons.py",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview --port 4180",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "dist": "node scripts/copy-pyodide.cjs && vite build && electron-builder --publish never",
     "predev": "node scripts/copy-pyodide.cjs",
-    "prebuild": "node scripts/copy-pyodide.cjs"
+    "prebuild": "node scripts/copy-pyodide.cjs",
+    "test:quiz": "python3 scripts/audit-quiz-modes.py && node scripts/test-quiz-engine.mjs"
   },
   "devDependencies": {
     "@codemirror/commands": "^6.11.1",

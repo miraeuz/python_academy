@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { untrack, tick, onDestroy } from 'svelte';
+  import { untrack, tick, onMount, onDestroy } from 'svelte';
   import type { CodeEx } from '../lib/course';
   import { xpFor, langOfFile } from '../lib/course';
-  import { app, markSolved, addAttempt, markRevealed, setDraft, toast } from '../lib/store.svelte';
+  import { app, markSolved, addAttempt, markRevealed, setDraft, flushSave, toast } from '../lib/store.svelte';
   import { runCode, checkFunction, checkProgram, py, type PyError, type TestResult } from '../lib/python.svelte';
   import CodeEditor from './CodeEditor.svelte';
   import Output from './Output.svelte';
@@ -36,6 +36,20 @@
   let revision = 0;
   $effect(() => { code; untrack(() => revision++); results = null; justSolved = false; });
   let draftTimer: ReturnType<typeof setTimeout>;
+  function flushDraft() {
+    clearTimeout(draftTimer);
+    setDraft(ex.id, code);
+    // Persist after copying the editor-local draft, regardless of listener order.
+    flushSave();
+  }
+  onMount(() => {
+    window.addEventListener('pagehide', flushDraft);
+    window.addEventListener('beforeunload', flushDraft);
+    return () => {
+      window.removeEventListener('pagehide', flushDraft);
+      window.removeEventListener('beforeunload', flushDraft);
+    };
+  });
   onDestroy(() => { disposed = true; clearTimeout(draftTimer); setDraft(ex.id, code); });
   $effect(() => {
     const c = code;
@@ -241,7 +255,7 @@
 <style>
   .sample + .sample { border-top: 1px solid var(--line); }
   .sample summary { cursor: pointer; padding: .7rem 1rem; font-size: .85rem; font-weight: 600; }
-  .sample summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .sample summary:focus-visible { outline: 2px solid var(--lapis); outline-offset: -2px; }
   .prompt :global(p) { margin: .6rem 0; }
 
   .wrap { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 1.4rem; align-items: start; }
@@ -286,7 +300,7 @@
   .fname:hover { color: var(--text); }
   .done { font-size: 0.75rem; padding: 0.15rem 0.5rem; border-radius: 1rem; background: rgb(57 220 200 / 0.15); color: #39dcc8; font-weight: 600; }
   .sp { flex: 1; }
-  .ic { width: 2rem; height: 2rem; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1.05rem; }
+  .ic { width: max(24px, 2rem); height: max(24px, 2rem); flex: none; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1.05rem; }
   .ic:hover { background: rgb(255 255 255 / 0.06); color: #edf1ff; }
   .stdin { display: flex; align-items: flex-start; gap: 0.7rem; padding: 0.6rem 1rem; border-top: 1px solid var(--code-line); font-size: 0.8rem; color: #7381b4; }
   .stdin span { padding-top: 0.35rem; }

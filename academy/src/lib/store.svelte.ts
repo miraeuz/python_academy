@@ -76,14 +76,17 @@ export const app = $state({ saved: load(), toast: null as null | { text: string;
 let timer: ReturnType<typeof setTimeout> | null = null;
 export function save() {
   if (timer) clearTimeout(timer);
-  timer = setTimeout(() => {
-    try { localStorage.setItem(KEY, JSON.stringify(app.saved)); } catch { toast('Saqlash uchun joy yetarli emas. Sozlamalardan zaxira nusxa oling.', { tone: 'info', ms: 6000 }); }
-  }, 250);
+  timer = setTimeout(flushSave, 250);
 }
 
-window.addEventListener('pagehide', () => {
-  try { localStorage.setItem(KEY, JSON.stringify(app.saved)); } catch { /* unavailable storage */ }
-});
+export function flushSave() {
+  if (timer) clearTimeout(timer);
+  timer = null;
+  try { localStorage.setItem(KEY, JSON.stringify(app.saved)); } catch { toast('Saqlash uchun joy yetarli emas. Sozlamalardan zaxira nusxa oling.', { tone: 'info', ms: 6000 }); }
+}
+
+window.addEventListener('pagehide', flushSave);
+window.addEventListener('beforeunload', flushSave);
 
 const UZ_MONTHS = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
 const UZ_DAYS = ['yakshanba', 'dushanba', 'seshanba', 'chorshanba', 'payshanba', 'juma', 'shanba'];

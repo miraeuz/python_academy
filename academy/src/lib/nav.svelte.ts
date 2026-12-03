@@ -11,29 +11,18 @@ export type Route =
   | { name: 'library' }
   | { name: 'topic'; id: string; tab: 'dars' | 'mashq'; ex: number }
   | { name: 'playground' }
-  | { name: 'exams'; section?: 2 | 3 }
   | { name: 'settings' };
 
-const routeKey = 'academy:exam-route';
-function restoreRoute(): Route {
-  const value = sessionStorage.getItem(routeKey);
-  return value === '2' || value === '3' ? { name: 'exams', section: value === '3' ? 3 : 2 } : { name: 'home' };
-}
-function remember(r: Route) {
-  if (r.name === 'exams') sessionStorage.setItem(routeKey, String(r.section ?? 2));
-  else sessionStorage.removeItem(routeKey);
-}
-
-export const nav = $state({ route: restoreRoute(), history: [] as Route[], examActive: false });
+const resume: Route = app.saved.last ? { name: 'topic', id: app.saved.last.topic, tab: app.saved.last.tab, ex: app.saved.last.ex } : { name: 'home' };
+export const nav = $state({ route: resume as Route, history: [] as Route[], examActive: false });
 
 export function go(r: Route) {
   if (nav.examActive && !confirm('Imtihondan chiqasizmi? Javoblaringiz saqlanadi.')) return;
   nav.examActive = false;
-  if (r.name === 'exams' && !r.section) r = { name: 'exams', section: localStorage.getItem('academy:last-exam-section') === '3' ? 3 : 2 };
   nav.history.push(nav.route);
   if (nav.history.length > 40) nav.history.shift();
-  remember(r);
   nav.route = r;
+  if (matchMedia('(max-width: 48rem)').matches) app.saved.sideCollapsed = true;
   if (r.name === 'topic') {
     app.saved.last = { topic: r.id, tab: r.tab, ex: r.ex };
     save();
@@ -49,5 +38,5 @@ export function back() {
   if (nav.examActive && !confirm('Imtihondan chiqasizmi? Javoblaringiz saqlanadi.')) return;
   nav.examActive = false;
   const r = nav.history.pop();
-  if (r) { remember(r); nav.route = r; }
+  if (r) nav.route = r;
 }

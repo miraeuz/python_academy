@@ -61,7 +61,7 @@ export function errorText(e: LicenseError | undefined, extra: { left?: number; d
   switch (e) {
     case 'name': return 'Ismingizni kiriting (kamida 2 ta harf).';
     case 'not_configured': return 'Bu nusxada faollashtirish sozlanmagan. Ilovani Mirae Academy bergan oʻrnatuvchidan oʻrnating.';
-    case 'cooldown': return 'Yangi kodni bir daqiqadan keyin soʻrash mumkin.';
+    case 'cooldown': return 'Soʻrovlar chegarasiga yetildi. Koʻrsatilgan kutish vaqti tugagach, yana urinib koʻring.';
     case 'network': return 'Faollashtirish serveriga ulanib boʻlmadi. Internetni tekshirib, qayta urinib koʻring.';
     case 'telegram': return `Telegram kodni qabul qilmadi${extra.detail ? ` (${extra.detail})` : ''}. Ustozingizga xabar bering.`;
     case 'no_code': return 'Avval "Kod yuborish" tugmasini bosing.';

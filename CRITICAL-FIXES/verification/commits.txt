@@ -1,0 +1,7 @@
+cf48f03 Baseline: audited 2.55.0 with nine P0 fixes
+ecd9ed5 Fix 1: flush editor drafts synchronously before reload
+4ceaea8 Fix 2: bound Python startup and offer an explicit retry
+fe1f05a Fix 3: permit classroom activation behind a shared IP
+b9968c4 Fix 4: align privacy and installer notices with signed activation
+16f7e97 Fix 5: escape user text in both Django HTML examples
+061b2c6 Fix 6: contain search focus and reflow accessible layouts

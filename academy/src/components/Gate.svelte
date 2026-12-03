@@ -123,7 +123,7 @@
     <div class="hero-in">
       <div class="brand"><BrandMark size="3rem" glow /><span>Mirae <b>Academy</b></span></div>
       <h2>Python'ni <em>amalda</em> oʻrganing</h2>
-      <p>Har bir mavzu — qisqa dars, jonli kod va 20 ta mashq. Kod shu yerning oʻzida, internetsiz ishlaydi.</p>
+      <p>Qisqa darslar, jonli kod va amaliy mashqlar. Kod shu yerning oʻzida, internetsiz ishlaydi.</p>
       <div class="term">
         <div class="term-bar"><i></i><i></i><i></i><span>dars.py</span></div>
         <pre>{#each demo as [k, t]}{#if k === 'nl'}{'\n'}{:else}<span class={k}>{t}</span>{/if}{/each}</pre>

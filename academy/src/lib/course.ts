@@ -13,7 +13,13 @@ export type Block =
   | { t: 'code'; code: string; stdin: string; norun: boolean; lang: string; files: PyFile[]; out?: string; err?: { type: string; msg: string; line: number | null } | null };
 
 interface ExBase { id: string; lv: number; collection?: string; prerequisites?: string[]; focus?: string }
-export interface QuizEx extends ExBase { kind: 'quiz'; q: string; code: string | null; options: string[]; answer: number; mono: boolean; why: string | null }
+export type QuizMode = 'single' | 'true_false' | 'input' | 'output' | 'multiple' | 'order';
+export interface QuizEx extends ExBase {
+  kind: 'quiz'; q: string; code: string | null; options: string[]; answer: number; mono: boolean; why: string | null;
+  mode?: QuizMode; prompt?: string; statement?: string; truth?: boolean; accepted?: string[];
+  answers?: number[]; items?: string[]; validOrders?: number[][]; targetOutput?: string; studyOrder?: number;
+  pairs?: { title: string; code: string | null; value: string; sourceId: string; correct: boolean; correctValue: string }[];
+}
 export interface FuncEx extends ExBase { kind: 'func'; title: string; prompt: string; starter: string; tests: { call: string; expect?: string; raises?: string }[]; solution: string; hint: string | null; name: string; files: PyFile[] }
 export interface ProgEx extends ExBase { kind: 'prog'; title: string; prompt: string; starter: string; tests: { stdin: string; expect: string }[]; solution: string; hint: string | null; files: PyFile[] }
 export interface LinkEx extends ExBase { kind: 'link'; site: string; siteName: string; title: string; url: string; note: string | null }
@@ -25,11 +31,20 @@ export interface Section { num: number; title: string; short: string; emoji: str
 
 export const course = raw as unknown as { sections: Section[]; totals: Record<string, number> };
 export const sections = course.sections;
+// Keep the original 20 lesson exercises + practical tasks at their old indices.
+// Added format questions go at the end; Topic presents their studyOrder separately.
+// This preserves saved.last.ex as well as all ID-based progress from older releases.
+const formatAdditions = new Map<string, Exercise[]>();
+for (const topic of sections.flatMap(s => s.topics)) {
+  formatAdditions.set(topic.id, topic.ex.filter(e => e.collection === 'quiz-formats-v1'));
+  topic.ex = topic.ex.filter(e => e.collection !== 'quiz-formats-v1');
+}
 // Stable new IDs preserve all original progress and avoid double XP on review.
 for (const task of practical) {
  const topic = sections.flatMap(s => s.topics).find(t => t.id === task.topic);
  if (topic && !topic.ex.some(e => e.id === task.id)) topic.ex.push(task as unknown as Exercise);
 }
+for (const topic of sections.flatMap(s => s.topics)) topic.ex.push(...(formatAdditions.get(topic.id) ?? []));
 course.totals.ex += practical.length;
 for (const task of practical) course.totals[task.kind] = (course.totals[task.kind] || 0) + 1;
 export const allTopics: Topic[] = sections.flatMap((s) => s.topics);

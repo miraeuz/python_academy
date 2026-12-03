@@ -1,0 +1,25 @@
+PASS focus/reflow 360px/50%/light
+PASS focus/reflow 360px/100%/light
+PASS focus/reflow 360px/175%/light
+PASS focus/reflow 768px/50%/light
+PASS focus/reflow 768px/100%/light
+PASS focus/reflow 768px/175%/light
+PASS focus/reflow 1280px/50%/light
+PASS focus/reflow 1280px/100%/light
+PASS focus/reflow 1280px/175%/light
+PASS focus/reflow 1920px/50%/light
+PASS focus/reflow 1920px/100%/light
+PASS focus/reflow 1920px/175%/light
+PASS focus/reflow 360px/50%/dark
+PASS focus/reflow 360px/100%/dark
+PASS focus/reflow 360px/175%/dark
+PASS focus/reflow 768px/50%/dark
+PASS focus/reflow 768px/100%/dark
+PASS focus/reflow 768px/175%/dark
+PASS focus/reflow 1280px/50%/dark
+PASS focus/reflow 1280px/100%/dark
+PASS focus/reflow 1280px/175%/dark
+PASS focus/reflow 1920px/50%/dark
+PASS focus/reflow 1920px/100%/dark
+PASS focus/reflow 1920px/175%/dark
+817 focus/layout UI assertions passed

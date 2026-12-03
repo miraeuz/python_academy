@@ -1,0 +1,74 @@
+diff --git a/academy/P0/04-code-contrast.md b/academy/P0/04-code-contrast.md
+deleted file mode 100644
+index f7ed6a8..0000000
+--- a/academy/P0/04-code-contrast.md
++++ /dev/null
+@@ -1,7 +0,0 @@
+-# P0-04 — readable secondary code text
+-
+-Adds --code-muted: #a9b4dd; no defined variable is renamed or has its value changed. See P0-COLOR-INVENTORY.md for the pre-change usage inventory. Code comments, gutters, placeholders, Output labels/timing/empty text and Playground hints use the token on their existing dark backgrounds.
+-
+-Check: Kod maydoni at 360/1280 px, 50/100/175% zoom, light/dark. Clear the editor to inspect its placeholder, read inactive line numbers, and run an empty program to inspect empty output. Backgrounds and syntax colors other than comments remain unchanged.
+-
+-Validation: build passed; 25 browser assertions passed, including gutter/hint contrast >=4.5:1 across 12 configurations. This focused fix does not certify every syntax color or every selected-text combination.
+diff --git a/academy/src/app.css b/academy/src/app.css
+index 38e973c..5983775 100644
+--- a/academy/src/app.css
++++ b/academy/src/app.css
+@@ -37,3 +37,2 @@
+   --code-line: #1a2a5c;
+-  --code-muted: #a9b4dd;
+   --scrim: rgb(2 6 20 / 0.66);
+diff --git a/academy/src/components/CodeEditor.svelte b/academy/src/components/CodeEditor.svelte
+index bcc7ed5..6b12ed8 100644
+--- a/academy/src/components/CodeEditor.svelte
++++ b/academy/src/components/CodeEditor.svelte
+@@ -41,3 +41,3 @@
+     { tag: [t.number, t.bool, t.null], color: '#ff9e7a' },
+-    { tag: [t.comment, t.lineComment], color: 'var(--code-muted)', fontStyle: 'italic' },
++    { tag: [t.comment, t.lineComment], color: '#7381b4', fontStyle: 'italic' },
+     { tag: [t.function(t.variableName), t.function(t.propertyName)], color: '#8fb0ff' },
+@@ -55,3 +55,3 @@
+       '.cm-scroller': { fontFamily: 'var(--mono)', lineHeight: '1.6' },
+-      '.cm-gutters': { backgroundColor: 'transparent', color: 'var(--code-muted)', border: 'none', paddingLeft: '0.4rem' },
++      '.cm-gutters': { backgroundColor: 'transparent', color: '#4a5a92', border: 'none', paddingLeft: '0.4rem' },
+       '.cm-activeLine': { backgroundColor: 'rgb(74 116 255 / 0.08)' },
+@@ -62,3 +62,3 @@
+       '.cm-matchingBracket': { backgroundColor: 'rgb(247 189 70 / 0.18)', outline: 'none' },
+-      '.cm-placeholder': { color: 'var(--code-muted)' },
++      '.cm-placeholder': { color: '#4a5a92' },
+       '.cm-error-line': { backgroundColor: 'rgb(255 122 138 / 0.14)' },
+diff --git a/academy/src/components/Output.svelte b/academy/src/components/Output.svelte
+index 1a3b710..7221c0c 100644
+--- a/academy/src/components/Output.svelte
++++ b/academy/src/components/Output.svelte
+@@ -27,3 +27,3 @@
+   .bar { display: flex; justify-content: space-between; align-items: center; padding: 0.45rem 0.9rem; border-bottom: 1px dashed rgb(74 116 255 / 0.2); }
+-  .lbl { display: flex; align-items: center; gap: 0.5rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--code-muted); }
++  .lbl { display: flex; align-items: center; gap: 0.5rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7381b4; }
+   .lbl i { width: 0.45rem; height: 0.45rem; border-radius: 50%; background: #4a5a92; }
+@@ -31,5 +31,5 @@
+   .out.err .lbl i { background: #ff7a8a; box-shadow: 0 0 0.5rem #ff7a8a; }
+-  .ms { font: 0.75rem var(--mono); color: var(--code-muted); }
++  .ms { font: 0.75rem var(--mono); color: #4a5a92; }
+   pre { margin: 0; padding: 0.75rem 0.9rem; font: 0.92rem/1.55 var(--mono); white-space: pre-wrap; word-break: break-word; max-height: 22rem; overflow: auto; }
+-  .empty { margin: 0; padding: 0.75rem 0.9rem; font-size: 0.85rem; color: var(--code-muted); font-style: italic; }
++  .empty { margin: 0; padding: 0.75rem 0.9rem; font-size: 0.85rem; color: #4a5a92; font-style: italic; }
+   .error { margin: 0.6rem 0.8rem 0.8rem; padding: 0.7rem 0.85rem; border-radius: 0.6rem; background: rgb(255 122 138 / 0.1); border: 1px solid rgb(255 122 138 / 0.3); display: grid; gap: 0.3rem; }
+diff --git a/academy/src/components/Playground.svelte b/academy/src/components/Playground.svelte
+index 86d1763..943773e 100644
+--- a/academy/src/components/Playground.svelte
++++ b/academy/src/components/Playground.svelte
+@@ -96,9 +96,9 @@
+   .box { border-radius: var(--r-l); overflow: hidden; border: 1px solid var(--code-line); background: var(--code-bg); }
+-  .bh { padding: 0.5rem 0.9rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--code-muted); border-bottom: 1px solid var(--code-line); }
++  .bh { padding: 0.5rem 0.9rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7381b4; border-bottom: 1px solid var(--code-line); }
+   textarea { display: block; width: 100%; border: 0; resize: vertical; padding: 0.7rem 0.9rem; background: transparent; color: #f7bd46; font: 0.9rem/1.55 var(--mono); }
+   textarea:focus { outline: none; }
+-  .ph { display: grid; place-items: center; gap: 0.5rem; padding: 3rem 1rem; text-align: center; color: var(--code-muted); }
++  .ph { display: grid; place-items: center; gap: 0.5rem; padding: 3rem 1rem; text-align: center; color: #4a5a92; }
+   .ph span { font-size: 2rem; }
+   .ph p { margin: 0; line-height: 1.8; font-size: 0.9rem; }
+-  .ph kbd { background: #0f1a42; border-color: #22346f; color: var(--code-muted); }
++  .ph kbd { background: #0f1a42; border-color: #22346f; color: #7381b4; }
+   @media (max-width: 70em) { .grid { grid-template-columns: minmax(0, 1fr); } }

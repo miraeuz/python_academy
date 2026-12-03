@@ -1,0 +1,2 @@
+PASS: academy/PRIVACY.md equals root PRIVACY.md and dist/notices/PRIVACY.md.
+PASS: all 4 font licence files in dist/notices are byte-identical to bundled source texts.

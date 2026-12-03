@@ -1,0 +1,40 @@
+diff --git a/academy/P0/06-copy.md b/academy/P0/06-copy.md
+deleted file mode 100644
+index 4c96cae..0000000
+--- a/academy/P0/06-copy.md
++++ /dev/null
+@@ -1,7 +0,0 @@
+-# P0-06 — accurate interface copy
+-
+-Activation no longer claims exactly 20 exercises per topic. Practice uses “PYTHON AMALIYOTI”. The quiz check button no longer implies Enter alone submits; the adjacent Ctrl / ⌘ + Enter hint remains. No educational text, accepted answer or keyboard handler changed.
+-
+-Check: first-open activation, Amaliy mashgʻulot and any quiz at 360/1280 px, 50/100/175% zoom, light/dark. Verify the three strings and that the existing keyboard shortcut still checks an answer.
+-
+-Validation: build passed; 9 copy/browser assertions passed (360/1280, 100%, both themes; first-open copy and shortcut source). Full quiz regression is run at final verification.
+diff --git a/academy/src/components/ExQuiz.svelte b/academy/src/components/ExQuiz.svelte
+index e0d3d54..2170c28 100644
+--- a/academy/src/components/ExQuiz.svelte
++++ b/academy/src/components/ExQuiz.svelte
+@@ -124,3 +124,3 @@
+     {#if !solved}
+-      <div class="check-row"><button class="btn-primary check" onclick={check} disabled={!readyToCheck(ex, response)}>Tekshirish</button><small>Ctrl / ⌘ + Enter<br/>Javob avtomatik saqlanadi</small></div>
++      <div class="check-row"><button class="btn-primary check" onclick={check} disabled={!readyToCheck(ex, response)}>Tekshirish <span>↵</span></button><small>Ctrl / ⌘ + Enter<br/>Javob avtomatik saqlanadi</small></div>
+     {/if}
+diff --git a/academy/src/components/Gate.svelte b/academy/src/components/Gate.svelte
+index 39d73aa..a60b91e 100644
+--- a/academy/src/components/Gate.svelte
++++ b/academy/src/components/Gate.svelte
+@@ -125,3 +125,3 @@
+       <h2>Python'ni <em>amalda</em> oʻrganing</h2>
+-      <p>Qisqa darslar, jonli kod va amaliy mashqlar. Kod shu yerning oʻzida, internetsiz ishlaydi.</p>
++      <p>Har bir mavzu — qisqa dars, jonli kod va 20 ta mashq. Kod shu yerning oʻzida, internetsiz ishlaydi.</p>
+       <div class="term">
+diff --git a/academy/src/components/PracticeHub.svelte b/academy/src/components/PracticeHub.svelte
+index 5d71f7d..c423ff0 100644
+--- a/academy/src/components/PracticeHub.svelte
++++ b/academy/src/components/PracticeHub.svelte
+@@ -25,3 +25,3 @@ function next() { const index = filtered.findIndex(x => x.ex.id === selected); s
+ {:else}
+-<header class="lab-hero"><div><p class="overline">MIRAE ACADEMY · PYTHON AMALIYOTI</p><h1>{review ? 'Xatodan — mahoratga.' : 'Oʻqing. Yozing. Sinab koʻring.'}</h1><p>{review ? 'Urinib koʻrilgan, hali yechilmagan masalalarni mustahkamlang.' : 'Hayotiy masalalar, Python muharriri va darhol test natijasi. Barchasi bir joyda.'}</p><div class="lab-count"><span><b>{bank.length}</b> kod masalasi</span><span><b>{done}</b> yechilgan</span></div></div><img src="./mascots/coder.png" alt="Mirae kod yozmoqda" /></header>
++<header class="lab-hero"><div><p class="overline">MIRAE ACADEMY · PYTHON LAB</p><h1>{review ? 'Xatodan — mahoratga.' : 'Oʻqing. Yozing. Sinab koʻring.'}</h1><p>{review ? 'Urinib koʻrilgan, hali yechilmagan masalalarni mustahkamlang.' : 'Hayotiy masalalar, Python muharriri va darhol test natijasi. Barchasi bir joyda.'}</p><div class="lab-count"><span><b>{bank.length}</b> kod masalasi</span><span><b>{done}</b> yechilgan</span></div></div><img src="./mascots/coder.png" alt="Mirae kod yozmoqda" /></header>
+ <div class="lab-filters">

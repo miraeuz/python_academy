@@ -14,3 +14,15 @@ const rows=$derived(sections.map(s=>{const ex=s.topics.flatMap(t=>t.ex.filter(e=
 <section class="insight-card"><h2>Oxirgi 14 kun</h2><p>Kunlik olingan XP. Bu vaqt yoki yechilgan masalalar soni emas.</p><div class="activity-grid">{#each days as d}<div class:active={!!app.saved.activity[d.key]}><b>{app.saved.activity[d.key]||0}</b><small>{d.label}</small></div>{/each}</div></section>
 <section class="insight-card"><h2>Boʻlimlar boʻyicha amaliyot</h2>{#each rows as row}<button class="progress-row" onclick={()=>openTopic(row.s.topics.find(t=>t.ex.some(e=>(e.kind==='func'||e.kind==='prog')&&!app.saved.solved[e.id]))?.id||row.s.topics[0].id,'mashq')}><span>{row.s.title}</span><progress max={row.total||1} value={row.done} aria-label={row.s.title}></progress><b>{row.done}/{row.total}</b><span aria-hidden="true">→</span></button>{/each}</section>
 </div>
+
+<style>
+  .insight-page, .insight-card, .metric-grid article { min-width: 0; }
+  .activity-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 3.75rem), 1fr)); }
+  .activity-grid b, .metric-grid strong { overflow-wrap: anywhere; }
+  .progress-row > span, .progress-row > b { min-width: 0; overflow-wrap: anywhere; }
+  @container (max-width: 40rem) {
+    .progress-row { grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; }
+    .progress-row progress { grid-row: 2; grid-column: 1 / -1; }
+    .progress-row > span:last-child { display: none; }
+  }
+</style>

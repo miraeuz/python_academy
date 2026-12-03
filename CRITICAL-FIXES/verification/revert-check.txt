@@ -1,0 +1,2 @@
+6/6 independent patches applied to final source index.
+6→1 combined reversal exactly matches baseline tree 96f30c333cea3c6dddd9ffdb88894d0aa46e7870

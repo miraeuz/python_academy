@@ -111,7 +111,7 @@
       <dt>Versiya</dt><dd>Mirae Academy {__APP_VERSION__}</dd>
       <dt>Python</dt><dd>{py.version ? `${py.version} (Pyodide, oflayn)` : py.status === 'loading' ? 'yuklanmoqda…' : 'birinchi ishga tushirishda yuklanadi'}</dd>
       <dt>Kurs</dt><dd>{course.totals.topics} mavzu · {course.totals.ex} mashq · {course.totals.lessonCode} ta jonli kod misoli</dd>
-      <dt>Shriftlar</dt><dd>Unbounded, Onest, JetBrains Mono — SIL Open Font License</dd>
+      <dt>Shriftlar</dt><dd>Unbounded, Onest, JetBrains Mono — SIL Open Font License. Mirae Uzbek Mono — DejaVu Sans Mono 2.37 dan olingan U+02BB belgisi, Bitstream Vera litsenziyasi.</dd>
     </dl>
     <p class="muted">Created by MIRAE ACADEMY · © 2026. Kod mashqlari avtomatik tekshiriladi.</p>
   </section>
@@ -124,7 +124,7 @@
   .warn { color: var(--gold); font-weight: 600; }
   .card { display: grid; gap: 0.8rem; padding: 1.3rem 1.5rem; border-radius: var(--r-l); background: var(--surface); border: 1px solid var(--line); }
   h3 { margin: 0; font-size: 1.05rem; }
-  .profile { grid-template-columns: auto 1fr; align-items: center; gap: 1.2rem; background: linear-gradient(135deg, rgb(74 116 255 / 0.16), var(--surface) 70%); }
+  .profile { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.2rem; background: linear-gradient(135deg, rgb(74 116 255 / 0.16), var(--surface) 70%); }
   .av { display: grid; place-items: center; width: 4.2rem; height: 4.2rem; border-radius: 1.2rem; background: linear-gradient(135deg, var(--lapis), var(--turq-2)); color: #fff; font-family: var(--display); font-weight: 700; font-size: 1.4rem; }
   .pinfo h2 { margin: 0; font-family: var(--display); font-size: 1.35rem; font-weight: 600; }
   .pinfo p { margin: 0.25rem 0; color: var(--text-2); }
@@ -132,9 +132,9 @@
   form { display: grid; gap: 0.4rem; }
   label { font-size: 0.85rem; color: var(--text-3); }
   .row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-  input { flex: 1; min-width: 12rem; height: 2.7rem; padding: 0 0.9rem; border-radius: var(--r-s); border: 1px solid var(--line-2); background: var(--bg-2); }
+  input { flex: 1; min-width: 0; width: 100%; flex-basis: 12rem; height: 2.7rem; padding: 0 0.9rem; border-radius: var(--r-s); border: 1px solid var(--line-2); background: var(--bg-2); }
   input:focus { outline: none; border-color: var(--lapis); }
-  .themes { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 0.8rem; }
   .themes button { display: grid; gap: 0.6rem; padding: 0.8rem; border-radius: var(--r-m); border: 2px solid var(--line); background: var(--bg-2); text-align: left; font-weight: 600; }
   .themes button.on { border-color: var(--turq); }
   .sw { display: grid; grid-template-columns: 1fr 2fr; gap: 0.3rem; height: 3.2rem; padding: 0.4rem; border-radius: 0.6rem; }
@@ -143,9 +143,18 @@
   .sw.light { background: #f3efe4; } .sw.light i:first-child { background: #fffdf8; } .sw.light i:last-child { background: linear-gradient(135deg, #2446c9, #0e9f8f); }
   .muted { margin: 0; color: var(--text-3); font-size: 0.9rem; line-height: 1.6; }
   .danger { border-color: rgb(255 122 138 / 0.3); }
-  .btn-danger { height: 2.6rem; padding: 0 1.1rem; border-radius: var(--r-s); border: 1px solid var(--rose); background: var(--rose-bg); color: var(--rose); font-weight: 600; }
+  .btn-danger { height: auto; min-height: 2.6rem; padding: .65rem 1.1rem; white-space: normal; overflow-wrap: anywhere; border-radius: var(--r-s); border: 1px solid var(--rose); background: var(--rose-bg); color: var(--rose); font-weight: 600; }
   .btn-danger:hover { background: var(--rose); color: #fff; }
-  dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.45rem 1.2rem; margin: 0; font-size: 0.92rem; }
+  dl { display: grid; grid-template-columns: minmax(0, max-content) minmax(0, 1fr); gap: 0.45rem 1.2rem; margin: 0; font-size: 0.92rem; }
   dt { color: var(--text-3); }
   dd { margin: 0; }
+  .page, .card, .pinfo, form, .row, .themes, dd { min-width: 0; }
+  .page > *, .card > *, .row > *, .themes > * { min-width: 0; max-width: 100%; }
+  .themes button, dd, dt, .muted { overflow-wrap: anywhere; }
+  @container (max-width: 40rem) {
+    .page { grid-template-columns: minmax(0, 1fr); }
+    .profile, dl { grid-template-columns: minmax(0, 1fr); }
+    dl { row-gap: .3rem; }
+    dd + dt { margin-top: .6rem; }
+  }
 </style>

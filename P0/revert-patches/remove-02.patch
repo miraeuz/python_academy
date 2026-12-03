@@ -1,0 +1,61 @@
+diff --git a/academy/P0/02-home.md b/academy/P0/02-home.md
+deleted file mode 100644
+index 89eaa83..0000000
+--- a/academy/P0/02-home.md
++++ /dev/null
+@@ -1,7 +0,0 @@
+-# P0-02 — compact Home hero
+-
+-The mascot sits beside the existing lesson text instead of consuming a full grid row. Stats use content height. Narrow/high-zoom Home cards wrap within the page. Content, progress and colors are unchanged.
+-
+-Check: Bosh sahifa at 360/1280 px, 50/100/175% zoom, light/dark. At desktop 100%, the mascot is beside the lesson copy and the learning button appears higher. At narrow/high zoom, the mascot is hidden and long text wraps without clipped controls.
+-
+-Validation: build passed; 15 browser assertions passed, including no out-of-viewport Home controls/text in the 12 configurations and hero height below 400 px at desktop 100%.
+diff --git a/academy/src/components/Home.svelte b/academy/src/components/Home.svelte
+index 6bb128c..145827d 100644
+--- a/academy/src/components/Home.svelte
++++ b/academy/src/components/Home.svelte
+@@ -77,4 +77,4 @@
+     <div class="cont">
++      <img class="hero-mascot" src="./mascots/coder.png" alt="Mirae bilan kod yozing" />
+       <div class="glow"></div>
+-      <div class="hero-copy">
+       <p class="eyebrow">{fresh ? 'Birinchi qadam' : 'Davom eting'} · {ntSec.num}-boʻlim · {ntSec.title}</p>
+@@ -94,4 +94,2 @@
+       </div>
+-      </div>
+-      <img class="hero-mascot" src="./mascots/coder.png" alt="Mirae bilan kod yozing" />
+     </div>
+@@ -152,3 +150,3 @@
+ <style>
+-  .hero-mascot { width: clamp(6rem, 9vw, 8rem); margin: 0; filter: drop-shadow(0 18px 18px #654da322); }
++  .hero-mascot { float: right; width: clamp(7rem, 16vw, 13rem); margin: 0 0 1rem 1rem; filter: drop-shadow(0 18px 18px #654da322); }
+ 
+@@ -168,3 +166,3 @@
+   .cont {
+-    position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: center; align-content: start;
++    position: relative; overflow: hidden; display: grid; gap: 0.75rem; align-content: start;
+     padding: 2rem; border-radius: var(--r-l);
+@@ -190,4 +188,3 @@
+ 
+-  .hero-copy { display: grid; gap: .75rem; min-width: 0; position: relative; }
+-  .stats { align-content: start; display: grid; gap: 0.8rem; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto; }
++  .stats { display: grid; gap: 0.8rem; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; }
+   .stat { display: grid; gap: 0.3rem; align-content: center; padding: 1.1rem 1.2rem; border-radius: var(--r-l); background: var(--surface); border: 1px solid var(--line); }
+@@ -226,3 +223,3 @@
+   .sh span { color: var(--text-3); font-size: 0.9rem; }
+-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: 1rem; }
++  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); gap: 1rem; }
+   .sec { display: grid; grid-template-rows: 1fr auto; border-radius: var(--r-l); background: var(--surface); border: 1px solid var(--line); overflow: hidden; transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; }
+@@ -250,11 +247,2 @@
+ 
+-  .page > *, .cont > *, .stats > *, .stat.level > div, .panel, .sec-main { min-width: 0; }
+-  .stat.level, .ph, .chips, .sec-meta { flex-wrap: wrap; }
+-  .acts > button { max-width: 100%; overflow-wrap: anywhere; }
+-  @container (max-width: 40rem) {
+-    .cont, .stats { grid-template-columns: minmax(0, 1fr); }
+-    .hero-mascot { display: none; }
+-    .cont { padding: 1.25rem; }
+-    .stat.level { grid-column: auto; }
+-  }
+   @media (max-width: 70em) {

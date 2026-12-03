@@ -1,0 +1,12 @@
+✔ startup times out at 30 seconds and resolves the waiting run (99.712542ms)
+✔ retry is idempotent, ignores a late old worker, and runs code (3.022545ms)
+✔ fatal startup is recoverable without an automatic retry loop (3.297871ms)
+✔ ready worker crash ends a waiting run and permits retry (2.911093ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 896.710085

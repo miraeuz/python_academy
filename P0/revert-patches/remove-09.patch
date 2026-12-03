@@ -1,0 +1,329 @@
+diff --git a/academy/P0/09-uzbek-font.md b/academy/P0/09-uzbek-font.md
+deleted file mode 100644
+index a9bc2bf..0000000
+--- a/academy/P0/09-uzbek-font.md
++++ /dev/null
+@@ -1,11 +0,0 @@
+-# P0-09 — Uzbek modifier-letter fallback (explicit user request)
+-
+-The bundled JetBrains Mono 2.211 lacks U+02BB ʻ but contains U+02BC ʼ. Onest and Unbounded contain both. Keep those primary fonts; add Mirae Uzbek Mono immediately after JetBrains Mono in --mono.
+-
+-Mirae Uzbek Mono is a local U+02BB-only subset of DejaVu Sans Mono 2.37, Regular and Bold. Original glyph outlines remain unchanged; the internal family is renamed. The WOFF files total 10,960 bytes. The upstream license is included in src/assets/fonts/MiraeUzbekMono-LICENSE.txt and credited in Settings. No runtime package or network font request is added.
+-
+-DejaVu cell advance is 1233/2048 em; JetBrains Mono is 600/1000 em. size-adjust:99.6593674% matches the advance. unicode-range:U+02BB limits this fallback; other letters retain JetBrains Mono, including U+02BC in maʼlumot. UI text remains Onest. Font loading uses the existing swap policy.
+-
+-Check: type “oʻzgaruvchi, gʻoya, toʻplam, maʼlumot” into Kod maydoni at 360/1280 px, 50/100/175% zoom, light/dark. Move the caret through each modifier letter. Verify double spaces remain present. Check regular and bold code/quiz text. Repeat on the real Windows/macOS app before release.
+-
+-Validation: build and Svelte check passed. 229 browser assertions passed across 12 configurations, verifying the actual fonts via Chromium CSS.getPlatformFontsForNode, monospaced advances (spread <0.15 CSS px), both weights, Onest UI rendering, and exact editor text/codepoints/double spaces. No normalization, grading or answer-whitespace code changed. Native Windows/macOS rasterization is not verified in this Linux environment.
+diff --git a/academy/src/app.css b/academy/src/app.css
+index 38e973c..42dc711 100644
+--- a/academy/src/app.css
++++ b/academy/src/app.css
+@@ -4,6 +4,2 @@
+ 
+-/* U+02BB only: retain a code-cell advance where JetBrains Mono has no glyph. */
+-@font-face { font-family: 'Mirae Uzbek Mono'; font-weight: 400; font-display: swap; src: url('./assets/fonts/MiraeUzbekMono-Regular.woff') format('woff'); unicode-range: U+02BB; size-adjust: 99.6593674%; }
+-@font-face { font-family: 'Mirae Uzbek Mono'; font-weight: 700; font-display: swap; src: url('./assets/fonts/MiraeUzbekMono-Bold.woff') format('woff'); unicode-range: U+02BB; size-adjust: 99.6593674%; }
+-
+ /*
+@@ -77,3 +73,3 @@
+   --body: 'Onest', system-ui, sans-serif;
+-  --mono: 'JetBrains Mono', 'Mirae Uzbek Mono', 'Onest', ui-monospace, monospace;
++  --mono: 'JetBrains Mono', 'Onest', ui-monospace, monospace;
+ 
+diff --git a/academy/src/assets/fonts/MiraeUzbekMono-Bold.woff b/academy/src/assets/fonts/MiraeUzbekMono-Bold.woff
+deleted file mode 100644
+index 4b6d663127f5b35bb3e9b9763b48023665c8c35d..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 5268
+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
+
+diff --git a/academy/src/assets/fonts/MiraeUzbekMono-LICENSE.txt b/academy/src/assets/fonts/MiraeUzbekMono-LICENSE.txt
+deleted file mode 100644
+index 6ee57e4..0000000
+--- a/academy/src/assets/fonts/MiraeUzbekMono-LICENSE.txt
++++ /dev/null
+@@ -1,55 +0,0 @@
+-Mirae Uzbek Mono is a U+02BB-only subset of DejaVu Sans Mono 2.37.
+-Original glyph outlines are unchanged. Family naming changed for this subset.
+-
+-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+-Upstream-Name: DejaVu fonts
+-Upstream-Author: Stepan Roh <src@users.sourceforge.net> (original author),
+-                  see /usr/share/doc/fonts-dejavu-core/AUTHORS for full list
+-Source: https://dejavu-fonts.github.io/
+-
+-Files: *
+-Copyright: Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. 
+- Bitstream Vera is a trademark of Bitstream, Inc.
+- DejaVu changes are in public domain.
+-License: bitstream-vera
+- Permission is hereby granted, free of charge, to any person obtaining a copy
+- of the fonts accompanying this license ("Fonts") and associated
+- documentation files (the "Font Software"), to reproduce and distribute the
+- Font Software, including without limitation the rights to use, copy, merge,
+- publish, distribute, and/or sell copies of the Font Software, and to permit
+- persons to whom the Font Software is furnished to do so, subject to the
+- following conditions:
+- .
+- The above copyright and trademark notices and this permission notice shall
+- be included in all copies of one or more of the Font Software typefaces.
+- .
+- The Font Software may be modified, altered, or added to, and in particular
+- the designs of glyphs or characters in the Fonts may be modified and
+- additional glyphs or characters may be added to the Fonts, only if the fonts
+- are renamed to names not containing either the words "Bitstream" or the word
+- "Vera".
+- .
+- This License becomes null and void to the extent applicable to Fonts or Font
+- Software that has been modified and is distributed under the "Bitstream
+- Vera" names.
+- .
+- The Font Software may be sold as part of a larger software package but no
+- copy of one or more of the Font Software typefaces may be sold by itself.
+- .
+- THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+- OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,
+- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,
+- TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME
+- FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING
+- ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+- WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+- THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE
+- FONT SOFTWARE.
+- .
+- Except as contained in this notice, the names of Gnome, the Gnome
+- Foundation, and Bitstream Inc., shall not be used in advertising or
+- otherwise to promote the sale, use or other dealings in this Font Software
+- without prior written authorization from the Gnome Foundation or Bitstream
+- Inc., respectively. For further information, contact: fonts at gnome dot
+- org.
+-
+diff --git a/academy/src/assets/fonts/MiraeUzbekMono-Regular.woff b/academy/src/assets/fonts/MiraeUzbekMono-Regular.woff
+deleted file mode 100644
+index 3d09faf85d8709743444c2f05be2d875f7cf7ac6..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 5692
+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
+
+diff --git a/academy/src/components/Settings.svelte b/academy/src/components/Settings.svelte
+index fa0ddfa..4b90e9c 100644
+--- a/academy/src/components/Settings.svelte
++++ b/academy/src/components/Settings.svelte
+@@ -126,3 +126,3 @@
+       </dd>
+-      <dt>Shriftlar</dt><dd>Unbounded, Onest, JetBrains Mono — SIL Open Font License. Mirae Uzbek Mono — DejaVu Sans Mono 2.37 dan olingan U+02BB belgisi, Bitstream Vera litsenziyasi.</dd>
++      <dt>Shriftlar</dt><dd>Unbounded, Onest, JetBrains Mono — SIL Open Font License</dd>
+     </dl>

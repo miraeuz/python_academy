@@ -9,6 +9,6 @@ export default defineConfig({
   base: './',
   define: { __APP_VERSION__: JSON.stringify(pkg.version) },
   plugins: [svelte()],
-  build: { rolldownOptions: { input: { academy: 'index.html', exam: 'exam.html' } }, outDir: 'dist', emptyOutDir: true, target: 'chrome120', chunkSizeWarningLimit: 2000 },
+  build: { outDir: 'dist', emptyOutDir: true, target: 'chrome120', chunkSizeWarningLimit: 2000 },
   worker: { format: 'es' },
 });

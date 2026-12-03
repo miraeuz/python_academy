@@ -104,9 +104,9 @@
   .plain :global(.cm-content) { color: #c9d4f5; }
   .edited { font-size: 0.7rem; padding: 0.1rem 0.45rem; border-radius: 1rem; background: rgb(247 189 70 / 0.15); color: #f7bd46; }
   .sp { flex: 1; }
-  .ic { width: 2rem; height: 2rem; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1rem; }
+  .ic { width: max(24px, 2rem); height: max(24px, 2rem); flex: none; border-radius: 0.5rem; border: 0; background: none; color: #7381b4; font-size: 1rem; }
   .ic:hover { background: rgb(255 255 255 / 0.06); color: #edf1ff; }
-  .run { display: flex; align-items: center; gap: 0.4rem; height: 2rem; padding: 0 0.8rem; border: 0; border-radius: 0.5rem; background: rgb(57 220 200 / 0.14); color: #39dcc8; font-size: 0.82rem; font-weight: 600; }
+  .run { display: flex; align-items: center; gap: 0.4rem; height: auto; min-height: max(32px, 2rem); padding: .35rem 0.8rem; flex-wrap: wrap; border: 0; border-radius: 0.5rem; background: rgb(57 220 200 / 0.14); color: #39dcc8; font-size: max(12px, 0.82rem); font-weight: 600; }
   .run:hover { background: rgb(57 220 200 / 0.24); }
   .stdin { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0.9rem; border-top: 1px solid var(--code-line); font-size: 0.8rem; color: #7381b4; }
   .stdin input { flex: 1; min-width: 0; padding: 0.35rem 0.6rem; border-radius: 0.4rem; border: 1px solid var(--code-line); background: #050c22; color: #f7bd46; font: 0.86rem var(--mono); }

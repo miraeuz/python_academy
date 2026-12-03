@@ -23,7 +23,7 @@ function next() { const index = filtered.findIndex(x => x.ex.id === selected); s
 <header class="lab-toolbar"><button class="btn-ghost sm" onclick={() => selected = null}>← Masalalar</button><span>{current.topic.title}</span><button class="btn-ghost sm" onclick={() => openTopic(current.topic.id)}>Darsni ochish ↗</button></header>
 <div class="lab-workspace">{#key current.ex.id}<ExCode ex={current.ex} onNext={next} />{/key}</div>
 {:else}
-<header class="lab-hero"><div><p class="overline">MIRAE ACADEMY · PYTHON LAB</p><h1>{review ? 'Xatodan — mahoratga.' : 'Oʻqing. Yozing. Sinab koʻring.'}</h1><p>{review ? 'Urinib koʻrilgan, hali yechilmagan masalalarni mustahkamlang.' : 'Hayotiy masalalar, Python muharriri va darhol test natijasi. Barchasi bir joyda.'}</p><div class="lab-count"><b>{bank.length}</b> kod masalasi · <b>{done}</b> yechilgan</div></div><img src="./mascots/coder.png" alt="Mirae kod yozmoqda" /></header>
+<header class="lab-hero"><div><p class="overline">MIRAE ACADEMY · PYTHON AMALIYOTI</p><h1>{review ? 'Xatodan — mahoratga.' : 'Oʻqing. Yozing. Sinab koʻring.'}</h1><p>{review ? 'Urinib koʻrilgan, hali yechilmagan masalalarni mustahkamlang.' : 'Hayotiy masalalar, Python muharriri va darhol test natijasi. Barchasi bir joyda.'}</p><div class="lab-count"><span><b>{bank.length}</b> kod masalasi</span><span><b>{done}</b> yechilgan</span></div></div><img src="./mascots/coder.png" alt="Mirae kod yozmoqda" /></header>
 <div class="lab-filters">
 <label>Qidiruv<input type="search" bind:value={search} placeholder="Masala yoki mavzu…" /></label>
 <label>Mavzu<select bind:value={topic}><option value="">Barcha mavzular</option>{#each sections as s}<optgroup label={s.title}>{#each s.topics as t}<option value={t.id}>{t.id} · {t.title}</option>{/each}</optgroup>{/each}</select></label>
@@ -38,3 +38,15 @@ function next() { const index = filtered.findIndex(x => x.ex.id === selected); s
 <footer class="lab-pagination"><button class="btn-ghost sm" disabled={page === 0} onclick={() => page--}>← Oldingi</button><span>{page + 1} / {Math.max(1, Math.ceil(filtered.length / 18))}</span><button class="btn-ghost sm" disabled={(page + 1) * 18 >= filtered.length} onclick={() => page++}>Keyingi →</button></footer>
 {/if}
 </div>
+
+<style>
+  .lab-hero > div { min-width: 0; }
+  .lab-count { flex-wrap: wrap; column-gap: 1rem; }
+  .lab-count > span { overflow-wrap: anywhere; }
+  .lab-pagination { flex-wrap: wrap; }
+  @container (max-width: 40rem) {
+    .lab-hero { flex-wrap: wrap; }
+    .lab-hero img { display: none; }
+    .lab-hero > div { width: 100%; }
+  }
+</style>

@@ -8,12 +8,14 @@
 
   let { onSearch, onCollapse }: { onSearch: () => void; onCollapse?: () => void } = $props();
 
+  let panel = $state<'topics' | 'menu'>('topics');
   const current = $derived(nav.route.name === 'topic' ? nav.route.id : null);
   let open = $state<Record<number, boolean>>({});
   // Open the section that holds the current topic.
   // Accordion: navigating to a topic opens its section, closes the others and reveals the topic.
   $effect(() => {
     if (!current) return;
+    panel = 'topics';
     const num = sectionOf(current).num;
     untrack(() => {
       for (const k of Object.keys(open)) if (Number(k) !== num) open[Number(k)] = false;
@@ -47,7 +49,6 @@
     { name: 'practice', label: 'Amaliy mashgʻulot', icon: 'M4 5h16v14H4zM8 9l-2 3 2 3M16 9l2 3-2 3M13 8l-2 8' },
     { name: 'review', label: 'Takrorlash', icon: 'M4 10a8 8 0 1 1 0 4M4 4v6h6' },
     { name: 'playground', label: 'Kod maydoni', icon: 'M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16' },
-    { name: 'exams', label: 'Imtihonlar', icon: 'M9 4h6l1 2h3v15H5V6h3zM9 12l2 2 4-4' },
     { name: 'progress', label: 'Natijalarim', icon: 'M4 20V10h4v10M10 20V4h4v16M16 20v-7h4v7' },
     { name: 'notebook', label: 'Qaydlarim', icon: 'M4 4h16v16H4zM8 8h8M8 12h8M8 16h4' },
     { name: 'library', label: 'Kutubxona', icon: 'M3 4h7l2 2 2-2h7v16h-7l-2 2-2-2H3zM12 6v16' },
@@ -56,7 +57,7 @@
   const active = (n: string) => nav.route.name === n;
 </script>
 
-<aside class="side">
+<aside class="side academy-sidebar">
   <div class="brand-row">
     <button class="brand" onclick={() => go({ name: 'home' })} title="Bosh sahifa">
       <BrandMark size="2.2rem" />
@@ -75,7 +76,13 @@
     <kbd>Ctrl K</kbd>
   </button>
 
-  <nav class="main-nav" aria-label="Asosiy">
+  <div class="panel-tabs" role="group" aria-label="Yon panel">
+    <button aria-pressed={panel === 'topics'} onclick={() => panel = 'topics'}>Mavzular</button>
+    <button aria-pressed={panel === 'menu'} onclick={() => panel = 'menu'}>Menyu</button>
+  </div>
+
+  {#if panel === 'menu'}
+  <nav class="main-nav"  aria-label="Asosiy">
     {#each items as it}
       <button class:on={active(it.name)} onclick={() => go({ name: it.name } as any)}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d={it.icon} /></svg>
@@ -84,7 +91,8 @@
     {/each}
   </nav>
 
-  <div class="label">Kurs</div>
+  {:else}
+  <div class="label">Kurs mavzulari</div>
   <nav class="tree" aria-label="Kurs mavzulari">
     {#each sections as s}
       {@const pct = secPct(s.num)}
@@ -114,6 +122,7 @@
     {/each}
   </nav>
 
+  {/if}
   <button class="me" onclick={() => go({ name: 'settings' })} title="Profil va sozlamalar">
     <span class="av">{initials}</span>
     <span class="who">
@@ -125,9 +134,14 @@
 </aside>
 
 <style>
+  .panel-tabs {display:flex; flex:none; padding:.25rem; border-radius:.8rem; background:var(--surface-2)}
+  .panel-tabs button {flex:1; text-align:center; padding:.6rem; border-radius:.6rem; color:var(--text-2)}
+  .panel-tabs button[aria-pressed=true] {background:var(--surface); color:var(--text); box-shadow:0 1px 4px #0002; font-weight:700}
+  .brand-row,.search,.label,.me {flex-shrink:0}
+
   .side {
     display: flex; flex-direction: column; gap: 0.7rem;
-    height: 100vh; overflow-y: auto; padding: 1rem 0.8rem 0.8rem;
+    height: 100dvh; overflow-y: hidden; padding: 1rem 0.8rem 0.8rem;
     background: linear-gradient(180deg, var(--bg-2), var(--bg));
     border-right: 1px solid var(--line);
     overflow-x: hidden;
@@ -135,7 +149,7 @@
   button { border: 0; background: none; text-align: left; }
   .brand-row { display: flex; align-items: center; justify-content: space-between; gap: 0.4rem; }
   .brand { display: flex; align-items: center; gap: 0.7rem; padding: 0.2rem 0.5rem 0.5rem; }
-  .collapse { width: 2rem; height: 2rem; margin-bottom: 0.3rem; display: grid; place-items: center; border: 0; border-radius: 0.55rem; background: none; color: var(--text-3); opacity: 0.7; transition: opacity 0.15s, background 0.15s; }
+  .collapse { width: max(24px, 2rem); height: max(24px, 2rem); flex: none; margin-bottom: 0.3rem; display: grid; place-items: center; border: 0; border-radius: 0.55rem; background: none; color: var(--text-3); opacity: 0.7; transition: opacity 0.15s, background 0.15s; }
   .collapse:hover { opacity: 1; background: var(--bg-2); color: var(--text); }
   .collapse svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   .bt { font-family: var(--display); font-size: 1.02rem; font-weight: 500; letter-spacing: 0.01em; }
@@ -151,7 +165,7 @@
   .search svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
   .search span { flex: 1; }
 
-  .main-nav { flex-shrink: 0; display: grid; gap: 0.15rem; }
+  .main-nav { flex: 1; min-height: 0; overflow-y: auto; align-content: start; display: grid; gap: 0.15rem; }
   .main-nav button {
     display: flex; align-items: center; gap: 0.75rem;
     padding: 0.58rem 0.7rem; border-radius: var(--r-s);
@@ -163,7 +177,7 @@
   .main-nav svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
   .label { margin: 0.4rem 0.7rem -0.2rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-3); }
-  .tree { flex: 1; overflow-y: auto; overflow-x: hidden; margin: 0 -0.3rem; padding: 0 0.3rem; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 0.25rem; }
+  .tree { flex: 1; min-height: 0; overscroll-behavior: contain; overflow-y: auto; overflow-x: hidden; margin: 0 -0.3rem; padding: 0 0.3rem; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 0.25rem; }
   .sec { min-width: 0; }
   .sec-head {
     width: 100%; display: flex; align-items: center; gap: 0.65rem;
@@ -189,7 +203,7 @@
   }
   .dot.read { border-color: var(--turq); color: var(--turq); }
   .dot.full { background: var(--gold); border-color: var(--gold); color: #3a2600; }
-  .tt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: normal; overflow-wrap: anywhere; }
   .cnt { font-size: 0.72rem; color: var(--text-3); font-variant-numeric: tabular-nums; }
 
   .me {

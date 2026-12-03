@@ -1,0 +1,74 @@
+[
+  {
+    "fix": 1,
+    "commit": "25bc187f34fb55d9423fd3985948d6171f5f50e4",
+    "patch": "remove-01.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 2,
+    "commit": "de4137a8393af77365fd1740d8e4f5c6a3ccd785",
+    "patch": "remove-02.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 3,
+    "commit": "385c9ade5213fa45c1df6ade92fb108aab5d4465",
+    "patch": "remove-03.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 4,
+    "commit": "04bd87b21d9558082951d16426d1651efdd3d612",
+    "patch": "remove-04.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 5,
+    "commit": "c04b8dd1ae687af9b485b537535b163980eb9dc5",
+    "patch": "remove-05.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 6,
+    "commit": "adab3f0d6d2fb94659cd92862ef1add74248c7b0",
+    "patch": "remove-06.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 7,
+    "commit": "1d29cf2fca453094f1fbde98d5dac14f2c1d2af8",
+    "patch": "remove-07.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 8,
+    "commit": "05f0e3cd0644ee6485523d7a0d5bec4d59311668",
+    "patch": "remove-08.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  },
+  {
+    "fix": 9,
+    "commit": "cdee101407242123e89bae52fd1b87c9400a6c5c",
+    "patch": "remove-09.patch",
+    "remove_check": true,
+    "restore_check": true,
+    "round_trip_clean": true
+  }
+]

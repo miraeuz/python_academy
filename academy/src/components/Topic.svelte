@@ -7,6 +7,7 @@
   import ExCode from './ExCode.svelte';
   import ExLink from './ExLink.svelte';
   import Ring from './Ring.svelte';
+  import { modeOf, MODE_LABEL } from '../lib/quiz-engine';
 
   let { id, tab, ex }: { id: string; tab: 'dars' | 'mashq'; ex: number } = $props();
 
@@ -15,7 +16,15 @@
   const nb = $derived(neighbours(id));
   const prog = $derived(topicProgress(id));
   const band = $derived(bandOf(sec.num));
-  const cur = $derived(topic.ex[Math.max(0, Math.min(ex, topic.ex.length - 1))]);
+  const currentIndex = $derived(Math.max(0, Math.min(ex, topic.ex.length - 1)));
+  const cur = $derived(topic.ex[currentIndex]);
+  const sequence = $derived(topic.ex.map((e, i) => ({e, i})).sort((a, b) => {
+    const group = (kind: string) => kind === 'quiz' ? 0 : kind === 'link' ? 2 : 1;
+    return group(a.e.kind) - group(b.e.kind) ||
+      (a.e.kind === 'quiz' && b.e.kind === 'quiz' ? (a.e.studyOrder ?? a.i) - (b.e.studyOrder ?? b.i) : a.e.lv - b.e.lv) || a.i - b.i;
+  }));
+  const position = $derived(sequence.findIndex(x => x.i === currentIndex));
+  function step(delta: number) { const item = sequence[position + delta]; if (item) setEx(item.i); }
   const headings = $derived(topic.blocks.map((b, i) => ({ b, i })).filter((x) => x.b.t === 'h') as { b: { t: 'h'; text: string }; i: number }[]);
 
   function setTab(t: 'dars' | 'mashq', i = ex) {
@@ -29,16 +38,17 @@
   }
   function nextEx() {
     // Next unsolved exercise after this one; otherwise the next one.
-    const n = topic.ex.length;
+    const n = sequence.length;
     for (let k = 1; k <= n; k++) {
-      const j = (ex + k) % n;
-      if (!app.saved.solved[topic.ex[j].id]) return setEx(j);
+      const item = sequence[(position + k) % n];
+      if (!app.saved.solved[item.e.id]) return setEx(item.i);
     }
-    if (ex < n - 1) setEx(ex + 1);
+    step(1);
   }
+
   function finishLesson() {
     markRead(id);
-    setTab('mashq', topic.ex.findIndex((e) => !app.saved.solved[e.id]) >= 0 ? topic.ex.findIndex((e) => !app.saved.solved[e.id]) : 0);
+    setTab('mashq', sequence.find(x => !app.saved.solved[x.e.id])?.i ?? sequence[0].i);
   }
   function jump(i: number) {
     document.getElementById(`blk-${i}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -47,9 +57,9 @@
   function onKey(e: KeyboardEvent) {
     if (tab !== 'mashq') return;
     const t = e.target as HTMLElement;
-    if (t.closest('input, textarea, .cm-editor')) return;
-    if (e.key === 'ArrowRight' && !e.altKey) setEx(ex + 1);
-    else if (e.key === 'ArrowLeft' && !e.altKey) setEx(ex - 1);
+    if (t.closest('input, textarea, button, select, [contenteditable], .cm-editor') || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+    if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
   }
 
   const ICON: Record<string, string> = { quiz: '?', func: 'ƒ', prog: '▤', link: '↗' };
@@ -59,7 +69,7 @@
 <svelte:window onkeydown={onKey} />
 
 <div class="page">
-  <header class="head">
+  <header class="head" class:practice-head={tab === 'mashq'}>
     <div class="crumbs">
       <button onclick={() => go({ name: 'home' })}>Bosh sahifa</button><span>/</span>
       <span>{sec.emoji} {sec.num}-boʻlim · {sec.title}</span><span>/</span>
@@ -80,7 +90,7 @@
         <Ring pct={prog.pct} size="4.6rem" stroke={3}><b class="rp">{prog.done}<small>/{prog.total}</small></b></Ring>
       </div>
     </div>
-    <button class="btn-ghost sm" style="margin-top:1rem" onclick={() => go({ name: 'practice' })}>⌘ Amaliy masalalar kutubxonasi</button>
+    <button class="btn-ghost sm library-shortcut" style="margin-top:1rem" onclick={() => go({ name: 'practice' })}>⌘ Amaliy masalalar kutubxonasi</button>
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected={tab === 'dars'} class:on={tab === 'dars'} onclick={() => setTab('dars')}>📖 Dars</button>
       <button role="tab" aria-selected={tab === 'mashq'} class:on={tab === 'mashq'} onclick={() => setTab('mashq')}>
@@ -135,13 +145,16 @@
     </div>
   {:else}
     <div class="practice">
-      <div class="tiles" role="tablist" aria-label="Mashqlar">
-        {#each topic.ex as e, i}
+      <details class="exercise-map">
+        <summary><span><b>Mashqlar xaritasi</b><small>Osondan murakkabga · {prog.done}/{prog.total} bajarildi</small></span><span class="map-progress"><span style={`width:${prog.pct * 100}%`}></span></span><span class="expand">⌄</span></summary>
+        <div class="map-content">
+      <div class="tiles" role="group" aria-label="Mashqlar">
+        {#each sequence as {e, i}, displayIndex}
           {@const done = !!app.saved.solved[e.id]}
           {@const tried = !done && (app.saved.attempts[e.id] ?? 0) > 0}
-          <button class="tile {e.kind}" class:on={i === ex} class:done class:tried role="tab" aria-selected={i === ex}
-            title={`${i + 1}. ${KIND_LABEL[e.kind]} — ${exTitle(e)}`} onclick={() => setEx(i)}>
-            <span class="n">{i + 1}</span><span class="ic">{done ? '✓' : ICON[e.kind]}</span>
+          <button data-ex-id={e.id} class="tile {e.kind}" class:on={i === currentIndex} class:done class:tried aria-current={i === currentIndex ? 'step' : undefined}
+            aria-label={`${displayIndex + 1}. ${e.kind === 'quiz' ? MODE_LABEL[modeOf(e)] : KIND_LABEL[e.kind]}${done ? ' — bajarildi' : ''}`} title={exTitle(e)} onclick={() => setEx(i)}>
+            <span class="n">{displayIndex + 1}</span><span class="ic">{done ? '✓' : ICON[e.kind]}</span>
           </button>
         {/each}
       </div>
@@ -150,6 +163,9 @@
         <span class="sp"></span>
         <span class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> mashqlar orasida</span>
       </div>
+
+        </div>
+      </details>
 
       {#if allDone}
         <div class="celebrate">
@@ -161,11 +177,11 @@
 
       <div class="ex-card">
         <div class="ex-top">
-          <span class="ex-n">{ex + 1}<small>/{topic.ex.length}</small></span>
-          <span class="ex-k">{KIND_LABEL[cur.kind]}</span>
+          <span class="ex-n">{position + 1}<small>/{topic.ex.length}</small></span>
+          <span class="ex-k">{cur.kind === 'quiz' ? MODE_LABEL[modeOf(cur)] : KIND_LABEL[cur.kind]} · {cur.lv === 1 ? 'Oson' : cur.lv === 2 ? 'Oʻrta' : 'Murakkab'}</span>
           <span class="sp"></span>
-          <button class="nb" onclick={() => setEx(ex - 1)} disabled={ex === 0} aria-label="Oldingi">‹</button>
-          <button class="nb" onclick={() => setEx(ex + 1)} disabled={ex === topic.ex.length - 1} aria-label="Keyingi">›</button>
+          <button class="nb" onclick={() => step(-1)} disabled={position === 0} aria-label="Oldingi">‹</button>
+          <button class="nb" onclick={() => step(1)} disabled={position === topic.ex.length - 1} aria-label="Keyingi">›</button>
         </div>
         {#key cur.id}
           <div class="ex-body">
@@ -238,8 +254,20 @@
   .notes small { font-size: 0.75rem; color: var(--turq); }
   .tipc p { margin: 0; font-size: 0.88rem; color: var(--text-2); line-height: 1.55; }
 
-  .practice { display: grid; gap: 1rem; }
-  .tiles { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 0.35rem; }
+  .practice { display: grid; gap: 1rem; min-width:0; }
+  .practice-head .tt p,.practice-head .chips,.practice-head .ring-box,.practice-head .library-shortcut {display:none}
+  .practice-head h1 {font-size:clamp(1.3rem,2vw,1.9rem);line-height:1.3}
+  .exercise-map {border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface)}
+  .exercise-map summary {cursor:pointer;display:flex;align-items:center;gap:1rem;padding:.8rem 1rem;list-style:none}
+  .exercise-map summary::-webkit-details-marker{display:none}
+  .exercise-map summary b {font-size:.85rem;font-weight:600}
+  .exercise-map summary small {display:block;color:var(--text-3);font-size:.72rem;margin-top:.2rem}
+  .map-progress {margin-left:auto;width:6rem;max-width:20%;height:.3rem;border-radius:1rem;background:var(--line);overflow:hidden}
+  .map-progress span {display:block;height:100%;background:var(--lapis)}
+  .expand {color:var(--text-3)}.exercise-map[open] .expand{transform:rotate(180deg)}
+  .map-content {display:grid;gap:.8rem;padding:1rem;border-top:1px solid var(--line);max-height:20rem;overflow-y:auto}
+
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(2.75rem, 1fr)); gap: 0.35rem; }
   .tile {
     display: grid; justify-items: center; gap: 0.05rem; padding: 0.45rem 0 0.4rem;
     border-radius: 0.6rem; border: 1px solid var(--line); background: var(--surface);
@@ -247,7 +275,7 @@
     border-bottom: 3px solid var(--kc);
   }
   .tile.quiz { --kc: #8fb0ff; } .tile.func, .tile.prog { --kc: var(--gold); } .tile.link { --kc: #b48cff; }
-  .tile:hover { transform: translateY(-2px); border-color: var(--line-2); border-bottom-color: var(--kc); }
+  .tile:hover { border-color: var(--line-2); border-bottom-color: var(--kc); }
   .tile .n { font-size: 0.68rem; font-weight: 600; }
   .tile .ic { font-size: 0.95rem; font-weight: 700; color: var(--text-2); line-height: 1.1; }
   .tile.done { background: var(--ok-bg); border-color: rgb(57 220 200 / 0.4); border-bottom-color: var(--turq); }
@@ -264,14 +292,14 @@
   .celebrate b { color: var(--gold); font-size: 1.08rem; }
   .celebrate p { margin: 0.2rem 0 0; color: var(--text-2); }
   .ex-card { border-radius: var(--r-l); background: var(--bg-2); border: 1px solid var(--line); overflow: hidden; }
-  .ex-top { display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem 0.7rem 1.4rem; border-bottom: 1px solid var(--line); background: var(--surface); }
+  .ex-top { flex-wrap:wrap; display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem 0.7rem 1.4rem; border-bottom: 1px solid var(--line); background: var(--surface); }
   .ex-n { font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
   .ex-n small { font-size: 0.75rem; color: var(--text-3); font-weight: 500; }
   .ex-k { font-size: 0.82rem; color: var(--text-3); }
   .nb { width: 2.2rem; height: 2.2rem; border-radius: 0.6rem; border: 1px solid var(--line); background: var(--surface-2); font-size: 1.3rem; line-height: 1; color: var(--text-2); }
   .nb:hover:not(:disabled) { border-color: var(--lapis); color: var(--text); }
   .nb:disabled { opacity: 0.35; cursor: default; }
-  .ex-body { padding: 1.5rem 1.6rem 1.7rem; }
+  .ex-body { padding: clamp(.8rem,2vw,1.5rem); }
 
   .pn { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
   .pn button { display: grid; gap: 0.2rem; text-align: left; border: 1px solid var(--line); background: var(--surface); padding: 0.8rem 1.1rem; border-radius: var(--r-m); max-width: 48%; }
@@ -283,6 +311,6 @@
   @media (max-width: 80em) {
     .lesson-grid { grid-template-columns: minmax(0, 1fr); }
     .rail { display: none; }
-    .tiles { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .tiles { grid-template-columns: repeat(auto-fit, minmax(2.75rem, 1fr)); }
   }
 </style>

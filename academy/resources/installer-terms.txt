@@ -1,45 +1,47 @@
-﻿Mirae Academy — foydalanish shartlari va maxfiylik
+﻿Python Academy — Mirae Academy
+Foydalanish va maxfiylik eslatmasi · 2.55.0 · 2026-11-29
 
-1. LITSENZIYA
-Mirae Academy — Python dasturlash tilini oʻrgatuvchi bepul oʻquv ilovasi.
-Copyright (c) 2026 muhammadiev. Dastur "qanday boʻlsa shunday" taqdim
-etiladi, hech qanday kafolatsiz. Dastur kodi MIT litsenziyasi asosida:
-https://github.com/miraeuz/learing-map/blob/main/LICENSE
+1. DASTUR VA MATERIALLAR
+Dastur kodi MIT litsenziyasi bilan, hech qanday kafolatsiz taqdim etiladi.
+Copyright (c) 2026 muhammadiev. MIT litsenziyasi kitoblar va boshqa mualliflarning
+materiallariga avtomatik tatbiq etilmaydi; ular oʻz huquq egalariga tegishli.
 
-Ilova tarkibidagi uchinchi tomon komponentlari:
-  - Pyodide (Python interpretatori) — Mozilla Public License 2.0;
-  - Unbounded, Onest, JetBrains Mono shriftlari — SIL Open Font License 1.1;
-  - Electron, CodeMirror — MIT litsenziyasi.
+Komponentlar: Pyodide — MPL-2.0; PDF.js — Apache-2.0;
+Electron va CodeMirror — MIT; Onest, JetBrains Mono, Unbounded — OFL-1.1.
+Oʻzbekcha kod belgisi uchun Mirae Uzbek Mono — DejaVu Sans Mono asosidagi
+qism; uning alohida Bitstream Vera/DejaVu litsenziya matni ham kiritilgan.
+Shrift litsenziyalari va shu maxfiylik matnining nusxasi ilova paketining
+dist/notices papkasida mavjud. Bu roʻyxat barcha tranzitiv paketlar roʻyxati emas.
 
-2. MAXFIYLIK
-Natijalaringiz (yechilgan mashqlar, XP, kod qoralamalari) faqat shu
-kompyuterda saqlanadi. Yozgan kodingiz kompyuteringizning oʻzida, internetsiz
-bajariladi va hech qayerga yuborilmaydi.
+2. MAHALLIY MAʼLUMOTLAR
+Natijalar, XP, javoblar, kod qoralamalari, qaydlar va sozlamalar shu
+kompyuterda saqlanadi. Kitob oʻqish joyi alohida saqlanadi. Analitika
+va avtomatik xatolik hisobotini yuborish xizmati yoʻq. Python mahalliy
+bajariladi, lekin siz yozgan kod tarmoq soʻrovlarini amalga oshirishi mumkin.
+Tashqi havolalar brauzerda ochiladi; u saytlarning qoidalari amal qiladi.
 
-Faollashtirishda (birinchi ishga tushirishda) Mirae Academy Telegram botiga
-quyidagilar yuboriladi:
-  - siz kiritgan ism;
-  - kompyuter nomi va operatsion tizim turi;
-  - bir martalik faollashtirish kodi.
-Boshqa hech qanday maʼlumot yuborilmaydi.
-Toʻliq maxfiylik siyosati:
-https://github.com/miraeuz/learing-map/blob/main/PRIVACY.md
+3. FAOLLASHTIRISH
+Bu versiyada faollashtirish, litsenziya kodi yoki Telegram boti yoʻq.
+Ilova kiritilgan ismni faqat shu kompyuterda saqlaydi va hech qaysi serverga
+yubormaydi.
 
-3. ONLINE MASALALAR
-Mashqlardagi online masalalar Exercism, LeetCode, CSES va acmp.ru
-saytlariga tegishli. Ilova faqat ularga havola beradi; havolalar
-brauzeringizda ochiladi va oʻsha saytlarning oʻz shartlari amal qiladi.
+4. ZAXIRA VA OʻCHIRISH
+JSON zaxira asosiy oʻqish holatini saqlaydi; kitob holati va oyna holati
+kirmaydi. Natijalarni tozalash qaydlar, ism va sozlamalarni saqlab qoladi.
+Oʻchirgich foydalanuvchi maʼlumotlarini avtomatik oʻchirmaydi. Barchasini
+mahalliy oʻchirish uchun zaxira oling, ilovani yoping, appData ichidagi
+Mirae-Academy papkasini oʻchiring (Windows: %APPDATA%\Mirae-Academy).
 
-"Roziman" tugmasini bosib, siz ushbu shartlarga rozilik bildirasiz.
+Toʻliq matn: academy/PRIVACY.md va paketdagi dist/notices/PRIVACY.md.
+Texnik murojaatlar: https://github.com/miraeuz/learing-map/issues
+Ochiq murojaatga ism, token yoki zaxira faylini qoʻshmang.
 
----------------------------------------------------------------------
+«Roziman» tugmasi ushbu eslatma bilan tanishganingizni bildiradi.
 
-Mirae Academy — terms of use and privacy (English)
-
-Free educational software provided "as is" without warranty (MIT License).
-Bundles Pyodide (MPL-2.0), OFL-licensed fonts, Electron and CodeMirror (MIT).
-Progress and your code stay on this computer; code runs locally and offline.
-During activation the name you enter, your computer name and OS type, and a
-one-time code are sent to the Mirae Academy Telegram bot. Nothing else is sent.
-Practice-problem links open third-party sites under their own terms.
-Privacy policy: https://github.com/miraeuz/learing-map/blob/main/PRIVACY.md
+ENGLISH SUMMARY
+The desktop application has no activation, licence server or Telegram
+integration and sends no data to any server. Learning data is local, but
+learner-written Python can make network requests. Reset/uninstall do not remove
+all local data. Backup excludes book positions, PDF zoom and window state.
+Software is provided as-is under MIT; third-party components, fonts and books
+retain their own terms.

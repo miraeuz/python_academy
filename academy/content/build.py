@@ -395,6 +395,14 @@ def main():
         print(f"\n{len(errors)} problem(s):\n")
         print("\n\n".join(errors[:80]))
         sys.exit(1)
+    from quiz_modes import enrich
+    for section in sections:
+        for topic in section["topics"]:
+            before = len(topic["ex"])
+            enrich(topic, run)
+            added = len(topic["ex"]) - before
+            totals["ex"] += added
+            totals["quiz"] += added
     out = os.path.join(ROOT, "src", "data", "course.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump({"sections": sections, "totals": totals}, open(out, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

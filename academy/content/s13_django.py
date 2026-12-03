@@ -172,11 +172,12 @@ TOPIC("dj-views", "View'lar: soʻrov va javob", "HttpRequest, HttpResponse, GET/
 ```py norun
 # blog/views.py
 from django.http import HttpResponse, HttpResponseNotAllowed
+from django.utils.html import format_html
 
 
 def salom(request):
     ism = request.GET.get("ism", "mehmon")      # /salom/?ism=Madina
-    return HttpResponse(f"<h1>Salom, {ism}!</h1>")
+    return HttpResponse(format_html("<h1>Salom, {}!</h1>", ism))
 
 
 def izoh_qoldir(request):
@@ -196,9 +197,14 @@ def izoh_qoldir(request):
 | `request.user` | kirgan foydalanuvchi (yoki anonim) |
 | `request.headers` | sarlavhalar (`User-Agent` va h.k.) |
 
-Django buni qanday qiladi — kichik nusxasini oʻzimiz yozib koʻraylik:
+`request.GET` foydalanuvchidan keladi: uni HTML ichiga xom holda qoʻshmang. `format_html` oʻzgarmas shablonga berilgan `ism` qiymatidagi maxsus belgilarni xavfsiz matnga aylantiradi; masalan, `<b>Ali</b>` teg boʻlib ishlamaydi. Shablonni foydalanuvchi matnidan tuzmang va `mark_safe` bilan bu himoyani oʻchirmang.
+
+Django buni qanday qiladi — kichik nusxasini oʻzimiz yozib koʻraylik. Quyidagi nusxa Django emas: shu ilovada ishlashi uchun standart kutubxonadagi `html.escape` ishlatiladi. U oddiy HTML matni uchun; JavaScript yoki URL kontekstiga umumiy himoya emas:
 
 ```py
+from html import escape
+
+
 class HttpResponse:
     def __init__(self, content="", status=200, content_type="text/html; charset=utf-8"):
         self.content, self.status_code, self.content_type = content, status, content_type
@@ -214,7 +220,7 @@ class HttpRequest:
 
 def salom(request):
     ism = request.GET.get("ism", "mehmon")
-    return HttpResponse(f"<h1>Salom, {ism}!</h1>")
+    return HttpResponse(f"<h1>Salom, {escape(ism)}!</h1>")
 
 
 r = salom(HttpRequest(GET={"ism": "Madina"}))

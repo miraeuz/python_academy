@@ -1,0 +1,12 @@
+✔ 100 simultaneous students request and activate behind one classroom IP (57.387978ms)
+✔ device quota survives IP changes and reports its real expiry (4.548017ms)
+✔ shared code cap does not block verification and device rejection does not drain it (17.613825ms)
+✔ coarse IP abuse cap remains bounded and resets at the original deadline (38.022968ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 274.051082

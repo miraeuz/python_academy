@@ -1,0 +1,858 @@
+diff --git a/PRIVACY.md b/PRIVACY.md
+index 8956dad..cd85e9a 100644
+--- a/PRIVACY.md
++++ b/PRIVACY.md
+@@ -1,99 +1,61 @@
+-# Python Academy — maxfiylik haqida
+-
+-Mirae Academy · 2.55.0 · yangilangan: 2026-yil 29-noyabr.
+-Bu matn `academy/` ichidagi ishstol ilovasi va `academy/license-server/`
+-xizmatiga tegishli. Repozitoriydagi eski ICPC/Flutter ilovalari uchun tavsif emas.
+-
+-## Oʻqish maʼlumotlari
+-
+-Ism, mavzu va mashq natijalari, XP, kod va savol qoralamalari, qaydlar va
+-sozlamalar shu kompyuterning ilova maʼlumotlar papkasida saqlanadi.
+-Asosiy kalit: `mirae-academy:v1`. Kitob sahifasi va PDF masshtabi alohida
+-`mirae-book:<kitob-id>` kalitlarida saqlanadi. Avtomatik analitika yoki
+-xatolik hisobotini yuboruvchi xizmat bu versiyada yoʻq.
+-
+-Dars kodi Pyodide orqali mahalliy ishchi jarayonda bajariladi. Ilova odatiy
+-faollashtirish soʻrovlariga kod, qaydlar yoki natijalarni qoʻshmaydi.
+-Biroq foydalanuvchi yozgan Python kodi brauzerning tarmoq imkoniyatlarini
+-chaqirishi mumkin; «hech qanday kod internetga chiqa olmaydi» degan kafolat yoʻq.
+-Tashqi masala havolalari brauzerda ochiladi va u saytlarning qoidalari amal qiladi.
+-
+-## Faollashtirish qanday ishlaydi
+-
+-1. «Kod yuborish» bosilganda ilova sozlangan HTTPS litsenziya xizmatining
+-   `/request` manziliga kiritilgan ism va qurilmadan hosil qilingan identifikatorni
+-   (`installationId`) yuboradi. Ism shaxsni tasdiqlovchi hujjat emas.
+-2. Xizmat 6 raqamli kod yaratadi. Sozlangan Telegram suhbatiga ism, qisqartirilgan
+-   identifikator xeshi va kodni yuboradi. Ustoz kodni oʻquvchiga aytadi.
+-3. Oʻquvchi kiritgan kod va `installationId` HTTPS orqali `/verify` ga yuboriladi.
+-   Kod 10 daqiqa amal qiladi, 5 notoʻgʻri urinishdan keyin bloklanadi.
+-4. Xizmat ECDSA P-256 imzoli ruxsat qaytaradi. Ilova imzoni va qurilma mosligini
+-   tekshirib, `license-v2.json` fayliga saqlaydi. Ruxsat 365 kunga beriladi;
+-   yangilash qolgan muddat ustiga 365 kun qoʻshadi. Amaldagi ruxsat bilan odatiy
+-   oʻqish oflayn ishlaydi. Dastlabki faollashtirish va yangilash uchun aloqa kerak.
+-
+-Qurilma identifikatori kompyuter nomi, OS foydalanuvchi nomi, platforma va
+-arxitekturadan xeshlash orqali hosil qilinadi. Bu toʻrtta xom qiymat litsenziya
+-soʻrovining alohida maydonlari sifatida yuborilmaydi. Identifikator anonimlik
+-kafolati emas: u shu oʻrnatishni qayta tanish uchun ishlatiladi.
+-
+-Ushbu paketdagi oqim **litsenziya xizmatini talab qiladi**. Faqat Telegram botini
+-sozlash yetmaydi. Bu hujjat xizmat allaqachon joylashtirilgan yoki jonli Telegram
+-yetkazilishi sinovdan oʻtganini bildirmaydi. Bot tokeni va imzolashning maxfiy
+-kaliti xizmat tomonda; ishstol ilovasiga xizmat manzili va ochiq kalit beriladi.
+-
+-## Xizmat va Telegramda qoladigan maʼlumotlar
+-
+-SQLite bazasida identifikator xeshi, ism, kod xeshi, muddat va urinishlar,
+-ishlatilganlik holati, imzoli ruxsat va uning amal qilish muddati saqlanadi.
+-Ruxsat ichida toʻliq `installationId` va ism mavjud. Ulanish IP manzili xizmatga
+-koʻrinadi; tezlik cheklovi jadvalida uning xeshi saqlanadi. Eskirgan cheklov
+-qatorlari keyingi soʻrovlar vaqtida tozalanadi. Reverse proxy va hostingning
+-alohida jurnallari operator sozlamalariga bogʻliq.
+-
+-Kod muddati tugashi butun aktivatsiya yozuvini oʻchirmaydi: joriy kodda
+-aktivatsiya yozuvlari uchun avtomatik saqlash muddati yoki oʻchirish vazifasi yoʻq.
+-Telegram xabarlari va xizmat operatorining zaxira nusxalari ham alohida qolishi
+-mumkin. Telegram maʼlumotlarni oʻz siyosati asosida qayta ishlaydi:
+-https://telegram.org/privacy . Suhbatga kirish huquqi boʻlganlar xabarni koʻradi.
+-
+-Xizmat operatori tarqatishdan oldin masʼul aloqa kanalini, amaliy saqlash muddatini,
+-SQLite/zaxiralar/Telegramdan oʻchirish tartibini belgilashi va foydalanuvchiga
+-yetkazishi kerak. Ushbu versiya bularni avtomatik bajarmaydi. Aktivatsiya
+-maʼlumotini oʻchirish uchun kod bergan Mirae Academy maʼmuriga murojaat qiling.
+-Texnik muammo: https://github.com/miraeuz/learing-map/issues . Ochiq issue ichiga
+-ism, kod, token yoki zaxira nusxasini joylamang.
+-
+-## Zaxira, tozalash va oʻchirish
+-
+-Sozlamalardagi JSON zaxira asosiy oʻqish holatini, jumladan qaydlarni oʻz ichiga
+-oladi. **Kitob oʻqish joylari, PDF masshtabi, litsenziya fayllari va oyna holati
+-unga kirmaydi.** Zaxira faylini boshqalarga bersangiz, uning ichidagi maʼlumotlar
+-ham ularga oʻtadi.
+-
+-«Natijalarni tozalash» ism, mavzu/rang sozlamasi, interfeys masshtabi, qaydlar va
+-yon panel holatini saqlab qoladi. Kitob holati va litsenziyani oʻchirmaydi.
+-Windows oʻchirgichi ham bu versiyada foydalanuvchi maʼlumotini avtomatik oʻchirmaydi.
+-
+-Barcha mahalliy maʼlumotni oʻchirish uchun kerakli zaxirani oling, ilovani yoping
+-va Electron `appData` papkasidagi `Mirae-Academy` katalogini oʻchiring. Windowsda
+-odatda `%APPDATA%\Mirae-Academy`, macOSda `~/Library/Application Support/Mirae-Academy`,
+-Linuxda `$XDG_CONFIG_HOME/Mirae-Academy` yoki `~/.config/Mirae-Academy`.
+-Bu qaytarib boʻlmaydigan mahalliy oʻchirish; keyingi ishga tushirishda yana
+-faollashtirish kerak boʻlishi mumkin. Xizmat yoki Telegram yozuvlari oʻchmaydi.
+-
+-Qoʻshimcha mahalliy fayllar: `license-last-seen.json` (soat ortga surilganini
+-tekshirish uchun vaqt belgisi), `window-state.json` (oyna holati), Electron keshi.
+-
+-## English summary
+-
+-This notice covers the Academy desktop code in this package. Learning data stays
+-local unless the learner exports it or writes code that makes network requests.
+-Activation/renewal uses a separate HTTPS Node/SQLite service, which sends a name,
+-code and abbreviated identifier hash to the configured Telegram chat. The teacher
+-passes the code to the learner; the service returns a device-bound signed receipt.
+-The client does not send raw hostname/OS fields or a separate request ID. Server
+-activation records have no automatic deletion schedule in this version. Progress
+-reset and uninstall do not erase all local data or server/Telegram records. JSON
+-backup excludes book positions, PDF zoom, licence and window state. The operator
+-must supply its actual retention/deletion policy before distribution.
++# Maxfiylik siyosati — ICPC yoʻli
++
++*Oxirgi yangilanish: 2026-yil 12-oktabr*
++
++## Qisqacha
++
++ICPC yoʻli sizning natijalaringizni **faqat sizning kompyuteringizda** saqlaydi.
++Internetga faqat bitta holatda — **ilovani faollashtirishda** — maʼlumot yuboriladi.
++
++## Faollashtirishda nima yuboriladi
++
++Birinchi ishga tushirishda "Kod yuborish" tugmasini bosganingizda ilova ICPC yoʻli
++muallifining Telegram botiga quyidagilarni yuboradi:
++
++- siz kiritgan **ism**;
++- kompyuter **nomi** va **operatsion tizim** turi (masalan, `DESKTOP-ABC (win32 10.0)`);
++- bir martalik 6 xonali **faollashtirish kodi**.
++
++Bu maʼlumot faqat faollashtirish kodini sizga yetkazish va ilova kimga oʻrnatilganini
++bilish uchun ishlatiladi. U boshqa hech kimga berilmaydi va reklama uchun ishlatilmaydi.
++Telegram xabarlari [Telegram maxfiylik siyosati](https://telegram.org/privacy) asosida saqlanadi.
++
++## Nima yuborilmaydi
++
++- Yechgan masalalaringiz, javoblaringiz, eslatmalaringiz va boshqa natijalar.
++- Fayllaringiz, parollaringiz yoki brauzer maʼlumotlari.
++- Ilova foydalanish statistikasi (analitika yoʻq).
++
++## Kompyuteringizda nima saqlanadi
++
++- Natijalar, belgilangan masalalar va eslatmalar — ilova maʼlumotlar papkasida.
++- Faollashtirish fayli (`license.json`) — ism va kompyuterga bogʻlangan imzo.
++- Oyna oʻlchami (`window-state.json`).
++
++Ularni ilovadagi **Tozalash** tugmasi yoki ilovani oʻchirish orqali oʻchirishingiz mumkin.
++
++## Havolalar
++
++Mashq masalalari havolalari (Codeforces, LeetCode, CSES, acmp.ru va boshqalar) sizning
++brauzeringizda ochiladi. U saytlarning oʻz maxfiylik siyosati amal qiladi.
++
++## Aloqa
++
++Savollar boʻyicha: https://github.com/miraeuz/learing-map/issues
++
++---
++
++## Privacy policy (English summary)
++
++ICPC yoʻli stores all progress locally. The only network transfer happens during
++activation: the name you enter, your computer name and OS type, and a one-time code
++are sent to the author's Telegram bot so the code can be delivered. No analytics,
++no progress data, no files are sent. Contact: https://github.com/miraeuz/learing-map/issues
++
++## Mirae Academy
++
++Mirae Academy ilovasi ham xuddi shu qoidalarga amal qiladi: natijalar, yozgan kodingiz va
++qoralamalaringiz faqat kompyuteringizda saqlanadi, kod esa kompyuterning oʻzida, internetsiz
++bajariladi. Internetga faqat faollashtirishda Mirae Academy Telegram botiga ism, kompyuter
++nomi, operatsion tizim turi va bir martalik kod yuboriladi. Online masalalar havolalari
++(Exercism, LeetCode, CSES, acmp.ru) brauzeringizda ochiladi.
+diff --git a/academy/PRIVACY.md b/academy/PRIVACY.md
+index 8956dad..078edb2 100644
+--- a/academy/PRIVACY.md
++++ b/academy/PRIVACY.md
+@@ -1,99 +1,7 @@
+-# Python Academy — maxfiylik haqida
++# Python Academy privacy
+ 
+-Mirae Academy · 2.55.0 · yangilangan: 2026-yil 29-noyabr.
+-Bu matn `academy/` ichidagi ishstol ilovasi va `academy/license-server/`
+-xizmatiga tegishli. Repozitoriydagi eski ICPC/Flutter ilovalari uchun tavsif emas.
++Lessons, submitted Python code, drafts, quiz results and progress are stored locally on the computer. This update adds no analytics or crash-reporting service. External exercise links open third-party websites governed by their own policies.
+ 
+-## Oʻqish maʼlumotlari
++Activation sends the entered name, a derived installation identifier, request identifier and activation code to the configured licence server over HTTPS. The server also processes the connection IP for rate limiting and stores licence/request records in SQLite. The configured Telegram administrator receives the name, abbreviated installation identifier and one-time code. The application does not send lesson code or learning progress with these requests.
+ 
+-Ism, mavzu va mashq natijalari, XP, kod va savol qoralamalari, qaydlar va
+-sozlamalar shu kompyuterning ilova maʼlumotlar papkasida saqlanadi.
+-Asosiy kalit: `mirae-academy:v1`. Kitob sahifasi va PDF masshtabi alohida
+-`mirae-book:<kitob-id>` kalitlarida saqlanadi. Avtomatik analitika yoki
+-xatolik hisobotini yuboruvchi xizmat bu versiyada yoʻq.
+-
+-Dars kodi Pyodide orqali mahalliy ishchi jarayonda bajariladi. Ilova odatiy
+-faollashtirish soʻrovlariga kod, qaydlar yoki natijalarni qoʻshmaydi.
+-Biroq foydalanuvchi yozgan Python kodi brauzerning tarmoq imkoniyatlarini
+-chaqirishi mumkin; «hech qanday kod internetga chiqa olmaydi» degan kafolat yoʻq.
+-Tashqi masala havolalari brauzerda ochiladi va u saytlarning qoidalari amal qiladi.
+-
+-## Faollashtirish qanday ishlaydi
+-
+-1. «Kod yuborish» bosilganda ilova sozlangan HTTPS litsenziya xizmatining
+-   `/request` manziliga kiritilgan ism va qurilmadan hosil qilingan identifikatorni
+-   (`installationId`) yuboradi. Ism shaxsni tasdiqlovchi hujjat emas.
+-2. Xizmat 6 raqamli kod yaratadi. Sozlangan Telegram suhbatiga ism, qisqartirilgan
+-   identifikator xeshi va kodni yuboradi. Ustoz kodni oʻquvchiga aytadi.
+-3. Oʻquvchi kiritgan kod va `installationId` HTTPS orqali `/verify` ga yuboriladi.
+-   Kod 10 daqiqa amal qiladi, 5 notoʻgʻri urinishdan keyin bloklanadi.
+-4. Xizmat ECDSA P-256 imzoli ruxsat qaytaradi. Ilova imzoni va qurilma mosligini
+-   tekshirib, `license-v2.json` fayliga saqlaydi. Ruxsat 365 kunga beriladi;
+-   yangilash qolgan muddat ustiga 365 kun qoʻshadi. Amaldagi ruxsat bilan odatiy
+-   oʻqish oflayn ishlaydi. Dastlabki faollashtirish va yangilash uchun aloqa kerak.
+-
+-Qurilma identifikatori kompyuter nomi, OS foydalanuvchi nomi, platforma va
+-arxitekturadan xeshlash orqali hosil qilinadi. Bu toʻrtta xom qiymat litsenziya
+-soʻrovining alohida maydonlari sifatida yuborilmaydi. Identifikator anonimlik
+-kafolati emas: u shu oʻrnatishni qayta tanish uchun ishlatiladi.
+-
+-Ushbu paketdagi oqim **litsenziya xizmatini talab qiladi**. Faqat Telegram botini
+-sozlash yetmaydi. Bu hujjat xizmat allaqachon joylashtirilgan yoki jonli Telegram
+-yetkazilishi sinovdan oʻtganini bildirmaydi. Bot tokeni va imzolashning maxfiy
+-kaliti xizmat tomonda; ishstol ilovasiga xizmat manzili va ochiq kalit beriladi.
+-
+-## Xizmat va Telegramda qoladigan maʼlumotlar
+-
+-SQLite bazasida identifikator xeshi, ism, kod xeshi, muddat va urinishlar,
+-ishlatilganlik holati, imzoli ruxsat va uning amal qilish muddati saqlanadi.
+-Ruxsat ichida toʻliq `installationId` va ism mavjud. Ulanish IP manzili xizmatga
+-koʻrinadi; tezlik cheklovi jadvalida uning xeshi saqlanadi. Eskirgan cheklov
+-qatorlari keyingi soʻrovlar vaqtida tozalanadi. Reverse proxy va hostingning
+-alohida jurnallari operator sozlamalariga bogʻliq.
+-
+-Kod muddati tugashi butun aktivatsiya yozuvini oʻchirmaydi: joriy kodda
+-aktivatsiya yozuvlari uchun avtomatik saqlash muddati yoki oʻchirish vazifasi yoʻq.
+-Telegram xabarlari va xizmat operatorining zaxira nusxalari ham alohida qolishi
+-mumkin. Telegram maʼlumotlarni oʻz siyosati asosida qayta ishlaydi:
+-https://telegram.org/privacy . Suhbatga kirish huquqi boʻlganlar xabarni koʻradi.
+-
+-Xizmat operatori tarqatishdan oldin masʼul aloqa kanalini, amaliy saqlash muddatini,
+-SQLite/zaxiralar/Telegramdan oʻchirish tartibini belgilashi va foydalanuvchiga
+-yetkazishi kerak. Ushbu versiya bularni avtomatik bajarmaydi. Aktivatsiya
+-maʼlumotini oʻchirish uchun kod bergan Mirae Academy maʼmuriga murojaat qiling.
+-Texnik muammo: https://github.com/miraeuz/learing-map/issues . Ochiq issue ichiga
+-ism, kod, token yoki zaxira nusxasini joylamang.
+-
+-## Zaxira, tozalash va oʻchirish
+-
+-Sozlamalardagi JSON zaxira asosiy oʻqish holatini, jumladan qaydlarni oʻz ichiga
+-oladi. **Kitob oʻqish joylari, PDF masshtabi, litsenziya fayllari va oyna holati
+-unga kirmaydi.** Zaxira faylini boshqalarga bersangiz, uning ichidagi maʼlumotlar
+-ham ularga oʻtadi.
+-
+-«Natijalarni tozalash» ism, mavzu/rang sozlamasi, interfeys masshtabi, qaydlar va
+-yon panel holatini saqlab qoladi. Kitob holati va litsenziyani oʻchirmaydi.
+-Windows oʻchirgichi ham bu versiyada foydalanuvchi maʼlumotini avtomatik oʻchirmaydi.
+-
+-Barcha mahalliy maʼlumotni oʻchirish uchun kerakli zaxirani oling, ilovani yoping
+-va Electron `appData` papkasidagi `Mirae-Academy` katalogini oʻchiring. Windowsda
+-odatda `%APPDATA%\Mirae-Academy`, macOSda `~/Library/Application Support/Mirae-Academy`,
+-Linuxda `$XDG_CONFIG_HOME/Mirae-Academy` yoki `~/.config/Mirae-Academy`.
+-Bu qaytarib boʻlmaydigan mahalliy oʻchirish; keyingi ishga tushirishda yana
+-faollashtirish kerak boʻlishi mumkin. Xizmat yoki Telegram yozuvlari oʻchmaydi.
+-
+-Qoʻshimcha mahalliy fayllar: `license-last-seen.json` (soat ortga surilganini
+-tekshirish uchun vaqt belgisi), `window-state.json` (oyna holati), Electron keshi.
+-
+-## English summary
+-
+-This notice covers the Academy desktop code in this package. Learning data stays
+-local unless the learner exports it or writes code that makes network requests.
+-Activation/renewal uses a separate HTTPS Node/SQLite service, which sends a name,
+-code and abbreviated identifier hash to the configured Telegram chat. The teacher
+-passes the code to the learner; the service returns a device-bound signed receipt.
+-The client does not send raw hostname/OS fields or a separate request ID. Server
+-activation records have no automatic deletion schedule in this version. Progress
+-reset and uninstall do not erase all local data or server/Telegram records. JSON
+-backup excludes book positions, PDF zoom, licence and window state. The operator
+-must supply its actual retention/deletion policy before distribution.
++The operator must publish its contact details and a retention/deletion policy before release, secure the database and backups, and limit access to Telegram and signing keys. Deleting local progress does not delete server activation records. Contact the operating academy for deletion of those records.
+diff --git a/academy/public/notices/MiraeUzbekMono-LICENSE.txt b/academy/public/notices/MiraeUzbekMono-LICENSE.txt
+deleted file mode 100644
+index 6ee57e4..0000000
+--- a/academy/public/notices/MiraeUzbekMono-LICENSE.txt
++++ /dev/null
+@@ -1,55 +0,0 @@
+-Mirae Uzbek Mono is a U+02BB-only subset of DejaVu Sans Mono 2.37.
+-Original glyph outlines are unchanged. Family naming changed for this subset.
+-
+-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+-Upstream-Name: DejaVu fonts
+-Upstream-Author: Stepan Roh <src@users.sourceforge.net> (original author),
+-                  see /usr/share/doc/fonts-dejavu-core/AUTHORS for full list
+-Source: https://dejavu-fonts.github.io/
+-
+-Files: *
+-Copyright: Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. 
+- Bitstream Vera is a trademark of Bitstream, Inc.
+- DejaVu changes are in public domain.
+-License: bitstream-vera
+- Permission is hereby granted, free of charge, to any person obtaining a copy
+- of the fonts accompanying this license ("Fonts") and associated
+- documentation files (the "Font Software"), to reproduce and distribute the
+- Font Software, including without limitation the rights to use, copy, merge,
+- publish, distribute, and/or sell copies of the Font Software, and to permit
+- persons to whom the Font Software is furnished to do so, subject to the
+- following conditions:
+- .
+- The above copyright and trademark notices and this permission notice shall
+- be included in all copies of one or more of the Font Software typefaces.
+- .
+- The Font Software may be modified, altered, or added to, and in particular
+- the designs of glyphs or characters in the Fonts may be modified and
+- additional glyphs or characters may be added to the Fonts, only if the fonts
+- are renamed to names not containing either the words "Bitstream" or the word
+- "Vera".
+- .
+- This License becomes null and void to the extent applicable to Fonts or Font
+- Software that has been modified and is distributed under the "Bitstream
+- Vera" names.
+- .
+- The Font Software may be sold as part of a larger software package but no
+- copy of one or more of the Font Software typefaces may be sold by itself.
+- .
+- THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+- OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,
+- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,
+- TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME
+- FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING
+- ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+- WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+- THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE
+- FONT SOFTWARE.
+- .
+- Except as contained in this notice, the names of Gnome, the Gnome
+- Foundation, and Bitstream Inc., shall not be used in advertising or
+- otherwise to promote the sale, use or other dealings in this Font Software
+- without prior written authorization from the Gnome Foundation or Bitstream
+- Inc., respectively. For further information, contact: fonts at gnome dot
+- org.
+-
+diff --git a/academy/public/notices/OFL-jetbrainsmono.txt b/academy/public/notices/OFL-jetbrainsmono.txt
+deleted file mode 100644
+index 821a3da..0000000
+--- a/academy/public/notices/OFL-jetbrainsmono.txt
++++ /dev/null
+@@ -1,93 +0,0 @@
+-Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+-
+-This Font Software is licensed under the SIL Open Font License, Version 1.1.
+-
+-This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL
+-
+-
+------------------------------------------------------------
+-SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+------------------------------------------------------------
+-
+-PREAMBLE
+-The goals of the Open Font License (OFL) are to stimulate worldwide
+-development of collaborative font projects, to support the font creation
+-efforts of academic and linguistic communities, and to provide a free and
+-open framework in which fonts may be shared and improved in partnership
+-with others.
+-
+-The OFL allows the licensed fonts to be used, studied, modified and
+-redistributed freely as long as they are not sold by themselves. The
+-fonts, including any derivative works, can be bundled, embedded,
+-redistributed and/or sold with any software provided that any reserved
+-names are not used by derivative works. The fonts and derivatives,
+-however, cannot be released under any other type of license. The
+-requirement for fonts to remain under this license does not apply
+-to any document created using the fonts or their derivatives.
+-
+-DEFINITIONS
+-"Font Software" refers to the set of files released by the Copyright
+-Holder(s) under this license and clearly marked as such. This may
+-include source files, build scripts and documentation.
+-
+-"Reserved Font Name" refers to any names specified as such after the
+-copyright statement(s).
+-
+-"Original Version" refers to the collection of Font Software components as
+-distributed by the Copyright Holder(s).
+-
+-"Modified Version" refers to any derivative made by adding to, deleting,
+-or substituting -- in part or in whole -- any of the components of the
+-Original Version, by changing formats or by porting the Font Software to a
+-new environment.
+-
+-"Author" refers to any designer, engineer, programmer, technical
+-writer or other person who contributed to the Font Software.
+-
+-PERMISSION & CONDITIONS
+-Permission is hereby granted, free of charge, to any person obtaining
+-a copy of the Font Software, to use, study, copy, merge, embed, modify,
+-redistribute, and sell modified and unmodified copies of the Font
+-Software, subject to the following conditions:
+-
+-1) Neither the Font Software nor any of its individual components,
+-in Original or Modified Versions, may be sold by itself.
+-
+-2) Original or Modified Versions of the Font Software may be bundled,
+-redistributed and/or sold with any software, provided that each copy
+-contains the above copyright notice and this license. These can be
+-included either as stand-alone text files, human-readable headers or
+-in the appropriate machine-readable metadata fields within text or
+-binary files as long as those fields can be easily viewed by the user.
+-
+-3) No Modified Version of the Font Software may use the Reserved Font
+-Name(s) unless explicit written permission is granted by the corresponding
+-Copyright Holder. This restriction only applies to the primary font name as
+-presented to the users.
+-
+-4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+-Software shall not be used to promote, endorse or advertise any
+-Modified Version, except to acknowledge the contribution(s) of the
+-Copyright Holder(s) and the Author(s) or with their explicit written
+-permission.
+-
+-5) The Font Software, modified or unmodified, in part or in whole,
+-must be distributed entirely under this license, and must not be
+-distributed under any other license. The requirement for fonts to
+-remain under this license does not apply to any document created
+-using the Font Software.
+-
+-TERMINATION
+-This license becomes null and void if any of the above conditions are
+-not met.
+-
+-DISCLAIMER
+-THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+-OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+-COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+-INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+-DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+-FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+-OTHER DEALINGS IN THE FONT SOFTWARE.
+diff --git a/academy/public/notices/OFL-onest.txt b/academy/public/notices/OFL-onest.txt
+deleted file mode 100644
+index b6f4f91..0000000
+--- a/academy/public/notices/OFL-onest.txt
++++ /dev/null
+@@ -1,93 +0,0 @@
+-Copyright 2021 The Onest Project Authors (https://github.com/googlefonts/onest)
+-
+-This Font Software is licensed under the SIL Open Font License, Version 1.1.
+-This license is copied below, and is also available with a FAQ at:
+-https://scripts.sil.org/OFL
+-
+-
+------------------------------------------------------------
+-SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+------------------------------------------------------------
+-
+-PREAMBLE
+-The goals of the Open Font License (OFL) are to stimulate worldwide
+-development of collaborative font projects, to support the font creation
+-efforts of academic and linguistic communities, and to provide a free and
+-open framework in which fonts may be shared and improved in partnership
+-with others.
+-
+-The OFL allows the licensed fonts to be used, studied, modified and
+-redistributed freely as long as they are not sold by themselves. The
+-fonts, including any derivative works, can be bundled, embedded, 
+-redistributed and/or sold with any software provided that any reserved
+-names are not used by derivative works. The fonts and derivatives,
+-however, cannot be released under any other type of license. The
+-requirement for fonts to remain under this license does not apply
+-to any document created using the fonts or their derivatives.
+-
+-DEFINITIONS
+-"Font Software" refers to the set of files released by the Copyright
+-Holder(s) under this license and clearly marked as such. This may
+-include source files, build scripts and documentation.
+-
+-"Reserved Font Name" refers to any names specified as such after the
+-copyright statement(s).
+-
+-"Original Version" refers to the collection of Font Software components as
+-distributed by the Copyright Holder(s).
+-
+-"Modified Version" refers to any derivative made by adding to, deleting,
+-or substituting -- in part or in whole -- any of the components of the
+-Original Version, by changing formats or by porting the Font Software to a
+-new environment.
+-
+-"Author" refers to any designer, engineer, programmer, technical
+-writer or other person who contributed to the Font Software.
+-
+-PERMISSION & CONDITIONS
+-Permission is hereby granted, free of charge, to any person obtaining
+-a copy of the Font Software, to use, study, copy, merge, embed, modify,
+-redistribute, and sell modified and unmodified copies of the Font
+-Software, subject to the following conditions:
+-
+-1) Neither the Font Software nor any of its individual components,
+-in Original or Modified Versions, may be sold by itself.
+-
+-2) Original or Modified Versions of the Font Software may be bundled,
+-redistributed and/or sold with any software, provided that each copy
+-contains the above copyright notice and this license. These can be
+-included either as stand-alone text files, human-readable headers or
+-in the appropriate machine-readable metadata fields within text or
+-binary files as long as those fields can be easily viewed by the user.
+-
+-3) No Modified Version of the Font Software may use the Reserved Font
+-Name(s) unless explicit written permission is granted by the corresponding
+-Copyright Holder. This restriction only applies to the primary font name as
+-presented to the users.
+-
+-4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+-Software shall not be used to promote, endorse or advertise any
+-Modified Version, except to acknowledge the contribution(s) of the
+-Copyright Holder(s) and the Author(s) or with their explicit written
+-permission.
+-
+-5) The Font Software, modified or unmodified, in part or in whole,
+-must be distributed entirely under this license, and must not be
+-distributed under any other license. The requirement for fonts to
+-remain under this license does not apply to any document created
+-using the Font Software.
+-
+-TERMINATION
+-This license becomes null and void if any of the above conditions are
+-not met.
+-
+-DISCLAIMER
+-THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+-OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+-COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+-INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+-DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+-FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+-OTHER DEALINGS IN THE FONT SOFTWARE.
+diff --git a/academy/public/notices/OFL-unbounded.txt b/academy/public/notices/OFL-unbounded.txt
+deleted file mode 100644
+index 1c7db28..0000000
+--- a/academy/public/notices/OFL-unbounded.txt
++++ /dev/null
+@@ -1,93 +0,0 @@
+-Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+-
+-This Font Software is licensed under the SIL Open Font License, Version 1.1.
+-This license is copied below, and is also available with a FAQ at:
+-https://scripts.sil.org/OFL
+-
+-
+------------------------------------------------------------
+-SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+------------------------------------------------------------
+-
+-PREAMBLE
+-The goals of the Open Font License (OFL) are to stimulate worldwide
+-development of collaborative font projects, to support the font creation
+-efforts of academic and linguistic communities, and to provide a free and
+-open framework in which fonts may be shared and improved in partnership
+-with others.
+-
+-The OFL allows the licensed fonts to be used, studied, modified and
+-redistributed freely as long as they are not sold by themselves. The
+-fonts, including any derivative works, can be bundled, embedded, 
+-redistributed and/or sold with any software provided that any reserved
+-names are not used by derivative works. The fonts and derivatives,
+-however, cannot be released under any other type of license. The
+-requirement for fonts to remain under this license does not apply
+-to any document created using the fonts or their derivatives.
+-
+-DEFINITIONS
+-"Font Software" refers to the set of files released by the Copyright
+-Holder(s) under this license and clearly marked as such. This may
+-include source files, build scripts and documentation.
+-
+-"Reserved Font Name" refers to any names specified as such after the
+-copyright statement(s).
+-
+-"Original Version" refers to the collection of Font Software components as
+-distributed by the Copyright Holder(s).
+-
+-"Modified Version" refers to any derivative made by adding to, deleting,
+-or substituting -- in part or in whole -- any of the components of the
+-Original Version, by changing formats or by porting the Font Software to a
+-new environment.
+-
+-"Author" refers to any designer, engineer, programmer, technical
+-writer or other person who contributed to the Font Software.
+-
+-PERMISSION & CONDITIONS
+-Permission is hereby granted, free of charge, to any person obtaining
+-a copy of the Font Software, to use, study, copy, merge, embed, modify,
+-redistribute, and sell modified and unmodified copies of the Font
+-Software, subject to the following conditions:
+-
+-1) Neither the Font Software nor any of its individual components,
+-in Original or Modified Versions, may be sold by itself.
+-
+-2) Original or Modified Versions of the Font Software may be bundled,
+-redistributed and/or sold with any software, provided that each copy
+-contains the above copyright notice and this license. These can be
+-included either as stand-alone text files, human-readable headers or
+-in the appropriate machine-readable metadata fields within text or
+-binary files as long as those fields can be easily viewed by the user.
+-
+-3) No Modified Version of the Font Software may use the Reserved Font
+-Name(s) unless explicit written permission is granted by the corresponding
+-Copyright Holder. This restriction only applies to the primary font name as
+-presented to the users.
+-
+-4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+-Software shall not be used to promote, endorse or advertise any
+-Modified Version, except to acknowledge the contribution(s) of the
+-Copyright Holder(s) and the Author(s) or with their explicit written
+-permission.
+-
+-5) The Font Software, modified or unmodified, in part or in whole,
+-must be distributed entirely under this license, and must not be
+-distributed under any other license. The requirement for fonts to
+-remain under this license does not apply to any document created
+-using the Font Software.
+-
+-TERMINATION
+-This license becomes null and void if any of the above conditions are
+-not met.
+-
+-DISCLAIMER
+-THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+-OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+-COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+-INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+-DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+-FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+-OTHER DEALINGS IN THE FONT SOFTWARE.
+diff --git a/academy/public/notices/PRIVACY.md b/academy/public/notices/PRIVACY.md
+deleted file mode 100644
+index 8956dad..0000000
+--- a/academy/public/notices/PRIVACY.md
++++ /dev/null
+@@ -1,99 +0,0 @@
+-# Python Academy — maxfiylik haqida
+-
+-Mirae Academy · 2.55.0 · yangilangan: 2026-yil 29-noyabr.
+-Bu matn `academy/` ichidagi ishstol ilovasi va `academy/license-server/`
+-xizmatiga tegishli. Repozitoriydagi eski ICPC/Flutter ilovalari uchun tavsif emas.
+-
+-## Oʻqish maʼlumotlari
+-
+-Ism, mavzu va mashq natijalari, XP, kod va savol qoralamalari, qaydlar va
+-sozlamalar shu kompyuterning ilova maʼlumotlar papkasida saqlanadi.
+-Asosiy kalit: `mirae-academy:v1`. Kitob sahifasi va PDF masshtabi alohida
+-`mirae-book:<kitob-id>` kalitlarida saqlanadi. Avtomatik analitika yoki
+-xatolik hisobotini yuboruvchi xizmat bu versiyada yoʻq.
+-
+-Dars kodi Pyodide orqali mahalliy ishchi jarayonda bajariladi. Ilova odatiy
+-faollashtirish soʻrovlariga kod, qaydlar yoki natijalarni qoʻshmaydi.
+-Biroq foydalanuvchi yozgan Python kodi brauzerning tarmoq imkoniyatlarini
+-chaqirishi mumkin; «hech qanday kod internetga chiqa olmaydi» degan kafolat yoʻq.
+-Tashqi masala havolalari brauzerda ochiladi va u saytlarning qoidalari amal qiladi.
+-
+-## Faollashtirish qanday ishlaydi
+-
+-1. «Kod yuborish» bosilganda ilova sozlangan HTTPS litsenziya xizmatining
+-   `/request` manziliga kiritilgan ism va qurilmadan hosil qilingan identifikatorni
+-   (`installationId`) yuboradi. Ism shaxsni tasdiqlovchi hujjat emas.
+-2. Xizmat 6 raqamli kod yaratadi. Sozlangan Telegram suhbatiga ism, qisqartirilgan
+-   identifikator xeshi va kodni yuboradi. Ustoz kodni oʻquvchiga aytadi.
+-3. Oʻquvchi kiritgan kod va `installationId` HTTPS orqali `/verify` ga yuboriladi.
+-   Kod 10 daqiqa amal qiladi, 5 notoʻgʻri urinishdan keyin bloklanadi.
+-4. Xizmat ECDSA P-256 imzoli ruxsat qaytaradi. Ilova imzoni va qurilma mosligini
+-   tekshirib, `license-v2.json` fayliga saqlaydi. Ruxsat 365 kunga beriladi;
+-   yangilash qolgan muddat ustiga 365 kun qoʻshadi. Amaldagi ruxsat bilan odatiy
+-   oʻqish oflayn ishlaydi. Dastlabki faollashtirish va yangilash uchun aloqa kerak.
+-
+-Qurilma identifikatori kompyuter nomi, OS foydalanuvchi nomi, platforma va
+-arxitekturadan xeshlash orqali hosil qilinadi. Bu toʻrtta xom qiymat litsenziya
+-soʻrovining alohida maydonlari sifatida yuborilmaydi. Identifikator anonimlik
+-kafolati emas: u shu oʻrnatishni qayta tanish uchun ishlatiladi.
+-
+-Ushbu paketdagi oqim **litsenziya xizmatini talab qiladi**. Faqat Telegram botini
+-sozlash yetmaydi. Bu hujjat xizmat allaqachon joylashtirilgan yoki jonli Telegram
+-yetkazilishi sinovdan oʻtganini bildirmaydi. Bot tokeni va imzolashning maxfiy
+-kaliti xizmat tomonda; ishstol ilovasiga xizmat manzili va ochiq kalit beriladi.
+-
+-## Xizmat va Telegramda qoladigan maʼlumotlar
+-
+-SQLite bazasida identifikator xeshi, ism, kod xeshi, muddat va urinishlar,
+-ishlatilganlik holati, imzoli ruxsat va uning amal qilish muddati saqlanadi.
+-Ruxsat ichida toʻliq `installationId` va ism mavjud. Ulanish IP manzili xizmatga
+-koʻrinadi; tezlik cheklovi jadvalida uning xeshi saqlanadi. Eskirgan cheklov
+-qatorlari keyingi soʻrovlar vaqtida tozalanadi. Reverse proxy va hostingning
+-alohida jurnallari operator sozlamalariga bogʻliq.
+-
+-Kod muddati tugashi butun aktivatsiya yozuvini oʻchirmaydi: joriy kodda
+-aktivatsiya yozuvlari uchun avtomatik saqlash muddati yoki oʻchirish vazifasi yoʻq.
+-Telegram xabarlari va xizmat operatorining zaxira nusxalari ham alohida qolishi
+-mumkin. Telegram maʼlumotlarni oʻz siyosati asosida qayta ishlaydi:
+-https://telegram.org/privacy . Suhbatga kirish huquqi boʻlganlar xabarni koʻradi.
+-
+-Xizmat operatori tarqatishdan oldin masʼul aloqa kanalini, amaliy saqlash muddatini,
+-SQLite/zaxiralar/Telegramdan oʻchirish tartibini belgilashi va foydalanuvchiga
+-yetkazishi kerak. Ushbu versiya bularni avtomatik bajarmaydi. Aktivatsiya
+-maʼlumotini oʻchirish uchun kod bergan Mirae Academy maʼmuriga murojaat qiling.
+-Texnik muammo: https://github.com/miraeuz/learing-map/issues . Ochiq issue ichiga
+-ism, kod, token yoki zaxira nusxasini joylamang.
+-
+-## Zaxira, tozalash va oʻchirish
+-
+-Sozlamalardagi JSON zaxira asosiy oʻqish holatini, jumladan qaydlarni oʻz ichiga
+-oladi. **Kitob oʻqish joylari, PDF masshtabi, litsenziya fayllari va oyna holati
+-unga kirmaydi.** Zaxira faylini boshqalarga bersangiz, uning ichidagi maʼlumotlar
+-ham ularga oʻtadi.
+-
+-«Natijalarni tozalash» ism, mavzu/rang sozlamasi, interfeys masshtabi, qaydlar va
+-yon panel holatini saqlab qoladi. Kitob holati va litsenziyani oʻchirmaydi.
+-Windows oʻchirgichi ham bu versiyada foydalanuvchi maʼlumotini avtomatik oʻchirmaydi.
+-
+-Barcha mahalliy maʼlumotni oʻchirish uchun kerakli zaxirani oling, ilovani yoping
+-va Electron `appData` papkasidagi `Mirae-Academy` katalogini oʻchiring. Windowsda
+-odatda `%APPDATA%\Mirae-Academy`, macOSda `~/Library/Application Support/Mirae-Academy`,
+-Linuxda `$XDG_CONFIG_HOME/Mirae-Academy` yoki `~/.config/Mirae-Academy`.
+-Bu qaytarib boʻlmaydigan mahalliy oʻchirish; keyingi ishga tushirishda yana
+-faollashtirish kerak boʻlishi mumkin. Xizmat yoki Telegram yozuvlari oʻchmaydi.
+-
+-Qoʻshimcha mahalliy fayllar: `license-last-seen.json` (soat ortga surilganini
+-tekshirish uchun vaqt belgisi), `window-state.json` (oyna holati), Electron keshi.
+-
+-## English summary
+-
+-This notice covers the Academy desktop code in this package. Learning data stays
+-local unless the learner exports it or writes code that makes network requests.
+-Activation/renewal uses a separate HTTPS Node/SQLite service, which sends a name,
+-code and abbreviated identifier hash to the configured Telegram chat. The teacher
+-passes the code to the learner; the service returns a device-bound signed receipt.
+-The client does not send raw hostname/OS fields or a separate request ID. Server
+-activation records have no automatic deletion schedule in this version. Progress
+-reset and uninstall do not erase all local data or server/Telegram records. JSON
+-backup excludes book positions, PDF zoom, licence and window state. The operator
+-must supply its actual retention/deletion policy before distribution.
+diff --git a/academy/resources/installer-terms.txt b/academy/resources/installer-terms.txt
+index dc40dc2..1d83039 100644
+--- a/academy/resources/installer-terms.txt
++++ b/academy/resources/installer-terms.txt
+@@ -1,72 +1,45 @@
+-﻿Python Academy — Mirae Academy
+-Foydalanish va maxfiylik eslatmasi · 2.55.0 · 2026-11-29
+-
+-1. DASTUR VA MATERIALLAR
+-Dastur kodi MIT litsenziyasi bilan, hech qanday kafolatsiz taqdim etiladi.
+-Copyright (c) 2026 muhammadiev. Faollashtirish shartlarini Mirae Academy
+-maʼmuridan aniqlang. MIT litsenziyasi kitoblar va boshqa mualliflarning
+-materiallariga avtomatik tatbiq etilmaydi; ular oʻz huquq egalariga tegishli.
+-
+-Komponentlar: Pyodide — MPL-2.0; PDF.js — Apache-2.0;
+-Electron va CodeMirror — MIT; Onest, JetBrains Mono, Unbounded — OFL-1.1.
+-Oʻzbekcha kod belgisi uchun Mirae Uzbek Mono — DejaVu Sans Mono asosidagi
+-qism; uning alohida Bitstream Vera/DejaVu litsenziya matni ham kiritilgan.
+-Shrift litsenziyalari va shu maxfiylik matnining nusxasi ilova paketining
+-dist/notices papkasida mavjud. Bu roʻyxat barcha tranzitiv paketlar roʻyxati emas.
+-
+-2. MAHALLIY MAʼLUMOTLAR
+-Natijalar, XP, javoblar, kod qoralamalari, qaydlar va sozlamalar shu
+-kompyuterda saqlanadi. Kitob oʻqish joyi alohida saqlanadi. Analitika
+-va avtomatik xatolik hisobotini yuborish xizmati yoʻq. Python mahalliy
+-bajariladi, lekin siz yozgan kod tarmoq soʻrovlarini amalga oshirishi mumkin.
+-Tashqi havolalar brauzerda ochiladi; u saytlarning qoidalari amal qiladi.
+-
+-3. FAOLLASHTIRISH VA YANGILASH
+-Ilova kiritilgan ism va hosil qilingan qurilma identifikatorini sozlangan
+-HTTPS litsenziya xizmatiga yuboradi. Kompyuter nomi, OS foydalanuvchi nomi,
+-platforma va arxitektura identifikatorni hosil qilishda ishlatiladi;
+-ularning xom qiymatlari alohida yuborilmaydi. Xizmat ism, 6 raqamli kod
+-va qisqartirilgan identifikator xeshini maʼmur Telegram suhbatiga yuboradi.
+-Ustoz kodni sizga aytadi. Siz kiritgan kod HTTPS xizmatida tekshiriladi.
+-Kod 10 daqiqa amal qiladi, 5 notoʻgʻri urinishdan keyin bloklanadi.
+-
+-Xizmat ECDSA P-256 imzoli 365 kunlik ruxsat beradi; yangilash qolgan muddatga
+-365 kun qoʻshadi. Ruxsat license-v2.json fayliga saqlanadi. Keyingi odatiy
+-oʻqish oflayn ishlaydi. Bu oqim uchun faqat Telegram botining oʻzi yetmaydi:
+-sozlangan litsenziya xizmati ham kerak. Oʻrnatgichda bot tokeni yoki maxfiy
+-imzolash kaliti boʻlmaydi. Bu eslatma xizmat joylashtirilganini tasdiqlamaydi.
+-
+-4. SAQLASH VA OʻCHIRISH
+-Xizmat SQLite bazasida aktivatsiya yozuvi, ism, kod xeshi va imzoli ruxsatni
+-saqlaydi; IP xeshi soʻrovlarni cheklash uchun ishlatiladi. Aktivatsiya
+-yozuvlarini avtomatik oʻchirish muddati bu versiyada yoʻq. Telegram xabarlari,
+-hosting jurnallari va zaxiralar alohida qolishi mumkin. Xizmat operatoridan
+-uning saqlash/oʻchirish tartibini soʻrang; mahalliy tozalash ularni oʻchirmaydi.
+-Telegram siyosati: https://telegram.org/privacy
+-
+-JSON zaxira asosiy oʻqish holatini saqlaydi; kitob holati, litsenziya va
+-oyna holati kirmaydi. Natijalarni tozalash qaydlar, ism va sozlamalarni
+-saqlab qoladi. Oʻchirgich foydalanuvchi maʼlumotlarini avtomatik oʻchirmaydi.
+-Barchasini mahalliy oʻchirish uchun zaxira oling, ilovani yoping, appData
+-ichidagi Mirae-Academy papkasini oʻchiring (Windows: %APPDATA%\Mirae-Academy).
+-Keyin qayta faollashtirish talab qilinishi mumkin.
+-
+-Toʻliq matn: academy/PRIVACY.md va paketdagi dist/notices/PRIVACY.md.
+-Kod bergan Mirae Academy maʼmuriga murojaat qiling. Texnik murojaatlar:
+-https://github.com/miraeuz/learing-map/issues
+-Ochiq murojaatga ism, aktivatsiya kodi, token yoki zaxira faylini qoʻshmang.
+-
+-«Roziman» tugmasi ushbu eslatma bilan tanishganingizni bildiradi.
+-
+-ENGLISH SUMMARY
+-The desktop application uses a separate HTTPS activation service, not a
+-client-embedded Telegram token. That service stores activation records and
+-sends the learner's name, a code and an abbreviated identifier hash to the
+-configured teacher chat. The teacher gives the code to the learner. A signed
+-receipt permits offline study until expiry. Initial activation and renewal
+-need the service. This package does not prove a live deployment exists.
+-Learning data is local, but learner-written Python can make network requests.
+-Reset/uninstall do not remove all local data or server/Telegram records.
+-Backup excludes book positions, PDF zoom, licence and window state. Ask the
+-academy operator for its retention/deletion policy. Software is provided
+-as-is under MIT; third-party components, fonts and books retain their own terms.
++﻿Mirae Academy — foydalanish shartlari va maxfiylik
++
++1. LITSENZIYA
++Mirae Academy — Python dasturlash tilini oʻrgatuvchi bepul oʻquv ilovasi.
++Copyright (c) 2026 muhammadiev. Dastur "qanday boʻlsa shunday" taqdim
++etiladi, hech qanday kafolatsiz. Dastur kodi MIT litsenziyasi asosida:
++https://github.com/miraeuz/learing-map/blob/main/LICENSE
++
++Ilova tarkibidagi uchinchi tomon komponentlari:
++  - Pyodide (Python interpretatori) — Mozilla Public License 2.0;
++  - Unbounded, Onest, JetBrains Mono shriftlari — SIL Open Font License 1.1;
++  - Electron, CodeMirror — MIT litsenziyasi.
++
++2. MAXFIYLIK
++Natijalaringiz (yechilgan mashqlar, XP, kod qoralamalari) faqat shu
++kompyuterda saqlanadi. Yozgan kodingiz kompyuteringizning oʻzida, internetsiz
++bajariladi va hech qayerga yuborilmaydi.
++
++Faollashtirishda (birinchi ishga tushirishda) Mirae Academy Telegram botiga
++quyidagilar yuboriladi:
++  - siz kiritgan ism;
++  - kompyuter nomi va operatsion tizim turi;
++  - bir martalik faollashtirish kodi.
++Boshqa hech qanday maʼlumot yuborilmaydi.
++Toʻliq maxfiylik siyosati:
++https://github.com/miraeuz/learing-map/blob/main/PRIVACY.md
++
++3. ONLINE MASALALAR
++Mashqlardagi online masalalar Exercism, LeetCode, CSES va acmp.ru
++saytlariga tegishli. Ilova faqat ularga havola beradi; havolalar
++brauzeringizda ochiladi va oʻsha saytlarning oʻz shartlari amal qiladi.
++
++"Roziman" tugmasini bosib, siz ushbu shartlarga rozilik bildirasiz.
++
++---------------------------------------------------------------------
++
++Mirae Academy — terms of use and privacy (English)
++
++Free educational software provided "as is" without warranty (MIT License).
++Bundles Pyodide (MPL-2.0), OFL-licensed fonts, Electron and CodeMirror (MIT).
++Progress and your code stay on this computer; code runs locally and offline.
++During activation the name you enter, your computer name and OS type, and a
++one-time code are sent to the Mirae Academy Telegram bot. Nothing else is sent.
++Practice-problem links open third-party sites under their own terms.
++Privacy policy: https://github.com/miraeuz/learing-map/blob/main/PRIVACY.md

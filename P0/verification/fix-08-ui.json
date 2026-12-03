@@ -1,0 +1,210 @@
+{
+  "checks": 49,
+  "observations": [
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 50,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(112, 65, 197)",
+        "width": "3px",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(112, 65, 197)",
+        "brand": "#7041c5"
+      }
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 100,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(112, 65, 197)",
+        "width": "3px",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(112, 65, 197)",
+        "brand": "#7041c5"
+      }
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "zoom": 175,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(112, 65, 197)",
+        "width": "3px",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(112, 65, 197)",
+        "brand": "#7041c5"
+      }
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 50,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(112, 65, 197)",
+        "width": "3px",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(112, 65, 197)",
+        "brand": "#7041c5"
+      }
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 100,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(112, 65, 197)",
+        "width": "3px",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(112, 65, 197)",
+        "brand": "#7041c5"
+      }
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "zoom": 175,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(112, 65, 197)",
+        "width": "3px",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(112, 65, 197)",
+        "brand": "#7041c5"
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 50,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(158, 120, 245)",
+        "width": "3px",
+        "bg": "rgb(36, 30, 52)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(158, 120, 245)",
+        "brand": "#9e78f5"
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 100,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(158, 120, 245)",
+        "width": "3px",
+        "bg": "rgb(36, 30, 52)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(158, 120, 245)",
+        "brand": "#9e78f5"
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "zoom": 175,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(158, 120, 245)",
+        "width": "3px",
+        "bg": "rgb(36, 30, 52)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(158, 120, 245)",
+        "brand": "#9e78f5"
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 50,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(158, 120, 245)",
+        "width": "3px",
+        "bg": "rgb(36, 30, 52)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(158, 120, 245)",
+        "brand": "#9e78f5"
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 100,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(158, 120, 245)",
+        "width": "3px",
+        "bg": "rgb(36, 30, 52)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(158, 120, 245)",
+        "brand": "#9e78f5"
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "zoom": 175,
+      "focus": {
+        "focus": true,
+        "outline": "rgb(158, 120, 245)",
+        "width": "3px",
+        "bg": "rgb(36, 30, 52)"
+      },
+      "outline": {
+        "focus": true,
+        "width": "2px",
+        "color": "rgb(158, 120, 245)",
+        "brand": "#9e78f5"
+      }
+    }
+  ],
+  "errors": []
+}

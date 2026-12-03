@@ -1,0 +1,36 @@
+{
+  "checks": 321,
+  "observations": [
+    {
+      "theme": "light",
+      "selector": ".out .empty",
+      "contrast": 9.480838344195769
+    },
+    {
+      "theme": "light",
+      "selector": ".out .lbl",
+      "contrast": 9.480838344195769
+    },
+    {
+      "theme": "light",
+      "selector": ".out .ms",
+      "contrast": 9.480838344195769
+    },
+    {
+      "theme": "dark",
+      "selector": ".out .empty",
+      "contrast": 9.480838344195769
+    },
+    {
+      "theme": "dark",
+      "selector": ".out .lbl",
+      "contrast": 9.480838344195769
+    },
+    {
+      "theme": "dark",
+      "selector": ".out .ms",
+      "contrast": 9.480838344195769
+    }
+  ],
+  "errors": []
+}
